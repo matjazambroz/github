@@ -70,10 +70,24 @@
     q('.bubble').forEach(function (b, i) {
       gsap.to(b, { y: (i % 2 ? -1 : 1) * (6 + (i % 3) * 3), rotation: (i % 2 ? 1 : -1) * 1.5, duration: 2.6 + i * .35, ease: 'sine.inOut', repeat: -1, yoyo: true, delay: 1.4 + i * .1 });
     });
-    // ob drsenju se oblački razmaknejo (paralaksa)
-    gsap.to(q('.hero-art'), { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: .6 } });
-    q('.bubble').forEach(function (b, i) {
-      gsap.to(b, { x: (i % 2 ? 1 : -1) * (14 + i * 4), ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: .8 } });
+    /* Hero: pozdravi se ob drsenju spremenijo v zahvale (pripeto na namizju) */
+    var swap = function (scrollTrigger) {
+      var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: scrollTrigger });
+      q('.bubble').forEach(function (b, i) {
+        var at = i * 0.55;
+        t.to(b.querySelector('.bt1'), { opacity: 0, y: -14, duration: .5 }, at)
+          .fromTo(b.querySelector('.bt2'), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .5 }, at + .35)
+          .fromTo(b, { scale: 1 }, { scale: 1.07, duration: .25, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, at + .25);
+      });
+      t.to(q('.route'), { opacity: .25, duration: 1 }, 0);
+      return t;
+    };
+    var heroMq = gsap.matchMedia();
+    heroMq.add('(min-width: 1001px)', function () {
+      swap({ trigger: '.hero-grid', start: 'top 120px', end: '+=75%', scrub: .6, pin: true, anticipatePin: 1 });
+    });
+    heroMq.add('(max-width: 1000px)', function () {
+      swap({ trigger: '.hero-art-wrap', start: 'top 75%', end: 'bottom 35%', scrub: .6 });
     });
 
     /* 2. Številke štejejo */
@@ -84,6 +98,19 @@
         scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
     });
     gsap.from(q('.fact'), { opacity: 0, y: 24, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.facts', start: 'top 90%', once: true } });
+
+    /* Ilustracije se narišejo ob vstopu v pogled */
+    gsap.utils.toArray('.spot, .globe, .plane, .seal').forEach(function (svg) {
+      var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
+      gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
+      var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
+      tints.forEach(function (t, i) { gsap.set(t, { opacity: 0, x: home[i].x - 6, y: home[i].y - 6 }); });
+      var tl = gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 88%', once: true } });
+      tl.to(inks, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.out', stagger: .05 });
+      tints.forEach(function (t, i) {
+        tl.to(t, { opacity: 1, x: home[i].x, y: home[i].y, duration: .5, ease: 'back.out(2)' }, '-=.5');
+      });
+    });
 
     /* 3. Razkritje blokov */
     gsap.utils.toArray('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li').forEach(function (el) {

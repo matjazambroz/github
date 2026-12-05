@@ -136,6 +136,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .steps-line { position: absolute; left: 0; top: 22px; width: 100%; height: 12px; overflow: visible; }
 .steps { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
 .step { padding-top: 64px; }
+.step .spot-wrap { margin-top: 4px; }
 .step-n { font-weight: 700; position: absolute; top: 0; width: 46px; height: 46px; border-radius: 50%; background: var(--paper-2); border: 2.4px solid var(--ink); display: grid; place-items: center; font-family: var(--serif); font-size: 1.3rem; }
 .step h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 10px; }
 .step p { color: var(--ink-soft); max-width: 22em; }
@@ -202,6 +203,24 @@ address a { text-underline-offset: .25em; }
 .foot-right { display: grid; gap: 6px; align-content: start; text-align: right; }
 .foot-right a { text-underline-offset: .25em; }
 .foot-right small { margin-top: 14px; color: #A7A2BD; }
+
+/* ---------- ilustracije ---------- */
+.spot { width: 100%; height: auto; overflow: visible; }
+.spot-wrap { width: 96px; margin-bottom: 20px; }
+.globe-wrap { width: clamp(140px, 18vw, 220px); flex: none; }
+.globe, .plane, .seal { width: 100%; height: auto; overflow: visible; }
+.fields-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; margin-top: clamp(32px, 5vw, 56px); }
+.fields-row .fields { margin-top: 0; flex: 1 1 380px; }
+.plane-wrap { width: min(220px, 60%); margin-top: 40px; }
+.year-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.year-row .year { margin-bottom: 0 !important; }
+.seal-wrap { width: clamp(110px, 12vw, 150px); flex: none; transform: rotate(-8deg); }
+.seal-t { font: 700 12.5px var(--sans); letter-spacing: .1em; }
+.seal-y { font: 700 21px var(--sans); }
+.case-meta .spot-wrap { width: 72px; margin-bottom: 14px; }
+.step .spot-wrap { width: 76px; margin-bottom: 14px; }
+.who-col .spot-wrap { width: 84px; }
+.bt2 { opacity: 0; }
 
 /* ---------- pravne strani ---------- */
 .legal { padding-block: clamp(40px, 6vw, 88px) var(--sec); max-width: 56rem; }

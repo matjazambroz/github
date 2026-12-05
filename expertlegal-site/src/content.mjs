@@ -29,6 +29,7 @@ export const content = {
       cta2: 'Poglejte storitve',
       note: 'Ceno in rok dobite v enem delovnem dnevu.',
       bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj'],
+      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji'],
       art: 'Ročno risani govorni oblački s pozdravi v različnih jezikih',
     },
     facts: [
@@ -137,6 +138,8 @@ export const content = {
     about: {
       label: '06 — O nas',
       title: '35 let prevajamo za slovensko gospodarstvo in državo.',
+      seal: 'AMIDAS · LJUBLJANA · SLOVENIJA · ',
+      sealCenter: '35 let',
       text: 'Leta 1991 smo bili ustanovljeni kot prvo zasebno prevajalsko podjetje v Sloveniji. Danes smo soustanovitelji evropskega združenja Eulogia, naša direktorica pa predseduje Združenju prevajalskih podjetij Slovenije.',
     },
     contact: {
@@ -201,6 +204,7 @@ export const content = {
       cta2: 'See our services',
       note: 'Price and deadline within one working day.',
       bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj'],
+      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji'],
       art: 'Hand-drawn speech bubbles with greetings in different languages',
     },
     facts: [
@@ -309,6 +313,8 @@ export const content = {
     about: {
       label: '06 — About us',
       title: '35 years of translating for the Slovenian economy and state.',
+      seal: 'AMIDAS · LJUBLJANA · SLOVENIA · ',
+      sealCenter: '35 years',
       text: 'We were founded in 1991 as the first private translation company in Slovenia. Today we are a co-founder of the European association Eulogia, and our director chairs the Association of Translation Companies of Slovenia.',
     },
     contact: {

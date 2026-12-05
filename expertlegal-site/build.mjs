@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
 import { legal } from './src/legal.mjs';
+import { art } from './src/art.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
@@ -41,7 +42,7 @@ const SPOTS = [
   [380, 395, 140, 76, -3],
 ];
 
-function heroArt(words, label) {
+function heroArt(words, words2, label) {
   const bubbles = words
     .map((w, i) => {
       const [x, y, bw, bh, rot] = SPOTS[i];
@@ -51,7 +52,8 @@ function heroArt(words, label) {
         `<g class="bubble" data-i="${i}" transform="rotate(${rot} ${cx} ${cy})">` +
         `<path d="${blob(x + 9, y + 9, bw, bh, 11 + i * 7)}" fill="${c}" opacity=".92"/>` +
         `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FFFFFF" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
-        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text">${esc(w)}</text>` +
+        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text bt1">${esc(w)}</text>` +
+        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text bt2">${esc(words2[i])}</text>` +
         `</g>`
       );
     })
@@ -137,7 +139,8 @@ function page(t, home = true) {
 
   const who = t.who.cols
     .map(
-      (c) => `<article class="who-col">
+      (c, i) => `<article class="who-col">
+        <div class="spot-wrap">${[art.contract, art.megaphone][i]()}</div>
         <h3>${esc(c.name)}</h3>
         <p class="who-lead">${esc(c.text)}</p>
         <ul class="ticks">${c.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>
@@ -156,7 +159,7 @@ function page(t, home = true) {
     .join('');
 
   const steps = t.quality.steps
-    .map(([n, d], i) => `<li class="step" data-step="${i}"><span class="step-n">${i + 1}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`)
+    .map(([n, d], i) => `<li class="step" data-step="${i}"><span class="step-n">${i + 1}</span><div class="spot-wrap">${[art.pen, art.magnifier, art.stamp][i]()}</div><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`)
     .join('');
 
   const isos = t.quality.isos
@@ -171,8 +174,8 @@ function page(t, home = true) {
 
   const cases = t.cases.items
     .map(
-      (c) => `<article class="case">
-        <div class="case-meta"><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
+      (c, ci) => `<article class="case">
+        <div class="case-meta"><div class="spot-wrap">${[art.music, art.museum, art.cave][ci]()}</div><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
         <div class="case-body">
           <h3>${esc(c.title)}</h3>
           <p>${esc(c.text)}</p>
@@ -219,7 +222,7 @@ ${headerHTML(t, home)}
       </div>
       <p class="note">${esc(t.hero.note)}</p>
     </div>
-    <div class="hero-art-wrap">${heroArt(t.hero.bubbles, t.hero.art)}</div>
+    <div class="hero-art-wrap">${heroArt(t.hero.bubbles, t.hero.bubbles2, t.hero.art)}</div>
   </div>
   <div class="wrap"><div class="facts">${facts}</div></div>
 </section>
@@ -260,7 +263,7 @@ ${headerHTML(t, home)}
       <h2 id="h-l">${esc(t.langs.title)}</h2>
       <p class="sec-lead">${esc(t.langs.lead)}</p>
     </div>
-    <ul class="fields">${fields}</ul>
+    <div class="fields-row"><ul class="fields">${fields}</ul><div class="globe-wrap">${art.globe()}</div></div>
   </div>
   <div class="ribbon" aria-hidden="true">${ribbon(t.langs.row1)}${ribbon(t.langs.row2)}</div>
 </section>
@@ -286,7 +289,7 @@ ${headerHTML(t, home)}
       <h2 id="h-a">${esc(t.about.title)}</h2>
     </div>
     <div class="about-text">
-      <div class="year" aria-hidden="true">1991</div>
+      <div class="year-row"><div class="year" aria-hidden="true">1991</div><div class="seal-wrap">${art.seal(esc(t.about.seal), esc(t.about.sealCenter))}</div></div>
       <p>${esc(t.about.text)}</p>
     </div>
   </div>
@@ -305,6 +308,7 @@ ${headerHTML(t, home)}
         <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a><br>
         ${esc(t.contact.hours)}
       </address>
+      <div class="plane-wrap">${art.plane()}</div>
     </div>
 
     <form class="quote" id="quote" method="post" action="/api/quote" novalidate
