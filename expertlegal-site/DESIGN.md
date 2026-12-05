@@ -17,8 +17,8 @@ vzet samo kot referenca za **drzno tipografijo**, ne za temno temo.
 ## Barve (tokeni v css/styles.css)
 | Token | Vrednost | Raba |
 |---|---|---|
-| `--paper` | `#FAF5EC` | podlaga strani |
-| `--paper-2` | `#F1E8D8` | drugi razdelki |
+| `--paper` | `#FFFFFF` | podlaga strani |
+| `--paper-2` | `#F4ECDD` | topli peščeni razdelek (Kakovost), polja obrazca `#F9F4EA` |
 | `--ink` | `#1A1633` | besedilo, obrobe ilustracij, noga |
 | `--accent` | `#D4420F` | **edina** barva za gumbe (kontrast z belo ≥ 4.5) |
 | blagovna znamka | `#00ADEF #80CC28 #EC008C #F1511B #FBBC09` | samo v ilustracijah in drobnih znamenjih iz logotipa |
@@ -26,12 +26,13 @@ vzet samo kot referenca za **drzno tipografijo**, ne za temno temo.
 Ena barva za akcijo. Pet barvnih znamenj logotipa se pojavi samo kot ročno risan okras, nikoli kot ozadje razdelkov.
 
 ## Tipografija
-- Naslovi: **Fraunces** (serif, variabilna, teža 500, tesen razmik). Daje toplino.
+- Naslovi: **Young Serif** (serif, ena teža 400). Toplo in značajsko; Fraunces smo opustili, ker ga Impeccable označi kot preveč uporabljenega "AI" obraza.
 - Besedilo: **Albert Sans** 18 px / 1.6. Podobno kot pri Sandbergu.
-- Obe sta gostovani lokalno (brez Google Fonts, GDPR).
+- Pisavi sta gostovani lokalno (brez Google Fonts, GDPR).
 - Velik naslov (h1) 4–5 rem, levo poravnan. Brez centriranih blokov razen kratkih izjav.
 
 ## Postavitev
+- Brez majhnih velikih črk ("kickerjev") nad naslovi in brez kremaste podlage: Impeccable ju šteje za znak generiranih strani.
 - Levo poravnano, asimetrično, veliko praznega prostora.
 - Struktura z vodoravnimi tankimi črtami in številkami, ne s karticami in senčenjem.
 - Največja širina 1240 px; preizkus pri 1440, 1024 in 390 px.

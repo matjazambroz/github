@@ -49,7 +49,7 @@ function heroArt(words, label) {
       return (
         `<g class="bubble" data-i="${i}" transform="rotate(${rot} ${cx} ${cy})">` +
         `<path d="${blob(x + 9, y + 9, bw, bh, 11 + i * 7)}" fill="${c}" opacity=".92"/>` +
-        `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FAF5EC" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
+        `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FFFFFF" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
         `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text">${esc(w)}</text>` +
         `</g>`
       );
@@ -150,10 +150,10 @@ function page(t) {
 <title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.description)}">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FAF5EC">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="alternate" hreflang="sl" href="${SITE}/">
 <link rel="alternate" hreflang="en" href="${SITE}/en/">
-<link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -194,7 +194,6 @@ function page(t) {
 
 <section class="sec who" aria-labelledby="h-who">
   <div class="wrap">
-    <p class="label">${esc(t.who.label)}</p>
     <div class="sec-head">
       <h2 id="h-who">${esc(t.who.title)}</h2>
       <p class="sec-lead">${esc(t.who.lead)}</p>
@@ -205,7 +204,6 @@ function page(t) {
 
 <section class="sec services" id="${idServices}" aria-labelledby="h-svc">
   <div class="wrap">
-    <p class="label">${esc(t.services.label)}</p>
     <div class="sec-head"><h2 id="h-svc">${esc(t.services.title)}</h2></div>
     <ol class="svc-list">${services}</ol>
   </div>
@@ -214,7 +212,6 @@ function page(t) {
 <section class="sec quality" id="${idQuality}" aria-labelledby="h-q">
   <div class="quality-pin">
     <div class="wrap">
-      <p class="label">${esc(t.quality.label)}</p>
       <div class="sec-head"><h2 id="h-q">${esc(t.quality.title)}</h2></div>
       <div class="steps-wrap">
         <svg class="steps-line" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 C 150 1, 300 11, 500 6 S 850 2, 1000 6" fill="none" stroke="#1A1633" stroke-width="2.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
@@ -227,7 +224,6 @@ function page(t) {
 
 <section class="sec langs" id="${idLangs}" aria-labelledby="h-l">
   <div class="wrap">
-    <p class="label">${esc(t.langs.label)}</p>
     <div class="sec-head">
       <h2 id="h-l">${esc(t.langs.title)}</h2>
       <p class="sec-lead">${esc(t.langs.lead)}</p>
@@ -239,7 +235,6 @@ function page(t) {
 
 <section class="sec cases" id="${idCases}" aria-labelledby="h-c">
   <div class="wrap">
-    <p class="label">${esc(t.cases.label)}</p>
     <div class="sec-head">
       <h2 id="h-c">${esc(t.cases.title)}</h2>
       <p class="sec-lead">${esc(t.cases.lead)}</p>
@@ -256,7 +251,6 @@ function page(t) {
 <section class="sec about" id="${idAbout}" aria-labelledby="h-a">
   <div class="wrap about-grid">
     <div>
-      <p class="label">${esc(t.about.label)}</p>
       <h2 id="h-a">${esc(t.about.title)}</h2>
     </div>
     <div class="about-text">
@@ -269,7 +263,6 @@ function page(t) {
 <section class="sec contact" id="${idContact}" aria-labelledby="h-k">
   <div class="wrap contact-grid">
     <div class="contact-info">
-      <p class="label">${esc(t.contact.label)}</p>
       <h2 id="h-k">${esc(t.contact.title)}</h2>
       <p class="sec-lead">${esc(t.contact.lead)}</p>
       <address>
