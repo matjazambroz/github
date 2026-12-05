@@ -91,7 +91,7 @@ function headerHTML(t, home, alt = t.altPath) {
   const altHref = alt;
   return `<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo.svg" alt="Amidas" width="150" height="38"></a>
+    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"></a>
     <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}</ul></nav>
     <div class="bar-right">
       <a class="lang" href="${altHref}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
@@ -108,7 +108,7 @@ function footerHTML(t) {
   return `<footer class="site-footer">
   <div class="wrap foot">
     <div>
-      <img src="/assets/amidas-logo-white.svg" alt="Amidas" width="150" height="38">
+      <img src="/assets/amidas-logo-bold-white.svg" alt="Amidas" width="150" height="38">
       <p>${esc(t.footer.tagline)}</p>
     </div>
     <div class="foot-right">
