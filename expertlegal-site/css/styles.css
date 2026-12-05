@@ -45,6 +45,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
+  font-synthesis: none;
   margin: 0; background: var(--paper); color: var(--ink);
   font-family: var(--sans); font-size: 1.125rem; line-height: 1.6;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
@@ -164,7 +165,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ribbon-row { overflow: hidden; }
 .ribbon-track { display: flex; width: max-content; will-change: transform; }
 .ribbon-track span { font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 6rem); line-height: 1.25; letter-spacing: -.02em; padding-right: .7em; white-space: nowrap; }
-.ribbon-row:nth-child(even) .ribbon-track span { font-style: italic; color: var(--ink-soft); }
+.ribbon-row:nth-child(even) .ribbon-track span { color: var(--ink-soft); }
 
 /* primeri */
 .case-list { margin-top: clamp(40px, 6vw, 72px); border-top: 2px solid var(--ink); }
