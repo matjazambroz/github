@@ -182,6 +182,11 @@ export const content = {
     footer: {
       tagline: 'Prevajalsko podjetje s certifikatoma ISO 9001 in ISO 17100. Besedila, ki jim lahko zaupate v vsakem jeziku.',
       legal: '© 2026 AMIDAS d.o.o. | ID za DDV SI50375431',
+      thanks: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Dziękuję', 'Köszönöm', 'Obrigado'],
+      sign: 'Hvala, da ste prebrali do konca. Če imate besedilo, ki čaka na prevod, nam ga pošljite.',
+      sinceLine: 'Prevajamo od leta 1991, iz Ljubljane.',
+      navTitle: 'Po strani',
+      contactTitle: 'Pišite ali pokličite',
     },
   },
 
@@ -365,6 +370,11 @@ export const content = {
     footer: {
       tagline: 'A translation company certified to ISO 9001 and ISO 17100. Text you can trust in every language.',
       legal: '© 2026 AMIDAS d.o.o. | VAT ID SI50375431',
+      thanks: ['Thank you', 'Hvala', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Dziękuję', 'Köszönöm', 'Obrigado'],
+      sign: 'Thanks for reading all the way down. If you have a text waiting for translation, send it our way.',
+      sinceLine: 'Translating since 1991, from Ljubljana.',
+      navTitle: 'On this page',
+      contactTitle: 'Write or call',
     },
   },
 };

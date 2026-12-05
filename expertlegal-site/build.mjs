@@ -106,17 +106,38 @@ function headerHTML(t, home, alt = t.altPath) {
 
 function footerHTML(t) {
   const L = legal[t.lang];
+  const f = t.footer;
   const links = ['privacy', 'cookies', 'terms'].map((k) => `<a href="${legalHref(t, k)}">${esc(L.names[k])}</a>`).join('');
+  const nav = t.nav.map(([id, label]) => `<li><a href="${t.path}#${id}">${esc(label)}</a></li>`).join('');
+  const thanks = f.thanks.map((w, i) => `<span${i === 0 ? ' class="th-first"' : ''}>${esc(w)}</span>`).join('');
   return `<footer class="site-footer">
-  <div class="wrap foot">
-    <div>
-      <img src="/assets/amidas-logo-bold-white.svg" alt="Amidas" width="150" height="38">
-      <p>${esc(t.footer.tagline)}</p>
+  <div class="wrap">
+    <div class="foot-thanks">
+      <p class="foot-words" aria-hidden="true">${thanks}</p>
+      <div class="foot-plane" aria-hidden="true">${art.plane()}</div>
     </div>
-    <div class="foot-right">
-      <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a>
-      <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a>
-      <small>${esc(t.footer.legal)}</small>
+    <p class="foot-sign">${esc(f.sign)}</p>
+    <div class="foot">
+      <div class="foot-brand">
+        <img src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38">
+        <p>${esc(f.sinceLine)}</p>
+        <p>${esc(f.tagline)}</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-h">${esc(f.navTitle)}</p>
+        <ul>${nav}</ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-h">${esc(f.contactTitle)}</p>
+        <ul>
+          <li><a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a></li>
+          <li><a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a></li>
+          <li class="foot-addr">${t.contact.address.map(esc).join('<br>')}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <small>${esc(f.legal)}</small>
       <span class="foot-legal">${links}</span>
     </div>
   </div>
