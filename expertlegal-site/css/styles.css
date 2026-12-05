@@ -216,9 +216,8 @@ address a { text-underline-offset: .25em; }
 .badge-s { font: 500 10.5px var(--sans); fill: var(--ink-soft); letter-spacing: .02em; }
 .proof-cert { flex-basis: 100%; font-size: .95rem; text-underline-offset: .25em; }
 .proof-text h2 { font-size: clamp(1.3rem, 2.2vw, 1.75rem); max-width: 30em; }
-.proof-refs { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 18px; }
+.proof-refs { display: flex; flex-wrap: wrap; gap: 6px 32px; margin-top: 18px; }
 .proof-refs li { font-weight: 700; font-size: 1.1rem; letter-spacing: -.01em; }
-.proof-refs li + li::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin: 0 28px 3px -28px; }
 .proof-orgs { margin-top: 12px; color: var(--ink-soft); font-size: 1rem; display: grid; gap: 2px; }
 
 /* ---------- storitve: tri izpostavljene in devet kompaktnih ---------- */
