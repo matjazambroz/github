@@ -21,9 +21,11 @@
   var contactSec = document.querySelector('.contact');
   if (fab && heroCta && contactSec && 'IntersectionObserver' in window) {
     var seen = { hero: true, contact: false };
-    var upd = function () { fab.classList.toggle('show', !seen.hero && !seen.contact); };
+    var upd = function () { fab.classList.toggle('show', !seen.hero && !seen.contact && !seen.foot); };
     new IntersectionObserver(function (en) { seen.hero = en[0].isIntersecting; upd(); }).observe(heroCta);
     new IntersectionObserver(function (en) { seen.contact = en[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -20% 0px' }).observe(contactSec);
+    var foot = document.querySelector('.site-footer');
+    if (foot) new IntersectionObserver(function (en) { seen.contact = seen.contact || false; seen.foot = en[0].isIntersecting; upd(); }).observe(foot);
   }
 
   /* ---------- obrazec ---------- */
