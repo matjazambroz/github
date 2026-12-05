@@ -111,10 +111,13 @@
       return t;
     };
     var heroMq = gsap.matchMedia();
-    heroMq.add('(min-width: 1001px) and (min-height: 820px)', function () {
-      swap({ trigger: '.hero-pin', start: 'top 76px', end: '+=75%', scrub: .6, pin: true, anticipatePin: 1 });
+    heroMq.add('(min-width: 1001px)', function () {
+      // namizje: brez pripenjanja; pozdravi se sami spremenijo v zahvale po uvodni animaciji
+      var t = swap(null);
+      t.pause(0).timeScale(1.5);
+      gsap.delayedCall(3.2, function () { t.play(); });
     });
-    heroMq.add('(max-width: 1000px), (max-height: 819px)', function () {
+    heroMq.add('(max-width: 1000px)', function () {
       swap({ trigger: '.hero-art-wrap', start: 'top 75%', end: 'bottom 35%', scrub: .6 });
     });
 
