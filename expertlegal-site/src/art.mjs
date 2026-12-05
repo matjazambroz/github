@@ -170,3 +170,123 @@ export const art = {
     ].join(''));
   },
 };
+
+// Ikone storitev (12), enak slog kot ostale ilustracije
+const gear = (cx, cy, ro, ri, teeth, seed) => {
+  const pts = [];
+  for (let i = 0; i < teeth * 2; i++) {
+    const ang = (i / (teeth * 2)) * Math.PI * 2, r = i % 2 ? ri : ro;
+    const a2 = ang + (i % 2 ? 0 : 0);
+    pts.push([cx + Math.cos(a2) * r, cy + Math.sin(a2) * r]);
+  }
+  return poly(pts, seed, 1.2);
+};
+
+export const services = [
+  // 0 prevajanje: dva govorna oblačka
+  () => svg(SPOT, 'spot', [
+    tint(poly([[8, 14], [74, 14], [74, 54], [34, 54], [20, 68], [22, 54], [8, 54]], 201), C.blue),
+    solid(poly([[8, 14], [74, 14], [74, 54], [34, 54], [20, 68], [22, 54], [8, 54]], 202)),
+    tint(poly([[46, 56], [112, 56], [112, 96], [100, 96], [102, 110], [86, 96], [46, 96]], 203), C.yellow),
+    solid(poly([[46, 56], [112, 56], [112, 96], [100, 96], [102, 110], [86, 96], [46, 96]], 204)),
+    `<text x="41" y="43" text-anchor="middle" class="svg-t">A</text>`,
+    `<text x="79" y="86" text-anchor="middle" class="svg-t">Ž</text>`,
+  ].join('')),
+  // 1 strojno prevajanje: zobnik
+  () => svg(SPOT, 'spot', [
+    tint(gear(56, 60, 40, 31, 8, 211), C.orange),
+    solid(gear(56, 60, 40, 31, 8, 212)),
+    ink(circle(56, 60, 13, 13, 213)),
+    ink(line(92, 100, 114, 100, 214)), ink(line(92, 110, 108, 110, 215)),
+  ].join('')),
+  // 2 lektoriranje: besedilo z oznako
+  () => svg(SPOT, 'spot', [
+    tint(rect(18, 12, 72, 96, 221), C.pink),
+    solid(rect(18, 12, 72, 96, 222)),
+    ink(line(30, 34, 78, 34, 223)), ink(line(30, 50, 78, 50, 224)), ink(line(30, 66, 64, 66, 225)),
+    ink(`M30 74 q 6 -6 12 0 t 12 0 t 12 0`),
+    solid(circle(86, 92, 18, 18, 226)),
+    ink(poly([[77, 92], [84, 99], [96, 85]], 227, 1, false)),
+  ].join('')),
+  // 3 sodni prevodi: listina z žigom in trakovoma
+  () => svg(SPOT, 'spot', [
+    tint(rect(14, 14, 78, 86, 231), C.yellow),
+    solid(rect(14, 14, 78, 86, 232)),
+    ink(line(26, 32, 80, 32, 233)), ink(line(26, 46, 80, 46, 234)), ink(line(26, 60, 58, 60, 235)),
+    solid(poly([[78, 86], [70, 112], [82, 106], [90, 116], [96, 88]], 236)),
+    solid(circle(84, 78, 16, 16, 237)),
+    ink(circle(84, 78, 9, 9, 238)),
+  ].join('')),
+  // 4 tolmačenje: mikrofon
+  () => svg(SPOT, 'spot', [
+    tint(circle(60, 40, 17, 28, 241), C.pink),
+    solid(circle(60, 40, 17, 28, 242)),
+    ink(`M32 54 Q 32 88 60 88 Q 88 88 88 54`),
+    ink(line(60, 88, 60, 108, 243)), ink(line(42, 108, 78, 108, 244)),
+    ink(line(102, 26, 102, 54, 245, 2)), ink(`M110 18 Q 120 40 110 62`),
+  ].join('')),
+  // 5 transkripcija: zvok v besedilo
+  () => svg(SPOT, 'spot', [
+    tint(rect(66, 24, 46, 72, 251), C.green),
+    ...[[10, 52, 44], [20, 40, 68], [30, 30, 90], [40, 44, 70], [50, 56, 54]].map(([x, h0, h], i) => ink(line(x, 60 - h / 3, x, 60 + h / 3, 252 + i, 1))),
+    solid(rect(66, 24, 46, 72, 258)),
+    ink(line(74, 40, 104, 40, 259)), ink(line(74, 54, 104, 54, 260)), ink(line(74, 68, 94, 68, 261)),
+  ].join('')),
+  // 6 lokalizacija: oznaka na zemljevidu
+  () => svg(SPOT, 'spot', [
+    tint(`M60 108 Q 22 66 22 46 Q 22 14 60 14 Q 98 14 98 46 Q 98 66 60 108Z`, C.orange),
+    solid(`M60 108 Q 22 66 22 46 Q 22 14 60 14 Q 98 14 98 46 Q 98 66 60 108Z`),
+    ink(circle(60, 46, 14, 14, 271)),
+    ink(`M14 106 q 14 -8 28 0 t 28 0 t 28 0`),
+  ].join('')),
+  // 7 kreativni prevodi: žarnica
+  () => svg(SPOT, 'spot', [
+    tint(circle(60, 46, 28, 30, 281), C.yellow),
+    solid(circle(60, 46, 28, 30, 282)),
+    solid(rect(46, 78, 28, 16, 283)), ink(line(50, 104, 70, 104, 284)),
+    ink(line(60, 6, 60, 0, 285)), ink(line(14, 22, 8, 16, 286)), ink(line(106, 22, 112, 16, 287)), ink(line(6, 50, 0, 50, 288)), ink(line(114, 50, 120, 50, 289)),
+    ink(`M50 52 L 56 40 L 64 52 L 70 40`),
+  ].join('')),
+  // 8 SEO: stolpci z lupo
+  () => svg(SPOT, 'spot', [
+    tint(rect(14, 68, 18, 38, 291), C.blue), tint(rect(40, 52, 18, 54, 292), C.blue), tint(rect(66, 34, 18, 72, 293), C.blue),
+    solid(rect(14, 68, 18, 38, 294)), solid(rect(40, 52, 18, 54, 295)), solid(rect(66, 34, 18, 72, 296)),
+    solid(circle(88, 32, 18, 18, 297)),
+    `<g transform="rotate(45 104 52)">${solid(poly([[96, 46], [118, 46], [118, 56], [96, 56]], 298))}</g>`,
+  ].join('')),
+  // 9 terminologija: odprta knjiga
+  () => svg(SPOT, 'spot', [
+    tint(poly([[10, 28], [58, 36], [58, 100], [10, 92]], 301), C.green),
+    solid(poly([[10, 28], [58, 36], [58, 100], [10, 92]], 302)),
+    solid(poly([[62, 36], [110, 28], [110, 92], [62, 100]], 303)),
+    ink(line(20, 46, 48, 50, 304)), ink(line(20, 60, 48, 64, 305)), ink(line(72, 50, 100, 46, 306)), ink(line(72, 64, 100, 60, 307)),
+    ink(poly([[60, 36], [60, 100]], 308, 1, false)),
+  ].join('')),
+  // 10 jezikovno svetovanje: kažipot
+  () => svg(SPOT, 'spot', [
+    ink(line(60, 8, 60, 112, 311)),
+    tint(poly([[22, 22], [86, 22], [100, 34], [86, 46], [22, 46]], 312), C.pink),
+    solid(poly([[22, 22], [86, 22], [100, 34], [86, 46], [22, 46]], 313)),
+    solid(poly([[98, 58], [34, 58], [20, 70], [34, 82], [98, 82]], 314)),
+    ink(line(30, 34, 76, 34, 315)), ink(line(44, 70, 88, 70, 316)),
+  ].join('')),
+  // 11 razpisna dokumentacija: mapa z zastavico
+  () => svg(SPOT, 'spot', [
+    tint(poly([[10, 40], [44, 40], [52, 30], [110, 30], [110, 104], [10, 104]], 321), C.blue),
+    solid(poly([[10, 40], [44, 40], [52, 30], [110, 30], [110, 104], [10, 104]], 322)),
+    ink(line(26, 62, 94, 62, 323)), ink(line(26, 76, 94, 76, 324)), ink(line(26, 90, 66, 90, 325)),
+    ink(line(84, 28, 84, 4, 326)),
+    solid(poly([[84, 4], [108, 10], [84, 18]], 327)),
+  ].join('')),
+];
+
+// Značka (okrogla, ročno risana) za ISO v pasu zaupanja
+export function badge(top, bottom, color = C.blue, seed = 401) {
+  return svg('0 0 150 150', 'badge', [
+    `<path class="tint" d="${circle(75, 75, 60, 60, seed, 1.6)}" fill="${color}" transform="translate(6 6)"/>`,
+    ink(circle(75, 75, 60, 60, seed + 1, 1.6), '#FFFFFF'),
+    ink(circle(75, 75, 50, 50, seed + 2, 1.2)),
+    `<text x="75" y="72" text-anchor="middle" class="badge-t">${top}</text>`,
+    `<text x="75" y="92" text-anchor="middle" class="badge-s">${bottom}</text>`,
+  ].join(''));
+}

@@ -116,7 +116,7 @@
     gsap.utils.toArray('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li').forEach(function (el) {
       gsap.from(el, { opacity: 0, y: 36, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
     });
-    gsap.utils.toArray('.svc').forEach(function (el) {
+    gsap.utils.toArray('.svc-f, .svc-c, .proof-badges, .proof-text').forEach(function (el) {
       gsap.from(el, { opacity: 0, y: 22, duration: .7, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
     });
 

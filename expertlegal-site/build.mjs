@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
 import { legal } from './src/legal.mjs';
-import { art } from './src/art.mjs';
+import { art, services as svcArt, badge } from './src/art.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
@@ -148,15 +148,10 @@ function page(t, home = true) {
     )
     .join('');
 
-  const services = t.services.items
-    .map(
-      ([n, d], i) => `<li class="svc">
-        <span class="svc-n">${pad(i + 1)}</span>
-        <h3 class="svc-t">${esc(n)}</h3>
-        <p class="svc-d">${esc(d)}</p>
-      </li>`
-    )
-    .join('');
+  const FEATURED = [0, 3, 4];
+  const svcItem = ([n, d], i, cls) => `<li class="${cls}"><div class="spot-wrap">${svcArt[i]()}</div><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`;
+  const svcFeatured = FEATURED.map((i) => svcItem(t.services.items[i], i, 'svc-f')).join('');
+  const svcCompact = t.services.items.map((it, i) => (FEATURED.includes(i) ? '' : svcItem(it, i, 'svc-c'))).join('');
 
   const steps = t.quality.steps
     .map(([n, d], i) => `<li class="step" data-step="${i}"><span class="step-n">${i + 1}</span><div class="spot-wrap">${[art.pen, art.magnifier, art.stamp][i]()}</div><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`)
@@ -172,18 +167,18 @@ function page(t, home = true) {
     return `<div class="ribbon-row"><div class="ribbon-track">${row}${row}</div></div>`;
   };
 
-  const cases = t.cases.items
-    .map(
-      (c, ci) => `<article class="case">
-        <div class="case-meta"><div class="spot-wrap">${[art.music, art.museum, art.cave][ci]()}</div><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
+  const caseArt = [art.music, art.museum, art.cave];
+  const caseHTML = (c, ci, cls) => `<article class="case ${cls}">
+        <div class="case-meta"><div class="spot-wrap">${caseArt[ci]()}</div><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
         <div class="case-body">
           <h3>${esc(c.title)}</h3>
           <p>${esc(c.text)}</p>
           ${c.quote ? `<blockquote>${esc(c.quote)}</blockquote>` : ''}
         </div>
-      </article>`
-    )
-    .join('');
+      </article>`;
+  const FEAT = 1;
+  const caseFeat = caseHTML(t.cases.items[FEAT], FEAT, 'case-feat');
+  const caseRest = t.cases.items.map((c, ci) => (ci === FEAT ? '' : caseHTML(c, ci, 'case-sm'))).join('');
 
   const opts = (arr) => arr.map((x) => `<option>${esc(x)}</option>`).join('');
   const serviceOpts = t.services.items.map(([n]) => `<option>${esc(n)}</option>`).join('');
@@ -227,6 +222,20 @@ ${headerHTML(t, home)}
   <div class="wrap"><div class="facts">${facts}</div></div>
 </section>
 
+<section class="proof" aria-labelledby="h-proof">
+  <div class="wrap proof-grid">
+    <div class="proof-badges">
+      ${t.proof.isos.map(([a, s], i) => badge(esc(a), esc(s), i ? '#FBBC09' : '#00ADEF', 410 + i * 20)).join('')}
+      <a class="proof-cert" href="${t.proof.certHref}" target="_blank" rel="noopener">${esc(t.proof.certLink)}</a>
+    </div>
+    <div class="proof-text">
+      <h2 id="h-proof">${esc(t.proof.title)}</h2>
+      <ul class="proof-refs">${t.proof.refs.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
+      <ul class="proof-orgs">${t.proof.orgs.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
+    </div>
+  </div>
+</section>
+
 <section class="sec who" aria-labelledby="h-who">
   <div class="wrap">
     <div class="sec-head">
@@ -240,7 +249,8 @@ ${headerHTML(t, home)}
 <section class="sec services" id="${idServices}" aria-labelledby="h-svc">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-svc">${esc(t.services.title)}</h2></div>
-    <ol class="svc-list">${services}</ol>
+    <ul class="svc-featured">${svcFeatured}</ul>
+    <ul class="svc-compact">${svcCompact}</ul>
   </div>
 </section>
 
@@ -274,7 +284,7 @@ ${headerHTML(t, home)}
       <h2 id="h-c">${esc(t.cases.title)}</h2>
       <p class="sec-lead">${esc(t.cases.lead)}</p>
     </div>
-    <div class="case-list">${cases}</div>
+    <div class="case-list">${caseFeat}<div class="case-rest">${caseRest}</div></div>
     <figure class="partner">
       ${marks()}
       <blockquote>${esc(t.cases.partnerQuote)}</blockquote>

@@ -38,6 +38,14 @@ export const content = {
       [60, '+', 'jezikov redno, do 150 letno'],
       [1, ' dan', 'do ponudbe'],
     ],
+    proof: {
+      title: 'Zaupajo nam ustanove in podjetja, ki jim jezik ni postranska stvar.',
+      isos: [['ISO 9001', 'vodenje kakovosti'], ['ISO 17100', 'prevajalske storitve']],
+      certLink: 'Preverite certifikat',
+      certHref: 'https://e-cer.bureauveritas.com/KSL4GBIKTBQMDEASQJLC9O2GJGE7YXMJA6UXQQDMHMBEQZCIV0D40SD16TPPQKZ5TJJGPOWB6WYLHOAJYUIFPQVIKMUPWBLKELZTGNVNQODE8MCPYSYBD531H4D5YRGV1W',
+      refs: ['Festival Ljubljana', 'Pokrajinski muzej Celje', 'Postojnska jama d.d.'],
+      orgs: ['Soustanovitelj evropskega združenja Eulogia', 'Direktorica predseduje Združenju prevajalskih podjetij Slovenije'],
+    },
     who: {
       label: '01 — Za koga delamo',
       title: 'Za podjetja, ki rastejo prek meja.',
@@ -213,6 +221,14 @@ export const content = {
       [60, '+', 'languages regularly, up to 150 a year'],
       [1, ' day', 'to a quote'],
     ],
+    proof: {
+      title: 'Trusted by institutions and companies for whom language is not an afterthought.',
+      isos: [['ISO 9001', 'quality management'], ['ISO 17100', 'translation services']],
+      certLink: 'Verify the certificate',
+      certHref: 'https://e-cer.bureauveritas.com/KSL4GBIKTBQMDEASQJLC9O2GJGE7YXMJA6UXQQDMHMBEQZCIV0D40SD16TPPQKZ5TJJGPOWB6WYLHOAJYUIFPQVIKMUPWBLKELZTGNVNQODE8MCPYSYBD531H4D5YRGV1W',
+      refs: ['Festival Ljubljana', 'Regional Museum Celje', 'Postojna Cave'],
+      orgs: ['Co-founder of the European association Eulogia', 'Our director chairs the Association of Translation Companies of Slovenia'],
+    },
     who: {
       label: '01 — Who we work for',
       title: 'For companies growing across borders.',
