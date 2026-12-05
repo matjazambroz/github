@@ -1,0 +1,3 @@
+# Začasno: stran ni za indeksiranje. Odstrani ob javni objavi.
+User-agent: *
+Disallow: /

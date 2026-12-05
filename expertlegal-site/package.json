@@ -1,0 +1,9 @@
+{
+  "name": "expertlegal-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && npx http-server dist -p 8090 -c-1"
+  }
+}

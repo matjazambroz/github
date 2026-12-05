@@ -1,0 +1,343 @@
+// Statični generator: node build.mjs  ->  dist/index.html (sl), dist/en/index.html (en)
+import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { content } from './src/content.mjs';
+
+const root = dirname(fileURLToPath(import.meta.url));
+const dist = join(root, 'dist');
+const SITE = 'https://expertlegal.si';
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/* ---------- ročno risane ilustracije (rahlo neenakomerne črte, določen seed) ---------- */
+function rng(seed) {
+  let s = seed;
+  return () => ((s = (s * 16807) % 2147483647) / 2147483647) * 2 - 1; // -1..1
+}
+// Zaobljen "ročno narisan" pravokotnik z majhnim odstopanjem točk
+function blob(x, y, w, h, seed, j = 2.6) {
+  const r = rng(seed), p = (v) => (v + r() * j).toFixed(1);
+  const rad = Math.min(w, h) * 0.32;
+  const x2 = x + w, y2 = y + h;
+  return (
+    `M${p(x + rad)} ${p(y)} L${p(x2 - rad)} ${p(y)} Q${p(x2)} ${p(y)} ${p(x2)} ${p(y + rad)} ` +
+    `L${p(x2)} ${p(y2 - rad)} Q${p(x2)} ${p(y2)} ${p(x2 - rad)} ${p(y2)} ` +
+    `L${p(x + rad * 1.9)} ${p(y2)} L${p(x + rad * 0.6)} ${p(y2 + h * 0.34)} L${p(x + rad * 0.7)} ${p(y2)} ` +
+    `Q${p(x)} ${p(y2)} ${p(x)} ${p(y2 - rad)} L${p(x)} ${p(y + rad)} Q${p(x)} ${p(y)} ${p(x + rad)} ${p(y)} Z`
+  );
+}
+
+const BRAND = ['#00ADEF', '#FBBC09', '#EC008C', '#80CC28', '#F1511B', '#00ADEF', '#FBBC09'];
+// x, y, w, h, kot — razporeditev oblačkov v viewBox 560 x 560
+const SPOTS = [
+  [40, 60, 190, 84, -6],
+  [300, 20, 170, 80, 5],
+  [330, 170, 190, 84, -4],
+  [60, 220, 160, 80, 4],
+  [190, 340, 190, 84, -5],
+  [20, 410, 150, 76, 6],
+  [380, 395, 140, 76, -3],
+];
+
+function heroArt(words, label) {
+  const bubbles = words
+    .map((w, i) => {
+      const [x, y, bw, bh, rot] = SPOTS[i];
+      const c = BRAND[i];
+      const cx = x + bw / 2, cy = y + bh / 2;
+      return (
+        `<g class="bubble" data-i="${i}" transform="rotate(${rot} ${cx} ${cy})">` +
+        `<path d="${blob(x + 9, y + 9, bw, bh, 11 + i * 7)}" fill="${c}" opacity=".92"/>` +
+        `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FAF5EC" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
+        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text">${esc(w)}</text>` +
+        `</g>`
+      );
+    })
+    .join('');
+  // ročno risana črtkana pot, ki povezuje oblačke
+  const path =
+    'M135 150 C 180 205, 250 150, 305 100 S 420 150, 425 255 S 330 330, 285 345 S 120 330, 140 300 S 90 390, 95 410';
+  return (
+    `<svg class="hero-art" viewBox="0 0 560 560" role="img" aria-label="${esc(label)}" xmlns="http://www.w3.org/2000/svg">` +
+    `<path class="route" d="${path}" fill="none" stroke="#1A1633" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 11"/>` +
+    bubbles +
+    `</svg>`
+  );
+}
+
+// Drobni znamenji iz logotipa (pet barv), ročno risane črtice
+function marks() {
+  const cols = ['#00ADEF', '#FBBC09', '#F1511B', '#80CC28', '#EC008C'];
+  const r = rng(5);
+  const bars = cols
+    .map((c, i) => `<path d="M${i * 34 + 4} ${(12 + r() * 2).toFixed(1)} q 12 ${(-5 + r() * 2).toFixed(1)} 24 ${(r() * 3).toFixed(1)}" stroke="${c}" stroke-width="6" stroke-linecap="round" fill="none"/>`)
+    .join('');
+  return `<svg class="marks" viewBox="0 0 176 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">${bars}</svg>`;
+}
+
+const arrow = `<svg class="arr" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+/* ---------- stran ---------- */
+function page(t) {
+  const ids = t.nav.map(([id]) => id);
+  const [idServices, idQuality, idLangs, idCases, idAbout] = ids;
+  const idContact = t.lang === 'sl' ? 'kontakt' : 'contact';
+  const f = t.contact.form;
+  const pad = (n) => String(n).padStart(2, '0');
+
+  const nav = t.nav.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('');
+
+  const facts = t.facts
+    .map(([n, suf, lab]) => `<div class="fact"><div class="fact-n"><span class="count" data-to="${n}">${n}</span>${esc(suf)}</div><div class="fact-l">${esc(lab)}</div></div>`)
+    .join('');
+
+  const who = t.who.cols
+    .map(
+      (c) => `<article class="who-col">
+        <h3>${esc(c.name)}</h3>
+        <p class="who-lead">${esc(c.text)}</p>
+        <ul class="ticks">${c.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>
+      </article>`
+    )
+    .join('');
+
+  const services = t.services.items
+    .map(
+      ([n, d], i) => `<li class="svc">
+        <span class="svc-n">${pad(i + 1)}</span>
+        <h3 class="svc-t">${esc(n)}</h3>
+        <p class="svc-d">${esc(d)}</p>
+      </li>`
+    )
+    .join('');
+
+  const steps = t.quality.steps
+    .map(([n, d], i) => `<li class="step" data-step="${i}"><span class="step-n">${i + 1}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`)
+    .join('');
+
+  const isos = t.quality.isos
+    .map(([n, sub, d]) => `<article class="iso"><div class="iso-n">${esc(n)}</div><h3>${esc(sub)}</h3><p>${esc(d)}</p></article>`)
+    .join('');
+
+  const fields = t.langs.fields.map((x) => `<li>${esc(x)}</li>`).join('');
+  const ribbon = (arr) => {
+    const row = arr.map((x) => `<span>${esc(x)}</span>`).join('');
+    return `<div class="ribbon-row"><div class="ribbon-track">${row}${row}</div></div>`;
+  };
+
+  const cases = t.cases.items
+    .map(
+      (c) => `<article class="case">
+        <div class="case-meta"><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
+        <div class="case-body">
+          <h3>${esc(c.title)}</h3>
+          <p>${esc(c.text)}</p>
+          ${c.quote ? `<blockquote>${esc(c.quote)}</blockquote>` : ''}
+        </div>
+      </article>`
+    )
+    .join('');
+
+  const opts = (arr) => arr.map((x) => `<option>${esc(x)}</option>`).join('');
+  const serviceOpts = t.services.items.map(([n]) => `<option>${esc(n)}</option>`).join('');
+
+  return `<!DOCTYPE html>
+<html lang="${t.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(t.title)}</title>
+<meta name="description" content="${esc(t.description)}">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF5EC">
+<link rel="alternate" hreflang="sl" href="${SITE}/">
+<link rel="alternate" hreflang="en" href="${SITE}/en/">
+<link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">${esc(t.skip)}</a>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo.svg" alt="Amidas" width="150" height="38"></a>
+    <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}</ul></nav>
+    <div class="bar-right">
+      <a class="lang" href="${t.altPath}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
+      <a class="btn btn-sm" href="#${idContact}">${esc(t.navCta)}</a>
+      <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
+      <h1>${t.hero.lines.map((l) => `<span class="line"><span class="line-in">${esc(l)}</span></span>`).join('')}</h1>
+      <p class="lead">${esc(t.hero.lead)}</p>
+      <div class="cta-row">
+        <a class="btn" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a>
+        <a class="btn-link" href="#${idServices}">${esc(t.hero.cta2)}</a>
+      </div>
+      <p class="note">${esc(t.hero.note)}</p>
+    </div>
+    <div class="hero-art-wrap">${heroArt(t.hero.bubbles, t.hero.art)}</div>
+  </div>
+  <div class="wrap"><div class="facts">${facts}</div></div>
+</section>
+
+<section class="sec who" aria-labelledby="h-who">
+  <div class="wrap">
+    <p class="label">${esc(t.who.label)}</p>
+    <div class="sec-head">
+      <h2 id="h-who">${esc(t.who.title)}</h2>
+      <p class="sec-lead">${esc(t.who.lead)}</p>
+    </div>
+    <div class="who-grid">${who}</div>
+  </div>
+</section>
+
+<section class="sec services" id="${idServices}" aria-labelledby="h-svc">
+  <div class="wrap">
+    <p class="label">${esc(t.services.label)}</p>
+    <div class="sec-head"><h2 id="h-svc">${esc(t.services.title)}</h2></div>
+    <ol class="svc-list">${services}</ol>
+  </div>
+</section>
+
+<section class="sec quality" id="${idQuality}" aria-labelledby="h-q">
+  <div class="quality-pin">
+    <div class="wrap">
+      <p class="label">${esc(t.quality.label)}</p>
+      <div class="sec-head"><h2 id="h-q">${esc(t.quality.title)}</h2></div>
+      <div class="steps-wrap">
+        <svg class="steps-line" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 C 150 1, 300 11, 500 6 S 850 2, 1000 6" fill="none" stroke="#1A1633" stroke-width="2.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <ol class="steps">${steps}</ol>
+      </div>
+    </div>
+  </div>
+  <div class="wrap iso-grid">${isos}</div>
+</section>
+
+<section class="sec langs" id="${idLangs}" aria-labelledby="h-l">
+  <div class="wrap">
+    <p class="label">${esc(t.langs.label)}</p>
+    <div class="sec-head">
+      <h2 id="h-l">${esc(t.langs.title)}</h2>
+      <p class="sec-lead">${esc(t.langs.lead)}</p>
+    </div>
+    <ul class="fields">${fields}</ul>
+  </div>
+  <div class="ribbon" aria-hidden="true">${ribbon(t.langs.row1)}${ribbon(t.langs.row2)}</div>
+</section>
+
+<section class="sec cases" id="${idCases}" aria-labelledby="h-c">
+  <div class="wrap">
+    <p class="label">${esc(t.cases.label)}</p>
+    <div class="sec-head">
+      <h2 id="h-c">${esc(t.cases.title)}</h2>
+      <p class="sec-lead">${esc(t.cases.lead)}</p>
+    </div>
+    <div class="case-list">${cases}</div>
+    <figure class="partner">
+      ${marks()}
+      <blockquote>${esc(t.cases.partnerQuote)}</blockquote>
+      <figcaption>— ${esc(t.cases.partnerWho)}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec about" id="${idAbout}" aria-labelledby="h-a">
+  <div class="wrap about-grid">
+    <div>
+      <p class="label">${esc(t.about.label)}</p>
+      <h2 id="h-a">${esc(t.about.title)}</h2>
+    </div>
+    <div class="about-text">
+      <div class="year" aria-hidden="true">1991</div>
+      <p>${esc(t.about.text)}</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="${idContact}" aria-labelledby="h-k">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <p class="label">${esc(t.contact.label)}</p>
+      <h2 id="h-k">${esc(t.contact.title)}</h2>
+      <p class="sec-lead">${esc(t.contact.lead)}</p>
+      <address>
+        <strong>${esc(t.contact.addressTitle)}</strong><br>
+        ${t.contact.address.map(esc).join('<br>')}
+        <br><br>
+        <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a><br>
+        <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a><br>
+        ${esc(t.contact.hours)}
+      </address>
+    </div>
+
+    <form class="quote" id="quote" method="post" action="/api/quote" novalidate
+      data-ok="${esc(f.ok)}" data-err="${esc(f.err)}" data-req="${esc(f.required)}" data-sending="${esc(f.sending)}">
+      <input type="hidden" name="lang" value="${t.lang}">
+      <p class="hp" aria-hidden="true"><label>Web <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row2">
+        <label>${esc(f.name)} *<input name="name" required autocomplete="name"></label>
+        <label>${esc(f.company)}<input name="company" autocomplete="organization"></label>
+      </div>
+      <label>${esc(f.email)} *<input type="email" name="email" required autocomplete="email"></label>
+      <label>${esc(f.service)}
+        <select name="service"><option value="">${esc(f.servicePh)}</option>${serviceOpts}</select>
+      </label>
+      <div class="row2">
+        <label>${esc(f.from)}<select name="from">${opts(t.contact.langList)}</select></label>
+        <label>${esc(f.to)}<select name="to">${opts(t.contact.langList)}</select></label>
+      </div>
+      <label>${esc(f.message)}<textarea name="message" rows="5" placeholder="${esc(f.messagePh)}"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>${esc(f.consent)}</span></label>
+      <button class="btn" type="submit">${esc(f.submit)} ${arrow}</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <img src="/assets/amidas-logo-white.svg" alt="Amidas" width="150" height="38">
+      <p>${esc(t.footer.tagline)}</p>
+    </div>
+    <div class="foot-right">
+      <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a>
+      <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a>
+      <small>${esc(t.footer.legal)}</small>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/js/main.js" defer></script>
+</body>
+</html>
+`;
+}
+
+/* ---------- izpis ---------- */
+if (existsSync(dist)) rmSync(dist, { recursive: true });
+mkdirSync(join(dist, 'en'), { recursive: true });
+writeFileSync(join(dist, 'index.html'), page(content.sl));
+writeFileSync(join(dist, 'en', 'index.html'), page(content.en));
+for (const d of ['assets', 'css', 'js', 'public']) {
+  const src = join(root, d);
+  if (!existsSync(src)) continue;
+  cpSync(src, d === 'public' ? dist : join(dist, d), { recursive: true });
+}
+console.log('OK -> dist/');

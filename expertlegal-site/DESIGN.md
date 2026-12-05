@@ -1,0 +1,61 @@
+# DESIGN.md — Amidas (expertlegal.si)
+
+Pravila, ne spec. Kdor spreminja stran, se jih drži.
+
+## Za koga
+Velika podjetja, ki že poslujejo na mednarodnih trgih ali se tja odpravljajo (nabava, marketing, komunikacije,
+pravo). Bralec je profesionalec, ki nima časa. Stran mora v 10 sekundah povedati, kaj Amidas dela, zakaj mu je
+mogoče zaupati (35 let, ISO 9001, ISO 17100) in kako dobi ponudbo.
+
+## Občutek
+Topel, človeški, miren. Kot dober svetovalec, ne kot platforma. Brez "AI" estetike: brez gradientov na
+naslovih, steklenih kartic, ikon v krogcih, neona, enakih kartic v mreži, stock fotografij.
+
+Reference: Sandberg (toplina, ena barva za akcijo), Translated (ročne ilustracije, ljudje). wxrks.com je
+vzet samo kot referenca za **drzno tipografijo**, ne za temno temo.
+
+## Barve (tokeni v css/styles.css)
+| Token | Vrednost | Raba |
+|---|---|---|
+| `--paper` | `#FAF5EC` | podlaga strani |
+| `--paper-2` | `#F1E8D8` | drugi razdelki |
+| `--ink` | `#1A1633` | besedilo, obrobe ilustracij, noga |
+| `--accent` | `#D4420F` | **edina** barva za gumbe (kontrast z belo ≥ 4.5) |
+| blagovna znamka | `#00ADEF #80CC28 #EC008C #F1511B #FBBC09` | samo v ilustracijah in drobnih znamenjih iz logotipa |
+
+Ena barva za akcijo. Pet barvnih znamenj logotipa se pojavi samo kot ročno risan okras, nikoli kot ozadje razdelkov.
+
+## Tipografija
+- Naslovi: **Fraunces** (serif, variabilna, teža 500, tesen razmik). Daje toplino.
+- Besedilo: **Albert Sans** 18 px / 1.6. Podobno kot pri Sandbergu.
+- Obe sta gostovani lokalno (brez Google Fonts, GDPR).
+- Velik naslov (h1) 4–5 rem, levo poravnan. Brez centriranih blokov razen kratkih izjav.
+
+## Postavitev
+- Levo poravnano, asimetrično, veliko praznega prostora.
+- Struktura z vodoravnimi tankimi črtami in številkami, ne s karticami in senčenjem.
+- Največja širina 1240 px; preizkus pri 1440, 1024 in 390 px.
+
+## Slike
+Fotografij ni. Vizualni element so **ročno risane SVG ilustracije** (obris v `--ink`, ploskev v barvi znamke,
+rahlo neenakomerne črte) in tipografija. Nič stock fotografij, nič generiranih slik.
+
+## Gibanje (GSAP + ScrollTrigger)
+Samo kjer pojasni spremembo ali vodi pogled:
+1. Hero: naslov se razkrije po vrsticah, oblački se poženejo in rahlo lebdijo, ob drsenju se razmaknejo.
+2. Številke štejejo do vrednosti ob vstopu v pogled.
+3. Kakovost: pripeta sekcija, črta se riše ob drsenju, trije koraki se prižgejo po vrsti.
+4. Jeziki: dva pasova se premikata v nasprotni smeri glede na drsenje.
+5. Vrstice storitev se razkrijejo ob vstopu.
+Vse spoštuje `prefers-reduced-motion` (brez animacij, vsebina takoj vidna). Brez JS je vsa vsebina vidna.
+
+## Ton besedila
+Vi-oblika (poslovna publika), a človeško: kratki stavki, konkretne številke, brez korporativnega
+polnila ("celostne rešitve", "vrhunski standardi"). Samo dejstva, ki jih podjetje lahko dokaže.
+
+## Tehnično
+- Statična stran (HTML/CSS/JS), gradi jo `build.mjs`, gostuje na Cloudflare Pages.
+- `noindex` povsod: `<meta name="robots">`, `X-Robots-Tag` v `_headers`, `robots.txt`. **Odstrani ob javni objavi.**
+- Jezika: `/` (sl), `/en/` (en), s `hreflang`.
+- Brez piškotkov in sledilnikov, zato brez piškotnega obvestila.
+- Obrazec: `POST /api/quote` (Cloudflare Pages Function, `functions/api/quote.js`).
