@@ -252,7 +252,7 @@ address a { text-underline-offset: .25em; }
   .nav.open { display: block; }
   .nav ul { flex-direction: column; gap: 4px; }
   .nav a { display: block; font-size: 1.2rem; padding: 12px 0; }
-  .bar-right { margin-left: auto; }
+  .nav + .bar-right, .bar-right { margin-left: auto; }
   .btn-sm { display: none; }
   .facts { grid-template-columns: 1fr 1fr; }
   .fact:nth-child(3) { padding-left: 0; border-left: 0; }
