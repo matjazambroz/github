@@ -266,8 +266,8 @@ ${headerHTML(t, home)}
   </div>
 </section>
 <section class="sec who" aria-labelledby="h-who">
-  <div class="wrap">
-    <div class="sec-head">
+  <div class="wrap who-split">
+    <div class="who-head">
       <h2 id="h-who">${esc(t.who.title)}</h2>
       <p class="sec-lead">${esc(t.who.lead)}</p>
     </div>
@@ -297,12 +297,13 @@ ${headerHTML(t, home)}
 </section>
 
 <section class="sec langs" id="${idLangs}" aria-labelledby="h-l">
-  <div class="wrap">
-    <div class="sec-head">
+  <div class="wrap langs-split">
+    <div class="langs-head">
       <h2 id="h-l">${esc(t.langs.title)}</h2>
       <p class="sec-lead">${esc(t.langs.lead)}</p>
+      <div class="globe-wrap">${art.globe()}</div>
     </div>
-    <div class="fields-row"><ul class="fields">${fields}</ul><div class="globe-wrap">${art.globe()}</div></div>
+    <ul class="fields">${fields}</ul>
   </div>
   <div class="ribbon" aria-hidden="true">${ribbon(t.langs.row1)}${ribbon(t.langs.row2)}</div>
 </section>
@@ -323,13 +324,11 @@ ${headerHTML(t, home)}
 </section>
 
 <section class="sec about" id="${idAbout}" aria-labelledby="h-a">
-  <div class="wrap about-grid">
-    <div>
+  <div class="wrap">
+    <div class="year-row"><div class="year" aria-hidden="true">1991</div><div class="seal-wrap">${art.seal(esc(t.about.seal), esc(t.about.sealCenter))}</div></div>
+    <div class="about-grid">
       <h2 id="h-a">${esc(t.about.title)}</h2>
-    </div>
-    <div class="about-text">
-      <div class="year-row"><div class="year" aria-hidden="true">1991</div><div class="seal-wrap">${art.seal(esc(t.about.seal), esc(t.about.sealCenter))}</div></div>
-      <p>${esc(t.about.text)}</p>
+      <p class="about-text">${esc(t.about.text)}</p>
     </div>
   </div>
 </section>
