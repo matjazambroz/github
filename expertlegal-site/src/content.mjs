@@ -103,12 +103,12 @@ export const content = {
       lead: 'Redno prevajamo v več kot 60 jezikov, predvsem evropskih.',
       fields: ['Pravo', 'Medicina in farmacija', 'Tehnika', 'Finance', 'EU in javna uprava', 'IT'],
       row1: ['Slovenščina', 'English', 'Deutsch', 'Italiano', 'Français', 'Español', 'Hrvatski', 'Srpski'],
-      row2: ['Русский', 'Polski', 'Magyar', 'Čeština', 'Slovenčina', 'Nederlands', 'Português', 'Română'],
+      row2: ['Polski', 'Magyar', 'Čeština', 'Slovenčina', 'Nederlands', 'Português'],
     },
     cases: {
       label: '05 — Primeri',
-      title: 'Izziv, rešitev, rezultat.',
-      lead: 'Kako smo za podjetja in javne ustanove rešili roke, obseg in strokovno terminologijo.',
+      title: 'Za koga smo že prevajali.',
+      lead: 'Trije primeri, kako smo za podjetja in javne ustanove rešili roke, obseg in strokovno terminologijo.',
       items: [
         {
           client: 'Festival Ljubljana',
@@ -275,12 +275,12 @@ export const content = {
       lead: 'We regularly translate into more than 60 languages, mostly European.',
       fields: ['Law', 'Medicine and pharma', 'Engineering', 'Finance', 'EU and public administration', 'IT'],
       row1: ['Slovenščina', 'English', 'Deutsch', 'Italiano', 'Français', 'Español', 'Hrvatski', 'Srpski'],
-      row2: ['Русский', 'Polski', 'Magyar', 'Čeština', 'Slovenčina', 'Nederlands', 'Português', 'Română'],
+      row2: ['Polski', 'Magyar', 'Čeština', 'Slovenčina', 'Nederlands', 'Português'],
     },
     cases: {
       label: '05 — Case studies',
-      title: 'Challenge, solution, result.',
-      lead: 'How we solved deadlines, volume and specialist terminology for companies and public institutions.',
+      title: 'Who we have worked for.',
+      lead: 'Three examples of how we solved deadlines, volume and specialist terminology for companies and public institutions.',
       items: [
         {
           client: 'Festival Ljubljana',
