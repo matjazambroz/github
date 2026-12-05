@@ -196,7 +196,6 @@ function page(t, home = true) {
 <meta name="theme-color" content="#FFFFFF">
 <link rel="alternate" hreflang="sl" href="${SITE}/">
 <link rel="alternate" hreflang="en" href="${SITE}/en/">
-<link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -384,7 +383,6 @@ function legalPage(t, key) {
 <meta name="theme-color" content="#FFFFFF">
 <link rel="alternate" hreflang="${t.lang}" href="${url}">
 <link rel="alternate" hreflang="${altL}" href="${urlAlt}">
-<link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
 </head>

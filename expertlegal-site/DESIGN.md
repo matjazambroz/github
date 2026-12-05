@@ -26,9 +26,9 @@ vzet samo kot referenca za **drzno tipografijo**, ne za temno temo.
 Ena barva za akcijo. Pet barvnih znamenj logotipa se pojavi samo kot ročno risan okras, nikoli kot ozadje razdelkov.
 
 ## Tipografija
-- Naslovi: **Young Serif** (serif, ena teža 400). Toplo in značajsko; Fraunces smo opustili, ker ga Impeccable označi kot preveč uporabljenega "AI" obraza.
-- Besedilo: **Albert Sans** 18 px / 1.6. Podobno kot pri Sandbergu.
-- Pisavi sta gostovani lokalno (brez Google Fonts, GDPR).
+- Naslovi in besedilo: **Albert Sans** (ena družina, kot je želel naročnik). Naslovi teža 700, tesen razmik (−0,025 em); hierarhijo dela velikost in teža, ne druga pisava.
+- Besedilo 18 px / 1.6 (podobno kot pri Sandbergu).
+- Pisava je gostovana lokalno (brez Google Fonts, GDPR).
 - Velik naslov (h1) 4–5 rem, levo poravnan. Brez centriranih blokov razen kratkih izjav.
 
 ## Postavitev
