@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const dist = join(root, 'dist');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const TEXT = new Set(['.html', '.css', '.js', '.svg', '.txt']);
 
 const files = {};
@@ -48,7 +48,10 @@ export default {
     if (path.endsWith('/')) path += 'index.html';
     else if (!FILES[path] && FILES[path + '/index.html']) return Response.redirect(url.origin + path + '/', 301);
     const f = FILES[path];
-    if (!f) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8', ...HEADERS } });
+    if (!f) {
+      const nf = FILES['/404.html'];
+      return new Response(nf ? nf.body : 'Not found', { status: 404, headers: { 'content-type': nf ? nf.type : 'text/plain; charset=utf-8', 'cache-control': 'no-cache', ...HEADERS } });
+    }
     const cache = path.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'no-cache';
     return new Response(request.method === 'HEAD' ? null : f.text ? f.body : b64(f.body), { headers: { 'content-type': f.type, 'cache-control': cache, ...HEADERS } });
   },

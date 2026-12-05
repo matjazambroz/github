@@ -229,6 +229,13 @@ function page(t, home = true) {
 <meta name="description" content="${esc(t.description)}">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amidas">
+<meta property="og:title" content="${esc(t.title)}">
+<meta property="og:description" content="${esc(t.description)}">
+<meta property="og:image" content="${SITE}/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" hreflang="sl" href="${SITE}/">
 <link rel="alternate" hreflang="en" href="${SITE}/en/">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -421,6 +428,13 @@ function legalPage(t, key) {
 <meta name="description" content="${esc(d.lead)}">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amidas">
+<meta property="og:title" content="${esc(d.title)} — Amidas">
+<meta property="og:description" content="${esc(d.lead)}">
+<meta property="og:image" content="${SITE}/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" hreflang="${t.lang}" href="${url}">
 <link rel="alternate" hreflang="${altL}" href="${urlAlt}">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -454,11 +468,50 @@ ${footerHTML(t)}
 `;
 }
 
+
+function notFoundPage() {
+  const t = content.sl, e = content.en;
+  return `<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Amidas</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">${esc(t.skip)}</a>
+${headerHTML(t, false, e.path)}
+<main id="main">
+<section class="wrap nf">
+  <div class="nf-copy">
+    <p class="nf-code" aria-hidden="true">404</p>
+    <h1>Te strani ne najdemo.</h1>
+    <p class="lead">Povezava je morda stara ali napačna. Vrnite se na začetno stran ali nam pišite na <a href="mailto:${t.contact.email}">${t.contact.email}</a>.</p>
+    <div class="cta-row"><a class="btn" href="/">Na začetno stran ${arrow}</a><a class="btn-link" href="/en/">English version</a></div>
+  </div>
+  <div class="nf-art" aria-hidden="true">${art.plane()}</div>
+</section>
+</main>
+${footerHTML(t)}
+<script src="/js/main.js" defer></script>
+</body>
+</html>
+`;
+}
+
 /* ---------- izpis ---------- */
 if (existsSync(dist)) rmSync(dist, { recursive: true });
 mkdirSync(join(dist, 'en'), { recursive: true });
 writeFileSync(join(dist, 'index.html'), page(content.sl));
 writeFileSync(join(dist, 'en', 'index.html'), page(content.en));
+writeFileSync(join(dist, '404.html'), notFoundPage());
 for (const lang of ['sl', 'en']) {
   for (const key of ['privacy', 'cookies', 'terms']) {
     const dir = join(dist, ...(lang === 'en' ? ['en'] : []), legal[lang].slugs[key]);

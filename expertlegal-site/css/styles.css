@@ -40,8 +40,8 @@ body {
 }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; }
-h1, h2, h3 { font-family: var(--sans); font-weight: 700; margin: 0; letter-spacing: -.025em; line-height: 1.08; }
-p { margin: 0; }
+h1, h2, h3 { text-wrap: balance; font-family: var(--sans); font-weight: 700; margin: 0; letter-spacing: -.025em; line-height: 1.08; }
+p { margin: 0; text-wrap: pretty; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -393,3 +393,11 @@ address a { text-underline-offset: .25em; }
   .fab.show { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) { .fab { transition: none; } }
+
+::placeholder { color: #5E5A70; opacity: 1; }
+.nf { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 40px 64px; align-items: center; padding-block: clamp(56px, 9vw, 120px); }
+.nf-code { font-weight: 800; font-size: clamp(5rem, 14vw, 11rem); line-height: .9; letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 2px var(--ink); margin-bottom: 20px; }
+.nf h1 { font-size: clamp(2.2rem, 4.6vw, 3.9rem); }
+.nf .lead { margin-top: 20px; }
+.nf-art { width: min(100%, 300px); justify-self: end; }
+@media (max-width: 860px) { .nf { grid-template-columns: 1fr; } .nf-art { justify-self: start; width: 200px; } }
