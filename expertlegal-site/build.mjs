@@ -3,6 +3,7 @@ import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
+import { legal } from './src/legal.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
@@ -78,8 +79,50 @@ function marks() {
 
 const arrow = `<svg class="arr" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+
+/* ---------- skupni deli ---------- */
+const idContactOf = (t) => (t.lang === 'sl' ? 'kontakt' : 'contact');
+const legalHref = (t, key) => `${t.path}${legal[t.lang].slugs[key]}/`;
+
+function headerHTML(t, home, alt = t.altPath) {
+  const idContact = idContactOf(t);
+  const base = home ? '' : t.path;
+  const nav = t.nav.map(([id, label]) => `<li><a href="${base}#${id}">${esc(label)}</a></li>`).join('');
+  const altHref = alt;
+  return `<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo.svg" alt="Amidas" width="150" height="38"></a>
+    <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}</ul></nav>
+    <div class="bar-right">
+      <a class="lang" href="${altHref}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
+      <a class="btn btn-sm" href="${base}#${idContact}">${esc(t.navCta)}</a>
+      <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
+    </div>
+  </div>
+</header>`;
+}
+
+function footerHTML(t) {
+  const L = legal[t.lang];
+  const links = ['privacy', 'cookies', 'terms'].map((k) => `<a href="${legalHref(t, k)}">${esc(L.names[k])}</a>`).join('');
+  return `<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <img src="/assets/amidas-logo-white.svg" alt="Amidas" width="150" height="38">
+      <p>${esc(t.footer.tagline)}</p>
+    </div>
+    <div class="foot-right">
+      <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a>
+      <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a>
+      <small>${esc(t.footer.legal)}</small>
+      <span class="foot-legal">${links}</span>
+    </div>
+  </div>
+</footer>`;
+}
+
 /* ---------- stran ---------- */
-function page(t) {
+function page(t, home = true) {
   const ids = t.nav.map(([id]) => id);
   const [idServices, idQuality, idLangs, idCases, idAbout] = ids;
   const idContact = t.lang === 'sl' ? 'kontakt' : 'contact';
@@ -161,17 +204,7 @@ function page(t) {
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
 
-<header class="site-header" id="top">
-  <div class="wrap bar">
-    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo.svg" alt="Amidas" width="150" height="38"></a>
-    <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}</ul></nav>
-    <div class="bar-right">
-      <a class="lang" href="${t.altPath}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
-      <a class="btn btn-sm" href="#${idContact}">${esc(t.navCta)}</a>
-      <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
-    </div>
-  </div>
-</header>
+${headerHTML(t, home)}
 
 <main id="main">
 
@@ -292,7 +325,7 @@ function page(t) {
         <label>${esc(f.to)}<select name="to">${opts(t.contact.langList)}</select></label>
       </div>
       <label>${esc(f.message)}<textarea name="message" rows="5" placeholder="${esc(f.messagePh)}"></textarea></label>
-      <label class="check"><input type="checkbox" name="consent" required><span>${esc(f.consent)}</span></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>${esc(f.consent)} ${t.lang === 'sl' ? 'Več v' : 'More in the'} <a href="${legalHref(t, 'privacy')}">${esc(legal[t.lang].names.privacy)}</a>.</span></label>
       <button class="btn" type="submit">${esc(f.submit)} ${arrow}</button>
       <p class="form-msg" role="status" aria-live="polite"></p>
     </form>
@@ -301,22 +334,80 @@ function page(t) {
 
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot">
-    <div>
-      <img src="/assets/amidas-logo-white.svg" alt="Amidas" width="150" height="38">
-      <p>${esc(t.footer.tagline)}</p>
-    </div>
-    <div class="foot-right">
-      <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a>
-      <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a>
-      <small>${esc(t.footer.legal)}</small>
-    </div>
-  </div>
-</footer>
+${footerHTML(t)}
 
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/js/main.js" defer></script>
+</body>
+</html>
+`;
+}
+
+
+/* ---------- pravne strani ---------- */
+const inline = (t, str) =>
+  esc(str)
+    .replace(/\{\{email\}\}/g, '<a href="mailto:amidas@amidas.si">amidas@amidas.si</a>')
+    .replace(/\{\{(privacy|cookies|terms)\}\}/g, (_, k) => `<a href="${legalHref(t, k)}">${esc(legal[t.lang].names[k])}</a>`);
+
+function legalBlock(t, b) {
+  if (typeof b === 'string') return `<p>${inline(t, b)}</p>`;
+  if (Array.isArray(b)) return `<ul class="ticks">${b.map((x) => `<li>${inline(t, x)}</li>`).join('')}</ul>`;
+  if (b.h3) return `<h3>${esc(b.h3)}</h3>`;
+  if (b.note) return `<p class="callout">${inline(t, b.note)}</p>`;
+  if (b.table) {
+    const head = b.head ? `<thead><tr>${b.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>` : '';
+    return `<div class="tbl"><table>${head}<tbody>${b.table.map((r) => `<tr>${r.map((c) => `<td>${inline(t, c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  return '';
+}
+
+function legalPage(t, key) {
+  const L = legal[t.lang], d = L.docs[key], m = L.metaLabels;
+  const altL = t.altLabel.toLowerCase();
+  const alt = `${t.altPath}${legal[altL].slugs[key]}/`;
+  const secs = d.sections
+    .map(([h, blocks], i) => `<section id="s${i + 1}"><h2><span class="sn">${i + 1}.</span> ${esc(h)}</h2>${blocks.map((b) => legalBlock(t, b)).join('')}</section>`)
+    .join('');
+  const toc = d.sections.map(([h], i) => `<li><a href="#s${i + 1}">${i + 1}. ${esc(h)}</a></li>`).join('');
+  const url = `${SITE}${legalHref(t, key)}`;
+  const urlAlt = `${SITE}${alt}`;
+  return `<!DOCTYPE html>
+<html lang="${t.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(d.title)} — Amidas</title>
+<meta name="description" content="${esc(d.lead)}">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="alternate" hreflang="${t.lang}" href="${url}">
+<link rel="alternate" hreflang="${altL}" href="${urlAlt}">
+<link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">${esc(t.skip)}</a>
+${headerHTML(t, false, alt)}
+<main id="main">
+<article class="legal wrap">
+  <p class="crumb"><a href="${t.path}">${esc(m.back)}</a></p>
+  <p class="eyebrow">${esc(d.kicker)}</p>
+  <h1>${esc(d.title)}</h1>
+  <p class="lead">${esc(d.lead)}</p>
+  <dl class="meta">
+    <div><dt>${esc(m.valid)}</dt><dd>${esc(L.validFrom)}</dd></div>
+    <div><dt>${esc(m.controller)}</dt><dd>${esc(L.controller)}</dd></div>
+    <div><dt>${esc(m.contact)}</dt><dd><a href="mailto:amidas@amidas.si">amidas@amidas.si</a></dd></div>
+  </dl>
+  <nav class="toc" aria-label="${esc(m.toc)}"><p class="toc-h">${esc(m.toc)}</p><ol>${toc}</ol></nav>
+  <div class="legal-body">${secs}</div>
+  <p class="legal-end">${esc(m.end)}</p>
+</article>
+</main>
+${footerHTML(t)}
 <script src="/js/main.js" defer></script>
 </body>
 </html>
@@ -328,6 +419,13 @@ if (existsSync(dist)) rmSync(dist, { recursive: true });
 mkdirSync(join(dist, 'en'), { recursive: true });
 writeFileSync(join(dist, 'index.html'), page(content.sl));
 writeFileSync(join(dist, 'en', 'index.html'), page(content.en));
+for (const lang of ['sl', 'en']) {
+  for (const key of ['privacy', 'cookies', 'terms']) {
+    const dir = join(dist, ...(lang === 'en' ? ['en'] : []), legal[lang].slugs[key]);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'index.html'), legalPage(content[lang], key));
+  }
+}
 for (const d of ['assets', 'css', 'js', 'public']) {
   const src = join(root, d);
   if (!existsSync(src)) continue;
