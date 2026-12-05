@@ -131,7 +131,6 @@ function footerHTML(t) {
   <div class="wrap">
     <div class="foot-thanks">
       <p class="foot-words" aria-hidden="true">${thanks}</p>
-      <div class="foot-plane" aria-hidden="true">${art.plane()}</div>
     </div>
     <p class="foot-sign">${esc(f.sign)}</p>
     <div class="foot">
@@ -258,7 +257,7 @@ ${headerHTML(t, home)}
       <p class="note">${esc(t.hero.note)}</p>
       <div class="hero-trust">
         <div class="hero-isos">${t.proof.isos.map(([a, s], i) => badge(esc(a), esc(s), i ? '#FBBC09' : '#00ADEF', 510 + i * 20)).join('')}</div>
-        <p><span>${esc(t.hero.trustLead)}</span> ${t.proof.refs.map(esc).join(', ')}</p>
+        <p><span>${esc(t.hero.trustLead)}</span> ${t.proof.refs.map(esc).join(', ')}<br><a href="${t.proof.certHref}" target="_blank" rel="noopener">${esc(t.proof.certLink)}</a></p>
       </div>
     </div>
     <div class="hero-art-wrap">${heroArt(t.hero.bubbles, t.hero.bubbles2, t.hero.art)}</div>
@@ -266,21 +265,6 @@ ${headerHTML(t, home)}
   <div class="wrap"><div class="facts">${facts}</div></div>
   </div>
 </section>
-
-<section class="proof" aria-labelledby="h-proof">
-  <div class="wrap proof-grid">
-    <div class="proof-badges">
-      ${t.proof.isos.map(([a, s], i) => badge(esc(a), esc(s), i ? '#FBBC09' : '#00ADEF', 410 + i * 20)).join('')}
-      <a class="proof-cert" href="${t.proof.certHref}" target="_blank" rel="noopener">${esc(t.proof.certLink)}</a>
-    </div>
-    <div class="proof-text">
-      <h2 id="h-proof">${esc(t.proof.title)}</h2>
-      <ul class="proof-refs">${t.proof.refs.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
-      <ul class="proof-orgs">${t.proof.orgs.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
-    </div>
-  </div>
-</section>
-
 <section class="sec who" aria-labelledby="h-who">
   <div class="wrap">
     <div class="sec-head">
@@ -356,9 +340,6 @@ ${headerHTML(t, home)}
       <h2 id="h-k">${esc(t.contact.title)}</h2>
       <p class="sec-lead">${esc(t.contact.lead)}</p>
       <address>
-        <strong>${esc(t.contact.addressTitle)}</strong><br>
-        ${t.contact.address.map(esc).join('<br>')}
-        <br><br>
         <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a><br>
         <a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a><br>
         ${esc(t.contact.hours)}
