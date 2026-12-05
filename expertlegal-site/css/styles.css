@@ -221,15 +221,16 @@ address a { text-underline-offset: .25em; }
 .proof-orgs { margin-top: 12px; color: var(--ink-soft); font-size: 1rem; display: grid; gap: 2px; }
 
 /* ---------- storitve: tri izpostavljene in devet kompaktnih ---------- */
-.svc-featured { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(40px, 6vw, 72px); border-top: 2px solid var(--ink); }
-.svc-f { padding: 32px 32px 40px 0; }
-.svc-f + .svc-f { padding-left: 32px; border-left: 1px solid var(--line); }
-.svc-f .spot-wrap { width: 132px; margin-bottom: 24px; }
-.svc-f h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 12px; }
+.svc-featured { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: clamp(40px, 6vw, 72px); border-top: 2px solid var(--ink); }
+.svc-f { padding: 32px 28px 40px 0; }
+.svc-f + .svc-f { padding-left: 28px; border-left: 1px solid var(--line); }
+.svc-f .spot-wrap { width: 112px; margin-bottom: 24px; }
+.svc-f h3 { font-size: clamp(1.4rem, 2vw, 1.75rem); margin-bottom: 12px; }
 .svc-f p { color: var(--ink-soft); max-width: 24em; }
-.svc-compact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; border-top: 1px solid var(--line); }
-.svc-c { display: grid; grid-template-columns: 64px 1fr; gap: 4px 18px; align-items: start; padding: 28px 0; border-bottom: 1px solid var(--line); }
-.svc-c .spot-wrap { grid-row: 1 / span 2; width: 64px; margin: 0; }
+.svc-compact { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 32px; border-top: 1px solid var(--line); }
+.svc-c { display: block; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.svc-c .spot-wrap { width: 60px; margin: 0 0 14px; }
+.svc-c h3 { margin-bottom: 6px; }
 .svc-c h3 { font-size: 1.2rem; letter-spacing: -.015em; line-height: 1.2; }
 .svc-c p { color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
 .svg-t { font: 700 22px var(--sans); fill: var(--ink); }
@@ -305,9 +306,11 @@ address a { text-underline-offset: .25em; }
   .svc-d { grid-column: 2; }
   .case { grid-template-columns: 1fr; }
   .proof-grid { grid-template-columns: 1fr; }
-  .svc-featured { grid-template-columns: 1fr; }
-  .svc-f, .svc-f + .svc-f { padding: 28px 0; border-left: 0; border-bottom: 1px solid var(--line); }
+  .svc-featured { grid-template-columns: 1fr 1fr; }
+  .svc-f, .svc-f + .svc-f { padding: 28px 24px 32px 0; border-left: 0; border-bottom: 1px solid var(--line); }
   .svc-compact { grid-template-columns: 1fr 1fr; }
+  .svc-c { display: grid; grid-template-columns: 64px 1fr; gap: 4px 18px; align-items: start; }
+  .svc-c .spot-wrap { grid-row: 1 / span 2; width: 64px; margin: 0; }
   .case-rest { grid-template-columns: 1fr; }
   .case-sm, .case-sm + .case-sm { padding: 32px 0; border-left: 0; }
   .case-sm + .case-sm { border-top: 1px solid var(--line); }
@@ -337,7 +340,7 @@ address a { text-underline-offset: .25em; }
   .meta { grid-template-columns: 1fr; }
   .toc ol { columns: 1; }
 }
-@media (max-width: 480px) { body { font-size: 1.0625rem; } }
+@media (max-width: 480px) { body { font-size: 1.0625rem; } .svc-featured { grid-template-columns: 1fr; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

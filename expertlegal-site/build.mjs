@@ -148,7 +148,7 @@ function page(t, home = true) {
     )
     .join('');
 
-  const FEATURED = [0, 3, 4];
+  const FEATURED = [0, 2, 3, 4];
   const svcItem = ([n, d], i, cls) => `<li class="${cls}"><div class="spot-wrap">${svcArt[i]()}</div><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`;
   const svcFeatured = FEATURED.map((i) => svcItem(t.services.items[i], i, 'svc-f')).join('');
   const svcCompact = t.services.items.map((it, i) => (FEATURED.includes(i) ? '' : svcItem(it, i, 'svc-c'))).join('');
@@ -195,6 +195,8 @@ function page(t, home = true) {
 <link rel="alternate" hreflang="sl" href="${SITE}/">
 <link rel="alternate" hreflang="en" href="${SITE}/en/">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/styles.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -398,6 +400,8 @@ function legalPage(t, key) {
 <link rel="alternate" hreflang="${t.lang}" href="${url}">
 <link rel="alternate" hreflang="${altL}" href="${urlAlt}">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>

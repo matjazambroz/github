@@ -125,7 +125,7 @@
     mmq.add('(min-width: 861px)', function () {
       var steps = q('.step');
       var line = document.querySelector('.steps-line');
-      gsap.set(steps, { opacity: .22 });
+      gsap.set(steps, { opacity: .88 });
       gsap.set(q('.step-n'), { backgroundColor: "#F4ECDD" });
       if (line) gsap.set(line, { scaleX: 0, transformOrigin: '0 50%' });
       var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.quality-pin', start: 'top 14%', end: '+=90%', scrub: .6, pin: true, anticipatePin: 1 } });
