@@ -1,0 +1,8 @@
+name = "expertlegal-si"
+main = "worker/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[routes]]
+pattern = "12345.expertlegal.si"
+custom_domain = true

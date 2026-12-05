@@ -14,6 +14,13 @@ npm run serve         # build + lokalni strežnik na :8090
 - `functions/api/quote.js` — obrazec za ponudbo (Cloudflare Pages Function, Resend). Navodila za nastavitev: `OBRAZEC.md`.
 - Pisave (Young Serif, Albert Sans) in GSAP so lokalno v `assets/`, brez zunanjih zahtev.
 
-## Objava (Cloudflare Pages)
-Build ukaz `node build.mjs`, izhodna mapa `dist`. Preden domena `expertlegal.si` pokaže na Pages, je treba WordPress preseliti
-na drug naslov (dogovorjena možnost 1).
+## Objava (Cloudflare Worker, trenutno na 12345.expertlegal.si)
+Pages ni bil uporaben (nalaganje datotek prek povezave seje je bilo zavrnjeno), zato stran streže Worker z vgrajenimi datotekami.
+
+```bash
+node build.mjs && node build-worker.mjs   # dist/ in worker/index.js (generirano, ni v gitu)
+npx wrangler deploy                         # wrangler.toml: ime expertlegal-si, domena 12345.expertlegal.si
+```
+
+- Obrazec: `npx wrangler secret put RESEND_API_KEY`, spremenljivki `QUOTE_TO` in `QUOTE_FROM` v `wrangler.toml` (`[vars]`) ali v nadzorni plošči. Glej `OBRAZEC.md` (koraki 1 in 2 sta enaka, Pages del preskoči).
+- `expertlegal.si` (WordPress) ostane nespremenjen, dokler ni dogovorjene selitve.
