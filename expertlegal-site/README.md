@@ -11,7 +11,7 @@ npm run serve         # build + lokalni strežnik na :8090
 - `build.mjs` — generira HTML in ročno risane SVG ilustracije.
 - `css/styles.css`, `js/main.js` — slogi in GSAP/ScrollTrigger gibanje (spoštuje `prefers-reduced-motion`).
 - `public/_headers`, `public/robots.txt` — **noindex**. Odstrani ob javni objavi (tudi `<meta name="robots">` v `build.mjs`).
-- `functions/api/quote.js` — obrazec za ponudbo (Cloudflare Pages Function, Resend). Potrebuje `RESEND_API_KEY`, `QUOTE_TO`, `QUOTE_FROM`.
+- `functions/api/quote.js` — obrazec za ponudbo (Cloudflare Pages Function, Resend). Navodila za nastavitev: `OBRAZEC.md`.
 - Pisave (Young Serif, Albert Sans) in GSAP so lokalno v `assets/`, brez zunanjih zahtev.
 
 ## Objava (Cloudflare Pages)
