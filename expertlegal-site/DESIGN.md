@@ -43,7 +43,7 @@ rahlo neenakomerne črte) in tipografija. Nič stock fotografij, nič generirani
 
 ## Gibanje (GSAP + ScrollTrigger)
 Samo kjer pojasni spremembo ali vodi pogled:
-1. Hero: naslov se razkrije po vrsticah, oblački se poženejo in rahlo lebdijo. Na namizju je hero ob drsenju pripet in pozdravi (Zdravo, Hello …) se spremenijo v zahvale (Hvala, Thank you …); na telefonu isto brez pripenjanja.
+1. Hero: v prvem zaslonu so naslov z ročno risano podčrtavo, CTA, znački ISO + reference in številke (pripeto skupaj na višjih zaslonih; na nizkih ali telefonu brez pripenjanja). Naslov se razkrije po vrsticah, oblački se poženejo in rahlo lebdijo. Na namizju je hero ob drsenju pripet in pozdravi (Zdravo, Hello …) se spremenijo v zahvale (Hvala, Thank you …); na telefonu isto brez pripenjanja.
    Ilustracije po razdelkih (dokument, megafon, svinčnik, lupa, žig, globus, glasba, muzej, jama, letalo, žig 35 let) se ob vstopu v pogled narišejo (`src/art.mjs`).
 2. Številke štejejo do vrednosti ob vstopu v pogled.
 3. Kakovost: pripeta sekcija, črta se riše ob drsenju, trije koraki se prižgejo po vrsti.

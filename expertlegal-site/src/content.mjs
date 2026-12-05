@@ -28,8 +28,9 @@ export const content = {
       cta: 'Zahtevajte ponudbo',
       cta2: 'Poglejte storitve',
       note: 'Ceno in rok dobite v enem delovnem dnevu.',
-      bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj'],
-      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji'],
+      trustLead: 'Prevajamo za:',
+      bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj', 'Привет', '你好'],
+      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Спасибо', '谢谢'],
       art: 'Ročno risani govorni oblački s pozdravi v različnih jezikih',
     },
     facts: [
@@ -216,8 +217,9 @@ export const content = {
       cta: 'Request a quote',
       cta2: 'See our services',
       note: 'Price and deadline within one working day.',
-      bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj'],
-      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji'],
+      trustLead: 'We translate for:',
+      bubbles: ['Zdravo', 'Hello', 'Hallo', 'Bonjour', 'Ciao', 'Hola', 'Ahoj', 'Привет', '你好'],
+      bubbles2: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Спасибо', '谢谢'],
       art: 'Hand-drawn speech bubbles with greetings in different languages',
     },
     facts: [

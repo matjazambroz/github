@@ -15,6 +15,17 @@
     });
   }
 
+  /* ---------- plavajoči gumb za ponudbo (telefon): viden, ko hero in obrazec nista v pogledu ---------- */
+  var fab = document.querySelector('.fab');
+  var heroCta = document.querySelector('.cta-row');
+  var contactSec = document.querySelector('.contact');
+  if (fab && heroCta && contactSec && 'IntersectionObserver' in window) {
+    var seen = { hero: true, contact: false };
+    var upd = function () { fab.classList.toggle('show', !seen.hero && !seen.contact); };
+    new IntersectionObserver(function (en) { seen.hero = en[0].isIntersecting; upd(); }).observe(heroCta);
+    new IntersectionObserver(function (en) { seen.contact = en[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -20% 0px' }).observe(contactSec);
+  }
+
   /* ---------- obrazec ---------- */
   var form = document.getElementById('quote');
   if (form) {
@@ -57,6 +68,9 @@
       .from(q('.hero .lead, .cta-row, .note'), { opacity: 0, y: 20, duration: .7, stagger: .1 }, '-=.5')
       .from(q('.bubble'), { scale: 0, opacity: 0, rotation: -12, duration: .8, ease: 'back.out(1.8)', stagger: .09, transformOrigin: '50% 50%' }, 0.35);
 
+    gsap.from(q('.scribble'), { scaleX: 0, transformOrigin: '0% 50%', duration: .9, delay: 1.2, ease: 'power2.out' });
+    gsap.from(q('.hero-trust'), { opacity: 0, y: 16, duration: .7, delay: 1.3, ease: 'power2.out' });
+
     var route = document.querySelector('.route');
     if (route) {
       var len = route.getTotalLength ? route.getTotalLength() : 0;
@@ -70,6 +84,18 @@
     q('.bubble').forEach(function (b, i) {
       gsap.to(b, { y: (i % 2 ? -1 : 1) * (6 + (i % 3) * 3), rotation: (i % 2 ? 1 : -1) * 1.5, duration: 2.6 + i * .35, ease: 'sine.inOut', repeat: -1, yoyo: true, delay: 1.4 + i * .1 });
     });
+    /* rahel odziv oblačkov na miško (samo kazalec z natančnim premikanjem) */
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      var artWrap = document.querySelector('.hero-art-wrap');
+      var bs = q('.bubble').map(function (b, i) { return { to: gsap.quickTo(b, 'x', { duration: .8, ease: 'power3.out' }), k: (i % 3 + 1) * 5 }; });
+      if (artWrap) {
+        artWrap.addEventListener('mousemove', function (e) {
+          var r = artWrap.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5;
+          bs.forEach(function (o, i) { o.to(nx * o.k * (i % 2 ? -1 : 1)); });
+        });
+        artWrap.addEventListener('mouseleave', function () { bs.forEach(function (o) { o.to(0); }); });
+      }
+    }
     /* Hero: pozdravi se ob drsenju spremenijo v zahvale (pripeto na namizju) */
     var swap = function (scrollTrigger) {
       var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: scrollTrigger });
@@ -83,10 +109,10 @@
       return t;
     };
     var heroMq = gsap.matchMedia();
-    heroMq.add('(min-width: 1001px)', function () {
-      swap({ trigger: '.hero-grid', start: 'top 120px', end: '+=75%', scrub: .6, pin: true, anticipatePin: 1 });
+    heroMq.add('(min-width: 1001px) and (min-height: 820px)', function () {
+      swap({ trigger: '.hero-pin', start: 'top 76px', end: '+=75%', scrub: .6, pin: true, anticipatePin: 1 });
     });
-    heroMq.add('(max-width: 1000px)', function () {
+    heroMq.add('(max-width: 1000px), (max-height: 819px)', function () {
       swap({ trigger: '.hero-art-wrap', start: 'top 75%', end: 'bottom 35%', scrub: .6 });
     });
 

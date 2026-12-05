@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
 import { legal } from './src/legal.mjs';
 import { art, services as svcArt, badge } from './src/art.mjs';
+import { glyphWords } from './src/glyphs.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
@@ -30,17 +31,32 @@ function blob(x, y, w, h, seed, j = 2.6) {
   );
 }
 
-const BRAND = ['#00ADEF', '#FBBC09', '#EC008C', '#80CC28', '#F1511B', '#00ADEF', '#FBBC09'];
-// x, y, w, h, kot — razporeditev oblačkov v viewBox 560 x 560
+const BRAND = ['#00ADEF', '#FBBC09', '#EC008C', '#80CC28', '#F1511B', '#00ADEF', '#FBBC09', '#EC008C', '#80CC28'];
+// x, y, w, h, kot — razporeditev oblačkov v viewBox 560 x 560 (različne velikosti)
 const SPOTS = [
-  [40, 60, 190, 84, -6],
-  [300, 20, 170, 80, 5],
-  [330, 170, 190, 84, -4],
-  [60, 220, 160, 80, 4],
-  [190, 340, 190, 84, -5],
-  [20, 410, 150, 76, 6],
-  [380, 395, 140, 76, -3],
+  [20, 70, 190, 84, -6],
+  [290, 10, 240, 104, 4],
+  [335, 175, 170, 80, -4],
+  [30, 235, 170, 80, 4],
+  [205, 330, 170, 80, -5],
+  [10, 440, 140, 72, 6],
+  [385, 440, 140, 72, -3],
+  [218, 195, 108, 66, -3],
+  [185, 455, 130, 72, 4],
 ];
+
+// Besedilo v oblačku: latinica kot <text>, cirilica/kitajščina kot obrisi (brez dodatnih pisav)
+function bubbleWord(word, cx, cy, bw, cls) {
+  const g = glyphWords[word];
+  if (g) {
+    const em = g.w / g.u;
+    const size = Math.min(bw / 6.3, (bw * 0.78) / em);
+    const sc = size / g.u;
+    return `<g class="${cls}"><path class="bubble-text" transform="translate(${(cx - (g.w * sc) / 2).toFixed(1)} ${(cy + size * 0.34).toFixed(1)}) scale(${sc.toFixed(5)} ${(-sc).toFixed(5)})" d="${g.d}"/></g>`;
+  }
+  const size = Math.min(bw / 6.3, (bw * 0.82) / (word.length * 0.56));
+  return `<text x="${cx}" y="${(cy + size * 0.34).toFixed(1)}" text-anchor="middle" class="bubble-text ${cls}" style="font-size:${size.toFixed(1)}px">${esc(word)}</text>`;
+}
 
 function heroArt(words, words2, label) {
   const bubbles = words
@@ -52,8 +68,8 @@ function heroArt(words, words2, label) {
         `<g class="bubble" data-i="${i}" transform="rotate(${rot} ${cx} ${cy})">` +
         `<path d="${blob(x + 9, y + 9, bw, bh, 11 + i * 7)}" fill="${c}" opacity=".92"/>` +
         `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FFFFFF" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
-        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text bt1">${esc(w)}</text>` +
-        `<text x="${cx}" y="${cy + 10}" text-anchor="middle" class="bubble-text bt2">${esc(words2[i])}</text>` +
+        bubbleWord(w, cx, cy, bw, 'bt1') +
+        bubbleWord(words2[i], cx, cy, bw, 'bt2') +
         `</g>`
       );
     })
@@ -79,6 +95,7 @@ function marks() {
   return `<svg class="marks" viewBox="0 0 176 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">${bars}</svg>`;
 }
 
+const scribble = `<svg class="scribble" viewBox="0 0 400 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8 C 55 3, 110 12, 190 6 S 300 10, 397 4" fill="none" stroke="#D4420F" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;
 const arrow = `<svg class="arr" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 
@@ -229,20 +246,25 @@ ${headerHTML(t, home)}
 <main id="main">
 
 <section class="hero">
+  <div class="hero-pin">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
-      <h1>${t.hero.lines.map((l) => `<span class="line"><span class="line-in">${esc(l)}</span></span>`).join('')}</h1>
+      <h1>${t.hero.lines.map((l, i, a) => `<span class="line${i === a.length - 1 ? ' line-last' : ''}"><span class="line-in">${esc(l)}${i === a.length - 1 ? scribble : ''}</span></span>`).join('')}</h1>
       <p class="lead">${esc(t.hero.lead)}</p>
       <div class="cta-row">
         <a class="btn" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a>
         <a class="btn-link" href="#${idServices}">${esc(t.hero.cta2)}</a>
       </div>
       <p class="note">${esc(t.hero.note)}</p>
+      <div class="hero-trust">
+        <div class="hero-isos">${t.proof.isos.map(([a, s], i) => badge(esc(a), esc(s), i ? '#FBBC09' : '#00ADEF', 510 + i * 20)).join('')}</div>
+        <p><span>${esc(t.hero.trustLead)}</span> ${t.proof.refs.map(esc).join(', ')}</p>
+      </div>
     </div>
     <div class="hero-art-wrap">${heroArt(t.hero.bubbles, t.hero.bubbles2, t.hero.art)}</div>
   </div>
   <div class="wrap"><div class="facts">${facts}</div></div>
+  </div>
 </section>
 
 <section class="proof" aria-labelledby="h-proof">
@@ -370,6 +392,7 @@ ${headerHTML(t, home)}
 
 </main>
 
+<a class="fab" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a>
 ${footerHTML(t)}
 
 <script src="/assets/vendor/gsap.min.js" defer></script>
