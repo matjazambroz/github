@@ -9,10 +9,14 @@
     var isDark = function () { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : mqDark.matches; };
     var sync = function () {
       themeBtn.setAttribute('aria-pressed', String(isDark()));
-      var m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.setAttribute('content', isDark() ? '#15122A' : '#FFFFFF');
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', isDark() ? '#15122A' : '#FFFFFF'); });
     };
-    themeBtn.addEventListener('click', function () { root.setAttribute('data-theme', isDark() ? 'light' : 'dark'); sync(); });
+    themeBtn.addEventListener('click', function () {
+      root.classList.add('theme-anim');
+      root.setAttribute('data-theme', isDark() ? 'light' : 'dark');
+      sync();
+      setTimeout(function () { root.classList.remove('theme-anim'); }, 400);
+    });
     if (mqDark.addEventListener) mqDark.addEventListener('change', sync);
     sync();
   }
@@ -172,7 +176,6 @@
       var steps = q('.step');
       var line = document.querySelector('.steps-line');
       gsap.set(steps, { opacity: .88 });
-      gsap.set(q('.step-n'), { backgroundColor: "#F4ECDD" });
       if (line) gsap.set(line, { scaleX: 0, transformOrigin: '0 50%' });
       var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.quality-pin', start: 'top 14%', end: '+=90%', scrub: .6, pin: true, anticipatePin: 1 } });
       steps.forEach(function (s, i) {
