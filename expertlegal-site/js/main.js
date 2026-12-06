@@ -2,6 +2,21 @@
 (function () {
   'use strict';
 
+  /* ---------- tema: sledi sistemu, ročni preklop velja le za ta ogled (nič se ne shranjuje) ---------- */
+  var themeBtn = document.querySelector('.theme-btn');
+  if (themeBtn) {
+    var root = document.documentElement, mqDark = window.matchMedia('(prefers-color-scheme: dark)');
+    var isDark = function () { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : mqDark.matches; };
+    var sync = function () {
+      themeBtn.setAttribute('aria-pressed', String(isDark()));
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', isDark() ? '#15122A' : '#FFFFFF');
+    };
+    themeBtn.addEventListener('click', function () { root.setAttribute('data-theme', isDark() ? 'light' : 'dark'); sync(); });
+    if (mqDark.addEventListener) mqDark.addEventListener('change', sync);
+    sync();
+  }
+
   /* ---------- meni na telefonu ---------- */
   var burger = document.querySelector('.burger');
   var nav = document.getElementById('nav');

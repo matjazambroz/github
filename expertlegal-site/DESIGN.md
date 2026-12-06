@@ -25,6 +25,9 @@ vzet samo kot referenca za **drzno tipografijo**, ne za temno temo.
 
 Ena barva za akcijo. Pet barvnih znamenj logotipa se pojavi samo kot ročno risan okras, nikoli kot ozadje razdelkov.
 
+## Tema (svetla / temna)
+Privzeto sledi sistemu (`prefers-color-scheme`), v glavi je gumb za ročni preklop. Izbira velja samo za ta ogled in se **ne shranjuje** (brez localStorage, da ostane res, da stran ne shranjuje ničesar). Če bi jo želeli shranjevati, je treba dopolniti Politiko piškotkov. Vse barve so tokeni v `:root`; temna paleta je topla (vijoličasta črnina, ne čista črna), ilustracije se prilagodijo prek `svg [stroke]/[fill]` pravil, logotip je v dveh različicah (`.logo-d`, `.logo-w`).
+
 ## Tipografija
 - Naslovi in besedilo: **Albert Sans** (ena družina, kot je želel naročnik). Naslovi teža 700, tesen razmik (−0,025 em); hierarhijo dela velikost in teža, ne druga pisava.
 - Besedilo 18 px / 1.6 (podobno kot pri Sandbergu).

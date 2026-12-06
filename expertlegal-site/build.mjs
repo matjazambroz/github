@@ -110,9 +110,10 @@ function headerHTML(t, home, alt = t.altPath) {
   const altHref = alt;
   return `<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="logo" href="${t.path}" aria-label="Amidas"><img src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"></a>
+    <a class="logo" href="${t.path}" aria-label="Amidas"><img class="logo-d" src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"><img class="logo-w" src="/assets/amidas-logo-bold-white.svg" alt="" width="150" height="38"></a>
     <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}</ul></nav>
     <div class="bar-right">
+      <button class="theme-btn" type="button" aria-pressed="false" aria-label="${esc(t.themeLabel)}"><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <a class="lang" href="${altHref}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
       <a class="btn btn-sm" href="${base}#${idContact}">${esc(t.navCta)}</a>
       <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
@@ -135,7 +136,7 @@ function footerHTML(t) {
     <p class="foot-sign">${esc(f.sign)}</p>
     <div class="foot">
       <div class="foot-brand">
-        <img src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38">
+        <img class="logo-d" src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"><img class="logo-w" src="/assets/amidas-logo-bold-white.svg" alt="" width="150" height="38">
         <p>${esc(f.sinceLine)}</p>
         <p>${esc(f.tagline)}</p>
       </div>
@@ -228,6 +229,7 @@ function page(t, home = true) {
 <title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.description)}">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amidas">
@@ -427,6 +429,7 @@ function legalPage(t, key) {
 <title>${esc(d.title)} — Amidas</title>
 <meta name="description" content="${esc(d.lead)}">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amidas">
@@ -478,6 +481,7 @@ function notFoundPage() {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 — Amidas</title>
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>

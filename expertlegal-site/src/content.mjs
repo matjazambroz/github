@@ -11,6 +11,7 @@ export const content = {
     description:
       'Amidas, prevajalsko podjetje od leta 1991. Prevajanje, lektoriranje, sodni prevodi, tolmačenje in lokalizacija v več kot 60 jezikov. ISO 9001 in ISO 17100.',
     skip: 'Preskoči na vsebino',
+    themeLabel: 'Preklopi med svetlo in temno temo',
     nav: [
       ['storitve', 'Storitve'],
       ['kakovost', 'Kakovost'],
@@ -200,6 +201,7 @@ export const content = {
     description:
       'Amidas, a translation company since 1991. Translation, proofreading, certified translation, interpreting and localisation in 60+ languages. ISO 9001 and ISO 17100.',
     skip: 'Skip to content',
+    themeLabel: 'Switch between light and dark theme',
     nav: [
       ['services', 'Services'],
       ['quality', 'Quality'],
