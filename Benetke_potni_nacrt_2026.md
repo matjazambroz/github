@@ -1,13 +1,13 @@
-O S E B N I   K O N C I E R Ž     ·     P O T N I   N A Č R T
+*Osebni koncierž · potni načrt*
 
-Benetke
+# Benetke
 
 peš, počasi, po krajevno
 
 četrtek 12. – nedelja 15. november 2026
 Štirje dnevi za dva  ·  z avtomobilom
 
-B A S E
+**Baza**
 Hotel Bartolomeo
 San Marco 5494, Calle dell’Orso, 30124 Venezia
 Dve minuti peš do Rialta
@@ -23,8 +23,6 @@ namig; skupaj s Palazzo Fortuny sta oba v načrtu.
 Peš, razen otokov. Murano, Burano in Lido so dosegljivi samo z
 vaporettom. Vse ostalo je peš, med 5 in 7 km na dan.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     1
-
 Muzeji: samo štirje: Frari + San Rocco (dan 1), Fortuny (dan 3),
 Accademia (dan 4). »Museo di Leonardo da Vinci« (San Barnaba) je
 interaktivna razstava replik strojev, zato je v načrtu le kot dež-rezerva.
@@ -37,13 +35,13 @@ dan (Google Maps, telefon). Napovedi za 12.–15. 11. so še negotove.
 
 Pregled
 
-D A N
+**Dan**
 
-T E M A
+**Tema**
 
-P O U D A R E K
+**Poudarek**
 
-P E Š
+**Peš**
 
 Čet 12.
 
@@ -94,8 +92,6 @@ se razlikujejo); pri štirih dneh računajte € 90–100. Garage San Marco na
 Piazzale Roma je ≈ € 45 / dan, zato ga ne uporabite. Ceneje: Mestre
 (vlak 10 min), a utrujeno ob kovčkih.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     2
-
 Potovalna karta (vaporetto). Za otoke in Lido kupite v petek zjutraj 72-
 urno karto (≈ € 45 / osebo, preveri). Krije petek, soboto in nedeljo
 (linija 1 / 2 do Piazzale Roma z kovčki).
@@ -119,18 +115,18 @@ seznamih; preverite).
 
 Galerija ›    Zemljevid ›
 
-1 Č E T R T E K   ·   1 2 .   N O V E M B E R
+## Dan 1 · Četrtek, 12. november
 
 Prihod in San Polo
 
-P E Š
+**Peš**
 ≈ 5,5 km · 1 h 20 min
 hoje
 
-V R E M E
+**Vreme**
 Oblačno · 11–15 °C
 
-S O N Č N I   Z A H O D
+**Sončni Zahod**
 ≈ 16:45
 
 13:00
@@ -149,8 +145,6 @@ Peš do hotela (≈ 2,2 km, 35 min)
 Pot vodi čez Santa Croce in San Polo mimo Rialto tržnice.
 Računajte na nekaj stopnic na mostovih, zato kovček z velikimi
 kolesi.
-
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     3
 
 14:30
 
@@ -205,8 +199,6 @@ ogledalo za strop (so na voljo ob vhodu).
 
 Galerija ›    Zemljevid ›
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     4
-
 Antiche Carampane
 San Polo 1911, Rio Terà delle Carampane
 
@@ -229,7 +221,7 @@ San Polo je najmanjši sestiere z najstarejšo tržnico v mestu (Rialto,
 jutri zjutraj do 12:00, razen nedelje in ponedeljka). Ob 19:00 so ulice
 polne Benečanov z aperitivom (spritz, ombra).
 
-P R O R A Č U N   Z A   D A N   1   ( Z A   D V A )
+### Proračun za Dan 1 (za dva)
 
 Parkirnina (4 dni, vnaprej)
 
@@ -263,20 +255,18 @@ Skupaj za dva (brez hotela)
 
 ≈ € 278
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     5
-
-2 P E T E K   ·   1 3 .   N O V E M B E R
+## Dan 2 · Petek, 13. november
 
 Burano in Murano
 
-P E Š
+**Peš**
 ≈ 6,5 km + 1 h 10 min
 vaporetto
 
-V R E M E
+**Vreme**
 Oblačno · 8–14 °C
 
-O P O Z O R I L O
+**Opozorilo**
 Najdaljši dan
 
 08:00 Zajtrk in karta
@@ -327,8 +317,6 @@ Linija 4.1 / 4.2 → Fondamente Nove
 Peš prek Ormesini do hotela (2,2 km)
 Al Timon na aperitiv in cicchetti, ali nekaj korakov naprej.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     6
-
 19:45
 
 Večerja z glasbo: Il Paradiso Perduto
@@ -368,8 +356,6 @@ ki vabijo z ladjo.
 
 Galerija ›    Zemljevid ›
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     7
-
 Al Timon
 Cannaregio 2754, Fondamenta degli Ormesini
 
@@ -405,9 +391,7 @@ Cannaregio je še vedno najbolj »domač« sestiere. Od Fondamente
 Nove prek Ghetta in Misericordie se po 18:00 poln ljudi, ki stojijo ob
 kanalu s kozarcem vina.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     8
-
-P R O R A Č U N   Z A   D A N   2   ( Z A   D V A )
+### Proračun za Dan 2 (za dva)
 
 72-urna karta × 2 (krije dan 2–4)
 
@@ -433,21 +417,19 @@ Skupaj za dva (brez hotela)
 
 ≈ € 257
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     9
-
-3 S O B O T A   ·   1 4 .   N O V E M B E R
+## Dan 3 · Sobota, 14. november
 
 Lido in Castello
 
-P E Š
+**Peš**
 ≈ 5,5 km + 40 min
 vaporetto
 
-V R E M E
+**Vreme**
 Delno oblačno · možen
 dež
 
-D E Ž - P L A N
+**Dež-plan**
 Fortuny prej
 
 08:45
@@ -504,8 +486,6 @@ Opcijsko: Venice Jazz Club
 Dorsoduro 3102, Ponte dei Pugni. Koncerti ponavadi okoli 21:00
 (program in rezervacija na dan). Skupno +3,5 km peš.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     10
-
 Lido di Venezia
 Otok Lido · vaporetto s San Zaccaria (cca 15–20 min)
 
@@ -549,8 +529,6 @@ Formosa) ali A la Scuela (Salizada de le Gate), oba bacaro na cicchetti.
 
 Ai Cugnai polno: Osteria Ai 4 Feri (Dorsoduro 2754 /A; preveri).
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     11
-
 Jazz klub zaprt: Laguna Libre (Cannaregio) in koncerti Venezia Jazz
 Festival (do 22. 11.).
 
@@ -559,7 +537,7 @@ Castello je največji sestiere in najbolj miren: Arsenale, vrtovi Biennala
 in ulice brez trgovin s spominki. Sobotni sprehodi so zlasti prijetni
 južno od Campo Santa Maria Formosa.
 
-P R O R A Č U N   Z A   D A N   3   ( Z A   D V A )
+### Proračun za Dan 3 (za dva)
 
 Vaporetto (že na 72 h karti)
 
@@ -593,20 +571,18 @@ Skupaj za dva (brez hotela)
 
 ≈ € 198
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     12
-
-4 N E D E L J A   ·   1 5 .   N O V E M B E R
+## Dan 4 · Nedelja, 15. november
 
 Dorsoduro in odhod
 
-P E Š
+**Peš**
 ≈ 5 km + vaporetto z
 kovčki
 
-V R E M E
+**Vreme**
 Dež možen · 9–14 °C
 
-O D J A V A
+**Odjava**
 Preveri uro v hotelu
 
 07:45
@@ -656,8 +632,6 @@ Z vaporettom linije 1 (Rialto → Piazzale Roma, ≈ 25 min), ali peš
 People Mover → Tronchetto in avto
 Plačajte na avtomatu, mesto z vozne karte.
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     13
-
 Gallerie dell’Accademia
 Dorsoduro 1050, Campo della Carità
 
@@ -699,8 +673,6 @@ v dežju.
 Schiavi zaprt: Osteria Al Squero (Zattere, Dorsoduro 943) ali bacaro
 De Rossi pri Ponte San Trovaso (preveri).
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     14
-
 Močan dež: zajtrk v Pasticceria Tonolo (Calle Crosera), nato
 Accademia, vaporetto do Piazzale Roma z Zattere (linija 5.2 ali 2;
 preveri).
@@ -710,7 +682,7 @@ Dorsoduro je študentska četrt (univerza Ca’ Foscari), z galerijami in
 samotno obalo Zattere. Na Campo Santa Margherita jedo domačini;
 nedeljsko dopoldne je tiho.
 
-P R O R A Č U N   Z A   D A N   4   ( Z A   D V A )
+### Proračun za Dan 4 (za dva)
 
 Zajtrk
 
@@ -764,13 +736,9 @@ polnilec · gotovina (€ 100 v drobižu, nekateri bacari ne sprejemajo
 kartic) · potni list ali osebna izkaznica · aplikacije ACTV, Hi!Tide, Google
 Maps (offline zemljevid Benetk).
 
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     15
-
 Fotografije
 
 Sličice so s Wikimedia Commons (licence CC / javna last; avtorji so navedeni na
 straneh datotek). Fotografije so ponazoritvene (lahko prikazujejo okolico, ne nujno
 lokala). Povezave »Galerija« odprejo iskalnik slik Commons za to lokacijo.
-
-B E N E T K E   ·   1 2 . – 1 5 .   N O V E M B E R   2 0 2 6     ·     16
 
