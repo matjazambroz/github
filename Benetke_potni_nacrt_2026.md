@@ -35,49 +35,14 @@ dan (Google Maps, telefon). Napovedi za 12.–15. 11. so še negotove.
 
 Pregled
 
-**Dan**
+| Dan | Tema | Poudarek | Peš |
+|---|---|---|---|
+| Čet 12. | Prihod · San Polo | Frari, San Rocco | ≈ 5,5 km |
+| Pet 13. | Otoki lagune | Burano, Murano | ≈ 6,5 km |
+| Sob 14. | Lido · Castello | Plaža, Fortuny | ≈ 5,5 km |
+| Ned 15. | Dorsoduro · odhod | Accademia, Zattere | ≈ 5 km |
 
-**Tema**
-
-**Poudarek**
-
-**Peš**
-
-Čet 12.
-
-Prihod · San Polo
-
-Frari, San Rocco
-
-Pet 13.
-
-Otoki lagune
-
-Burano, Murano
-
-Lido · Castello
-
-Plaža, Fortuny
-
-≈ 5,5 km
-
-≈ 6,5 km
-
-≈ 5,5 km
-
-Dorsoduro · odhod
-
-Accademia, Zattere
-
-≈ 5 km
-
-Sob
-14.
-
-Ned
-15.
-
-Logistika
+### Logistika
 
 Parkirišče Tronchetto
 Isola del Tronchetto, 30135 Venezia
