@@ -7,12 +7,41 @@ import { legal } from './src/legal.mjs';
 import { art, services as svcArt, badge } from './src/art.mjs';
 import { glyphWords } from './src/glyphs.mjs';
 import { makeSubpages, loadPages, SERVICE_SLUGS } from './src/subpages.mjs';
+import { makePageArt } from './src/pageart.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
 const SITE = 'https://expertlegal.si';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/* ---------- podmeniji (iz prenesenih podstrani) ---------- */
+const allPages = loadPages();
+const artFor = makePageArt({ art, svcArt, pages: allPages, content });
+const strip = (h) => h.replace(/<[^>]+>/g, '');
+const SUB_ALL = { sl: { '/storitve/': 'Vse storitve', '/podrocja/': 'Vsa področja', '/zgodbe/': 'Vsi primeri', '/o-nas/': 'O nas' }, en: { '/en/services/': 'All services', '/en/industries/': 'All industries', '/en/case-studies/': 'All case studies', '/en/about/': 'About us' } };
+function menuChildren(lang, href) {
+  const t = content[lang];
+  const P = allPages.filter((p) => p.lang === lang);
+  const item = (label, to, path) => ({ label, href: to, art: path ? artFor({ lang, path }) : '' });
+  const hubKey = (href.split('/').filter(Boolean).pop());
+  if (['storitve', 'services'].includes(hubKey)) {
+    const base = lang === 'en' ? '/en/services/' : '/storitve/';
+    return t.services.items.map(([n], i) => item(n, `${base}${SERVICE_SLUGS[lang][i]}/`, `${base}${SERVICE_SLUGS[lang][i]}`));
+  }
+  if (['podrocja', 'industries'].includes(hubKey)) return P.filter((p) => p.kind === 'fld').map((p) => item(strip(p.h1), p.path + '/', p.path));
+  if (['zgodbe', 'case-studies'].includes(hubKey)) return P.filter((p) => p.kind === 'sto').map((p) => item(strip(p.h1), p.path + '/', p.path));
+  if (['o-nas', 'about'].includes(hubKey)) {
+    const extra = lang === 'sl'
+      ? [['Jeziki in sodni prevodi', '/jeziki/'], ['Za nabavo in razpise', '/nabava-in-razpisi/'], ['Uporaba umetne inteligence', '/politika-uporabe-ai/'], ['Kontakt', '/kontakt/']]
+      : [['Languages and certified translation', '/en/languages/'], ['Contact', '/en/contact/']];
+    return extra.map(([l, h]) => item(l, h, h.replace(/\/$/, '')));
+  }
+  return null;
+}
+for (const lang of ['sl', 'en']) {
+  content[lang].navLinks = content[lang].navLinks.map(([h, l]) => { const ch = menuChildren(lang, h); return ch ? [h, l, ch] : [h, l]; });
+}
 
 /* ---------- ročno risane ilustracije (rahlo neenakomerne črte, določen seed) ---------- */
 function rng(seed) {
@@ -106,8 +135,16 @@ const legalHref = (t, key) => `${t.path}${legal[t.lang].slugs[key]}/`;
 
 function headerHTML(t, home, alt = t.altPath, cur = '') {
   const idContact = idContactOf(t);
+  const cur_ = (href) => (cur && (cur === href || cur.startsWith(href)) ? ' aria-current="page"' : '');
   const nav = t.navLinks
-    .map(([href, label]) => `<li><a href="${href}"${cur && (cur === href || cur.startsWith(href)) ? ' aria-current="page"' : ''}>${esc(label)}</a></li>`)
+    .map(([href, label, kids], n) => {
+      if (!kids) return `<li><a href="${href}"${cur_(href)}>${esc(label)}</a></li>`;
+      const id = `sub-${n}`;
+      const all = (SUB_ALL[t.lang] || {})[href];
+      const list = kids.map((k) => `<li><a href="${k.href}">${k.art ? `<span class="sub-art" aria-hidden="true">${k.art}</span>` : ''}<span class="sub-t">${esc(k.label)}</span></a></li>`).join('');
+      const allLink = href.endsWith('/o-nas/') || href.endsWith('/about/') ? '' : `<a class="sub-all" href="${href}">${esc(all || label)} ${arrow}</a>`;
+      return `<li class="has-sub${n >= t.navLinks.length - 3 ? " sub-r" : ""}"><a href="${href}"${cur_(href)}>${esc(label)}</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="${id}" aria-label="${esc(label)}: ${t.lang === 'sl' ? 'podmeni' : 'submenu'}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="sub" id="${id}"><ul class="sub-list${kids.length > 6 ? ' sub-cols' : ''}">${list}</ul>${allLink}</div></li>`;
+    })
     .join('');
   const ctaHref = home ? `#${idContact}` : t.subContact;
   const altHref = alt;
@@ -544,8 +581,8 @@ for (const lang of ['sl', 'en']) {
     writeFileSync(join(dir, 'index.html'), legalPage(content[lang], key));
   }
 }
-const sub = makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footerHTML, contactBlock: quoteForm, content });
-const subPages = loadPages();
+const sub = makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML, footerHTML, contactBlock: quoteForm, content });
+const subPages = allPages;
 for (const pg of subPages) {
   const { url, html } = sub.render(pg);
   const dir = join(dist, url);

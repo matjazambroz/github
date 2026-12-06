@@ -55,7 +55,7 @@ export const hubOf = (pg) => {
   return pg.lang === 'en' ? p[1] : p[0];
 };
 
-export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footerHTML, contactBlock, content }) {
+export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML, footerHTML, contactBlock, content }) {
   const pad = (n) => String(n).padStart(2, '0');
 
   const rowArrow = `<svg class="ra" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -90,10 +90,11 @@ export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footer
         const time = c.arm || '';
         const ul = c.ul ? `<span class="ld-ul">${c.ul.map((x) => `<span>${x}</span>`).join('')}</span>` : '';
         const attrs = opts.filter ? ` data-cat="${esc(c.art || '')}" data-q="${esc(((c.h || '') + ' ' + (c.p || '')).replace(/<[^>]+>/g, '').toLowerCase())}"` : '';
-        return `<li${attrs}><a href="${c.href}"><span class="ln" aria-hidden="true">${esc(c.n || pad(i + 1))}</span><span class="lt"><b>${c.h || ''}</b>${c.p ? `<span class="ld">${c.p}</span>` : ''}${ul}</span><span class="lm">${cat ? `<span>${esc(cat)}</span>` : ''}${time ? `<span>${esc(time)}</span>` : ''}</span>${rowArrow}</a></li>`;
+        const lead = opts.art && c.href ? artFor({ lang: opts.lang, path: c.href }) : '';
+        return `<li${attrs}><a href="${c.href}">${lead ? `<span class="la" aria-hidden="true">${lead}</span>` : `<span class="ln" aria-hidden="true">${esc(c.n || pad(i + 1))}</span>`}<span class="lt"><b>${c.h || ''}</b>${c.p ? `<span class="ld">${c.p}</span>` : ''}${ul}</span><span class="lm">${cat ? `<span>${esc(cat)}</span>` : ''}${time ? `<span>${esc(time)}</span>` : ''}</span>${rowArrow}</a></li>`;
       })
       .join('');
-    return `<ul class="lrows"${opts.filter ? ' id="artlist"' : ''}>${li}</ul>`;
+    return `<ul class="lrows${opts.art ? ' lrows-art' : ''}"${opts.filter ? ' id="artlist"' : ''}>${li}</ul>`;
   }
 
   function filterUI(s, items) {
@@ -124,7 +125,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footer
       case 'ul': return `<ul class="${b.checks ? 'checks' : 'plain'}">${b.items.map((x) => `<li>${x}</li>`).join('')}</ul>`;
       case 'quote': return `<blockquote class="bq">${b.x}</blockquote>`;
       case 'cards': return cardsHTML(b);
-      case 'linkcards': return ctx.filter && b.items.length > 20 ? filterUI(s, b.items) + linkRows(b, { filter: true }) + `<p class="none" hidden>${esc(s.none)}</p>` : linkRows(b);
+      case 'linkcards': return ctx.filter && b.items.length > 20 ? filterUI(s, b.items) + linkRows(b, { filter: true }) + `<p class="none" hidden>${esc(s.none)}</p>` : linkRows(b, { art: ctx.hubArt, lang: ctx.lang });
       case 'faq':
         return `<div class="faq">${b.items.map((f) => `<details><summary>${f.q}</summary><div>${f.a.map((p) => `<p>${p}</p>`).join('')}${f.ul.length ? `<ul class="plain">${f.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}</div></details>`).join('')}</div>`;
       case 'table': return table(b, s);
@@ -160,25 +161,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footer
   }
 
   /* ---- glava strani ---- */
-  const PAGE_ART = (pg) => {
-    const slug = pg.path.split('/').pop();
-    if (pg.kind === 'svc') {
-      const i = SERVICE_SLUGS[pg.lang].indexOf(slug);
-      if (i >= 0) return svcArt[i]();
-      return art.globe();
-    }
-    if (pg.kind === 'sto') {
-      if (/festival|glasb/.test(slug)) return art.music();
-      if (/muzej/.test(slug)) return art.museum();
-      if (/postojn/.test(slug)) return art.cave();
-      return '';
-    }
-    if (pg.kind === 'fld') {
-      const m = { 'pravo': 'stamp', 'law': 'stamp', 'finance-in-bancnistvo': 'contract', 'finance-banking': 'contract', 'marketing-in-turizem': 'megaphone', 'marketing-tourism-culture': 'megaphone', 'znanost-in-izobrazevanje': 'pen', 'science-education': 'pen', 'medicina-farmacija': 'magnifier', 'medicine-pharma': 'magnifier', 'eu-in-javna-uprava': 'globe', 'eu-public-administration': 'globe' };
-      return m[slug] ? art[m[slug]]() : '';
-    }
-    return '';
-  };
+  const PAGE_ART = (pg) => artFor(pg);
 
   function head(pg, s) {
     const crumbs = [{ x: s.home, href: pg.lang === 'en' ? '/en/' : '/' }]
@@ -232,7 +215,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footer
   ${contactBlock(t)}
 </div></section>`;
     } else {
-      const body = pg.sections.map((sec) => section(sec, s, { filter: filterPage, kind: pg.kind })).join('\n');
+      const body = pg.sections.map((sec) => section(sec, s, { filter: filterPage, kind: pg.kind, lang: pg.lang, hubArt: ['/storitve', '/podrocja', '/zgodbe', '/en/services', '/en/industries', '/en/case-studies'].includes(pg.path) })).join('\n');
       main = `${head(pg, s)}\n${body}\n${pg.related ? relatedHTML(pg.related) : ''}\n${ctaHTML(pg, s)}`;
     }
     const html = `<!DOCTYPE html>
@@ -262,7 +245,7 @@ ${alts}
 <script>try{var t=localStorage.getItem('amidas-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body class="sub k-${pg.kind}">
+<body class="subpage k-${pg.kind}">
 <a class="skip" href="#main">${esc(t.skip)}</a>
 ${headerHTML(t, false, altUrl, url)}
 <main id="main">

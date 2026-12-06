@@ -23,6 +23,30 @@
     sync();
   }
 
+  /* ---------- podmeniji: gumb odpre/zapre, Esc zapre, klik zunaj zapre ---------- */
+  var subs = Array.prototype.slice.call(document.querySelectorAll('.has-sub'));
+  var closeSubs = function (except) {
+    subs.forEach(function (li) {
+      if (li === except) return;
+      li.classList.remove('open');
+      li.classList.add('closed');
+      var b = li.querySelector('.sub-btn'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  };
+  subs.forEach(function (li) {
+    var b = li.querySelector('.sub-btn');
+    b.addEventListener('click', function () {
+      var open = !li.classList.contains('open');
+      closeSubs(li);
+      li.classList.toggle('open', open);
+      li.classList.toggle('closed', !open);
+      b.setAttribute('aria-expanded', String(open));
+    });
+    li.addEventListener('mouseenter', function () { li.classList.remove('closed'); });
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeSubs(null); } });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.has-sub')) closeSubs(null); });
+
   /* ---------- meni na telefonu ---------- */
   var burger = document.querySelector('.burger');
   var nav = document.getElementById('nav');
@@ -183,7 +207,7 @@
     gsap.from(q('.fact'), { opacity: 0, y: 24, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.facts', start: 'top 90%', once: true } });
 
     /* Ilustracije se narišejo ob vstopu v pogled */
-    gsap.utils.toArray('.spot, .globe, .plane, .seal').forEach(function (svg) {
+    gsap.utils.toArray('.spot, .globe, .plane, .seal').filter(function (svg) { return !svg.closest('.site-header, .sub'); }).forEach(function (svg) {
       var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
       gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
       var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
