@@ -36,6 +36,37 @@
     });
   }
 
+
+  /* ---------- filter člankov (zbirna stran Znanje): iskanje + področje ---------- */
+  var flt = document.getElementById('artfilter');
+  if (flt) {
+    var list = document.getElementById('artlist');
+    var items = list ? Array.prototype.slice.call(list.children) : [];
+    var q = document.getElementById('artq');
+    var cnt = document.getElementById('artcnt');
+    var none = document.querySelector('.none');
+    var chips = Array.prototype.slice.call(flt.querySelectorAll('.fchips button'));
+    var cat = '';
+    var run = function () {
+      var term = (q.value || '').trim().toLowerCase(), n = 0;
+      items.forEach(function (li) {
+        var ok = (!cat || li.getAttribute('data-cat') === cat) && (!term || li.getAttribute('data-q').indexOf(term) > -1);
+        li.hidden = !ok;
+        if (ok) n++;
+      });
+      cnt.textContent = flt.getAttribute('data-shown').replace('{n}', n).replace('{m}', items.length);
+      if (none) none.hidden = n > 0;
+    };
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        cat = b.getAttribute('data-f');
+        chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === b)); });
+        run();
+      });
+    });
+    q.addEventListener('input', run);
+  }
+
   /* ---------- plavajoči gumb za ponudbo (telefon): viden, ko hero in obrazec nista v pogledu ---------- */
   var fab = document.querySelector('.fab');
   var heroCta = document.querySelector('.cta-row');

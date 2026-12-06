@@ -64,3 +64,12 @@ polnila ("celostne rešitve", "vrhunski standardi"). Samo dejstva, ki jih podjet
 - Jezika: `/` (sl), `/en/` (en), s `hreflang`.
 - Brez piškotkov in sledilnikov, zato brez piškotnega obvestila.
 - Obrazec: `POST /api/quote` (Cloudflare Pages Function, `functions/api/quote.js`).
+
+## Podstrani (prenesena vsebina)
+Vsebina je prenesena iz 1234.expertlegal.si (sl in en, 231 podstrani) v `data/pages.json` (`python3 tools/extract.py <mapa> <sitemap.xml>`), izris pa je v `src/subpages.mjs`. Vrste: storitve, področja, zgodbe, članki (Znanje), zbirne strani, O nas, Kakovost, Jeziki, Kontakt, Za nabavo, UI politika. Zakonska besedila ostanejo v `src/legal.mjs`.
+- Glava strani: drobtinice, velik naslov, uvod, (dejstva v vrsti, številke), ilustracija samo pri storitvah, področjih in zgodbah.
+- Razdelek = levo naslov (lepljiv), desno vsebina; razdelke ločijo tanke črte, ne podlage.
+- Kartice iz izvirnika so **vrstice s številko in črto** (ne mreža enakih kartic); seznami povezav so vrstice s puščico; vprašanja so `details`.
+- Zbirna stran Znanje ima iskanje in filter po področju (`js/main.js`, brez knjižnic).
+- Navigacija vodi na podstrani (`navLinks` v `src/content.mjs`); domača stran ostane pregled s povezavami "Vse storitve" ipd.
+- Preverjanje: `node tools/linkcheck.mjs` (notranje povezave), `npx impeccable detect dist`.

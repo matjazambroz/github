@@ -6,6 +6,7 @@ import { content } from './src/content.mjs';
 import { legal } from './src/legal.mjs';
 import { art, services as svcArt, badge } from './src/art.mjs';
 import { glyphWords } from './src/glyphs.mjs';
+import { makeSubpages, loadPages, SERVICE_SLUGS } from './src/subpages.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
@@ -103,10 +104,12 @@ const arrow = `<svg class="arr" viewBox="0 0 24 24" width="20" height="20" aria-
 const idContactOf = (t) => (t.lang === 'sl' ? 'kontakt' : 'contact');
 const legalHref = (t, key) => `${t.path}${legal[t.lang].slugs[key]}/`;
 
-function headerHTML(t, home, alt = t.altPath) {
+function headerHTML(t, home, alt = t.altPath, cur = '') {
   const idContact = idContactOf(t);
-  const base = home ? '' : t.path;
-  const nav = t.nav.map(([id, label]) => `<li><a href="${base}#${id}">${esc(label)}</a></li>`).join('');
+  const nav = t.navLinks
+    .map(([href, label]) => `<li><a href="${href}"${cur && (cur === href || cur.startsWith(href)) ? ' aria-current="page"' : ''}>${esc(label)}</a></li>`)
+    .join('');
+  const ctaHref = home ? `#${idContact}` : t.subContact;
   const altHref = alt;
   return `<header class="site-header" id="top">
   <div class="wrap bar">
@@ -115,7 +118,7 @@ function headerHTML(t, home, alt = t.altPath) {
     <div class="bar-right">
       <button class="theme-btn" type="button" aria-pressed="false" aria-label="${esc(t.themeLabel)}" title="${esc(t.themeLabel)}"><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <a class="lang" href="${altHref}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
-      <a class="btn btn-sm" href="${base}#${idContact}">${esc(t.navCta)}</a>
+      <a class="btn btn-sm" href="${ctaHref}">${esc(t.navCta)}</a>
       <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
     </div>
   </div>
@@ -126,7 +129,7 @@ function footerHTML(t) {
   const L = legal[t.lang];
   const f = t.footer;
   const links = ['privacy', 'cookies', 'terms'].map((k) => `<a href="${legalHref(t, k)}">${esc(L.names[k])}</a>`).join('');
-  const nav = t.nav.map(([id, label]) => `<li><a href="${t.path}#${id}">${esc(label)}</a></li>`).join('');
+  const nav = t.navLinks.concat(t.footer.extra || []).map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('');
   const thanks = f.thanks.map((w, i) => `<span${i === 0 ? ' class="th-first"' : ''}>${esc(w)}</span>`).join('');
   return `<footer class="site-footer">
   <div class="wrap">
@@ -161,6 +164,33 @@ function footerHTML(t) {
 </footer>`;
 }
 
+function quoteForm(t) {
+  const f = t.contact.form;
+  const opts = (arr) => arr.map((x) => `<option>${esc(x)}</option>`).join('');
+  const serviceOpts = t.services.items.map(([n]) => `<option>${esc(n)}</option>`).join('');
+  return `<form class="quote" id="quote" method="post" action="/api/quote" novalidate
+      data-ok="${esc(f.ok)}" data-err="${esc(f.err)}" data-req="${esc(f.required)}" data-sending="${esc(f.sending)}">
+      <input type="hidden" name="lang" value="${t.lang}">
+      <p class="hp" aria-hidden="true"><label>Web <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row2">
+        <label>${esc(f.name)} *<input name="name" required autocomplete="name"></label>
+        <label>${esc(f.company)}<input name="company" autocomplete="organization"></label>
+      </div>
+      <label>${esc(f.email)} *<input type="email" name="email" required autocomplete="email"></label>
+      <label>${esc(f.service)}
+        <select name="service"><option value="">${esc(f.servicePh)}</option>${serviceOpts}</select>
+      </label>
+      <div class="row2">
+        <label>${esc(f.from)}<select name="from">${opts(t.contact.langList)}</select></label>
+        <label>${esc(f.to)}<select name="to">${opts(t.contact.langList)}</select></label>
+      </div>
+      <label>${esc(f.message)}<textarea name="message" rows="5" placeholder="${esc(f.messagePh)}"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>${esc(f.consent)} ${t.lang === 'sl' ? 'Več v' : 'More in the'} <a href="${legalHref(t, 'privacy')}">${esc(legal[t.lang].names.privacy)}</a>.</span></label>
+      <button class="btn" type="submit">${esc(f.submit)} ${arrow}</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>`;
+}
+
 /* ---------- stran ---------- */
 function page(t, home = true) {
   const ids = t.nav.map(([id]) => id);
@@ -187,7 +217,9 @@ function page(t, home = true) {
     .join('');
 
   const FEATURED = [0, 2, 3, 4];
-  const svcItem = ([n, d], i, cls) => `<li class="${cls}"><div class="spot-wrap">${svcArt[i]()}</div><h3>${esc(n)}</h3><p>${esc(d)}</p></li>`;
+  const svcHref = (i) => `${t.lang === 'en' ? '/en/services/' : '/storitve/'}${SERVICE_SLUGS[t.lang][i]}/`;
+  const svcItem = ([n, d], i, cls) => `<li class="${cls}"><div class="spot-wrap">${svcArt[i]()}</div><h3><a href="${svcHref(i)}">${esc(n)}</a></h3><p>${esc(d)}</p></li>`;
+  const moreLink = (k) => `<p class="more-row"><a class="btn-link" href="${t.more[k][1]}">${esc(t.more[k][0])} ${arrow}</a></p>`;
   const svcFeatured = FEATURED.map((i) => svcItem(t.services.items[i], i, 'svc-f')).join('');
   const svcCompact = t.services.items.map((it, i) => (FEATURED.includes(i) ? '' : svcItem(it, i, 'svc-c'))).join('');
 
@@ -209,7 +241,7 @@ function page(t, home = true) {
   const caseHTML = (c, ci, cls) => `<article class="case ${cls}">
         <div class="case-meta"><div class="spot-wrap">${caseArt[ci]()}</div><div class="case-client">${esc(c.client)}</div><div class="case-sector">${esc(c.sector)}</div></div>
         <div class="case-body">
-          <h3>${esc(c.title)}</h3>
+          <h3>${t.caseHref[ci] ? `<a href="${t.caseHref[ci]}">${esc(c.title)}</a>` : esc(c.title)}</h3>
           <p>${esc(c.text)}</p>
           ${c.quote ? `<blockquote>${esc(c.quote)}</blockquote>` : ''}
         </div>
@@ -291,6 +323,7 @@ ${headerHTML(t, home)}
     <div class="sec-head"><h2 id="h-svc">${esc(t.services.title)}</h2></div>
     <ul class="svc-featured">${svcFeatured}</ul>
     <ul class="svc-compact">${svcCompact}</ul>
+    ${moreLink('services')}
   </div>
 </section>
 
@@ -305,6 +338,7 @@ ${headerHTML(t, home)}
     </div>
   </div>
   <div class="wrap iso-grid">${isos}</div>
+  <div class="wrap">${moreLink('quality')}</div>
 </section>
 
 <section class="sec langs" id="${idLangs}" aria-labelledby="h-l">
@@ -314,7 +348,7 @@ ${headerHTML(t, home)}
       <p class="sec-lead">${esc(t.langs.lead)}</p>
       <div class="globe-wrap">${art.globe()}</div>
     </div>
-    <ul class="fields">${fields}</ul>
+    <div class="langs-list"><ul class="fields">${fields}</ul>${moreLink('langs')}</div>
   </div>
   <div class="ribbon" aria-hidden="true">${ribbon(t.langs.row1)}${ribbon(t.langs.row2)}</div>
 </section>
@@ -326,6 +360,7 @@ ${headerHTML(t, home)}
       <p class="sec-lead">${esc(t.cases.lead)}</p>
     </div>
     <div class="case-list">${caseFeat}<div class="case-rest">${caseRest}</div></div>
+    ${moreLink('cases')}
     <figure class="partner">
       ${marks()}
       <blockquote>${esc(t.cases.partnerQuote)}</blockquote>
@@ -357,27 +392,7 @@ ${headerHTML(t, home)}
       <div class="plane-wrap">${art.plane()}</div>
     </div>
 
-    <form class="quote" id="quote" method="post" action="/api/quote" novalidate
-      data-ok="${esc(f.ok)}" data-err="${esc(f.err)}" data-req="${esc(f.required)}" data-sending="${esc(f.sending)}">
-      <input type="hidden" name="lang" value="${t.lang}">
-      <p class="hp" aria-hidden="true"><label>Web <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
-      <div class="row2">
-        <label>${esc(f.name)} *<input name="name" required autocomplete="name"></label>
-        <label>${esc(f.company)}<input name="company" autocomplete="organization"></label>
-      </div>
-      <label>${esc(f.email)} *<input type="email" name="email" required autocomplete="email"></label>
-      <label>${esc(f.service)}
-        <select name="service"><option value="">${esc(f.servicePh)}</option>${serviceOpts}</select>
-      </label>
-      <div class="row2">
-        <label>${esc(f.from)}<select name="from">${opts(t.contact.langList)}</select></label>
-        <label>${esc(f.to)}<select name="to">${opts(t.contact.langList)}</select></label>
-      </div>
-      <label>${esc(f.message)}<textarea name="message" rows="5" placeholder="${esc(f.messagePh)}"></textarea></label>
-      <label class="check"><input type="checkbox" name="consent" required><span>${esc(f.consent)} ${t.lang === 'sl' ? 'Več v' : 'More in the'} <a href="${legalHref(t, 'privacy')}">${esc(legal[t.lang].names.privacy)}</a>.</span></label>
-      <button class="btn" type="submit">${esc(f.submit)} ${arrow}</button>
-      <p class="form-msg" role="status" aria-live="polite"></p>
-    </form>
+    ${quoteForm(t)}
   </div>
 </section>
 
@@ -529,6 +544,15 @@ for (const lang of ['sl', 'en']) {
     writeFileSync(join(dir, 'index.html'), legalPage(content[lang], key));
   }
 }
+const sub = makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footerHTML, contactBlock: quoteForm, content });
+const subPages = loadPages();
+for (const pg of subPages) {
+  const { url, html } = sub.render(pg);
+  const dir = join(dist, url);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'index.html'), html);
+}
+console.log(subPages.length, 'podstrani');
 for (const d of ['assets', 'css', 'js', 'public']) {
   const src = join(root, d);
   if (!existsSync(src)) continue;

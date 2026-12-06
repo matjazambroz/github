@@ -1,0 +1,280 @@
+// Izris podstrani iz data/pages.json (prenesena vsebina, pretvorjena v blokovni model: tools/extract.py)
+import { readFileSync } from 'node:fs';
+
+const STR = {
+  sl: {
+    home: 'Domov',
+    crumbs: 'Drobtinice',
+    filterPh: 'Poiščite članek …',
+    filterAria: 'Filtriraj članke',
+    all: 'Vsi',
+    shown: (n, m) => `Prikazanih ${n} od ${m}`,
+    none: 'Ni zadetkov. Poskusite z drugo besedo.',
+    ctaH: 'Potrebujete ponudbo?',
+    ctaP: 'Pošljite dokument ali opis projekta. Ceno in rok prejmete v enem delovnem dnevu.',
+    ctaBtn: 'Pošljite povpraševanje',
+    contact: '/kontakt/',
+    pager: 'Prejšnji in naslednji članek',
+    quote: 'Navedek stranke',
+    tableHint: 'Tabelo lahko podrsate vodoravno',
+  },
+  en: {
+    home: 'Home',
+    crumbs: 'Breadcrumb',
+    filterPh: 'Search articles …',
+    filterAria: 'Filter articles',
+    all: 'All',
+    shown: (n, m) => `Showing ${n} of ${m}`,
+    none: 'No results. Try another word.',
+    ctaH: 'Need a quote?',
+    ctaP: 'Send a document or a project description. You get the price and deadline within one working day.',
+    ctaBtn: 'Send an enquiry',
+    contact: '/en/contact/',
+    pager: 'Previous and next article',
+    quote: 'Client quote',
+    tableHint: 'Scroll the table sideways',
+  },
+};
+
+// pet slovenskih/angleških storitev, ki imajo ročno ilustracijo na domači strani (po vrstnem redu na domači strani)
+export const SERVICE_SLUGS = {
+  sl: ['prevajanje', 'strojno-prevajanje', 'lektoriranje', 'sodni-prevodi', 'tolmacenje', 'transkripcija', 'lokalizacija', 'kreativni-prevod', 'seo-optimizacija-vsebin', 'upravljanje-terminologije', 'svetovanje', 'prevajanje-razpisne-dokumentacije'],
+  en: ['translation', 'machine-translation', 'proofreading', 'certified-translation', 'interpreting', 'transcription', 'localization', 'creative-translation', 'seo-content-optimization', 'terminology-management', 'language-consulting', 'tender-documentation-translation'],
+};
+
+export function loadPages() {
+  const all = JSON.parse(readFileSync(new URL('../data/pages.json', import.meta.url), 'utf8'));
+  // zakonska besedila ostanejo v src/legal.mjs (ista vsebina, z vgrajenimi povezavami)
+  const skip = new Set(['/piskotki', '/splosni-pogoji', '/varstvo-podatkov']);
+  return all.filter((p) => !skip.has(p.path));
+}
+
+export const urlOf = (pg) => (pg.path.endsWith('/') ? pg.path : pg.path + '/');
+export const hubOf = (pg) => {
+  const p = pg.path.split('/').filter(Boolean);
+  return pg.lang === 'en' ? p[1] : p[0];
+};
+
+export function makeSubpages({ esc, arrow, art, svcArt, SITE, headerHTML, footerHTML, contactBlock, content }) {
+  const pad = (n) => String(n).padStart(2, '0');
+
+  const rowArrow = `<svg class="ra" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  /* ---- bloki ---- */
+  function cardsHTML(b) {
+    if (b.mv) {
+      return `<div class="mv">${b.items.map((c, i) => `<article class="mv-c${i === 0 ? ' mv-1' : ''}"><h2>${c.h}</h2>${c.p ? `<p>${c.p}</p>` : ''}</article>`).join('')}</div>`;
+    }
+    const logos = b.items.some((c) => c.img);
+    const li = b.items
+      .map((c, i) => {
+        const num = c.n || pad(i + 1);
+        const logo = c.img ? `<div class="logo-tile"><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" loading="lazy"></div>` : '';
+        const langs = c.langs
+          ? `<ul class="lang-list">${c.langs.map((l) => `<li><strong>${esc(l.x)}</strong><span>${esc(l.note)}</span></li>`).join('')}</ul>`
+          : '';
+        const ps = (c.p ? [c.p] : []).concat(c.ps || []).map((p) => `<p>${p}</p>`).join('');
+        const ul = c.ul ? `<ul class="plain">${c.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : '';
+        const who = c.who ? `<p class="by">${c.who}</p>` : '';
+        const head = c.h ? `<h3>${c.h.replace(/^\s*0\d\s+/, '')}</h3>` : '';
+        return `<li>${logos ? '' : `<span class="rn" aria-hidden="true">${num}</span>`}<div class="rb">${logo}${head}${ps}${langs}${ul}${who}</div></li>`;
+      })
+      .join('');
+    return `<ol class="rows${logos ? ' rows-logos' : ''}">${li}</ol>`;
+  }
+
+  function linkRows(b, opts = {}) {
+    const li = b.items
+      .map((c, i) => {
+        const cat = c.art || c.pfc || c.meta || '';
+        const time = c.arm || '';
+        const ul = c.ul ? `<span class="ld-ul">${c.ul.map((x) => `<span>${x}</span>`).join('')}</span>` : '';
+        const attrs = opts.filter ? ` data-cat="${esc(c.art || '')}" data-q="${esc(((c.h || '') + ' ' + (c.p || '')).replace(/<[^>]+>/g, '').toLowerCase())}"` : '';
+        return `<li${attrs}><a href="${c.href}"><span class="ln" aria-hidden="true">${esc(c.n || pad(i + 1))}</span><span class="lt"><b>${c.h || ''}</b>${c.p ? `<span class="ld">${c.p}</span>` : ''}${ul}</span><span class="lm">${cat ? `<span>${esc(cat)}</span>` : ''}${time ? `<span>${esc(time)}</span>` : ''}</span>${rowArrow}</a></li>`;
+      })
+      .join('');
+    return `<ul class="lrows"${opts.filter ? ' id="artlist"' : ''}>${li}</ul>`;
+  }
+
+  function filterUI(s, items) {
+    const cats = [...new Set(items.map((c) => c.art).filter(Boolean))];
+    const counts = Object.fromEntries(cats.map((c) => [c, items.filter((i) => i.art === c).length]));
+    const chips = [`<button type="button" aria-pressed="true" data-f="">${esc(s.all)} <small>${items.length}</small></button>`]
+      .concat(cats.map((c) => `<button type="button" aria-pressed="false" data-f="${esc(c)}">${esc(c)} <small>${counts[c]}</small></button>`))
+      .join('');
+    return `<div class="flt" id="artfilter" role="group" aria-label="${esc(s.filterAria)}" data-shown="${esc(s.shown('{n}', '{m}'))}" data-none="${esc(s.none)}">
+      <input type="search" id="artq" placeholder="${esc(s.filterPh)}" aria-label="${esc(s.filterPh.replace(' …', ''))}" autocomplete="off">
+      <div class="fchips">${chips}</div>
+      <p class="fcnt" id="artcnt" role="status" aria-live="polite">${esc(s.shown(items.length, items.length))}</p>
+    </div>`;
+  }
+
+  function table(b, s) {
+    const head = b.head.length ? `<thead><tr>${b.head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead>` : '';
+    const body = b.rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`)).join('')}</tr>`).join('');
+    return `<div class="tbl" role="region" tabindex="0" aria-label="${esc(b.cap || s.tableHint)}"><table>${b.cap ? `<caption>${esc(b.cap)}</caption>` : ''}${head}<tbody>${body}</tbody></table></div>`;
+  }
+
+  function block(b, s, ctx) {
+    switch (b.t) {
+      case 'h2': return `<h2 class="in">${b.x}</h2>`;
+      case 'h3': return `<h3 class="sub3">${b.x}</h3>`;
+      case 'p': return `<p>${b.x}</p>`;
+      case 'tag': return `<p class="tagline">${b.x}</p>`;
+      case 'ul': return `<ul class="${b.checks ? 'checks' : 'plain'}">${b.items.map((x) => `<li>${x}</li>`).join('')}</ul>`;
+      case 'quote': return `<blockquote class="bq">${b.x}</blockquote>`;
+      case 'cards': return cardsHTML(b);
+      case 'linkcards': return ctx.filter && b.items.length > 20 ? filterUI(s, b.items) + linkRows(b, { filter: true }) + `<p class="none" hidden>${esc(s.none)}</p>` : linkRows(b);
+      case 'faq':
+        return `<div class="faq">${b.items.map((f) => `<details><summary>${f.q}</summary><div>${f.a.map((p) => `<p>${p}</p>`).join('')}${f.ul.length ? `<ul class="plain">${f.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}</div></details>`).join('')}</div>`;
+      case 'table': return table(b, s);
+      case 'stats': return `<dl class="stats">${b.items.map((x) => `<div><dt>${esc(x.l)}</dt><dd>${esc(x.v)}</dd></div>`).join('')}</dl>`;
+      case 'steps': return `<ol class="rows steps-s">${b.items.map((c, i) => `<li><span class="rn" aria-hidden="true">${pad(i + 1)}</span><div class="rb"><h3>${c.h}</h3><p>${c.p || ''}</p></div></li>`).join('')}</ol>`;
+      case 'timeline':
+        return `<ol class="tl">${b.items.map((c) => `<li><span class="yr">${esc(c.yr || '')}</span><div class="rb"><h3>${c.h}</h3><p>${c.p || ''}</p>${c.tlb ? `<p class="tlb">${esc(c.tlb)}</p>` : ''}</div></li>`).join('')}</ol>`;
+      case 'pager':
+        return `<nav class="pager" aria-label="${esc(s.pager)}">${b.items.map((p) => `<a class="pg-${p.dir}" href="${p.href}"><small>${esc(p.lbl)}</small><span>${p.x}</span></a>`).join('')}</nav>`;
+      case 'btn': return `<p class="act"><a class="${b.ghost ? 'btn-link' : 'btn'}" href="${b.href}">${esc(b.x)}${b.ghost ? '' : ' ' + arrow}</a></p>`;
+      case 'link': return `<p class="act"><a class="btn-link" href="${b.href}"${b.href.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(b.x)} ${arrow}</a></p>`;
+      case 'img':
+        if (/iso-(light|dark)/.test(b.src)) return `<div class="iso-badge"><img class="iso-l" src="/logos/iso-light.svg" alt="${esc(b.alt)}" width="220" height="220" loading="lazy"><img class="iso-d" src="/logos/iso-dark.svg" alt="" width="220" height="220" loading="lazy"></div>`;
+        return `<div class="logo-tile"><img src="${esc(b.src)}" alt="${esc(b.alt)}" loading="lazy"></div>`;
+      default: return '';
+    }
+  }
+
+  function section(sec, s, ctx) {
+    let bs = sec.blocks;
+    // dva zaporedna enaka ISO logotipa (svetel/temen) združimo v eno značko
+    bs = bs.filter((b, i) => !(b.t === 'img' && /iso-dark/.test(b.src) && bs[i - 1] && bs[i - 1].t === 'img'));
+    let title = '';
+    if (bs[0] && bs[0].t === 'h2' && bs.length > 1) {
+      title = `<h2>${bs[0].x}</h2>`;
+      bs = bs.slice(1);
+    }
+    if (ctx.kind === 'sto' && bs.length === 2 && bs[0].t === 'p' && bs[1].t === 'tag') {
+      return `<section class="ps ps-q"><div class="wrap"><figure class="bq-fig"><blockquote class="bq">${bs[0].x}</blockquote><figcaption>${bs[1].x}</figcaption></figure></div></section>`;
+    }
+    const body = bs.map((b) => block(b, s, ctx)).join('\n');
+    return `<section class="ps"${sec.id ? ` id="${esc(sec.id)}"` : ''}><div class="wrap ps-grid"><div class="ps-t">${title}</div><div class="ps-b">${body}</div></div></section>`;
+  }
+
+  /* ---- glava strani ---- */
+  const PAGE_ART = (pg) => {
+    const slug = pg.path.split('/').pop();
+    if (pg.kind === 'svc') {
+      const i = SERVICE_SLUGS[pg.lang].indexOf(slug);
+      if (i >= 0) return svcArt[i]();
+      return art.globe();
+    }
+    if (pg.kind === 'sto') {
+      if (/festival|glasb/.test(slug)) return art.music();
+      if (/muzej/.test(slug)) return art.museum();
+      if (/postojn/.test(slug)) return art.cave();
+      return '';
+    }
+    if (pg.kind === 'fld') {
+      const m = { 'pravo': 'stamp', 'law': 'stamp', 'finance-in-bancnistvo': 'contract', 'finance-banking': 'contract', 'marketing-in-turizem': 'megaphone', 'marketing-tourism-culture': 'megaphone', 'znanost-in-izobrazevanje': 'pen', 'science-education': 'pen', 'medicina-farmacija': 'magnifier', 'medicine-pharma': 'magnifier', 'eu-in-javna-uprava': 'globe', 'eu-public-administration': 'globe' };
+      return m[slug] ? art[m[slug]]() : '';
+    }
+    return '';
+  };
+
+  function head(pg, s) {
+    const crumbs = [{ x: s.home, href: pg.lang === 'en' ? '/en/' : '/' }]
+      .concat(pg.crumbs.filter((c) => c.href !== '/' && c.href !== '/en/' && c.x !== s.home))
+      .map((c) => `<li><a href="${c.href}">${esc(c.x)}</a></li>`)
+      .join('');
+    const facts = pg.chips.length ? `<ul class="ph-facts">${pg.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : '';
+    const stats = pg.stats.length ? `<dl class="stats ph-stats">${pg.stats.map((x) => `<div><dt>${esc(x.l)}</dt><dd>${esc(x.v)}</dd></div>`).join('')}</dl>` : '';
+    const btns = pg.headBtns.length
+      ? `<div class="cta-row">${pg.headBtns.map((b, i) => `<a class="${i === 0 ? 'btn' : 'btn-link'}" href="${b.href}">${esc(b.x.replace(/\s*→$/, ''))}${i === 0 ? ' ' + arrow : ''}</a>`).join('')}</div>`
+      : '';
+    const a = PAGE_ART(pg);
+    return `<header class="ph"><div class="wrap">
+  <nav class="crumbs" aria-label="${esc(s.crumbs)}"><ol>${crumbs}</ol></nav>
+  <div class="ph-grid${a ? ' has-art' : ''}">
+    <div class="ph-copy"><h1>${pg.h1}</h1>${pg.lead ? `<p class="ph-lead">${pg.lead}</p>` : ''}${facts}${btns}</div>
+    ${a ? `<div class="ph-art spot-wrap" aria-hidden="true">${a}</div>` : ''}
+  </div>
+  ${stats}
+</div></header>`;
+  }
+
+  function relatedHTML(r) {
+    return `<section class="ps ps-rel"><div class="wrap ps-grid"><div class="ps-t"><h2>${r.h}</h2></div><div class="ps-b"><ul class="lrows lrows-s">${r.items.map((c) => `<li><a href="${c.href}"><span class="lt"><b>${esc(c.h)}</b>${c.p ? `<span class="ld">${esc(c.p)}</span>` : ''}</span>${rowArrow}</a></li>`).join('')}</ul></div></div></section>`;
+  }
+
+  function ctaHTML(pg, s) {
+    const c = pg.cta || {};
+    const h = c.h || s.ctaH, p = c.p || s.ctaP, btn = c.btn || s.ctaBtn, href = c.href && !c.href.startsWith('#') ? c.href : s.contact;
+    return `<section class="ps-cta" id="povprasevanje"><div class="wrap"><div class="cta-band"><div><h2>${h}</h2><p>${p}</p></div><a class="btn" href="${href}">${esc(btn)} ${arrow}</a></div></div></section>`;
+  }
+
+  /* ---- cela stran ---- */
+  function render(pg) {
+    const t = content[pg.lang];
+    const s = STR[pg.lang];
+    const url = urlOf(pg);
+    const filterPage = pg.sections.some((sec) => sec.blocks.some((b) => b.t === 'linkcards' && b.items.length > 20));
+    const isContact = pg.path === '/kontakt' || pg.path === '/en/contact';
+    const title = `${pg.title} — Amidas`;
+    const descr = pg.desc || pg.lead.replace(/<[^>]+>/g, '');
+    const altUrl = pg.alt ? (pg.alt.endsWith('/') ? pg.alt : pg.alt + '/') : (pg.lang === 'sl' ? '/en/' : '/');
+    const hl = (l, u) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`;
+    const alts = pg.alt ? hl(pg.lang, url) + hl(pg.lang === 'sl' ? 'en' : 'sl', altUrl) : '';
+    let main;
+    if (isContact) {
+      const info = pg.sections.flatMap((sec) => sec.blocks).filter((b) => ['h3', 'p'].includes(b.t)).map((b) => (b.t === 'h3' ? `<h2 class="in">${b.x}</h2>` : `<p>${b.x}</p>`)).join('');
+      main = `${head(pg, s)}
+<section class="ps ps-contact"><div class="wrap contact-grid">
+  <div class="contact-info"><address class="cinfo">${info}</address></div>
+  ${contactBlock(t)}
+</div></section>`;
+    } else {
+      const body = pg.sections.map((sec) => section(sec, s, { filter: filterPage, kind: pg.kind })).join('\n');
+      main = `${head(pg, s)}\n${body}\n${pg.related ? relatedHTML(pg.related) : ''}\n${ctaHTML(pg, s)}`;
+    }
+    const html = `<!DOCTYPE html>
+<html lang="${pg.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(descr)}">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15122A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amidas">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(descr)}">
+<meta property="og:url" content="${SITE}${url}">
+<meta property="og:image" content="${SITE}/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="${SITE}${url}">
+${alts}
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('amidas-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="sub k-${pg.kind}">
+<a class="skip" href="#main">${esc(t.skip)}</a>
+${headerHTML(t, false, altUrl, url)}
+<main id="main">
+${main}
+</main>
+${footerHTML(t)}
+<script src="/js/main.js" defer></script>
+</body>
+</html>
+`;
+    return { url, html };
+  }
+
+  return { render };
+}

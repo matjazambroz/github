@@ -24,3 +24,10 @@ npx wrangler deploy                         # wrangler.toml: ime expertlegal-si,
 
 - Obrazec: `npx wrangler secret put RESEND_API_KEY`, spremenljivki `QUOTE_TO` in `QUOTE_FROM` v `wrangler.toml` (`[vars]`) ali v nadzorni plošči. Glej `OBRAZEC.md` (koraki 1 in 2 sta enaka, Pages del preskoči).
 - `expertlegal.si` (WordPress) ostane nespremenjen, dokler ni dogovorjene selitve.
+
+## Podstrani
+- `data/pages.json` — vsebina 231 podstrani (sl + en), ustvari jo `tools/extract.py` iz prenesene strani (BeautifulSoup).
+- `src/subpages.mjs` — predloge podstrani; `node build.mjs` jih izpiše v `dist/<pot>/index.html`.
+- `tools/linkcheck.mjs` — preveri notranje povezave v `dist/`.
+- `public/logos/` — ISO in logotipi združenj (ELIA, Eulogia, ZPP) za O nas in Kakovost.
+- Deploy: Workers Static Assets prek tega žetona ne deluje (nalaganje datotek vrne 401), zato `build-worker.mjs` datoteke vgradi v Worker (ok. 0,7 MB gzip).

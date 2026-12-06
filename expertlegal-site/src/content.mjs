@@ -19,6 +19,17 @@ export const content = {
       ['primeri', 'Primeri'],
       ['o-nas', 'O nas'],
     ],
+    navLinks: [
+      ['/storitve/', 'Storitve'],
+      ['/podrocja/', 'Področja'],
+      ['/kakovost/', 'Kakovost'],
+      ['/zgodbe/', 'Primeri'],
+      ['/znanje/', 'Znanje'],
+      ['/o-nas/', 'O nas'],
+    ],
+    subContact: '/kontakt/',
+    more: { services: ['Vse storitve', '/storitve/'], quality: ['Več o kakovosti', '/kakovost/'], langs: ['Področja in jeziki', '/podrocja/'], cases: ['Vsi primeri', '/zgodbe/'], about: ['Več o nas', '/o-nas/'] },
+    caseHref: ['/zgodbe/festival-ljubljana-tolmacenje/', '/zgodbe/pokrajinski-muzej-celje-lektoriranje/', '/zgodbe/postojnska-jama-prevodi-v-vec-jezikov/'],
     navCta: 'Zahtevajte ponudbo',
     menu: 'Meni',
     hero: {
@@ -186,6 +197,7 @@ export const content = {
     footer: {
       tagline: 'Prevajalsko podjetje s certifikatoma ISO 9001 in ISO 17100. Besedila, ki jim lahko zaupate v vsakem jeziku.',
       legal: '© 2026 AMIDAS d.o.o. | ID za DDV SI50375431',
+      extra: [['/jeziki/', 'Jeziki in sodni prevodi'], ['/nabava-in-razpisi/', 'Za nabavo in razpise'], ['/politika-uporabe-ai/', 'Uporaba umetne inteligence'], ['/kontakt/', 'Kontakt']],
       thanks: ['Hvala', 'Thank you', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Dziękuję', 'Köszönöm', 'Obrigado'],
       sign: 'Hvala, da ste prebrali do konca. Če imate besedilo, ki čaka na prevod, nam ga pošljite.',
       sinceLine: 'Prevajamo od leta 1991, iz Ljubljane.',
@@ -211,6 +223,17 @@ export const content = {
       ['cases', 'Case studies'],
       ['about', 'About us'],
     ],
+    navLinks: [
+      ['/en/services/', 'Services'],
+      ['/en/industries/', 'Industries'],
+      ['/en/quality/', 'Quality'],
+      ['/en/case-studies/', 'Case studies'],
+      ['/en/knowledge/', 'Knowledge'],
+      ['/en/about/', 'About'],
+    ],
+    subContact: '/en/contact/',
+    more: { services: ['All services', '/en/services/'], quality: ['More on quality', '/en/quality/'], langs: ['Industries and languages', '/en/industries/'], cases: ['All case studies', '/en/case-studies/'], about: ['More about us', '/en/about/'] },
+    caseHref: [null, null, '/en/case-studies/postojna-cave-translation-into-many-languages/'],
     navCta: 'Request a quote',
     menu: 'Menu',
     hero: {
@@ -378,6 +401,7 @@ export const content = {
     footer: {
       tagline: 'A translation company certified to ISO 9001 and ISO 17100. Text you can trust in every language.',
       legal: '© 2026 AMIDAS d.o.o. | VAT ID SI50375431',
+      extra: [['/en/languages/', 'Languages and certified translation'], ['/en/contact/', 'Contact']],
       thanks: ['Thank you', 'Hvala', 'Danke', 'Merci', 'Grazie', 'Gracias', 'Děkuji', 'Dziękuję', 'Köszönöm', 'Obrigado'],
       sign: 'Thanks for reading all the way down. If you have a text waiting for translation, send it our way.',
       sinceLine: 'Translating since 1991, from Ljubljana.',
