@@ -150,6 +150,77 @@
 
   var mm = gsap.matchMedia();
 
+  /* ---------- podstrani: glava, številke, ilustracije, razkritje vrstic ---------- */
+  if (document.body.classList.contains('subpage')) {
+    mm.add('(prefers-reduced-motion: no-preference)', function () {
+      var qs = gsap.utils.selector(document);
+      var draw = function (svg) {
+        var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
+        if (!inks.length) return;
+        gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
+        var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
+        tints.forEach(function (t, i) { gsap.set(t, { opacity: 0, x: home[i].x - 6, y: home[i].y - 6 }); });
+        var tl = gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 90%', once: true } });
+        tl.to(inks, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.out', stagger: .05 });
+        tints.forEach(function (t, i) { tl.to(t, { opacity: 1, x: home[i].x, y: home[i].y, duration: .5, ease: 'back.out(2)' }, '-=.5'); });
+      };
+
+      /* glava: drobtinice, naslov po besedah, uvod, dejstva, gumbi */
+      var h1 = document.querySelector('.ph h1');
+      var intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
+      if (document.querySelector('.crumbs')) intro.from(qs('.crumbs'), { opacity: 0, y: 10, duration: .5 });
+      if (h1 && !h1.children.length) {
+        var words = h1.textContent.trim().split(/\s+/);
+        h1.setAttribute('aria-label', h1.textContent.trim());
+        h1.innerHTML = words.map(function (w) { return '<span class="w-mask" aria-hidden="true"><span class="w-in">' + w + '</span></span>'; }).join(' ');
+        intro.from(qs('.w-in'), { yPercent: 115, duration: .9, stagger: .06 }, '-=.2');
+      } else if (h1) { intro.from(h1, { opacity: 0, y: 24, duration: .8 }, '-=.2'); }
+      if (document.querySelector('.ph-lead, .ph-facts, .ph .cta-row')) intro.from(qs('.ph-lead, .ph-facts, .ph .cta-row'), { opacity: 0, y: 18, duration: .7, stagger: .1 }, '-=.5');
+
+      /* ilustracije: narišejo se, glava ilustracija pa nato rahlo lebdi */
+      gsap.utils.toArray('.ph-art .spot, .ph-art .globe, .ph-art .plane, .ph-art .seal, .la .spot, .la .globe, .la .plane, .la .seal').forEach(draw);
+      var pa = document.querySelector('.ph-art');
+      if (pa) gsap.to(pa, { y: -8, rotation: -1.2, duration: 3.2, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.5 });
+
+      /* številke štejejo */
+      qs('.stats dd').forEach(function (el) {
+        var m = el.textContent.match(/^(\d[\d.]*)(.*)$/);
+        if (!m) return;
+        var to = parseFloat(m[1]), suf = m[2], o = { v: 0 };
+        el.textContent = '0' + suf;
+        gsap.to(o, { v: to, duration: 1.5, ease: 'power2.out', onUpdate: function () { el.textContent = Math.round(o.v) + suf; },
+          scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
+      });
+      if (document.querySelector('.stats')) gsap.from(qs('.stats > div'), { opacity: 0, y: 22, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.stats', start: 'top 92%', once: true } });
+
+      /* razdelki: naslov zdrsne, odstavki in bloki se razkrijejo */
+      gsap.utils.toArray('.ps-t h2, .ps-b > p, .ps-b > h2, .ps-b > h3, .ps-b > .act, .ps-b > .tbl, .ps-b > .mv, .ps-b > .flt, .ps-b > .stats, .bq-fig, .cta-band > *, .pager').forEach(function (el) {
+        gsap.from(el, { opacity: 0, y: 28, duration: .85, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+      });
+      /* vrstice (kartice, povezave, vprašanja, časovnica, kljukice) vstopajo po vrsti */
+      ['.rows li', '.lrows li', '.faq details', '.tl li', '.checks li', '.lang-list li'].forEach(function (sel) {
+        var els = qs(sel);
+        if (!els.length) return;
+        gsap.set(els, { opacity: 0, y: 26 });
+        ScrollTrigger.batch(els, { start: 'top 92%', once: true,
+          onEnter: function (b) { gsap.to(b, { opacity: 1, y: 0, duration: .7, ease: 'power2.out', stagger: .08, overwrite: true }); } });
+      });
+      /* številke vrstic se prižgejo */
+      qs('.rn, .ln').forEach(function (el) {
+        gsap.from(el, { color: 'transparent', duration: .6, scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+      });
+      /* članki: tanek pokazatelj branja */
+      var bar = document.querySelector('.read-bar');
+      if (bar) gsap.fromTo(bar, { scaleX: 0 }, { scaleX: 1, ease: 'none', transformOrigin: '0 50%', scrollTrigger: { trigger: '#main', start: 'top top', end: 'bottom bottom', scrub: .3 } });
+      /* filter: po spremembi se seznam ne sme skriti */
+      var fl = document.getElementById('artfilter');
+      if (fl) fl.addEventListener('input', function () { gsap.set('#artlist li', { opacity: 1, y: 0 }); });
+      if (fl) fl.addEventListener('click', function () { gsap.set('#artlist li', { opacity: 1, y: 0 }); });
+      window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+    });
+    return;
+  }
+
   mm.add('(prefers-reduced-motion: no-preference)', function () {
     var q = gsap.utils.selector(document);
 

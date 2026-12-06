@@ -704,3 +704,19 @@ html[data-theme="dark"] .iso-d { display: block; }
 .la .spot { width: 100%; height: auto; }
 @media (max-width: 860px) { .lrows-art a { grid-template-columns: 56px minmax(0, 1fr) 22px; } .la { width: 52px; } }
 @media (min-width: 1061px) { .nav > ul > li > a { display: flex; align-items: center; min-height: 44px; padding: 0; } .nav > ul > li > a[aria-current="page"], .nav > ul > li > a:hover { border-bottom-color: var(--accent); } }
+
+/* ---------- animacije podstrani ---------- */
+.w-mask { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .12em; margin-bottom: -.12em; }
+.w-in { display: inline-block; will-change: transform; }
+.read-bar { position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; z-index: 70; pointer-events: none; }
+.la, .sub-art, .ph-art { transition: transform .35s cubic-bezier(.22, 1, .36, 1); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lrows a:hover .la { transform: rotate(-5deg) scale(1.08); }
+  .rows li { transition: background-color .25s; }
+  .faq summary { transition: color .2s, padding-left .25s; }
+  .faq details[open] summary, .faq summary:hover { padding-left: 8px; }
+  .lrows a { transition: padding-left .25s; }
+  .lrows a:hover { padding-left: 10px; }
+  .lrows-s a:hover, .lrows-art a:hover { padding-left: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .read-bar { display: none; } }
