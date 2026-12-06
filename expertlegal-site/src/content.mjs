@@ -151,6 +151,8 @@ export const content = {
       seal: 'AMIDAS · LJUBLJANA · SLOVENIJA · ',
       sealCenter: '35 let',
       text: 'Leta 1991 smo bili ustanovljeni kot prvo zasebno prevajalsko podjetje v Sloveniji. Danes smo soustanovitelji evropskega združenja Eulogia, naša direktorica pa predseduje Združenju prevajalskih podjetij Slovenije.',
+      links: [['Eulogia', 'https://eulogia.eu/'], ['Združenju prevajalskih podjetij Slovenije', 'https://zpp.gzs.si/']],
+      newWin: '(se odpre v novem oknu)',
     },
     contact: {
       label: '07 — Kontakt',
@@ -341,6 +343,8 @@ export const content = {
       seal: 'AMIDAS · LJUBLJANA · SLOVENIA · ',
       sealCenter: '35 years',
       text: 'We were founded in 1991 as the first private translation company in Slovenia. Today we are a co-founder of the European association Eulogia, and our director chairs the Association of Translation Companies of Slovenia.',
+      links: [['Eulogia', 'https://eulogia.eu/'], ['Association of Translation Companies of Slovenia', 'https://zpp.gzs.si/vsebina/English']],
+      newWin: '(opens in a new window)',
     },
     contact: {
       label: '07 — Contact',

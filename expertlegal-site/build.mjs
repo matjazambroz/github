@@ -339,7 +339,7 @@ ${headerHTML(t, home)}
     <div class="year-row"><div class="year" aria-hidden="true">1991</div><div class="seal-wrap">${art.seal(esc(t.about.seal), esc(t.about.sealCenter))}</div></div>
     <div class="about-grid">
       <h2 id="h-a">${esc(t.about.title)}</h2>
-      <p class="about-text">${esc(t.about.text)}</p>
+      <p class="about-text">${t.about.links.reduce((s, [ph, href]) => s.replace(esc(ph), `<a href="${href}" target="_blank" rel="noopener noreferrer">${esc(ph)}<span class="sr"> ${esc(t.about.newWin)}</span></a>`), esc(t.about.text))}</p>
     </div>
   </div>
 </section>
