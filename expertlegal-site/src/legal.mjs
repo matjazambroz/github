@@ -118,10 +118,10 @@ export const legal = {
             'Uporabo ureja 157. člen Zakona o elektronskih komunikacijah (ZEKom-2): za piškotke, ki niso nujno potrebni za delovanje, potrebujemo vašo privolitev.',
           ]],
           ['Naše načelo: čim manj', [
-            { note: 'To spletno mesto v vašem brskalniku ne shranjuje piškotkov, lokalne shrambe ali predpomnilnika service workerja in ne vsebuje oglaševalskih, sledilnih ali analitičnih orodij. Zato ob obisku ne prikazujemo pasice za soglasje.' },
+            { note: 'To spletno mesto v vašem brskalniku ne shranjuje piškotkov ali predpomnilnika service workerja in ne vsebuje oglaševalskih, sledilnih ali analitičnih orodij. Edina izjema je izbira svetle ali temne teme, ki jo shranimo samo, če jo sami izberete (glej spodaj). Zato ob obisku ne prikazujemo pasice za soglasje.' },
           ]],
           ['Kaj shranjujemo v vašem brskalniku', [
-            'Nič. Spletno mesto je statično, pisave nalagamo z lastne domene, obrazec za povpraševanje pa podatke pošlje strežniku šele, ko ga oddate.',
+            'Če s stikalom v glavi izberete svetlo ali temno temo, si brskalnik to izbiro zapomni v lokalni shrambi (ključ »amidas-theme«, vrednost »light« ali »dark«). To je nastavitev, ki ste jo zahtevali sami, ne vsebuje osebnih podatkov, ne zapusti vaše naprave in je ne uporabljamo za sledenje, zato zanjo ne potrebujemo privolitve. Izbris: izbrišite podatke spletnega mesta v brskalniku. Sicer ne shranjujemo nič: spletno mesto je statično, pisave nalagamo z lastne domene, obrazec za povpraševanje pa podatke pošlje strežniku šele, ko ga oddate.',
             'Omrežje za dostavo spletnega mesta (Cloudflare) lahko ob zahtevi stran zabeleži tehnične podatke (IP-naslov, čas, zahtevana stran, vrsta brskalnika) za varnost in delovanje; več v {{privacy}}.',
           ]],
           ['Statistika obiska', [
@@ -350,10 +350,10 @@ export const legal = {
             'Their use is governed by Article 157 of the Slovenian Electronic Communications Act (ZEKom-2): for cookies that are not strictly necessary for operation, we need your consent.',
           ]],
           ['Our principle: as little as possible', [
-            { note: 'This website does not store cookies, local storage or a service worker cache in your browser and contains no advertising, tracking or analytics tools. That is why we do not show a consent banner when you visit.' },
+            { note: 'This website does not store cookies or a service worker cache in your browser and contains no advertising, tracking or analytics tools. The only exception is your choice of light or dark theme, which we store only if you pick one yourself (see below). That is why we do not show a consent banner when you visit.' },
           ]],
           ['What we store in your browser', [
-            'Nothing. The website is static, fonts are loaded from our own domain, and the enquiry form sends data to the server only when you submit it.',
+            'If you choose a light or dark theme with the switch in the header, your browser remembers it in local storage (key "amidas-theme", value "light" or "dark"). It is a setting you requested yourself, contains no personal data, never leaves your device and is not used for tracking, so it needs no consent. To remove it, clear the site data in your browser. Otherwise we store nothing: the website is static, fonts are loaded from our own domain, and the enquiry form sends data to the server only when you submit it.',
             'The network that delivers the website (Cloudflare) may log technical data (IP address, time, requested page, browser type) for security and operation when a page is requested; more in the {{privacy}}.',
           ]],
           ['Visit statistics', ['We do not measure visits. We do not use Google Analytics or similar third-party tools.']],

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  /* ---------- tema: sledi sistemu, ročni preklop velja le za ta ogled (nič se ne shranjuje) ---------- */
+  /* ---------- tema: sledi sistemu, ročni preklop velja le za ta ogled (izbira se shrani v localStorage; brez nje velja sistem) ---------- */
   var themeBtn = document.querySelector('.theme-btn');
   if (themeBtn) {
     var root = document.documentElement, mqDark = window.matchMedia('(prefers-color-scheme: dark)');
@@ -13,7 +13,9 @@
     };
     themeBtn.addEventListener('click', function () {
       root.classList.add('theme-anim');
-      root.setAttribute('data-theme', isDark() ? 'light' : 'dark');
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('amidas-theme', next); } catch (e) {}
       sync();
       setTimeout(function () { root.classList.remove('theme-anim'); }, 400);
     });
