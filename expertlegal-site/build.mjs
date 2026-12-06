@@ -18,12 +18,15 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 /* ---------- podmeniji (iz prenesenih podstrani) ---------- */
 const allPages = loadPages();
 const artFor = makePageArt({ art, svcArt, pages: allPages, content });
+// ilustracije v podmenijih se naložijo posebej (assets/menu-art.js), da se ne ponavljajo v vseh straneh
+const menuArtReg = new Map();
+const regArt = (svg) => { if (!svg) return ''; if (!menuArtReg.has(svg)) menuArtReg.set(svg, 'a' + menuArtReg.size); return menuArtReg.get(svg); };
 const strip = (h) => h.replace(/<[^>]+>/g, '');
 const SUB_ALL = { sl: { '/storitve/': 'Vse storitve', '/podrocja/': 'Vsa področja', '/zgodbe/': 'Vsi primeri', '/o-nas/': 'O nas' }, en: { '/en/services/': 'All services', '/en/industries/': 'All industries', '/en/case-studies/': 'All case studies', '/en/about/': 'About us' } };
 function menuChildren(lang, href) {
   const t = content[lang];
   const P = allPages.filter((p) => p.lang === lang);
-  const item = (label, to, path) => ({ label, href: to, art: path ? artFor({ lang, path }) : '' });
+  const item = (label, to, path) => ({ label, href: to, art: path ? regArt(artFor({ lang, path })) : '' });
   const hubKey = (href.split('/').filter(Boolean).pop());
   if (['storitve', 'services'].includes(hubKey)) {
     const base = lang === 'en' ? '/en/services/' : '/storitve/';
@@ -141,7 +144,7 @@ function headerHTML(t, home, alt = t.altPath, cur = '') {
       if (!kids) return `<li><a href="${href}"${cur_(href)}>${esc(label)}</a></li>`;
       const id = `sub-${n}`;
       const all = (SUB_ALL[t.lang] || {})[href];
-      const list = kids.map((k) => `<li><a href="${k.href}">${k.art ? `<span class="sub-art" aria-hidden="true">${k.art}</span>` : ''}<span class="sub-t">${esc(k.label)}</span></a></li>`).join('');
+      const list = kids.map((k) => `<li><a href="${k.href}">${k.art ? `<span class="sub-art" data-art="${k.art}" aria-hidden="true"></span>` : ''}<span class="sub-t">${esc(k.label)}</span></a></li>`).join('');
       const allLink = href.endsWith('/o-nas/') || href.endsWith('/about/') ? '' : `<a class="sub-all" href="${href}">${esc(all || label)} ${arrow}</a>`;
       return `<li class="has-sub${n >= t.navLinks.length - 3 ? " sub-r" : ""}"><a href="${href}"${cur_(href)}>${esc(label)}</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="${id}" aria-label="${esc(label)}: ${t.lang === 'sl' ? 'podmeni' : 'submenu'}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="sub" id="${id}"><ul class="sub-list${kids.length > 6 ? ' sub-cols' : ''}">${list}</ul>${allLink}</div></li>`;
     })
@@ -595,4 +598,6 @@ for (const d of ['assets', 'css', 'js', 'public']) {
   if (!existsSync(src)) continue;
   cpSync(src, d === 'public' ? dist : join(dist, d), { recursive: true });
 }
+mkdirSync(join(dist, 'assets'), { recursive: true });
+writeFileSync(join(dist, 'assets', 'menu-art.js'), 'window.AMIDAS_ART=' + JSON.stringify(Object.fromEntries([...menuArtReg].map(([svg, k]) => [k, svg]))) + ';');
 console.log('OK -> dist/');

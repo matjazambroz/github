@@ -23,6 +23,20 @@
     sync();
   }
 
+  /* ---------- ilustracije podmenijev: naložimo posebej, ko je brskalnik prost ---------- */
+  var artSlots = document.querySelectorAll('[data-art]');
+  if (artSlots.length) {
+    var loadArt = function () {
+      var sc = document.createElement('script');
+      sc.src = '/assets/menu-art.js';
+      sc.onload = function () {
+        artSlots.forEach(function (el) { var a = window.AMIDAS_ART && window.AMIDAS_ART[el.getAttribute('data-art')]; if (a) el.innerHTML = a; });
+      };
+      document.head.appendChild(sc);
+    };
+    if ('requestIdleCallback' in window) requestIdleCallback(loadArt, { timeout: 2500 }); else setTimeout(loadArt, 1500);
+  }
+
   /* ---------- podmeniji: gumb odpre/zapre, Esc zapre, klik zunaj zapre ---------- */
   var subs = Array.prototype.slice.call(document.querySelectorAll('.has-sub'));
   var closeSubs = function (except) {

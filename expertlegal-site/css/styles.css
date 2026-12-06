@@ -674,7 +674,7 @@ html[data-theme="dark"] .iso-d { display: block; }
 .has-sub.open .sub-btn svg { transform: rotate(180deg); }
 .sub { display: none; }
 .sub-list li a { display: flex; align-items: center; gap: 14px; text-decoration: none; padding: 8px 6px; border-bottom: 0; font-weight: 600; font-size: 1rem; line-height: 1.3; }
-.sub-art { width: 44px; flex: none; }
+.sub-art { width: 44px; height: 44px; flex: none; }
 .sub-art .spot { width: 44px; height: auto; }
 .sub-all { display: inline-flex; align-items: center; gap: .5em; margin: 8px 6px 0; padding-top: 12px; font-weight: 700; font-size: .975rem; text-decoration: none; border-top: 1px solid var(--line); width: calc(100% - 12px); }
 .sub-all:hover, .sub-list li a:hover .sub-t { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .2em; }

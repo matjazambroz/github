@@ -51,7 +51,11 @@ export function makePageArt({ art, svcArt, pages, content }) {
       const i = SERVICE_SLUGS[pg.lang].indexOf(slug);
       return i >= 0 ? svcArt[i]() : svcArt[0]();
     }
-    if (['podrocja', 'industries'].includes(hub)) return FIELD[slug] ? art[FIELD[slug]]() : art.globe();
+    if (['podrocja', 'industries'].includes(hub)) {
+      if (/^(it-in|it-software)/.test(slug)) return svcArt[6]();
+      if (/^(tehnika|engineering)/.test(slug)) return svcArt[1]();
+      return FIELD[slug] ? art[FIELD[slug]]() : art.globe();
+    }
     if (['zgodbe', 'case-studies'].includes(hub)) {
       if (/festival|glasb/.test(slug)) return art.music();
       if (/muzej/.test(slug)) return art.museum();
