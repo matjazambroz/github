@@ -542,14 +542,14 @@ html[data-theme="dark"] .theme-btn .ic-sun { display: block; }
 .checks li::before { content: ""; position: absolute; left: 4px; top: 1.15em; width: 14px; height: 8px; border-left: 2.5px solid var(--accent); border-bottom: 2.5px solid var(--accent); transform: rotate(-48deg); }
 
 .rows { box-shadow: 0 -2px 0 0 var(--ink); }
-.rows li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 20px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.rows > li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 20px; padding: 26px 0; border-bottom: 1px solid var(--line); }
 .rn { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: .95rem; padding-top: .3em; }
 .rb h3 { font-size: clamp(1.2rem, 1.8vw, 1.45rem); letter-spacing: -.015em; line-height: 1.2; margin-bottom: 8px; }
 .rb p { color: var(--ink-soft); max-width: 36em; }
 .rb p + p, .rb p + .plain, .rb .plain + p { margin-top: 10px; }
 .rb .by { font-weight: 600; color: var(--ink); font-size: .975rem; }
 .rb .plain { color: var(--ink-soft); }
-.rows-logos li { grid-template-columns: 1fr; }
+.rows-logos > li { grid-template-columns: 1fr; }
 .logo-tile { display: inline-flex; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 22px; margin-bottom: 14px; }
 .logo-tile img { height: 54px; width: auto; max-width: 240px; }
 .lang-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0 28px; margin: 12px 0 4px; }
@@ -561,7 +561,7 @@ html[data-theme="dark"] .theme-btn .ic-sun { display: block; }
 .mv-c h2 { font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.1; }
 .mv-c p { margin-top: 14px; color: var(--ink-soft); max-width: 36em; }
 .tl { box-shadow: 0 -2px 0 0 var(--ink); }
-.tl li { display: grid; grid-template-columns: minmax(96px, 150px) minmax(0, 1fr); gap: 0 24px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.tl > li { display: grid; grid-template-columns: minmax(96px, 150px) minmax(0, 1fr); gap: 0 24px; padding: 28px 0; border-bottom: 1px solid var(--line); }
 .yr { font-weight: 700; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.03em; line-height: 1; }
 .tlb { margin-top: 12px; font-weight: 600; color: var(--accent-text); font-size: .975rem; }
 
@@ -652,13 +652,13 @@ html[data-theme="dark"] .iso-d { display: block; }
   .lrows a .lm:empty { display: none; }
   .lrows a .ra { grid-column: 3; grid-row: 1; }
   .lrows-s a { grid-template-columns: minmax(0, 1fr) 22px; }
-  .rows li { grid-template-columns: 36px minmax(0, 1fr); gap: 0 14px; }
-  .tl li { grid-template-columns: 1fr; gap: 10px; }
+  .rows > li { grid-template-columns: 36px minmax(0, 1fr); gap: 0 14px; }
+  .tl > li { grid-template-columns: 1fr; gap: 10px; }
   .cta-band { grid-template-columns: 1fr; }
   .pager { grid-template-columns: 1fr; }
   .pager .pg-next, .pager .pg-prev { grid-column: 1; text-align: left; }
 }
-@media (min-width: 861px) { .rows-logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; } .rows-logos li { align-content: start; } }
+@media (min-width: 861px) { .rows-logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; } .rows-logos > li { align-content: start; } }
 .btn-link:has(.arr) { display: inline-flex; align-items: center; gap: .5em; text-decoration: none; }
 .btn-link:has(.arr) .arr { transition: transform .2s; }
 .btn-link:has(.arr):hover .arr { transform: translateX(4px); }
@@ -711,7 +711,7 @@ html[data-theme="dark"] .iso-d { display: block; }
 .la, .sub-art, .ph-art { transition: transform .35s cubic-bezier(.22, 1, .36, 1); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .lrows a:hover .la { transform: rotate(-5deg) scale(1.08); }
-  .rows li { transition: background-color .25s; }
+  .rows > li { transition: background-color .25s; }
   .faq summary { transition: color .2s, padding-left .25s; }
   .faq details[open] summary, .faq summary:hover { padding-left: 8px; }
   .lrows a { transition: padding-left .25s; }

@@ -226,7 +226,7 @@
         gsap.from(el, { opacity: 0, y: 28, duration: .85, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
       });
       /* vrstice (kartice, povezave, vprašanja, časovnica, kljukice) vstopajo po vrsti */
-      ['.rows li', '.lrows li', '.faq details', '.tl li', '.checks li', '.lang-list li'].forEach(function (sel) {
+      ['.rows > li', '.lrows li', '.faq details', '.tl > li', '.checks li', '.lang-list li'].forEach(function (sel) {
         var els = qs(sel);
         if (!els.length) return;
         gsap.set(els, { opacity: 0, y: 26 });
