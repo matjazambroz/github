@@ -1995,13 +1995,6 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
-                "meta": "Law and official documents"
-              },
-              {
                 "h": "Translating scientific articles for international journals",
                 "p": "How to prepare a manuscript for an international scientific journal: the editors’ language requirements, the abstract, keywords and typical pitfalls.",
                 "href": "/en/knowledge/translating-scientific-articles-for-international-journals/",
@@ -2226,13 +2219,6 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "What do we need to bind a certified translation?",
-                "p": "An original, a certified copy or a scan? Check what you need for binding a certified translation, when to arrange an apostille and how to avoid extra costs and delays by checking requirements in time.",
-                "href": "/en/knowledge/what-do-we-need-to-bind-a-certified-translation/",
-                "more": "What do we need to bind a certified translation?",
-                "meta": "Law and official documents"
-              },
-              {
                 "h": "How to choose a court interpreter for certified translation",
                 "p": "A certified translation is valid only if made by a sworn court interpreter. How to check authorisation and avoid complications?",
                 "href": "/en/knowledge/how-to-choose-a-court-interpreter-for-certified-translation/",
@@ -2343,13 +2329,6 @@
                 "href": "/en/knowledge/translating-research-applications-and-project-proposals/",
                 "more": "Translating research applications and project proposals",
                 "meta": "Science and education"
-              },
-              {
-                "h": "Translating court decisions and official documents",
-                "p": "Court decisions, birth certificates, certificates of no criminal record: official documents require a certified translation with a stamp.",
-                "href": "/en/knowledge/translating-court-decisions-and-official-documents/",
-                "more": "Translating court decisions and official documents",
-                "meta": "Law and official documents"
               },
               {
                 "h": "Translating a website: why SEO matters already in translation",
@@ -2478,13 +2457,6 @@
                 "meta": "Engineering and manufacturing"
               },
               {
-                "h": "Which official documents need a certified translation?",
-                "p": "A diploma, a birth certificate or a contract: when do you need a certified translation? Learn the most common documents and check what the recipient requires and when an apostille or legalisation is needed as well.",
-                "href": "/en/knowledge/which-official-documents-need-a-certified-translation/",
-                "more": "Which official documents need a certified translation?",
-                "meta": "Law and official documents"
-              },
-              {
                 "h": "Why postgraduate theses require professional translation",
                 "p": "Master’s and doctoral theses in a foreign language must be scientifically accurate and stylistically flawless. What a professional translation brings.",
                 "href": "/en/knowledge/why-postgraduate-theses-require-professional-translation/",
@@ -2517,8 +2489,8 @@
   {
     "path": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check",
     "lang": "en",
-    "title": "A certified translation for use abroad: what to check?",
-    "desc": "Will your court-certified translation be valid abroad?",
+    "title": "Certified translation for use abroad: apostille, binding and preparation",
+    "desc": "How to prepare a certified translation for use abroad: recipient requirements, apostille and legalisation, binding, original or scan, e-translations.",
     "kind": "art",
     "crumbs": [
       {
@@ -2530,7 +2502,7 @@
         "href": "/en/knowledge/"
       }
     ],
-    "h1": "A certified translation for use abroad: what to check?",
+    "h1": "Certified translation for use abroad: apostille, binding and preparation",
     "lead": "Will your court-certified translation be valid abroad? Before ordering, check the recipient’s requirements, the form of documents and the need for an apostille or legalisation, and reduce the risk of rejection, extra costs and delays.",
     "chips": [],
     "stats": [],
@@ -2634,6 +2606,71 @@
           },
           {
             "t": "h2",
+            "x": "What does binding a certified translation mean?"
+          },
+          {
+            "t": "p",
+            "x": "A certified translation is prepared and confirmed by a court interpreter appointed for the relevant language. In the usual physical form, the translation, the attached original or its reproduction and the court interpreter’s statement are bound into a whole. The interpreter equips the translation with the prescribed elements, including their confirmation, signature and stamp."
+          },
+          {
+            "t": "p",
+            "x": "Binding makes a clear connection between the translated text and the document to which the translation relates. By itself, however, it does not confirm the authenticity of the source document. Nor does a certified translation replace any required certification of the document or confirmation by an apostille stamp."
+          },
+          {
+            "t": "h2",
+            "x": "An original, a certified copy or an ordinary copy?"
+          },
+          {
+            "t": "p",
+            "x": "The key question is to which base the certified translation should be bound. The requirements are set by the recipient of the documentation, so there is no single rule that applies to all procedures and countries. Ask the institution which of the following options it accepts:"
+          },
+          {
+            "t": "ul",
+            "checks": false,
+            "items": [
+              "binding with the original: the original document is attached to the translation. Before submission, check whether you can allow it to be used this way and whether you will need it separately later.",
+              "binding with a certified copy: a copy is attached whose conformity with the original is confirmed by the competent authority or authorised person. It must also be checked which certification the recipient recognises.",
+              "binding with an ordinary copy or a printout of a scan: where the recipient allows it, the translation can be prepared and bound with such a reproduction of the document."
+            ]
+          },
+          {
+            "t": "p",
+            "x": "The difference between a certified copy of a document and a court-certified translation is important. By confirming the translation, a court interpreter does not turn an attached ordinary copy into a certified copy of the original. If the institution requires both, both steps must be arranged."
+          },
+          {
+            "t": "h2",
+            "x": "What kind of scan do we need to prepare the translation?"
+          },
+          {
+            "t": "p",
+            "x": "For reviewing the documentation, preparing a quote and often also starting the translation, you can send a good-quality scan. It must be in colour, clearly legible and complete, without cut-off edges, missing pages or covered data. It must also capture the reverse side if it contains notes, stamps or other information."
+          },
+          {
+            "t": "p",
+            "x": "The legibility of names, dates, document numbers, signature marks and stamps is particularly important. Photographs can be useful, but they should be taken straight on, without shadows and glare. Do not crop documents before sending in a way that removes data that seem unimportant to you; these too may be part of the translation."
+          },
+          {
+            "t": "p",
+            "x": "If the translation is to be bound to the original or a certified copy, the appropriate physical document will have to be delivered before the final binding. The scan you send should correspond to exactly the document you will deliver."
+          },
+          {
+            "t": "h2",
+            "x": "Is an electronic certified translation enough?"
+          },
+          {
+            "t": "p",
+            "x": "An electronically sent scan of a physically signed certified translation is not the same as an electronic certified translation signed with an appropriate electronic signature. The acceptability of each form depends on the recipient and the procedure. If you submit documentation through an online portal, check whether a scan is enough, whether an electronically signed document is required or whether you must also deliver a physical copy afterwards."
+          },
+          {
+            "t": "h2",
+            "x": "Full legalisation: for countries outside the Hague Convention"
+          },
+          {
+            "t": "p",
+            "x": "For countries outside the Hague Convention, full legalisation is required: certification through the ministries and the consulate of the target country. The procedure takes longer."
+          },
+          {
+            "t": "h2",
             "x": "Align names, terminology and deadlines"
           },
           {
@@ -2688,13 +2725,6 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
-                "meta": "Law and official documents"
-              },
-              {
                 "h": "GDPR and translation: keeping personal data safe",
                 "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
                 "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
@@ -2711,129 +2741,6 @@
       }
     ],
     "alt": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti"
-  },
-  {
-    "path": "/en/knowledge/apostille-and-document-certification-abroad",
-    "lang": "en",
-    "title": "Apostille and certification of documents for use abroad",
-    "desc": "Apostille, certification and full legalisation of documents for use abroad, and how we help.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Home",
-        "href": "/en/"
-      },
-      {
-        "x": "Knowledge",
-        "href": "/en/knowledge/"
-      }
-    ],
-    "h1": "Apostille and certification of documents for use abroad",
-    "lead": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Need a translation in this field?",
-      "p": "Send a document and within one working day you receive a quote with a deadline.",
-      "btn": "Request a quote",
-      "href": "/en/contact/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "A document you intend to use abroad often needs additional certification. Which one depends on the country and the type of document."
-          },
-          {
-            "t": "h2",
-            "x": "Apostille"
-          },
-          {
-            "t": "p",
-            "x": "For countries that are parties to the Hague Convention, public documents are certified with an apostille stamp."
-          },
-          {
-            "t": "h2",
-            "x": "Full legalisation"
-          },
-          {
-            "t": "p",
-            "x": "For countries outside the Hague Convention, full legalisation is required: certification through the ministries and the consulate of the target country. The procedure takes longer."
-          },
-          {
-            "t": "h2",
-            "x": "How we help"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "We check what kind of certification the target country requires",
-              "A court interpreter prepares the translation",
-              "By agreement, we also arrange the apostille"
-            ]
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/en/knowledge/translating-contracts-what-to-watch/",
-                "dir": "prev",
-                "lbl": "Previous article",
-                "x": "Translating contracts: what to watch for"
-              },
-              {
-                "href": "/en/knowledge/translating-scientific-articles-for-international-journals/",
-                "dir": "next",
-                "lbl": "Next article",
-                "x": "Translating scientific articles for international journals"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Related articles"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Translating contracts: what to watch for",
-                "p": "A contract is legally binding in every language. What a good contract translation requires and where clients most often go wrong.",
-                "href": "/en/knowledge/translating-contracts-what-to-watch/",
-                "more": "Translating contracts: what to watch for",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "GDPR and translation: keeping personal data safe",
-                "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
-                "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
-                "more": "GDPR and translation: keeping personal data safe",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "What is a certified translation and when do you need it?",
-                "p": "When do you need a court-certified translation and what does a court interpreter confirm? Learn the key requirements for official procedures at home and abroad and avoid unnecessary costs and delays.",
-                "href": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it/",
-                "more": "What is a certified translation and when do you need it?",
-                "meta": "Law and official documents"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/znanje/apostille-in-overitev-dokumentov"
   },
   {
     "path": "/en/knowledge/artificial-intelligence-in-translation-tenders",
@@ -3995,10 +3902,10 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
+                "h": "A certified translation for use abroad: what to check?",
+                "p": "Will your court-certified translation be valid abroad? Before ordering, check the recipient’s requirements, the form of documents and the need for an apostille or legalisation, and reduce the risk of rejection, extra costs and delays.",
+                "href": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/",
+                "more": "A certified translation for use abroad: what to check?",
                 "meta": "Law and official documents"
               },
               {
@@ -4286,10 +4193,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/what-do-we-need-to-bind-a-certified-translation/",
+                "href": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "What do we need to bind a certified translation?"
+                "x": "What is a certified translation and when do you need it?"
               },
               {
                 "href": "/en/knowledge/localizing-mobile-apps-what-you-need-to-know/",
@@ -4314,10 +4221,10 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
+                "h": "A certified translation for use abroad: what to check?",
+                "p": "Will your court-certified translation be valid abroad? Before ordering, check the recipient’s requirements, the form of documents and the need for an apostille or legalisation, and reduce the risk of rejection, extra costs and delays.",
+                "href": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/",
+                "more": "A certified translation for use abroad: what to check?",
                 "meta": "Law and official documents"
               },
               {
@@ -7011,10 +6918,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/translating-court-decisions-and-official-documents/",
+                "href": "/en/knowledge/translating-research-applications-and-project-proposals/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "Translating court decisions and official documents"
+                "x": "Translating research applications and project proposals"
               },
               {
                 "href": "/en/knowledge/translating-content-for-digital-marketing/",
@@ -7943,10 +7850,10 @@
                 "x": "A brand on a foreign market: the language check"
               },
               {
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
+                "href": "/en/knowledge/translating-scientific-articles-for-international-journals/",
                 "dir": "next",
                 "lbl": "Next article",
-                "x": "Apostille and certification of documents for use abroad"
+                "x": "Translating scientific articles for international journals"
               }
             ]
           },
@@ -7958,10 +7865,10 @@
             "t": "linkcards",
             "items": [
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
+                "h": "A certified translation for use abroad: what to check?",
+                "p": "Will your court-certified translation be valid abroad? Before ordering, check the recipient’s requirements, the form of documents and the need for an apostille or legalisation, and reduce the risk of rejection, extra costs and delays.",
+                "href": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/",
+                "more": "A certified translation for use abroad: what to check?",
                 "meta": "Law and official documents"
               },
               {
@@ -7988,130 +7895,6 @@
       }
     ],
     "alt": "/znanje/prevod-pogodb-kaj-paziti"
-  },
-  {
-    "path": "/en/knowledge/translating-court-decisions-and-official-documents",
-    "lang": "en",
-    "title": "Translating court decisions and official documents",
-    "desc": "Court decisions, birth certificates, certificates of no criminal record: official documents require a certified translation with a stamp.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Home",
-        "href": "/en/"
-      },
-      {
-        "x": "Knowledge",
-        "href": "/en/knowledge/"
-      }
-    ],
-    "h1": "Translating court decisions and official documents",
-    "lead": "Court decisions, birth certificates, certificates of no criminal record: official documents require a certified translation with a stamp.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Need a translation in this field?",
-      "p": "Send a document and within one working day you receive a quote with a deadline.",
-      "btn": "Request a quote",
-      "href": "/en/contact/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Official documents (birth, marriage and death certificates, certificates of no criminal record, court decisions, extracts from registers) are translated for official purposes only as a certified translation."
-          },
-          {
-            "t": "h2",
-            "x": "What is a certified translation"
-          },
-          {
-            "t": "p",
-            "x": "A court interpreter translates, permanently connects the translation to the original and confirms it with an official stamp and statement. A certified translation thus has the same standing before authorities as the original."
-          },
-          {
-            "t": "h2",
-            "x": "The most common documents"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "Birth, marriage and death certificates",
-              "Certificates of no criminal record and of permanent residence",
-              "Court decisions and extracts from the court register",
-              "Diplomas and certificates for recognition of education"
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Deadlines"
-          },
-          {
-            "t": "p",
-            "x": "Shorter documents are usually translated within a few working days. For urgent cases, agree on priority handling."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/en/knowledge/translating-research-applications-and-project-proposals/",
-                "dir": "prev",
-                "lbl": "Previous article",
-                "x": "Translating research applications and project proposals"
-              },
-              {
-                "href": "/en/knowledge/translating-a-website-why-seo-matters-already-in-translation/",
-                "dir": "next",
-                "lbl": "Next article",
-                "x": "Translating a website: why SEO matters already in translation"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Related articles"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Translating contracts: what to watch for",
-                "p": "A contract is legally binding in every language. What a good contract translation requires and where clients most often go wrong.",
-                "href": "/en/knowledge/translating-contracts-what-to-watch/",
-                "more": "Translating contracts: what to watch for",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "GDPR and translation: keeping personal data safe",
-                "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
-                "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
-                "more": "GDPR and translation: keeping personal data safe",
-                "meta": "Law and official documents"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/znanje/prevod-sodnih-odlocb-in-izkaznic"
   },
   {
     "path": "/en/knowledge/translating-cybersecurity-content",
@@ -10322,10 +10105,10 @@
                 "x": "Translating SmPCs and patient information leaflets"
               },
               {
-                "href": "/en/knowledge/translating-court-decisions-and-official-documents/",
+                "href": "/en/knowledge/translating-a-website-why-seo-matters-already-in-translation/",
                 "dir": "next",
                 "lbl": "Next article",
-                "x": "Translating court decisions and official documents"
+                "x": "Translating a website: why SEO matters already in translation"
               }
             ]
           },
@@ -10445,10 +10228,10 @@
                 "x": "Transcreation: when translation is not enough"
               },
               {
-                "href": "/en/knowledge/which-official-documents-need-a-certified-translation/",
+                "href": "/en/knowledge/why-postgraduate-theses-require-professional-translation/",
                 "dir": "next",
                 "lbl": "Next article",
-                "x": "Which official documents need a certified translation?"
+                "x": "Why postgraduate theses require professional translation"
               }
             ]
           },
@@ -10562,10 +10345,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
+                "href": "/en/knowledge/translating-contracts-what-to-watch/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "Apostille and certification of documents for use abroad"
+                "x": "Translating contracts: what to watch for"
               },
               {
                 "href": "/en/knowledge/how-universities-and-institutes-organise-translation/",
@@ -11675,213 +11458,10 @@
     "alt": "/znanje/prevodi-za-evropske-institucije-razpisi-in-dokumentacija"
   },
   {
-    "path": "/en/knowledge/what-do-we-need-to-bind-a-certified-translation",
-    "lang": "en",
-    "title": "What do we need to bind a certified translation?",
-    "desc": "An original, a certified copy or a scan?",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Home",
-        "href": "/en/"
-      },
-      {
-        "x": "Knowledge",
-        "href": "/en/knowledge/"
-      }
-    ],
-    "h1": "What do we need to bind a certified translation?",
-    "lead": "An original, a certified copy or a scan? Check what you need for binding a certified translation, when to arrange an apostille and how to avoid extra costs and delays by checking requirements in time.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Need a translation in this field?",
-      "p": "Send a document and within one working day you receive a quote with a deadline.",
-      "btn": "Request a quote",
-      "href": "/en/contact/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "When ordering a certified translation, it is not only the language you need the translation in that matters. Before starting, you must also check which document will be attached to the translation and in what form the institution where you will use it requires it. On that depends whether a scan is enough for preparation or whether you will have to submit the original or a certified copy."
-          },
-          {
-            "t": "p",
-            "x": "Checking these requirements in time helps prevent extra costs, rebinding and delays in submitting documentation. Below we explain what to prepare and what to watch for when ordering."
-          },
-          {
-            "t": "h2",
-            "x": "What does binding a certified translation mean?"
-          },
-          {
-            "t": "p",
-            "x": "A certified translation is prepared and confirmed by a court interpreter appointed for the relevant language. In the usual physical form, the translation, the attached original or its reproduction and the court interpreter’s statement are bound into a whole. The interpreter equips the translation with the prescribed elements, including their confirmation, signature and stamp."
-          },
-          {
-            "t": "p",
-            "x": "Binding makes a clear connection between the translated text and the document to which the translation relates. By itself, however, it does not confirm the authenticity of the source document. Nor does a certified translation replace any required certification of the document or confirmation by an apostille stamp."
-          },
-          {
-            "t": "h2",
-            "x": "An original, a certified copy or an ordinary copy?"
-          },
-          {
-            "t": "p",
-            "x": "The key question is to which base the certified translation should be bound. The requirements are set by the recipient of the documentation, so there is no single rule that applies to all procedures and countries. Ask the institution which of the following options it accepts:"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "binding with the original: the original document is attached to the translation. Before submission, check whether you can allow it to be used this way and whether you will need it separately later.",
-              "binding with a certified copy: a copy is attached whose conformity with the original is confirmed by the competent authority or authorised person. It must also be checked which certification the recipient recognises.",
-              "binding with an ordinary copy or a printout of a scan: where the recipient allows it, the translation can be prepared and bound with such a reproduction of the document."
-            ]
-          },
-          {
-            "t": "p",
-            "x": "The difference between a certified copy of a document and a court-certified translation is important. By confirming the translation, a court interpreter does not turn an attached ordinary copy into a certified copy of the original. If the institution requires both, both steps must be arranged."
-          },
-          {
-            "t": "h2",
-            "x": "What kind of scan do we need to prepare the translation?"
-          },
-          {
-            "t": "p",
-            "x": "For reviewing the documentation, preparing a quote and often also starting the translation, you can send a good-quality scan. It must be in colour, clearly legible and complete, without cut-off edges, missing pages or covered data. It must also capture the reverse side if it contains notes, stamps or other information."
-          },
-          {
-            "t": "p",
-            "x": "The legibility of names, dates, document numbers, signature marks and stamps is particularly important. Photographs can be useful, but they should be taken straight on, without shadows and glare. Do not crop documents before sending in a way that removes data that seem unimportant to you; these too may be part of the translation."
-          },
-          {
-            "t": "p",
-            "x": "If the translation is to be bound to the original or a certified copy, the appropriate physical document will have to be delivered before the final binding. The scan you send should correspond to exactly the document you will deliver."
-          },
-          {
-            "t": "h2",
-            "x": "When must an apostille or another certification be arranged?"
-          },
-          {
-            "t": "p",
-            "x": "When using public documents abroad, additional confirmation of their authenticity may be needed, for example an apostille or another form of legalisation. The requirement depends on the type of document, the country of use, the applicable international rules and the specific procedure. Some documents are exempt, so additional certification is not always needed."
-          },
-          {
-            "t": "p",
-            "x": "If the apostille must be on the source document and translated together with it, it is generally arranged before translation. That allows the translation to capture the text of the confirmation too. If the recipient also requires a special certification of the court interpreter’s signature, this is a separate step. Check the sequence before ordering, not only when collecting the translation."
-          },
-          {
-            "t": "h2",
-            "x": "What information to provide when ordering?"
-          },
-          {
-            "t": "p",
-            "x": "For a suitable preparation of a certified translation, besides the documentation, also provide basic information on its use:"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "the target language and the country and institution where you will submit the translation,",
-              "the recipient’s requirements on the original, copy, certifications and form of submission,",
-              "the number of copies of the certified translation needed,",
-              "the deadline by which you must receive or submit the documentation,",
-              "the preferred way of collection and the delivery address, if you need it sent,",
-              "any prescribed writing of personal names, for example the spelling from a passport when transcribing from another script."
-            ]
-          },
-          {
-            "t": "p",
-            "x": "If you have the institution’s written instructions, attach them to the enquiry. That makes it easier to recognise special features and avoid wrong assumptions. When planning the deadline, also allow time for obtaining certifications, delivering documents and sending the final translation."
-          },
-          {
-            "t": "h2",
-            "x": "Is an electronic certified translation enough?"
-          },
-          {
-            "t": "p",
-            "x": "An electronically sent scan of a physically signed certified translation is not the same as an electronic certified translation signed with an appropriate electronic signature. The acceptability of each form depends on the recipient and the procedure. If you submit documentation through an online portal, check whether a scan is enough, whether an electronically signed document is required or whether you must also deliver a physical copy afterwards."
-          },
-          {
-            "t": "h2",
-            "x": "Check the requirements before binding, keep it whole afterwards"
-          },
-          {
-            "t": "p",
-            "x": "The most reliable start is a clear answer from the institution that will receive the translation: which document it needs, with which certifications and in what form. At Amidas, on the basis of these instructions and a review of the documentation, we can align the preparation of the translation and the necessary base for binding."
-          },
-          {
-            "t": "p",
-            "x": "Do not unbind an already bound certified translation or remove sheets from it. If you need an additional copy or a change to the attached documentation, consult the contractor, as a new preparation or confirmation of the translation may be needed."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it/",
-                "dir": "prev",
-                "lbl": "Previous article",
-                "x": "What is a certified translation and when do you need it?"
-              },
-              {
-                "href": "/en/knowledge/how-to-choose-a-court-interpreter-for-certified-translation/",
-                "dir": "next",
-                "lbl": "Next article",
-                "x": "How to choose a court interpreter for certified translation"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Related articles"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Translating contracts: what to watch for",
-                "p": "A contract is legally binding in every language. What a good contract translation requires and where clients most often go wrong.",
-                "href": "/en/knowledge/translating-contracts-what-to-watch/",
-                "more": "Translating contracts: what to watch for",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "GDPR and translation: keeping personal data safe",
-                "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
-                "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
-                "more": "GDPR and translation: keeping personal data safe",
-                "meta": "Law and official documents"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda"
-  },
-  {
     "path": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it",
     "lang": "en",
-    "title": "What is a certified translation and when do you need it?",
-    "desc": "When do you need a court-certified translation and what does a court interpreter confirm?",
+    "title": "Certified translation: what it is, which documents need it and when",
+    "desc": "What a certified (court) translation is, which official documents need one (personal, study, court, business), what the interpreter confirms, how to order.",
     "kind": "art",
     "crumbs": [
       {
@@ -11893,7 +11473,7 @@
         "href": "/en/knowledge/"
       }
     ],
-    "h1": "What is a certified translation and when do you need it?",
+    "h1": "Certified translation: what it is, which documents need it and when",
     "lead": "When do you need a court-certified translation and what does a court interpreter confirm? Learn the key requirements for official procedures at home and abroad and avoid unnecessary costs and delays.",
     "chips": [],
     "stats": [],
@@ -11972,170 +11552,6 @@
           },
           {
             "t": "h2",
-            "x": "Do you also need an apostille or legalisation?"
-          },
-          {
-            "t": "p",
-            "x": "A certified translation and certification of a document for use abroad are separate questions. For some documents, before use in another country, additional confirmation of the authenticity of the signature, the capacity of the signatory and, where necessary, the seal or stamp is required. Depending on the country and applicable international agreements, this may be an apostille certificate or another legalisation procedure. In some cases no additional certification is needed."
-          },
-          {
-            "t": "p",
-            "x": "If you need an apostille, it generally makes sense to arrange this certificate first and then order the translation of the whole documentation, where the certificate also has to be translated. Nevertheless, check the order with the recipient. For certain public documents within the European Union, simplifications apply, and in some cases a multilingual standard form can reduce the need for translation. These options do not apply to all documents and all procedures."
-          },
-          {
-            "t": "h2",
-            "x": "Will the translation of a Slovenian court interpreter be accepted abroad?"
-          },
-          {
-            "t": "p",
-            "x": "Not necessarily in every case. Countries regulate the position of sworn translators and court interpreters differently, and institutions may have special requirements for their appointment, the language of the certification statement or additional confirmations. Before ordering, therefore, check whether the recipient accepts a translation by a court interpreter appointed in Slovenia."
-          },
-          {
-            "t": "p",
-            "x": "The same applies to electronic submission. A scan of a paper certified translation is not necessarily equivalent to the original or to a suitably electronically signed document. If you submit documentation through an online portal, check the permitted form and any obligation to submit a paper copy afterwards."
-          },
-          {
-            "t": "h2",
-            "x": "How to prepare for the order"
-          },
-          {
-            "t": "p",
-            "x": "For a suitable quote and execution, give the translation company the complete, clearly legible document, including reverse sides, stamps, notes and annexes. Add the following information:"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "the target language and the country and institution for which you need the translation;",
-              "the recipient’s instructions on certification, binding and the form of the document;",
-              "the deadline by which you must receive the translation and the number of copies needed;",
-              "whether you have the original, a certified copy or only an electronic image."
-            ]
-          },
-          {
-            "t": "p",
-            "x": "The price and production time depend on the volume, the language combination, the difficulty of the text, the number of copies and any additional tasks. When planning, also allow time for obtaining documents, certifications and delivery."
-          },
-          {
-            "t": "h2",
-            "x": "The most important step is checking the requirements"
-          },
-          {
-            "t": "p",
-            "x": "A court-certified translation provides formal confirmation that the translation matches the submitted document, but it does not replace other required certificates or certifications. The most reliable approach is therefore simple: first obtain clear instructions from the institution, then arrange the documents and order the appropriate form of translation. At Amidas, on the basis of the documentation and the instructions received, we can help align the execution of a certified translation with the requirements of your procedure."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/en/knowledge/localizing-catalogues-and-product-data-sheets/",
-                "dir": "prev",
-                "lbl": "Previous article",
-                "x": "Localizing catalogues and product data sheets"
-              },
-              {
-                "href": "/en/knowledge/what-do-we-need-to-bind-a-certified-translation/",
-                "dir": "next",
-                "lbl": "Next article",
-                "x": "What do we need to bind a certified translation?"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Related articles"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Translating contracts: what to watch for",
-                "p": "A contract is legally binding in every language. What a good contract translation requires and where clients most often go wrong.",
-                "href": "/en/knowledge/translating-contracts-what-to-watch/",
-                "more": "Translating contracts: what to watch for",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
-                "meta": "Law and official documents"
-              },
-              {
-                "h": "GDPR and translation: keeping personal data safe",
-                "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
-                "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
-                "more": "GDPR and translation: keeping personal data safe",
-                "meta": "Law and official documents"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete"
-  },
-  {
-    "path": "/en/knowledge/which-official-documents-need-a-certified-translation",
-    "lang": "en",
-    "title": "Which official documents need a certified translation?",
-    "desc": "A diploma, a birth certificate or a contract: when do you need a certified translation?",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Home",
-        "href": "/en/"
-      },
-      {
-        "x": "Knowledge",
-        "href": "/en/knowledge/"
-      }
-    ],
-    "h1": "Which official documents need a certified translation?",
-    "lead": "A diploma, a birth certificate or a contract: when do you need a certified translation? Learn the most common documents and check what the recipient requires and when an apostille or legalisation is needed as well.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Need a translation in this field?",
-      "p": "Send a document and within one working day you receive a quote with a deadline.",
-      "btn": "Request a quote",
-      "href": "/en/contact/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "When handling matters abroad or submitting foreign documents to Slovenian authorities, an ordinary translation is often not enough. The recipient may require a certified translation, which gives the document suitable linguistic credibility for use in an official procedure. This applies to employment, study, marriage, inheritance, setting up a company and many other life or business situations."
-          },
-          {
-            "t": "p",
-            "x": "A certified translation is not automatically needed for every official document. The requirements of the institution that will handle the document, the rules of the country of use and the purpose of the procedure are decisive. So before ordering, the most important thing is to check what kind of translation and what form of the document the recipient actually accepts."
-          },
-          {
-            "t": "h2",
-            "x": "What is a certified translation?"
-          },
-          {
-            "t": "p",
-            "x": "A certified translation, often also called a court-certified translation, is prepared in Slovenia by a court interpreter appointed for the relevant language. With their confirmation they declare that the translation matches the original. In the usual paper form, the translation is connected to the original, a certified copy or a copy of the document and bears a confirmation clause, signature and stamp of the court interpreter."
-          },
-          {
-            "t": "p",
-            "x": "Such a confirmation relates to the match between the translation and the source document, not to the authenticity of the document or the truth of its content. A certified translation is also not the same as a notarially certified copy: by certifying a transcript or copy, a notary confirms its conformity with the submitted document, not the linguistic correctness of a translation."
-          },
-          {
-            "t": "h2",
             "x": "Personal documents and documents on personal status"
           },
           {
@@ -12198,45 +11614,76 @@
           },
           {
             "t": "p",
-            "x": "A certified translation and certification of a document for use abroad are separate questions. An apostille certificate generally confirms the authenticity of the signature, the capacity of the signatory and, where needed, the seal or stamp on a public document, not its content. Where the relevant international arrangement does not apply, another form of legalisation may be needed; in some cases no certification is required at all."
+            "x": "A certified translation and certification of a document for use abroad are separate questions. For some documents, before use in another country, additional confirmation of the authenticity of the signature, the capacity of the signatory and, where necessary, the seal or stamp is required. Depending on the country and applicable international agreements, this may be an apostille certificate or another legalisation procedure. In some cases no additional certification is needed."
           },
           {
             "t": "p",
-            "x": "If an apostille is needed, it generally makes sense to obtain it before translation, so that the translation can capture its text too. Check the exact order and scope of certifications with the recipient, as requirements may concern the original document, the confirmation of the translation or both."
+            "x": "If you need an apostille, it generally makes sense to arrange this certificate first and then order the translation of the whole documentation, where the certificate also has to be translated. Nevertheless, check the order with the recipient. For certain public documents within the European Union, simplifications apply, and in some cases a multilingual standard form can reduce the need for translation. These options do not apply to all documents and all procedures."
           },
           {
             "t": "h2",
-            "x": "What to check before ordering?"
+            "x": "Will the translation of a Slovenian court interpreter be accepted abroad?"
+          },
+          {
+            "t": "p",
+            "x": "Not necessarily in every case. Countries regulate the position of sworn translators and court interpreters differently, and institutions may have special requirements for their appointment, the language of the certification statement or additional confirmations. Before ordering, therefore, check whether the recipient accepts a translation by a court interpreter appointed in Slovenia."
+          },
+          {
+            "t": "p",
+            "x": "The same applies to electronic submission. A scan of a paper certified translation is not necessarily equivalent to the original or to a suitably electronically signed document. If you submit documentation through an online portal, check the permitted form and any obligation to submit a paper copy afterwards."
+          },
+          {
+            "t": "h2",
+            "x": "How to prepare for the order"
+          },
+          {
+            "t": "p",
+            "x": "For a suitable quote and execution, give the translation company the complete, clearly legible document, including reverse sides, stamps, notes and annexes. Add the following information:"
           },
           {
             "t": "ul",
             "checks": false,
             "items": [
-              "Does the recipient require a certified translation, and does it accept the translation of a Slovenian court interpreter?",
-              "Into which language must the document be translated?",
-              "Must the original or a certified copy be submitted, or is a copy enough?",
-              "Are an apostille or legalisation needed?",
-              "Are there requirements on the age of the document, the number of copies or the electronic form?"
+              "the target language and the country and institution for which you need the translation;",
+              "the recipient’s instructions on certification, binding and the form of the document;",
+              "the deadline by which you must receive the translation and the number of copies needed;",
+              "whether you have the original, a certified copy or only an electronic image."
             ]
           },
           {
             "t": "p",
-            "x": "To prepare a quote, send the complete, legible document with all annexes, stamps and notes, and state the country, the institution and the purpose of use. At Amidas we can, on that basis, align the scope and execution of the translation. Always obtain final confirmation of the acceptability of the documentation from the authority conducting the procedure."
+            "x": "The price and production time depend on the volume, the language combination, the difficulty of the text, the number of copies and any additional tasks. When planning, also allow time for obtaining documents, certifications and delivery."
+          },
+          {
+            "t": "h2",
+            "x": "How long does it take?"
+          },
+          {
+            "t": "p",
+            "x": "Shorter documents are usually translated within a few working days. For urgent cases, agree on priority handling."
+          },
+          {
+            "t": "h2",
+            "x": "The most important step is checking the requirements"
+          },
+          {
+            "t": "p",
+            "x": "A court-certified translation provides formal confirmation that the translation matches the submitted document, but it does not replace other required certificates or certifications. The most reliable approach is therefore simple: first obtain clear instructions from the institution, then arrange the documents and order the appropriate form of translation. At Amidas, on the basis of the documentation and the instructions received, we can help align the execution of a certified translation with the requirements of your procedure."
           },
           {
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/translating-safety-data-sheets-sds-under-reach-and-clp/",
+                "href": "/en/knowledge/localizing-catalogues-and-product-data-sheets/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "Translating safety data sheets (SDS) under REACH and CLP"
+                "x": "Localizing catalogues and product data sheets"
               },
               {
-                "href": "/en/knowledge/why-postgraduate-theses-require-professional-translation/",
+                "href": "/en/knowledge/how-to-choose-a-court-interpreter-for-certified-translation/",
                 "dir": "next",
                 "lbl": "Next article",
-                "x": "Why postgraduate theses require professional translation"
+                "x": "How to choose a court interpreter for certified translation"
               }
             ]
           },
@@ -12255,10 +11702,10 @@
                 "meta": "Law and official documents"
               },
               {
-                "h": "Apostille and certification of documents for use abroad",
-                "p": "When you need an apostille, when a certification is enough and how the procedure for using documents abroad works.",
-                "href": "/en/knowledge/apostille-and-document-certification-abroad/",
-                "more": "Apostille and certification of documents for use abroad",
+                "h": "A certified translation for use abroad: what to check?",
+                "p": "Will your court-certified translation be valid abroad? Before ordering, check the recipient’s requirements, the form of documents and the need for an apostille or legalisation, and reduce the risk of rejection, extra costs and delays.",
+                "href": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/",
+                "more": "A certified translation for use abroad: what to check?",
                 "meta": "Law and official documents"
               },
               {
@@ -12277,7 +11724,7 @@
         ]
       }
     ],
-    "alt": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod"
+    "alt": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete"
   },
   {
     "path": "/en/knowledge/why-postgraduate-theses-require-professional-translation",
@@ -12350,10 +11797,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/which-official-documents-need-a-certified-translation/",
+                "href": "/en/knowledge/translating-safety-data-sheets-sds-under-reach-and-clp/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "Which official documents need a certified translation?"
+                "x": "Translating safety data sheets (SDS) under REACH and CLP"
               },
               {
                 "href": "/en/knowledge/translating-medical-records-for-treatment-abroad/",
@@ -14490,7 +13937,7 @@
               },
               {
                 "h": "Certification when an authority requires it",
-                "p": "When an authority or institution requires an officially valid translation, we involve a court interpreter. More on the page <a href=\"/en/services/certified-translation/\">certified translation</a> and in the article <a href=\"/en/knowledge/apostille-and-document-certification-abroad/\">Apostille and certification of documents abroad</a>."
+                "p": "When an authority or institution requires an officially valid translation, we involve a court interpreter. More on the page <a href=\"/en/services/certified-translation/\">certified translation</a> and in the article <a href=\"/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/\">Apostille and certification of documents abroad</a>."
               },
               {
                 "h": "Confidentiality",
@@ -20887,13 +20334,6 @@
                 "meta": "Pravo in uradni dokumenti"
               },
               {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
                 "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
                 "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
                 "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
@@ -23795,7 +23235,7 @@
         {
           "h": "Apostille in overitev dokumentov",
           "p": "",
-          "href": "/znanje/apostille-in-overitev-dokumentov/"
+          "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/"
         },
         {
           "h": "Upravljanje terminologije",
@@ -23849,7 +23289,7 @@
               },
               {
                 "h": "Overitev, kadar jo zahteva organ",
-                "p": "Kadar organ ali ustanova zahteva uradno veljaven prevod, vključimo sodnega tolmača. Več na strani <a href=\"/storitve/sodni-prevodi/\">sodni prevodi</a> in v članku <a href=\"/znanje/apostille-in-overitev-dokumentov/\">Apostille in overitev dokumentov za tujino</a>."
+                "p": "Kadar organ ali ustanova zahteva uradno veljaven prevod, vključimo sodnega tolmača. Več na strani <a href=\"/storitve/sodni-prevodi/\">sodni prevodi</a> in v članku <a href=\"/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/\">Apostille in overitev dokumentov za tujino</a>."
               },
               {
                 "h": "Zaupnost",
@@ -28815,13 +28255,6 @@
                 "arm": "1 min branja"
               },
               {
-                "h": "Za katere uradne dokumente potrebujete sodni prevod?",
-                "p": "Diploma, rojstni list ali pogodba: kdaj potrebujete sodni prevod? Spoznajte najpogostejše listine in preverite, kaj zahteva prejemnik ter kdaj sta potrebna še apostille ali legalizacija.",
-                "href": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod/",
-                "art": "Pravo in uradni dokumenti",
-                "arm": "4 min branja"
-              },
-              {
                 "h": "Večjezična spletna mesta javnih ustanov",
                 "p": "Občine, muzeji, knjižnice in zavodi: kako postaviti in vzdrževati večjezično spletno mesto brez visokih stroškov.",
                 "href": "/znanje/dvojezicne-objave-javnih-zavodov/",
@@ -28917,13 +28350,6 @@
                 "p": "API dokumentacija, priročniki za administratorje in uporabniška navodila — zakaj tehniški prevod zahteva razumevanje tehnologije.",
                 "href": "/znanje/tehnicna-dokumentacija-it/",
                 "art": "IT, programska oprema in lokalizacija",
-                "arm": "1 min branja"
-              },
-              {
-                "h": "Prevod sodnih odločb in uradnih listin",
-                "p": "Sodne odločbe, rojstni listi, potrdila o nekaznovanosti – uradni dokumenti zahtevajo sodni prevod z žigom.",
-                "href": "/znanje/prevod-sodnih-odlocb-in-izkaznic/",
-                "art": "Pravo in uradni dokumenti",
                 "arm": "1 min branja"
               },
               {
@@ -29207,13 +28633,6 @@
                 "arm": "4 min branja"
               },
               {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "art": "Pravo in uradni dokumenti",
-                "arm": "4 min branja"
-              },
-              {
                 "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
                 "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
                 "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
@@ -29260,13 +28679,6 @@
                 "p": "Ime, slogan in ton znamke morajo delovati v vsakem jeziku. Kako preveriti in prilagoditi znamko pred vstopom na nov trg.",
                 "href": "/znanje/blagovna-znamka-na-tujem-trgu/",
                 "art": "Marketing, turizem in kultura",
-                "arm": "1 min branja"
-              },
-              {
-                "h": "Apostille in overitev dokumentov za tujino",
-                "p": "Kdaj potrebujete apostille, kdaj zadošča overitev, in kako poteka postopek za uporabo dokumentov v tujini.",
-                "href": "/znanje/apostille-in-overitev-dokumentov/",
-                "art": "Pravo in uradni dokumenti",
                 "arm": "1 min branja"
               },
               {
@@ -29437,129 +28849,6 @@
       }
     ],
     "alt": "/en/knowledge/localizing-developer-documentation-and-apis"
-  },
-  {
-    "path": "/znanje/apostille-in-overitev-dokumentov",
-    "lang": "sl",
-    "title": "Apostille in overitev dokumentov za tujino",
-    "desc": "Apostille in legalizacija dokumentov za tujino: kdaj je potrebna, kako poteka postopek in kdo jo izda.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Domov",
-        "href": "/"
-      },
-      {
-        "x": "Znanje",
-        "href": "/znanje/"
-      }
-    ],
-    "h1": "Apostille in overitev dokumentov za tujino",
-    "lead": "Kdaj potrebujete apostille, kdaj zadošča overitev, in kako poteka postopek za uporabo dokumentov v tujini.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Potrebujete prevod s tega področja?",
-      "p": "Pošljite dokument in v enem delovnem dnevu prejmete ponudbo z rokom in ceno.",
-      "btn": "Pošljite povpraševanje",
-      "href": "/kontakt/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Dokument, ki ga nameravate uporabiti v tujini, pogosto potrebuje dodatno overitev. Od države in vrste dokumenta pa je odvisno, katero."
-          },
-          {
-            "t": "h2",
-            "x": "Apostille"
-          },
-          {
-            "t": "p",
-            "x": "Za države, ki so podpisnice Haaške konvencije, se javni dokumenti overijo z apostille žigom."
-          },
-          {
-            "t": "h2",
-            "x": "Polna legalizacija"
-          },
-          {
-            "t": "p",
-            "x": "Za države izven Haaške konvencije je potrebna polna legalizacija – overitev preko ministrstev in konzulata ciljne države. Postopek traja dlje."
-          },
-          {
-            "t": "h2",
-            "x": "Kako vam pomagamo"
-          },
-          {
-            "t": "ul",
-            "checks": true,
-            "items": [
-              "Preverimo, kakšno overitev ciljna država zahteva",
-              "Prevod pripravi sodni tolmač",
-              "Po dogovoru poskrbimo tudi za apostille"
-            ]
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/znanje/prevod-pogodb-kaj-paziti/",
-                "dir": "prev",
-                "lbl": "Prejšnji članek",
-                "x": "Prevod pogodb: na kaj morate paziti"
-              },
-              {
-                "href": "/znanje/prevod-sodnih-odlocb-in-izkaznic/",
-                "dir": "next",
-                "lbl": "Naslednji članek",
-                "x": "Prevod sodnih odločb in uradnih listin"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Sorodni članki"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-                "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-                "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-                "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-                "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "meta": "Pravo in uradni dokumenti"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/en/knowledge/apostille-and-document-certification-abroad"
   },
   {
     "path": "/znanje/avtomobilska-industrija-prevod",
@@ -31003,12 +30292,6 @@
             "t": "pager",
             "items": [
               {
-                "href": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod/",
-                "dir": "prev",
-                "lbl": "Prejšnji članek",
-                "x": "Za katere uradne dokumente potrebujete sodni prevod?"
-              },
-              {
                 "href": "/znanje/kibernetska-varnost-prevod/",
                 "dir": "next",
                 "lbl": "Naslednji članek",
@@ -31528,13 +30811,6 @@
                 "meta": "Pravo in uradni dokumenti"
               },
               {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
                 "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
                 "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
                 "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
@@ -31926,8 +31202,8 @@
   {
     "path": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete",
     "lang": "sl",
-    "title": "Kaj je sodni prevod in kdaj ga potrebujete?",
-    "desc": "Kaj je sodni prevod in kdaj ga potrebujete? Spoznajte vlogo sodnega tolmača, zahteve za uradne dokumente in nasvete za naročilo prevoda.",
+    "title": "Sodni prevod: kaj je, za katere dokumente in kdaj ga potrebujete",
+    "desc": "Kaj je sodni prevod, za katere uradne listine ga potrebujete (osebne, študijske, sodne, poslovne), kaj potrjuje sodni tolmač, rok in naročilo.",
     "kind": "art",
     "crumbs": [
       {
@@ -31939,7 +31215,7 @@
         "href": "/znanje/"
       }
     ],
-    "h1": "Kaj je sodni prevod in kdaj ga potrebujete?",
+    "h1": "Sodni prevod: kaj je, za katere dokumente in kdaj ga potrebujete",
     "lead": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
     "chips": [],
     "stats": [],
@@ -32000,6 +31276,38 @@
                 "p": "Sodno overjeni prevodi se uporabljajo predvsem pri uradnih postopkih, v katerih je treba predložiti dokumente v drugem jeziku. Med pogostimi primeri so:"
               },
               {
+                "h": "Osebne listine in dokumenti o osebnem stanju",
+                "ps": [
+                  "izpiski iz matičnega registra o rojstvu, sklenjeni zakonski zvezi ali smrti;",
+                  "potrdila o samskem stanu, državljanstvu ali prebivališču;",
+                  "odločbe o razvezi zakonske zveze in listine o spremembi osebnega imena;",
+                  "potrdila iz kazenske evidence in druga zahtevana dokazila.",
+                  "Pri nekaterih javnih listinah, ki krožijo med državami članicami EU, veljajo poenostavitve. Večjezični standardni obrazec, priložen ustrezni listini, lahko pod predpisanimi pogoji odpravi potrebo po prevodu. To ni splošna izjema za vse dokumente, zato je treba preveriti, ali poenostavitev velja za konkretno listino in postopek."
+                ],
+                "p": "Sodni prevodi osebnih listin so pogosti pri urejanju prebivanja, državljanstva, poroke ali družinskih razmerij v drugi državi. Organ jih lahko zahteva tudi, kadar je treba v Sloveniji dokazovati dejstva, vpisana v tujih uradnih evidencah. Med takšne dokumente sodijo:"
+              },
+              {
+                "h": "Dokumenti za študij in zaposlitev",
+                "ps": [
+                  "Za začetno prijavo na delovno mesto lahko zadostuje običajen prevod, medtem ko je v postopku priznavanja izobrazbe zahtevana drugačna oblika. Sodni prevod sam po sebi ne pomeni priznanja izobrazbe ali dovoljenja za opravljanje poklica; je le del dokumentacije, o kateri odloča pristojni organ."
+                ],
+                "p": "Izobraževalne ustanove, delodajalci in organi za priznavanje poklicnih kvalifikacij lahko zahtevajo sodne prevode diplom, spričeval, prilog k diplomi, potrdil o opravljenih izpitih ter dokazil o strokovnih usposabljanjih. Pri nekaterih poklicih so lahko potrebni tudi prevodi licenc, potrdil o strokovnem izpitu ali dokazil o delovnih izkušnjah."
+              },
+              {
+                "h": "Sodne, upravne in notarske listine",
+                "ps": [
+                  "Pri teh besedilih je posebej pomembna dosledna pravna terminologija. Navidezno podoben izraz lahko v drugem pravnem sistemu označuje drugačen institut. Prevod mora zato ohraniti pomen izhodiščnega dokumenta, vključno z omejitvami, roki, navedbami organov in morebitnimi zaznamki o pravnomočnosti ali izvršljivosti."
+                ],
+                "p": "V čezmejnih pravnih postopkih se pogosto prevajajo sodbe, sklepi, odločbe upravnih organov, pooblastila, notarski zapisi in dedne listine. Sodišče ali drug organ lahko zahteva sodni prevod tudi za pogodbe, korespondenco in druga dokazila, če so sestavljena v tujem jeziku in pomembna za odločanje."
+              },
+              {
+                "h": "Poslovna dokumentacija in listine podjetij",
+                "ps": [
+                  "Tudi za računovodske izkaze, davčna potrdila ali pogodbe lahko prejemnik zahteva sodni prevod. Vendar poslovna uporaba sama po sebi še ne pomeni, da je ta obvezen. Za notranjo presojo ali pogajanja je pogosto primeren strokovni prevod brez sodne overitve."
+                ],
+                "p": "Podjetja sodne prevode pogosto potrebujejo pri ustanavljanju družbe v tujini, odpiranju poslovnega računa, sodelovanju na javnem razpisu ali dokazovanju pooblastil zastopnikov. Značilni dokumenti so izpiski iz poslovnega oziroma sodnega registra, akti o ustanovitvi, družbene pogodbe, sklepi organov družbe ter pooblastila."
+              },
+              {
                 "h": "Ali potrebujete tudi apostille ali legalizacijo?",
                 "ps": [
                   "Če potrebujete apostille, je praviloma smiselno najprej urediti to potrdilo in nato naročiti prevod celotne dokumentacije, kadar mora biti prevedeno tudi potrdilo. Vrstni red vseeno preverite pri prejemniku. Pri določenih javnih listinah znotraj Evropske unije veljajo poenostavitve, v nekaterih primerih pa lahko večjezični standardni obrazec zmanjša potrebo po prevodu. Te možnosti ne veljajo za vse dokumente in vse postopke."
@@ -32025,28 +31333,20 @@
                 "p": "Za ustrezno ponudbo in izvedbo prevajalskemu podjetju posredujte celoten, dobro berljiv dokument, vključno s hrbtnimi stranmi, žigi, zaznamki in prilogami. Dodajte naslednje podatke:"
               },
               {
-                "h": "Najpomembnejši korak je preverjanje zahtev",
-                "p": "Sodno overjeni prevod zagotavlja formalno potrditev ujemanja prevoda s predloženim dokumentom, ne nadomesti pa drugih zahtevanih potrdil ali overitev. Najzanesljivejši pristop je zato preprost: najprej pridobite jasna navodila ustanove, nato uredite listine in naročite ustrezno obliko prevoda. Pri Amidasu lahko na podlagi dokumentacije in prejetih navodil pomagamo uskladiti izvedbo sodnega prevoda z zahtevami vašega postopka."
+                "h": "Koliko časa traja izdelava?",
+                "ps": [
+                  "Krajše listine običajno prevedemo v nekaj delovnih dneh. Za nujne primere se dogovorite za prioritetno obravnavo."
+                ]
               },
               {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
+                "h": "Najpomembnejši korak je preverjanje zahtev",
+                "p": "Sodno overjeni prevod zagotavlja formalno potrditev ujemanja prevoda s predloženim dokumentom, ne nadomesti pa drugih zahtevanih potrdil ali overitev. Najzanesljivejši pristop je zato preprost: najprej pridobite jasna navodila ustanove, nato uredite listine in naročite ustrezno obliko prevoda. Pri Amidasu lahko na podlagi dokumentacije in prejetih navodil pomagamo uskladiti izvedbo sodnega prevoda z zahtevami vašega postopka."
               },
               {
                 "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
                 "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
                 "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
                 "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Za katere uradne dokumente potrebujete sodni prevod?",
-                "p": "Diploma, rojstni list ali pogodba: kdaj potrebujete sodni prevod? Spoznajte najpogostejše listine in preverite, kaj zahteva prejemnik ter kdaj sta potrebna še apostille ali legalizacija.",
-                "href": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod/",
-                "more": "Za katere uradne dokumente potrebujete sodni prevod?",
                 "meta": "Pravo in uradni dokumenti"
               }
             ],
@@ -32059,143 +31359,6 @@
       }
     ],
     "alt": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it"
-  },
-  {
-    "path": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda",
-    "lang": "sl",
-    "title": "Kaj potrebujemo za vezavo sodnega prevoda?",
-    "desc": "Kaj potrebujete za vezavo sodnega prevoda: izvirnik, overjeno kopijo ali sken? Preverite zahteve prejemnika in pravočasno pripravite dokumentacijo.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Domov",
-        "href": "/"
-      },
-      {
-        "x": "Znanje",
-        "href": "/znanje/"
-      }
-    ],
-    "h1": "Kaj potrebujemo za vezavo sodnega prevoda?",
-    "lead": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Potrebujete prevod s tega področja?",
-      "p": "Pošljite dokument in v enem delovnem dnevu prejmete ponudbo z rokom in ceno.",
-      "btn": "Pošljite povpraševanje",
-      "href": "/kontakt/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "h2",
-            "x": "Kaj potrebujemo za vezavo sodnega prevoda?"
-          },
-          {
-            "t": "p",
-            "x": "Pri naročanju sodnega prevoda ni pomembno le, v kateri jezik potrebujete prevod. Pred začetkom je treba preveriti tudi, kateri dokument bo priložen prevodu in v kakšni obliki ga zahteva ustanova, pri kateri ga boste uporabili. Od tega je odvisno, ali za pripravo zadostuje sken ali pa boste morali predložiti izvirnik oziroma overjeno kopijo."
-          },
-          {
-            "t": "p",
-            "x": "Pravočasno preverjanje teh zahtev pomaga preprečiti dodatne stroške, ponovno vezavo in zamude pri oddaji dokumentacije. V nadaljevanju pojasnjujemo, kaj pripraviti in na kaj biti pozoren pri naročanju."
-          },
-          {
-            "t": "cards",
-            "items": [
-              {
-                "h": "Kaj pomeni vezava sodnega prevoda?",
-                "ps": [
-                  "Vezava omogoča jasno povezavo med prevedenim besedilom in dokumentom, na katerega se prevod nanaša. Sama po sebi pa ne potrjuje pristnosti izvorne listine. Prav tako sodni prevod ne nadomesti morebitne zahtevane overitve listine ali potrditve z žigom apostille."
-                ],
-                "p": "Sodni prevod pripravi in potrdi sodni tolmač, imenovan za ustrezni jezik. Pri običajni fizični izvedbi so prevod, priloženi izvirnik ali njegova reprodukcija ter izjava sodnega tolmača povezani v celoto. Tolmač prevod opremi s predpisanimi elementi, med katerimi so njegova potrditev, podpis in žig."
-              },
-              {
-                "h": "Izvirnik, overjena kopija ali navadna kopija?",
-                "ps": [
-                  "vezavo z izvirnikom: prevodu je priložena izvirna listina. Pred oddajo preverite, ali jo lahko namenite takšni uporabi in ali jo boste pozneje potrebovali samostojno.",
-                  "vezavo z overjeno kopijo: prevodu je priložena kopija, katere skladnost z izvirnikom potrdi pristojni organ oziroma pooblaščena oseba. Preveriti je treba tudi, katero overitev prejemnik priznava.",
-                  "vezavo z navadno kopijo oziroma izpisom skena: kadar prejemnik to dopušča, se prevod lahko pripravi in zveže s takšno reprodukcijo dokumenta.",
-                  "Pomembna je razlika med overjeno kopijo dokumenta in sodno overjenim prevodom. Sodni tolmač s potrditvijo prevoda ne spremeni priložene navadne kopije v overjeno kopijo izvirnika. Če ustanova zahteva oboje, je treba urediti oba koraka."
-                ],
-                "p": "Ključno vprašanje je, na katero podlago naj bo sodni prevod vezan. Zahteve določa prejemnik dokumentacije, zato ni enega pravila, ki bi veljalo za vse postopke in države. Ustanovo vprašajte, katero od naslednjih možnosti sprejema:"
-              },
-              {
-                "h": "Kakšen sken potrebujemo za pripravo prevoda?",
-                "ps": [
-                  "Posebej pomembna je berljivost imen, datumov, številk dokumentov, podpisnih oznak in žigov. Fotografije so lahko uporabne, vendar naj bodo posnete naravnost, brez senc in bleščanja. Dokumentov pred pošiljanjem ne obrezujte tako, da bi odstranili podatke, ki se vam zdijo nepomembni; tudi ti so lahko del prevoda.",
-                  "Če bo prevod vezan na izvirnik ali overjeno kopijo, bo treba ustrezno fizično listino dostaviti pred končno vezavo. Poslani sken naj ustreza prav tistemu dokumentu, ki ga boste dostavili."
-                ],
-                "p": "Za pregled dokumentacije, pripravo ponudbe in pogosto tudi začetek prevajanja lahko pošljete kakovosten sken. Ta mora biti barven, dobro berljiv in popoln, brez odrezanih robov, manjkajočih strani ali prekritih podatkov. Zajeti mora tudi hrbtno stran, če vsebuje zaznamke, žige ali druge informacije."
-              },
-              {
-                "h": "Kdaj je treba urediti apostille ali drugo overitev?",
-                "ps": [
-                  "Če mora biti apostille na izvorni listini in preveden skupaj z njo, ga praviloma uredite pred prevajanjem. S tem omogočite, da prevod zajame tudi besedilo potrditve. Če prejemnik zahteva še posebno overitev podpisa sodnega tolmača, gre za ločen korak. Zaporedje zato preverite pred naročilom, ne šele ob prevzemu prevoda."
-                ],
-                "p": "Pri uporabi javnih listin v tujini je lahko potrebna dodatna potrditev njihove pristnosti, na primer apostille ali druga oblika legalizacije. Zahteva je odvisna od vrste listine, države uporabe, veljavnih mednarodnih pravil in konkretnega postopka. Za nekatere listine veljajo izjeme, zato dodatna overitev ni vedno potrebna."
-              },
-              {
-                "h": "Katere podatke sporočiti ob naročilu?",
-                "ps": [
-                  "ciljni jezik ter državo in ustanovo, pri kateri boste prevod predložili,",
-                  "zahteve prejemnika glede izvirnika, kopije, overitev in oblike oddaje,",
-                  "število potrebnih izvodov sodnega prevoda,",
-                  "rok, do katerega morate dokumentacijo prejeti oziroma oddati,",
-                  "želeni način prevzema in naslov za dostavo, če potrebujete pošiljanje,",
-                  "morebitni predpisani zapis osebnih imen, na primer zapis iz potnega lista pri prenosu iz druge pisave.",
-                  "Če imate pisna navodila ustanove, jih priložite povpraševanju. Tako je lažje prepoznati posebnosti in se izogniti napačnim predpostavkam. Pri načrtovanju roka upoštevajte tudi čas za pridobitev overitev, dostavo listin in pošiljanje končnega prevoda."
-                ],
-                "p": "Za ustrezno pripravo sodnega prevoda poleg dokumentacije posredujte še osnovne informacije o njegovi uporabi:"
-              },
-              {
-                "h": "Ali zadostuje elektronski sodni prevod?",
-                "p": "Elektronsko poslan sken fizično podpisanega sodnega prevoda ni isto kot elektronski sodni prevod, podpisan z ustreznim elektronskim podpisom. Sprejemljivost posamezne oblike je odvisna od prejemnika in postopka. Če dokumentacijo oddajate prek spletnega portala, preverite, ali zadostuje sken, zahtevajo elektronsko podpisan dokument ali morate naknadno dostaviti tudi fizični izvod."
-              },
-              {
-                "h": "Pred vezavo preverite zahteve, po njej ohranite celoto",
-                "ps": [
-                  "Že zvezanega sodnega prevoda ne razvezujte in iz njega ne odstranjujte listov. Če potrebujete dodatni izvod ali spremembo priložene dokumentacije, se posvetujte z izvajalcem, saj je lahko potrebna nova priprava oziroma potrditev prevoda."
-                ],
-                "p": "Najzanesljivejši začetek je jasen odgovor ustanove, ki bo prevod prejela: kateri dokument potrebuje, s katerimi overitvami in v kakšni obliki. Pri Amidasu lahko na podlagi teh navodil in pregleda dokumentacije uskladimo pripravo prevoda ter potrebno podlago za vezavo."
-              },
-              {
-                "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-                "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-                "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-                "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-                "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Za katere uradne dokumente potrebujete sodni prevod?",
-                "p": "Diploma, rojstni list ali pogodba: kdaj potrebujete sodni prevod? Spoznajte najpogostejše listine in preverite, kaj zahteva prejemnik ter kdaj sta potrebna še apostille ali legalizacija.",
-                "href": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod/",
-                "more": "Za katere uradne dokumente potrebujete sodni prevod?",
-                "meta": "Pravo in uradni dokumenti"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/en/knowledge/what-do-we-need-to-bind-a-certified-translation"
   },
   {
     "path": "/znanje/kako-izbrati-pravo-prevajalsko-agencijo-za-svoje-podjetje",
@@ -32336,13 +31499,6 @@
                 "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
                 "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
                 "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
                 "meta": "Pravo in uradni dokumenti"
               },
               {
@@ -35075,10 +34231,10 @@
                 "x": "Posebnosti slovenske medicinske terminologije"
               },
               {
-                "href": "/znanje/apostille-in-overitev-dokumentov/",
+                "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
                 "dir": "next",
                 "lbl": "Naslednji članek",
-                "x": "Apostille in overitev dokumentov za tujino"
+                "x": "Prevod sodnih odločb in uradnih listin"
               }
             ]
           },
@@ -35094,13 +34250,6 @@
                 "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
                 "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
                 "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
                 "meta": "Pravo in uradni dokumenti"
               },
               {
@@ -35367,130 +34516,6 @@
       }
     ],
     "alt": "/en/knowledge/translating-research-applications-and-project-proposals"
-  },
-  {
-    "path": "/znanje/prevod-sodnih-odlocb-in-izkaznic",
-    "lang": "sl",
-    "title": "Prevod sodnih odločb in uradnih listin",
-    "desc": "Sodni prevodi uradnih listin: rojstni listi, potrdila, sodne odločbe — kaj zahtevajo organi in kako poteka postopek.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Domov",
-        "href": "/"
-      },
-      {
-        "x": "Znanje",
-        "href": "/znanje/"
-      }
-    ],
-    "h1": "Prevod sodnih odločb in uradnih listin",
-    "lead": "Sodne odločbe, rojstni listi, potrdila o nekaznovanosti – uradni dokumenti zahtevajo sodni prevod z žigom.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Potrebujete prevod s tega področja?",
-      "p": "Pošljite dokument in v enem delovnem dnevu prejmete ponudbo z rokom in ceno.",
-      "btn": "Pošljite povpraševanje",
-      "href": "/kontakt/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Uradne listine – rojstni, poročni, smrtni listi, potrdila o nekaznovanosti, sodne odločbe, izpiski iz registrov – se za uradne namene prevajajo le s sodnim prevodom."
-          },
-          {
-            "t": "h2",
-            "x": "Kaj je sodni prevod"
-          },
-          {
-            "t": "p",
-            "x": "Sodni prevod prevede sodni tolmač, prevod trajno poveže z izvirnikom in potrdi z uradnim žigom in izjavo. Tako ima overjen prevod pred organi enako veljavo kot izvirnik."
-          },
-          {
-            "t": "h2",
-            "x": "Najpogostejši dokumenti"
-          },
-          {
-            "t": "ul",
-            "checks": true,
-            "items": [
-              "Rojstni, poročni in smrtni listi",
-              "Potrdila o nekaznovanosti in stalnem prebivališču",
-              "Sodne odločbe in izpiski iz sodnega registra",
-              "Diplome in spričevala za priznavanje izobrazbe"
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Roki"
-          },
-          {
-            "t": "p",
-            "x": "Krajše listine običajno prevedemo v nekaj delovnih dneh. Za nujne primere se dogovorite za prioritetno obravnavo."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/znanje/apostille-in-overitev-dokumentov/",
-                "dir": "prev",
-                "lbl": "Prejšnji članek",
-                "x": "Apostille in overitev dokumentov za tujino"
-              },
-              {
-                "href": "/znanje/gdpr-in-prevajanje-osebnih-podatkov/",
-                "dir": "next",
-                "lbl": "Naslednji članek",
-                "x": "GDPR in prevajanje: varnost osebnih podatkov"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Sorodni članki"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-                "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-                "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-                "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-                "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "meta": "Pravo in uradni dokumenti"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/en/knowledge/translating-court-decisions-and-official-documents"
   },
   {
     "path": "/znanje/prevod-spletne-strani-seo-in-kljucne-besede",
@@ -36994,8 +36019,8 @@
   {
     "path": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti",
     "lang": "sl",
-    "title": "Sodno overjen prevod za tujino: kaj preveriti",
-    "desc": "Potrebujete sodno overjen prevod za tujino? Preverite zahteve prejemnika, potrebo po apostillu in ustrezno obliko dokumentov pred naročilom.",
+    "title": "Sodno overjen prevod za tujino: apostille, vezava in priprava",
+    "desc": "Kako pripraviti sodno overjen prevod za uporabo v tujini: zahteve prejemnika, apostille in legalizacija, vezava, izvirnik ali sken ter elektronski prevod.",
     "kind": "art",
     "crumbs": [
       {
@@ -37007,7 +36032,7 @@
         "href": "/znanje/"
       }
     ],
-    "h1": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
+    "h1": "Sodno overjen prevod za tujino: apostille, vezava in priprava",
     "lead": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
     "chips": [],
     "stats": [],
@@ -37083,6 +36108,41 @@
                 "p": "Preden pošljete dokument v prevod, preverite, ali je popoln, čitljiv in dovolj nov za predvideni postopek. To je posebej pomembno pri potrdilih o nekaznovanosti, izpiskih iz registrov in drugih listinah, za katere prejemnik določi časovno omejitev. Preverite tudi hrbtne strani, priloge, žige in naknadne zaznamke."
               },
               {
+                "h": "Kaj pomeni vezava sodnega prevoda?",
+                "ps": [
+                  "Vezava omogoča jasno povezavo med prevedenim besedilom in dokumentom, na katerega se prevod nanaša. Sama po sebi pa ne potrjuje pristnosti izvorne listine. Prav tako sodni prevod ne nadomesti morebitne zahtevane overitve listine ali potrditve z žigom apostille."
+                ],
+                "p": "Sodni prevod pripravi in potrdi sodni tolmač, imenovan za ustrezni jezik. Pri običajni fizični izvedbi so prevod, priloženi izvirnik ali njegova reprodukcija ter izjava sodnega tolmača povezani v celoto. Tolmač prevod opremi s predpisanimi elementi, med katerimi so njegova potrditev, podpis in žig."
+              },
+              {
+                "h": "Izvirnik, overjena kopija ali navadna kopija?",
+                "ps": [
+                  "vezavo z izvirnikom: prevodu je priložena izvirna listina. Pred oddajo preverite, ali jo lahko namenite takšni uporabi in ali jo boste pozneje potrebovali samostojno.",
+                  "vezavo z overjeno kopijo: prevodu je priložena kopija, katere skladnost z izvirnikom potrdi pristojni organ oziroma pooblaščena oseba. Preveriti je treba tudi, katero overitev prejemnik priznava.",
+                  "vezavo z navadno kopijo oziroma izpisom skena: kadar prejemnik to dopušča, se prevod lahko pripravi in zveže s takšno reprodukcijo dokumenta.",
+                  "Pomembna je razlika med overjeno kopijo dokumenta in sodno overjenim prevodom. Sodni tolmač s potrditvijo prevoda ne spremeni priložene navadne kopije v overjeno kopijo izvirnika. Če ustanova zahteva oboje, je treba urediti oba koraka."
+                ],
+                "p": "Ključno vprašanje je, na katero podlago naj bo sodni prevod vezan. Zahteve določa prejemnik dokumentacije, zato ni enega pravila, ki bi veljalo za vse postopke in države. Ustanovo vprašajte, katero od naslednjih možnosti sprejema:"
+              },
+              {
+                "h": "Kakšen sken potrebujemo za pripravo prevoda?",
+                "ps": [
+                  "Posebej pomembna je berljivost imen, datumov, številk dokumentov, podpisnih oznak in žigov. Fotografije so lahko uporabne, vendar naj bodo posnete naravnost, brez senc in bleščanja. Dokumentov pred pošiljanjem ne obrezujte tako, da bi odstranili podatke, ki se vam zdijo nepomembni; tudi ti so lahko del prevoda.",
+                  "Če bo prevod vezan na izvirnik ali overjeno kopijo, bo treba ustrezno fizično listino dostaviti pred končno vezavo. Poslani sken naj ustreza prav tistemu dokumentu, ki ga boste dostavili."
+                ],
+                "p": "Za pregled dokumentacije, pripravo ponudbe in pogosto tudi začetek prevajanja lahko pošljete kakovosten sken. Ta mora biti barven, dobro berljiv in popoln, brez odrezanih robov, manjkajočih strani ali prekritih podatkov. Zajeti mora tudi hrbtno stran, če vsebuje zaznamke, žige ali druge informacije."
+              },
+              {
+                "h": "Ali zadostuje elektronski sodni prevod?",
+                "p": "Elektronsko poslan sken fizično podpisanega sodnega prevoda ni isto kot elektronski sodni prevod, podpisan z ustreznim elektronskim podpisom. Sprejemljivost posamezne oblike je odvisna od prejemnika in postopka. Če dokumentacijo oddajate prek spletnega portala, preverite, ali zadostuje sken, zahtevajo elektronsko podpisan dokument ali morate naknadno dostaviti tudi fizični izvod."
+              },
+              {
+                "h": "Polna legalizacija: za države izven Haaške konvencije",
+                "ps": [
+                  "Za države izven Haaške konvencije je potrebna polna legalizacija – overitev preko ministrstev in konzulata ciljne države. Postopek traja dlje."
+                ]
+              },
+              {
                 "h": "Uskladite imena, terminologijo in roke",
                 "ps": [
                   "Pri načrtovanju roka upoštevajte pridobivanje listin, morebitne overitve, prevajanje in dostavo. Če potrebujete več overjenih izvodov, to navedite že ob naročilu. Naknadno dodan apostille ali manjkajoča stran lahko zahtevata dopolnitev prevoda in novo vezavo."
@@ -37101,20 +36161,6 @@
                 "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
                 "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
                 "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Za katere uradne dokumente potrebujete sodni prevod?",
-                "p": "Diploma, rojstni list ali pogodba: kdaj potrebujete sodni prevod? Spoznajte najpogostejše listine in preverite, kaj zahteva prejemnik ter kdaj sta potrebna še apostille ali legalizacija.",
-                "href": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod/",
-                "more": "Za katere uradne dokumente potrebujete sodni prevod?",
                 "meta": "Pravo in uradni dokumenti"
               }
             ],
@@ -38249,144 +37295,6 @@
       }
     ],
     "alt": "/en/knowledge/translating-safety-data-sheets-sds-under-reach-and-clp"
-  },
-  {
-    "path": "/znanje/za-katere-uradne-dokumente-potrebujete-sodni-prevod",
-    "lang": "sl",
-    "title": "Za katere dokumente potrebujete sodni prevod?",
-    "desc": "Preverite, za katere uradne dokumente potrebujete sodni prevod in kdaj ga zahtevajo sodišča, upravne enote ter druge ustanove.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Domov",
-        "href": "/"
-      },
-      {
-        "x": "Znanje",
-        "href": "/znanje/"
-      }
-    ],
-    "h1": "Za katere uradne dokumente potrebujete sodni prevod?",
-    "lead": "Diploma, rojstni list ali pogodba: kdaj potrebujete sodni prevod? Spoznajte najpogostejše listine in preverite, kaj zahteva prejemnik ter kdaj sta potrebna še apostille ali legalizacija.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Potrebujete prevod s tega področja?",
-      "p": "Pošljite dokument in v enem delovnem dnevu prejmete ponudbo z rokom in ceno.",
-      "btn": "Pošljite povpraševanje",
-      "href": "/kontakt/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "h2",
-            "x": "Za katere uradne dokumente potrebujete sodni prevod?"
-          },
-          {
-            "t": "p",
-            "x": "Pri urejanju zadev v tujini ali predložitvi tujih listin slovenskim organom navaden prevod pogosto ne zadostuje. Prejemnik lahko zahteva sodni prevod, ki dokumentu zagotavlja ustrezno jezikovno verodostojnost za uporabo v uradnem postopku. To velja pri zaposlovanju, študiju, sklepanju zakonske zveze, dedovanju, ustanavljanju podjetja in številnih drugih življenjskih ali poslovnih situacijah."
-          },
-          {
-            "t": "p",
-            "x": "Sodni prevod ni samodejno potreben za vsak uradni dokument. Odločilne so zahteve ustanove, ki bo listino obravnavala, pravila države uporabe in namen postopka. Zato je pred naročilom najpomembneje preveriti, kakšen prevod in katero obliko dokumenta prejemnik dejansko sprejema."
-          },
-          {
-            "t": "cards",
-            "items": [
-              {
-                "h": "Kaj je sodni prevod?",
-                "ps": [
-                  "Takšna potrditev se nanaša na ujemanje prevoda z izhodiščnim dokumentom, ne pa na pristnost dokumenta ali resničnost njegove vsebine. Sodni prevod prav tako ni enak notarsko overjeni kopiji: notar z overitvijo prepisa oziroma kopije potrjuje njeno skladnost s predloženo listino, ne jezikovne pravilnosti prevoda."
-                ],
-                "p": "Sodni prevod, pogosto imenovan tudi sodno overjen prevod, v Sloveniji pripravi sodni tolmač, imenovan za ustrezni jezik. S potrditvijo izjavlja, da se prevod ujema z izvirnikom. Pri običajni papirni izvedbi je prevod povezan z izvirnikom, overjeno kopijo ali kopijo dokumenta ter opremljen s potrditveno klavzulo, podpisom in žigom sodnega tolmača."
-              },
-              {
-                "h": "Osebne listine in dokumenti o osebnem stanju",
-                "ps": [
-                  "izpiski iz matičnega registra o rojstvu, sklenjeni zakonski zvezi ali smrti;",
-                  "potrdila o samskem stanu, državljanstvu ali prebivališču;",
-                  "odločbe o razvezi zakonske zveze in listine o spremembi osebnega imena;",
-                  "potrdila iz kazenske evidence in druga zahtevana dokazila.",
-                  "Pri nekaterih javnih listinah, ki krožijo med državami članicami EU, veljajo poenostavitve. Večjezični standardni obrazec, priložen ustrezni listini, lahko pod predpisanimi pogoji odpravi potrebo po prevodu. To ni splošna izjema za vse dokumente, zato je treba preveriti, ali poenostavitev velja za konkretno listino in postopek."
-                ],
-                "p": "Sodni prevodi osebnih listin so pogosti pri urejanju prebivanja, državljanstva, poroke ali družinskih razmerij v drugi državi. Organ jih lahko zahteva tudi, kadar je treba v Sloveniji dokazovati dejstva, vpisana v tujih uradnih evidencah. Med takšne dokumente sodijo:"
-              },
-              {
-                "h": "Dokumenti za študij in zaposlitev",
-                "ps": [
-                  "Za začetno prijavo na delovno mesto lahko zadostuje običajen prevod, medtem ko je v postopku priznavanja izobrazbe zahtevana drugačna oblika. Sodni prevod sam po sebi ne pomeni priznanja izobrazbe ali dovoljenja za opravljanje poklica; je le del dokumentacije, o kateri odloča pristojni organ."
-                ],
-                "p": "Izobraževalne ustanove, delodajalci in organi za priznavanje poklicnih kvalifikacij lahko zahtevajo sodne prevode diplom, spričeval, prilog k diplomi, potrdil o opravljenih izpitih ter dokazil o strokovnih usposabljanjih. Pri nekaterih poklicih so lahko potrebni tudi prevodi licenc, potrdil o strokovnem izpitu ali dokazil o delovnih izkušnjah."
-              },
-              {
-                "h": "Sodne, upravne in notarske listine",
-                "ps": [
-                  "Pri teh besedilih je posebej pomembna dosledna pravna terminologija. Navidezno podoben izraz lahko v drugem pravnem sistemu označuje drugačen institut. Prevod mora zato ohraniti pomen izhodiščnega dokumenta, vključno z omejitvami, roki, navedbami organov in morebitnimi zaznamki o pravnomočnosti ali izvršljivosti."
-                ],
-                "p": "V čezmejnih pravnih postopkih se pogosto prevajajo sodbe, sklepi, odločbe upravnih organov, pooblastila, notarski zapisi in dedne listine. Sodišče ali drug organ lahko zahteva sodni prevod tudi za pogodbe, korespondenco in druga dokazila, če so sestavljena v tujem jeziku in pomembna za odločanje."
-              },
-              {
-                "h": "Poslovna dokumentacija in listine podjetij",
-                "ps": [
-                  "Tudi za računovodske izkaze, davčna potrdila ali pogodbe lahko prejemnik zahteva sodni prevod. Vendar poslovna uporaba sama po sebi še ne pomeni, da je ta obvezen. Za notranjo presojo ali pogajanja je pogosto primeren strokovni prevod brez sodne overitve."
-                ],
-                "p": "Podjetja sodne prevode pogosto potrebujejo pri ustanavljanju družbe v tujini, odpiranju poslovnega računa, sodelovanju na javnem razpisu ali dokazovanju pooblastil zastopnikov. Značilni dokumenti so izpiski iz poslovnega oziroma sodnega registra, akti o ustanovitvi, družbene pogodbe, sklepi organov družbe ter pooblastila."
-              },
-              {
-                "h": "Ali potrebujete tudi apostille ali legalizacijo?",
-                "ps": [
-                  "Če je apostille potreben, ga je praviloma smiselno pridobiti pred prevodom, da lahko prevod zajame tudi njegovo besedilo. Natančen vrstni red in obseg overitev preverite pri prejemniku, saj lahko zahteve zadevajo izvirno listino, potrditev prevoda ali oboje."
-                ],
-                "p": "Sodni prevod in overitev listine za uporabo v tujini sta ločeni vprašanji. Potrdilo apostille praviloma potrjuje pristnost podpisa, funkcijo podpisnika ter po potrebi pečat ali žig na javni listini, ne pa njene vsebine. Kadar ustrezna mednarodna ureditev ne velja, je lahko potrebna druga oblika legalizacije; v nekaterih primerih overitev sploh ni zahtevana."
-              },
-              {
-                "h": "Kaj preveriti pred naročilom?",
-                "ps": [
-                  "V kateri jezik mora biti dokument preveden?",
-                  "Ali je treba predložiti izvirnik, overjeno kopijo ali zadostuje le kopija?",
-                  "Ali sta potrebna apostille oziroma legalizacija?",
-                  "Ali obstajajo zahteve glede starosti listine, števila izvodov ali elektronske oblike?",
-                  "Za pripravo ponudbe pošljite celoten, čitljiv dokument z vsemi prilogami, žigi in zaznamki ter navedite državo, ustanovo in namen uporabe. Pri Amidasu lahko na tej podlagi uskladimo obseg in izvedbo prevoda. Končno potrditev sprejemljivosti dokumentacije pa vedno pridobite pri organu, ki vodi postopek."
-                ],
-                "p": "Ali prejemnik zahteva sodni prevod in ali sprejema prevod slovenskega sodnega tolmača?"
-              },
-              {
-                "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-                "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-                "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "p": "Izvirnik, overjena kopija ali sken? Preverite, kaj potrebujete za vezavo sodnega prevoda, kdaj urediti apostille in kako se s pravočasnim preverjanjem zahtev izogniti dodatnim stroškom ter zamudam.",
-                "href": "/znanje/kaj-potrebujemo-za-vezavo-sodnega-prevoda/",
-                "more": "Kaj potrebujemo za vezavo sodnega prevoda?",
-                "meta": "Pravo in uradni dokumenti"
-              },
-              {
-                "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-                "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-                "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-                "meta": "Pravo in uradni dokumenti"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/en/knowledge/which-official-documents-need-a-certified-translation"
   },
   {
     "path": "/znanje/zakaj-podiplomske-naloge-zahtevajo-strokoven-prevod",
