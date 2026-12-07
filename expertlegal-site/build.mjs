@@ -1,5 +1,5 @@
 // Statični generator: node build.mjs  ->  dist/index.html (sl), dist/en/index.html (en)
-import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync } from 'node:fs';
+import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
@@ -11,6 +11,8 @@ import { makePageArt } from './src/pageart.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
+// CSS vstavljen v HTML naslovnice (brez dodatnega zahtevka, ki bi blokiral izris)
+const INLINE_CSS = readFileSync(new URL('./css/styles.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\s*([{};,>])\s*/g, '$1').trim();
 const SITE = 'https://expertlegal.si';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -316,7 +318,7 @@ function page(t, home = true) {
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/css/styles.css">
+<style>${INLINE_CSS}</style>
 <script>try{var t=localStorage.getItem('amidas-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script>document.documentElement.classList.add('js')</script>
 </head>
