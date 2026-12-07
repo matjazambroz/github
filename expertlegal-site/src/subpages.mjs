@@ -195,14 +195,24 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
   }
 
   /* ---- cela stran ---- */
+  // opis za iskalnike: 70–160 znakov; prekratek opis dopolnimo z uvodom, predolgega skrajšamo na konec stavka/besede
+  function fitDesc(desc, lead) {
+    let d = (desc && desc.length >= 70) ? desc : (lead || desc || '');
+    if (d.length <= 160) return d;
+    const cut = d.slice(0, 160);
+    const stop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
+    if (stop >= 70) return cut.slice(0, stop + 1);
+    return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\s]+$/, '') + '…';
+  }
+
   function render(pg) {
     const t = content[pg.lang];
     const s = STR[pg.lang];
     const url = urlOf(pg);
     const filterPage = pg.sections.some((sec) => sec.blocks.some((b) => b.t === 'linkcards' && b.items.length > 20));
     const isContact = pg.path === '/kontakt' || pg.path === '/en/contact';
-    const title = `${pg.title} — Amidas`;
-    const descr = pg.desc || pg.lead.replace(/<[^>]+>/g, '');
+    const title = pg.title.length + 9 > 60 ? pg.title : `${pg.title} — Amidas`;
+    const descr = fitDesc(pg.desc, pg.lead.replace(/<[^>]+>/g, ''));
     const altUrl = pg.alt ? (pg.alt.endsWith('/') ? pg.alt : pg.alt + '/') : (pg.lang === 'sl' ? '/en/' : '/');
     const hl = (l, u) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`;
     const alts = pg.alt ? hl(pg.lang, url) + hl(pg.lang === 'sl' ? 'en' : 'sl', altUrl) : '';

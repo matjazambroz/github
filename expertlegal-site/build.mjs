@@ -302,6 +302,7 @@ function page(t, home = true) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.description)}">
+<link rel="canonical" href="${SITE}${t.lang === 'sl' ? '/' : '/en/'}">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
@@ -487,6 +488,7 @@ function legalPage(t, key) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(d.title)} — Amidas</title>
 <meta name="description" content="${esc(d.lead)}">
+<link rel="canonical" href="${url}">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">

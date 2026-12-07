@@ -213,7 +213,7 @@ export const content = {
     altLabel: 'SL',
     title: 'Amidas — language partner for companies working abroad',
     description:
-      'Amidas, a translation company since 1991. Translation, proofreading, certified translation, interpreting and localisation in 60+ languages. ISO 9001 and ISO 17100.',
+      'Amidas, a translation company since 1991. Translation, proofreading, certified translation, interpreting and localisation in 60+ languages. ISO 9001, ISO 17100.',
     skip: 'Skip to content',
     themeLabel: 'Switch between light and dark theme',
     nav: [
