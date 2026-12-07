@@ -31384,7 +31384,119 @@
       "btn": "Pošljite povpraševanje",
       "href": "/kontakt/"
     },
-    "sections": [],
+    "sections": [
+      {
+        "alt": false,
+        "dark": false,
+        "id": "",
+        "blocks": [
+          {
+            "t": "h2",
+            "x": "Na kaj biti pozoren"
+          },
+          {
+            "t": "p",
+            "x": "Izbira prevajalskega podjetja je poslovna odločitev, ki vpliva na razumljivost dokumentacije, ugled podjetja in uspešnost nastopa na tujih trgih. Napačno prevedeno navodilo lahko povzroči težave pri uporabi izdelka, nedosledna terminologija zmede poslovne partnerje, neustrezen ton spletne strani pa oslabi zaupanje kupcev. Zato ponudnikov ni smiselno primerjati samo po ceni na stran ali besedo."
+          },
+          {
+            "t": "p",
+            "x": "Spodaj je sedem meril, ki jih lahko preverite, še preden pošljete prvo povpraševanje."
+          },
+          {
+            "t": "cards",
+            "items": [
+              {
+                "h": "Strokovnost za vaše področje",
+                "ps": [
+                  "Prevajalec pravnih pogodb in prevajalec navodil za medicinske pripomočke nista zamenljiva. Vprašajte, kdo bo prevajal vaše besedilo, kakšne izkušnje ima na vašem področju in ali ima podjetje primere podobnih projektov."
+                ]
+              },
+              {
+                "h": "Prevajanje v materni jezik",
+                "ps": [
+                  "Besedilo, ki se bere naravno, nastane, kadar prevajalec prevaja v svoj materni jezik in pozna okolje ciljnega trga. Pri spletnih in marketinških besedilih je to še posebej pomembno, zato preverite, ali podjetje to zagotavlja."
+                ]
+              },
+              {
+                "h": "Postopek kakovosti, ki ga je mogoče preveriti",
+                "ps": [
+                  "Vprašajte, ali prevod pregleda drugi jezikoslovec in ali podjetje svoj postopek dokazuje z mednarodnimi standardi. ISO 17100 je standard za prevajalske storitve in zahteva prevod usposobljenega prevajalca ter pregled druge osebe. ISO 9001 pa ureja sistem vodenja kakovosti v podjetju."
+                ]
+              },
+              {
+                "h": "Terminologija in doslednost",
+                "ps": [
+                  "Pri večjih in ponavljajočih se projektih doslednost zagotavljajo glosarji in prevajalski spomin. Vprašajte, ali bo podjetje vaše izraze shranilo in jih uporabilo tudi pri naslednjih naročilih. Tako bodo posodobitve hitrejše in cenejše, besedila pa enotna."
+                ]
+              },
+              {
+                "h": "Zaupnost in varnost podatkov",
+                "ps": [
+                  "Pogodbe, finančna poročila in medicinska dokumentacija vsebujejo osebne podatke in poslovne skrivnosti. Preverite, ali podjetje podpisuje sporazum o zaupnosti, kako varno prejema in hrani datoteke ter kdo ima do njih dostop. Pri osebnih podatkih mora biti obdelava skladna z GDPR."
+                ]
+              },
+              {
+                "h": "Jasna ponudba",
+                "ps": [
+                  "Primerjajte celotno ponudbo in ne samo osnovne cene. Pomembni so način obračuna (po strani, besedi ali projektu), rok, vključene storitve (lektura, DTP, overitev) in število popravkov. Če ponudbo prejmete, ne da bi kdo videl vaše besedilo, je cena običajno le ocena."
+                ]
+              },
+              {
+                "h": "Odzivnost in izkušnje",
+                "ps": [
+                  "Preverite, kdo bo vaša stalna kontaktna oseba, kako hitro odgovarja in ali podjetje zmore tudi nujne projekte ali več jezikov hkrati. Dolgoletno poslovanje in reference pri podobnih strankah so dober pokazatelj, da bo sodelovanje zanesljivo."
+                ]
+              }
+            ],
+            "why": false,
+            "vals": false,
+            "w8": false,
+            "mv": false
+          },
+          {
+            "t": "p",
+            "x": "Pri Amidasu poslujemo od leta 1991. Z mrežo več kot 300 preverjenih prevajalcev in lektorjev delamo po standardih ISO 9001 in ISO 17100, ceno in rok pa prejmete v enem delovnem dnevu. Pošljite dokument ali opis projekta in primerjajte sami."
+          },
+          {
+            "t": "h2",
+            "x": "Sorodni članki"
+          },
+          {
+            "t": "linkcards",
+            "items": [
+              {
+                "h": "Kako izbrati sodnega prevajalca",
+                "p": "Sodni prevod je veljaven le, če ga izdela zapriseženi sodni prevajalec. Kako preveriti pooblastilo in se izogniti zapletom?",
+                "href": "/znanje/kako-izbrati-sodnega-prevajalca/",
+                "art": "Pravo in uradni dokumenti",
+                "arm": "4 min branja"
+              },
+              {
+                "h": "Tehniški prevodi: zakaj je doslednost terminologije odločilna",
+                "p": "V tehnični dokumentaciji ena sama nedoslednost v terminologiji lahko pomeni napačno montažo ali garancijski spor. Kako z orodji CAT in slovarji zagotovimo doslednost?",
+                "href": "/znanje/tehniski-prevodi-zakaj-je-doslednost-terminologije-odlocilna/",
+                "art": "Tehnika in proizvodnja",
+                "arm": "1 min branja"
+              },
+              {
+                "h": "GDPR in prevajanje: varnost osebnih podatkov",
+                "p": "Dokumenti za prevod pogosto vsebujejo osebne podatke. Kako zagotovimo skladnost z GDPR in varno izmenjavo datotek.",
+                "href": "/znanje/gdpr-in-prevajanje-osebnih-podatkov/",
+                "art": "Pravo in uradni dokumenti",
+                "arm": "4 min branja"
+              },
+              {
+                "h": "Kako preveriti kakovost strojnega prevoda",
+                "p": "Tekoče besedilo še ni pravilno besedilo. Pet preverjanj, ki jih lahko opravite sami, in kdaj je čas za strokovnjaka.",
+                "href": "/znanje/kako-preveriti-kakovost-strojnega-prevoda/",
+                "art": "IT, programska oprema in lokalizacija",
+                "arm": "1 min branja"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "alt": ""
   },
   {
