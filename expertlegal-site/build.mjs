@@ -14,6 +14,8 @@ const dist = join(root, 'dist');
 // CSS vstavljen v HTML naslovnice (brez dodatnega zahtevka, ki bi blokiral izris)
 const INLINE_CSS = readFileSync(new URL('./css/styles.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\s*([{};,>])\s*/g, '$1').trim();
 const SITE = 'https://expertlegal.si';
+// pozdravi, ki se izmenjujejo ob številki jezikov (samo okras, skrito bralnikom zaslona)
+const GREETINGS = 'Zdravo|Hello|Hallo|Bonjour|Ciao|Hola|Привет|你好|Ahoj|Olá|Γεια σου|Merhaba';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -244,7 +246,7 @@ function page(t, home = true) {
   const nav = t.nav.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('');
 
   const facts = t.facts
-    .map(([n, suf, lab]) => `<div class="fact"><div class="fact-n"><span class="count" data-to="${n}">${n}</span>${esc(suf)}</div><div class="fact-l">${esc(lab)}</div></div>`)
+    .map(([n, suf, lab], i) => `<div class="fact"><div class="fact-n"><span class="count" data-to="${n}">${n}</span>${esc(suf)}</div>${i === 2 ? `<span class="fact-hi" aria-hidden="true" data-hi="${esc(GREETINGS)}">${esc(GREETINGS.split('|')[0])}</span>` : ''}<div class="fact-l">${esc(lab)}</div></div>`)
     .join('');
 
   const who = t.who.cols

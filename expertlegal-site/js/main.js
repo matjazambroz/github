@@ -143,6 +143,34 @@
     });
   }
 
+  /* ---------- kazalo članka: na telefonu zaprto, na namizju sledi branju ---------- */
+  var toc = document.querySelector('.toc');
+  if (toc) {
+    if (window.matchMedia('(max-width: 860px)').matches) toc.removeAttribute('open');
+    var tlinks = [].slice.call(toc.querySelectorAll('a'));
+    var heads = tlinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    if ('IntersectionObserver' in window) {
+      var cur = null;
+      var spy = new IntersectionObserver(function (en) {
+        en.forEach(function (e) { if (e.isIntersecting) cur = e.target; });
+        if (!cur) return;
+        tlinks.forEach(function (a, i) { if (heads[i] === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      }, { rootMargin: '-15% 0px -70% 0px' });
+      heads.forEach(function (h) { if (h) spy.observe(h); });
+    }
+  }
+
+  /* ---------- pozdravi ob številki jezikov: izmenjujejo se, če gibanje ni zmanjšano ---------- */
+  var hi = document.querySelector('.fact-hi');
+  if (hi && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var words = hi.getAttribute('data-hi').split('|'), wi = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      hi.classList.add('out');
+      setTimeout(function () { wi = (wi + 1) % words.length; hi.textContent = words[wi]; hi.classList.remove('out'); }, 260);
+    }, 2400);
+  }
+
   /* ---------- gibanje ---------- */
   if (!window.gsap || !window.ScrollTrigger) return;
   var gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
@@ -325,6 +353,18 @@
           .to(s.querySelector('.step-n'), { backgroundColor: '#FBBC09', duration: .2 }, i * 1);
       });
       if (line) t.to(line, { scaleX: 1, duration: steps.length - .4 }, 0);
+    });
+
+    /* Kakovost na telefonu: povezava med koraki se nariše navzdol, številka se prižge */
+    mmq.add('(max-width: 860px)', function () {
+      var st = q('.step');
+      st.forEach(function (s) {
+        gsap.set(s, { '--ln': 0, opacity: .55 });
+        gsap.timeline({ scrollTrigger: { trigger: s, start: 'top 78%', once: true } })
+          .to(s, { opacity: 1, duration: .35, ease: 'power2.out' })
+          .to(s.querySelector('.step-n'), { backgroundColor: '#FBBC09', duration: .25 }, 0)
+          .to(s, { '--ln': 1, duration: .6, ease: 'power2.inOut' }, .1);
+      });
     });
 
     /* 5. Jeziki: dva pasova v nasprotni smeri glede na drsenje */

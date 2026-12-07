@@ -728,3 +728,55 @@ html[data-theme="dark"] .iso-d { display: block; }
   .lang { padding: 8px 8px; font-size: .85rem; }
   .burger i { left: 10px; right: 10px; }
 }
+
+/* ---------- Znanje: kazalo članka, izpostavljen članek, čas branja ---------- */
+.ps-t { align-self: start; }
+.ps-t:has(.toc) { position: sticky; top: 104px; max-height: calc(100vh - 128px); overflow: auto; }
+.toc { margin-top: 28px; border-top: 2px solid var(--ink); padding-top: 14px; font-size: .98rem; }
+.toc summary { font-weight: 700; cursor: pointer; padding: 4px 0 10px; list-style: none; display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: ""; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .25s cubic-bezier(.22, 1, .36, 1); }
+.toc[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
+.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+.toc li { counter-increment: toc; }
+.toc a { display: grid; grid-template-columns: 2em 1fr; gap: 4px; padding: 7px 0 7px 12px; margin-left: -12px; color: var(--ink-soft); text-decoration: none; line-height: 1.35; border-left: 3px solid transparent; }
+.toc a::before { content: counter(toc, decimal-leading-zero); font-weight: 700; font-size: .85em; color: var(--accent-text); padding-top: .1em; }
+.toc a:hover { color: var(--ink); }
+.toc a[aria-current="true"] { color: var(--ink); font-weight: 600; border-left-color: var(--accent); }
+.ps-b [id^="k"] { scroll-margin-top: 110px; }
+@media (max-width: 860px) {
+  .ps-t:has(.toc) { position: static; max-height: none; overflow: visible; }
+}
+
+.feat { display: grid; grid-template-columns: minmax(0, 190px) 1fr; gap: clamp(20px, 4vw, 48px); align-items: center; padding: 8px 0 clamp(28px, 4vw, 44px); margin-bottom: clamp(24px, 3vw, 36px); border-bottom: 1px solid var(--line); }
+.feat-art svg { width: 100%; height: auto; }
+.feat h2, .feat h3 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); line-height: 1.2; letter-spacing: -.02em; margin: 0 0 10px; }
+.feat h2 a, .feat h3 a { color: var(--ink); text-decoration: none; }
+.feat h2 a:hover, .feat h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.feat p { color: var(--ink-soft); max-width: 36em; margin: 0 0 8px; }
+.feat .feat-m { font-size: .95rem; font-weight: 600; color: var(--ink); margin-bottom: 14px; }
+@media (max-width: 640px) { .feat { grid-template-columns: 1fr; } .feat-art { max-width: 130px; } }
+
+/* ---------- gibanje: prehodi med stranmi, pozdravi ob številki jezikov, postopek na telefonu ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .site-header { view-transition-name: site-header; }
+  ::view-transition-old(root) { animation: vt-out .16s ease-out both; }
+  ::view-transition-new(root) { animation: vt-in .3s ease-out both; }
+}
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; } }
+
+.fact { position: relative; }
+.fact-hi { position: absolute; top: 14px; right: 14px; max-width: 8.5em; padding: .35em .8em; font: 600 .95rem/1.2 var(--sans); color: var(--ink); background: var(--paper); border: 2px solid var(--ink); border-radius: 14px 14px 14px 4px; white-space: nowrap; transition: opacity .26s ease, transform .26s cubic-bezier(.22, 1, .36, 1); }
+.fact-hi.out { opacity: 0; transform: translateY(6px); }
+@media (max-width: 860px) { .fact-hi { top: 12px; right: 8px; font-size: .85rem; padding: .3em .65em; } }
+
+@media (max-width: 860px) {
+  .step::before { content: ""; position: absolute; left: 22px; top: 52px; bottom: 6px; width: 2px; background: var(--ink); transform: scaleY(var(--ln, 1)); transform-origin: top; }
+  .step:last-child::before { display: none; }
+}
+.ps-t:has(.toc) h2 { position: static; }
+.toc ol { display: block; columns: 1; }
+.toc li { display: block; }
+.feat + .lrows { margin-top: 0; }

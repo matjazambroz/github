@@ -73,3 +73,10 @@ Vsebina je prenesena iz 1234.expertlegal.si (sl in en, 231 podstrani) v `data/pa
 - Zbirna stran Znanje ima iskanje in filter po področju (`js/main.js`, brez knjižnic).
 - Navigacija vodi na podstrani (`navLinks` v `src/content.mjs`); domača stran ostane pregled s povezavami "Vse storitve" ipd.
 - Preverjanje: `node tools/linkcheck.mjs` (notranje povezave), `npx impeccable detect dist`.
+
+## Znanje in gibanje (dodatek)
+- Članki imajo čas branja (okoli 200 besed na minuto) v glavi in na seznamu; dolgi članki (5+ naslovov) imajo kazalo v levem stolpcu z oznako trenutnega razdelka (`aria-current`). Na telefonu je kazalo zaprto.
+- Zbirna stran Znanje izpostavi prvi izpostavljeni članek z vsaj 3 minute branja (velika kartica z ilustracijo); angleška stran izpostavi njegov par.
+- Prehodi med stranmi: CSS View Transitions (`@view-transition`), samo če gibanje ni zmanjšano; glava ima lasten `view-transition-name`, da ostane na mestu.
+- Pozdravi ob številki jezikov (`.fact-hi`) se menjujejo vsakih 2,4 s; skrito bralnikom zaslona, pri zmanjšanem gibanju statično.
+- Postopek v razdelku Kakovost: na telefonu se povezava med koraki nariše (`--ln`), številka se prižge ob vstopu v pogled; na namizju ostaja pripeta sekcija.

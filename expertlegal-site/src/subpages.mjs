@@ -17,6 +17,9 @@ const STR = {
     pager: 'Prejšnji in naslednji članek',
     quote: 'Navedek stranke',
     tableHint: 'Tabelo lahko podrsate vodoravno',
+    min: (n) => `${n} min branja`,
+    toc: 'V članku',
+    featRead: 'Preberite članek',
   },
   en: {
     home: 'Home',
@@ -33,6 +36,9 @@ const STR = {
     pager: 'Previous and next article',
     quote: 'Client quote',
     tableHint: 'Scroll the table sideways',
+    min: (n) => `${n} min read`,
+    toc: 'In this article',
+    featRead: 'Read the article',
   },
 };
 
@@ -58,6 +64,58 @@ export const hubOf = (pg) => {
 export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML, footerHTML, contactBlock, content }) {
   const pad = (n) => String(n).padStart(2, '0');
 
+  /* ---- čas branja, kazalo, izpostavljen članek ---- */
+  const allPages = loadPages();
+  const pageByPath = new Map(allPages.map((p) => [p.path.replace(/\/$/, ''), p]));
+  const SKIP_KEYS = new Set(['href', 'more', 'meta', 'dir', 'lbl', 't', 'art', 'n', 'mo', 'id']);
+  const wordCount = (o) => {
+    if (typeof o === 'string') return o.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+    if (Array.isArray(o)) return o.reduce((a, x) => a + wordCount(x), 0);
+    if (o && typeof o === 'object') {
+      if (o.t === 'pager' || o.t === 'linkcards' || o.href) return 0;
+      return Object.entries(o).reduce((a, [k, v]) => a + (SKIP_KEYS.has(k) ? 0 : wordCount(v)), 0);
+    }
+    return 0;
+  };
+  const readMin = (pg) => Math.max(1, Math.round((wordCount(pg.sections) + wordCount(pg.lead)) / 200));
+  const readOf = (href) => {
+    const p = pageByPath.get(String(href || '').replace(/\/$/, ''));
+    return p && p.kind === 'art' ? readMin(p) : 0;
+  };
+  const stripTags = (x) => String(x || '').replace(/<[^>]+>/g, '').trim();
+  // naslovom v članku dodamo sidra in sestavimo kazalo (samo dolgi članki)
+  function prepToc(pg, s) {
+    if (pg.kind !== 'art') return '';
+    const items = [];
+    for (const sec of pg.sections) {
+      sec.blocks.forEach((b, i) => {
+        const next = sec.blocks[i + 1];
+        if (b.t === 'h2' && i > 0 && !(next && next.t === 'linkcards')) {
+          b.id = `k${items.length + 1}`; items.push({ id: b.id, x: stripTags(b.x) });
+        }
+        if (b.t === 'cards' && !b.mv) b.items.forEach((c) => { if (c.h && !c.href) { c.id = `k${items.length + 1}`; items.push({ id: c.id, x: stripTags(c.h) }); } });
+      });
+    }
+    if (items.length < 5) return '';
+    return `<details class="toc" open><summary>${esc(s.toc)}</summary><nav aria-label="${esc(s.toc)}"><ol>${items.map((x) => `<li><a href="#${x.id}">${esc(x.x)}</a></li>`).join('')}</ol></nav></details>`;
+  }
+  // izpostavljen članek: prvi izmed izpostavljenih na zbirni strani Znanje, ki ima dovolj vsebine
+  const featuredSl = () => {
+    const hub = pageByPath.get('/znanje');
+    const items = hub ? hub.sections.flatMap((sec) => sec.blocks).filter((b) => b.t === 'linkcards' && b.items.length <= 8).flatMap((b) => b.items) : [];
+    return items.map((i) => pageByPath.get(i.href.replace(/\/$/, ''))).find((p) => p && readMin(p) >= 3);
+  };
+  function featuredHTML(pg, s) {
+    const f = featuredSl();
+    return featCard(pg.lang === 'en' && f ? pageByPath.get(String(f.alt).replace(/\/$/, '')) : f, s, 2);
+  }
+  function featCard(f, s, hl = 3) {
+    if (!f) return '';
+    const a = artFor(f);
+    const lead = stripTags(f.lead);
+    return `<article class="feat"><div class="feat-art" aria-hidden="true">${a || ''}</div><div class="feat-b"><h${hl}><a href="${urlOf(f)}">${esc(f.title)}</a></h${hl}><p>${esc(lead)}</p><p class="feat-m">${esc(s.min(readMin(f)))}</p><a class="btn-link" href="${urlOf(f)}">${esc(s.featRead)} ${arrow}</a></div></article>`;
+  }
+
   const rowArrow = `<svg class="ra" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   /* ---- bloki ---- */
@@ -76,7 +134,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
         const ps = (c.p ? [c.p] : []).concat(c.ps || []).map((p) => `<p>${p}</p>`).join('');
         const ul = c.ul ? `<ul class="plain">${c.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : '';
         const who = c.who ? `<p class="by">${c.who}</p>` : '';
-        const head = c.h ? `<h3>${c.h.replace(/^\s*0\d\s+/, '')}</h3>` : '';
+        const head = c.h ? `<h3${c.id ? ` id="${c.id}"` : ''}>${c.h.replace(/^\s*0\d\s+/, '')}</h3>` : '';
         return `<li>${logos ? '' : `<span class="rn" aria-hidden="true">${num}</span>`}<div class="rb">${logo}${head}${ps}${langs}${ul}${who}</div></li>`;
       })
       .join('');
@@ -87,7 +145,8 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
     const li = b.items
       .map((c, i) => {
         const cat = c.art || c.pfc || c.meta || '';
-        const time = c.arm || '';
+        const rm = readOf(c.href);
+        const time = rm ? (opts.lang === 'en' ? `${rm} min read` : `${rm} min branja`) : (c.arm || '');
         const ul = c.ul ? `<span class="ld-ul">${c.ul.map((x) => `<span>${x}</span>`).join('')}</span>` : '';
         const attrs = opts.filter ? ` data-cat="${esc(c.art || '')}" data-q="${esc(((c.h || '') + ' ' + (c.p || '')).replace(/<[^>]+>/g, '').toLowerCase())}"` : '';
         const lead = opts.art && c.href ? artFor({ lang: opts.lang, path: c.href }) : '';
@@ -118,14 +177,14 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
 
   function block(b, s, ctx) {
     switch (b.t) {
-      case 'h2': return `<h2 class="in">${b.x}</h2>`;
+      case 'h2': return `<h2 class="in"${b.id ? ` id="${b.id}"` : ''}>${b.x}</h2>`;
       case 'h3': return `<h3 class="sub3">${b.x}</h3>`;
       case 'p': return `<p>${b.x}</p>`;
       case 'tag': return `<p class="tagline">${b.x}</p>`;
       case 'ul': return `<ul class="${b.checks ? 'checks' : 'plain'}">${b.items.map((x) => `<li>${x}</li>`).join('')}</ul>`;
       case 'quote': return `<blockquote class="bq">${b.x}</blockquote>`;
       case 'cards': return cardsHTML(b);
-      case 'linkcards': return ctx.filter && b.items.length > 20 ? filterUI(s, b.items) + linkRows(b, { filter: true }) + `<p class="none" hidden>${esc(s.none)}</p>` : linkRows(b, { art: ctx.hubArt, lang: ctx.lang });
+      case 'linkcards': return ctx.filter && b.items.length > 20 ? (ctx.feat || '') + filterUI(s, b.items) + linkRows(b, { filter: true, lang: ctx.lang }) + `<p class="none" hidden>${esc(s.none)}</p>` : ctx.knowHub && b.items.length <= 8 ? (() => { const f = featuredSl(); const rest = b.items.filter((i) => !f || i.href.replace(/\/$/, '') !== f.path); return featCard(f, s) + linkRows({ ...b, items: rest }, { art: true, lang: ctx.lang }); })() : linkRows(b, { art: ctx.hubArt, lang: ctx.lang });
       case 'faq':
         return `<div class="faq">${b.items.map((f) => `<details><summary>${f.q}</summary><div>${f.a.map((p) => `<p>${p}</p>`).join('')}${f.ul.length ? `<ul class="plain">${f.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}</div></details>`).join('')}</div>`;
       case 'table': return table(b, s);
@@ -157,7 +216,9 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
       return `<section class="ps ps-q"><div class="wrap"><figure class="bq-fig"><blockquote class="bq">${bs[0].x}</blockquote><figcaption>${bs[1].x}</figcaption></figure></div></section>`;
     }
     const body = bs.map((b) => block(b, s, ctx)).join('\n');
-    return `<section class="ps"${sec.id ? ` id="${esc(sec.id)}"` : ''}><div class="wrap ps-grid"><div class="ps-t">${title}</div><div class="ps-b">${body}</div></div></section>`;
+    const toc = ctx.toc && !ctx.tocDone ? ctx.toc : '';
+    if (toc) ctx.tocDone = true;
+    return `<section class="ps"${sec.id ? ` id="${esc(sec.id)}"` : ''}><div class="wrap ps-grid"><div class="ps-t">${title}${toc}</div><div class="ps-b">${body}</div></div></section>`;
   }
 
   /* ---- glava strani ---- */
@@ -168,7 +229,8 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
       .concat(pg.crumbs.filter((c) => c.href !== '/' && c.href !== '/en/' && c.x !== s.home))
       .map((c) => `<li><a href="${c.href}">${esc(c.x)}</a></li>`)
       .join('');
-    const facts = pg.chips.length ? `<ul class="ph-facts">${pg.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : '';
+    const chips = pg.kind === 'art' ? [s.min(readMin(pg))].concat(pg.chips) : pg.chips;
+    const facts = chips.length ? `<ul class="ph-facts">${chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : '';
     const stats = pg.stats.length ? `<dl class="stats ph-stats">${pg.stats.map((x) => `<div><dt>${esc(x.l)}</dt><dd>${esc(x.v)}</dd></div>`).join('')}</dl>` : '';
     const btns = pg.headBtns.length
       ? `<div class="cta-row">${pg.headBtns.map((b, i) => `<a class="${i === 0 ? 'btn' : 'btn-link'}" href="${b.href}">${esc(b.x.replace(/\s*→$/, ''))}${i === 0 ? ' ' + arrow : ''}</a>`).join('')}</div>`
@@ -228,7 +290,8 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
   ${contactBlock(t)}
 </div></section>`;
     } else {
-      const body = pg.sections.map((sec) => section(sec, s, { filter: filterPage, kind: pg.kind, lang: pg.lang, hubArt: ['/storitve', '/podrocja', '/zgodbe', '/en/services', '/en/industries', '/en/case-studies'].includes(pg.path) })).join('\n');
+      const sctx = { toc: prepToc(pg, s), feat: filterPage && pg.lang === 'en' ? featuredHTML(pg, s) : '', knowHub: pg.path === '/znanje' };
+      const body = pg.sections.map((sec) => section(sec, s, { ...sctx, filter: filterPage, kind: pg.kind, lang: pg.lang, hubArt: ['/storitve', '/podrocja', '/zgodbe', '/en/services', '/en/industries', '/en/case-studies'].includes(pg.path) })).join('\n');
       main = `${head(pg, s)}\n${body}\n${pg.related ? relatedHTML(pg.related) : ''}\n${ctaHTML(pg, s)}`;
     }
     const html = `<!DOCTYPE html>

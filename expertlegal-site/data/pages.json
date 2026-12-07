@@ -28120,7 +28120,7 @@
     ],
     "stats": [
       {
-        "v": "73",
+        "v": "71",
         "l": "strokovnih člankov"
       },
       {
@@ -28211,10 +28211,6 @@
           {
             "t": "h2",
             "x": "Vsi članki"
-          },
-          {
-            "t": "p",
-            "x": "Prikazanih 76 od 76"
           },
           {
             "t": "linkcards",
