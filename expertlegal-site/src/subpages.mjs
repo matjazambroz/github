@@ -197,7 +197,10 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
   /* ---- cela stran ---- */
   // opis za iskalnike: 70–160 znakov; prekratek opis dopolnimo z uvodom, predolgega skrajšamo na konec stavka/besede
   function fitDesc(desc, lead) {
-    let d = (desc && desc.length >= 70) ? desc : (lead || desc || '');
+    const stem = (desc || '').replace(/[….\s]+$/, '');
+    // opis, ki je le začetek uvoda, nadomestimo z uvodom (ima več vsebine)
+    const teaser = desc && desc.length < 100 && lead && lead.length > desc.length + 20 && lead.startsWith(stem);
+    let d = (desc && desc.length >= 70 && !teaser) ? desc : (lead || desc || '');
     if (d.length <= 160) return d;
     const cut = d.slice(0, 160);
     const stop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
