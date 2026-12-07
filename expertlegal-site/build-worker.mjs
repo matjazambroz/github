@@ -21,10 +21,13 @@ const files = {};
   }
 })(dist);
 
+const redirects = JSON.parse(readFileSync(join(root, 'redirects.json'), 'utf8'));
 const quote = readFileSync(join(root, 'functions/api/quote.js'), 'utf8').replace('export async function onRequestPost(', 'async function onRequestPost(');
 
 const out = `// SAMODEJNO GENERIRANO (build-worker.mjs). Ne urejaj ročno.
 const FILES = ${JSON.stringify(files)};
+// 301: odstranjene (združene) strani
+const REDIRECTS = ${JSON.stringify(redirects)};
 
 ${quote}
 
@@ -45,6 +48,8 @@ export default {
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'POST', ...HEADERS } });
     }
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method Not Allowed', { status: 405, headers: HEADERS });
+    const rd = REDIRECTS[path.endsWith('/') ? path : path + '/'];
+    if (rd) return Response.redirect(url.origin + rd, 301);
     if (path.endsWith('/')) path += 'index.html';
     else if (!FILES[path] && FILES[path + '/index.html']) return Response.redirect(url.origin + path + '/', 301);
     const f = FILES[path];

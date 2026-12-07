@@ -2324,13 +2324,6 @@
                 "meta": "Medicine and pharma"
               },
               {
-                "h": "Translating medical device documentation (MDR)",
-                "p": "The MDR requires documentation in the language of the country of use. What this means for manufacturers and distributors of medical devices.",
-                "href": "/en/knowledge/translating-medical-device-documentation-mdr/",
-                "more": "Translating medical device documentation (MDR)",
-                "meta": "Medicine and pharma"
-              },
-              {
                 "h": "Translating user manuals for machinery and equipment",
                 "p": "Instructions for use must be understandable, safe and compliant with EU directives. What a good translation of technical documentation must contain.",
                 "href": "/en/knowledge/translating-user-manuals-for-machinery-and-equipment/",
@@ -7579,10 +7572,10 @@
                 "x": "Software localization: more than translating texts"
               },
               {
-                "href": "/en/knowledge/translating-medical-device-documentation-mdr/",
+                "href": "/en/knowledge/translating-user-manuals-for-machinery-and-equipment/",
                 "dir": "next",
                 "lbl": "Next article",
-                "x": "Translating medical device documentation (MDR)"
+                "x": "Translating user manuals for machinery and equipment"
               }
             ]
           },
@@ -9490,134 +9483,10 @@
     "alt": "/znanje/energetika-in-gradbenistvo-prevod"
   },
   {
-    "path": "/en/knowledge/translating-medical-device-documentation-mdr",
-    "lang": "en",
-    "title": "Translating medical device documentation (MDR)",
-    "desc": "The MDR requires documentation in the language of the country of use.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Home",
-        "href": "/en/"
-      },
-      {
-        "x": "Knowledge",
-        "href": "/en/knowledge/"
-      }
-    ],
-    "h1": "Translating medical device documentation (MDR)",
-    "lead": "The MDR requires documentation in the language of the country of use. What this means for manufacturers and distributors of medical devices.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Need a translation in this field?",
-      "p": "Send a document and within one working day you receive a quote with a deadline.",
-      "btn": "Request a quote",
-      "href": "/en/contact/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "The European Medical Device Regulation (MDR 2017/745) prescribes that instructions for use and labels of devices must be available in the language of the country where the device is used."
-          },
-          {
-            "t": "h2",
-            "x": "What the translation covers"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "instructions for use (IFU),",
-              "labels on packaging,",
-              "technical documentation and clinical evaluation reports,",
-              "safety reports and notices to users."
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Terminology"
-          },
-          {
-            "t": "p",
-            "x": "The ISO 15223 (symbols) and ISO 13485 (quality systems) standards are used, as well as EUDAMED terminology. The translator must know the difference between a device, a medicine and a cosmetic product."
-          },
-          {
-            "t": "h2",
-            "x": "Updates"
-          },
-          {
-            "t": "p",
-            "x": "With every change to a device or the regulation, the documentation is updated. With a terminology base, updates are quicker and cheaper."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/en/knowledge/translating-clinical-trial-documentation/",
-                "dir": "prev",
-                "lbl": "Previous article",
-                "x": "Translating clinical trial documentation"
-              },
-              {
-                "href": "/en/knowledge/translating-user-manuals-for-machinery-and-equipment/",
-                "dir": "next",
-                "lbl": "Next article",
-                "x": "Translating user manuals for machinery and equipment"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Related articles"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Pharmaceutical regulatory documentation: translation without errors",
-                "p": "Registering medicines, variations of authorisations and regulatory correspondence require translations aligned with EU and Slovenian legislation.",
-                "href": "/en/knowledge/pharmaceutical-regulatory-documentation-translation-without-errors/",
-                "more": "Pharmaceutical regulatory documentation: translation without errors",
-                "meta": "Medicine and pharma"
-              },
-              {
-                "h": "Translating pharmacovigilance reports",
-                "p": "Adverse reaction reports and periodic safety reports require precise translation within strict deadlines.",
-                "href": "/en/knowledge/translating-pharmacovigilance-reports/",
-                "more": "Translating pharmacovigilance reports",
-                "meta": "Medicine and pharma"
-              },
-              {
-                "h": "The specifics of Slovenian medical terminology",
-                "p": "Latin, Slovenisation and established terms: why medical terminology in Slovenian is a special challenge.",
-                "href": "/en/knowledge/the-specifics-of-slovenian-medical-terminology/",
-                "more": "The specifics of Slovenian medical terminology",
-                "meta": "Medicine and pharma"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/znanje/prevod-medicinskih-pripomockov"
-  },
-  {
     "path": "/en/knowledge/translating-medical-documentation-what-the-mdr-requires",
     "lang": "en",
     "title": "Translating medical documentation: what the MDR requires",
-    "desc": "The European Medical Device Regulation (MDR) prescribes that instructions for use and labels must be in the language of the Member State.",
+    "desc": "What the MDR requires when translating medical device documentation and instructions for use: which documents, terminology and updates.",
     "kind": "art",
     "crumbs": [
       {
@@ -9672,6 +9541,22 @@
           {
             "t": "p",
             "x": "Medical terminology is standardised (MedDRA, MedTech Europe, ISO terminology). An error in a unit, a dose or a contraindication is not only a linguistic error but a safety risk. That is why ISO 17100 requires that translation be done by a translator with proven knowledge of the field and that the review be done by a second expert."
+          },
+          {
+            "t": "h2",
+            "x": "Terminology"
+          },
+          {
+            "t": "p",
+            "x": "The ISO 15223 (symbols) and ISO 13485 (quality systems) standards are used, as well as EUDAMED terminology. The translator must know the difference between a device, a medicine and a cosmetic product."
+          },
+          {
+            "t": "h2",
+            "x": "Updates"
+          },
+          {
+            "t": "p",
+            "x": "With every change to a device or the regulation, the documentation is updated. With a terminology base, updates are quicker and cheaper."
           },
           {
             "t": "h2",
@@ -11541,10 +11426,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/en/knowledge/translating-medical-device-documentation-mdr/",
+                "href": "/en/knowledge/translating-clinical-trial-documentation/",
                 "dir": "prev",
                 "lbl": "Previous article",
-                "x": "Translating medical device documentation (MDR)"
+                "x": "Translating clinical trial documentation"
               },
               {
                 "href": "/en/knowledge/translating-smpcs-and-patient-information-leaflets/",
@@ -29126,13 +29011,6 @@
                 "arm": "1 min branja"
               },
               {
-                "h": "Prevod dokumentacije medicinskih pripomočkov (MDR)",
-                "p": "Uredba MDR zahteva dokumentacijo v jeziku države uporabe. Kaj to pomeni za proizvajalce in distributerje medicinskih pripomočkov.",
-                "href": "/znanje/prevod-medicinskih-pripomockov/",
-                "art": "Medicina in farmacija",
-                "arm": "1 min branja"
-              },
-              {
                 "h": "Prevod dokumentacije kliničnih preskušanj",
                 "p": "Klinična preskušanja zahtevajo prevode protokolov, informiranih privolitev in poročil — natančnost je stvar varnosti bolnikov.",
                 "href": "/znanje/prevod-klinicnih-preskusanj/",
@@ -33992,7 +33870,7 @@
     "path": "/znanje/prevajanje-medicinske-dokumentacije-kaj-zahteva-mdr",
     "lang": "sl",
     "title": "Prevajanje medicinske dokumentacije in uredba MDR",
-    "desc": "Kaj uredba MDR zahteva pri prevajanju medicinske dokumentacije in zakaj potrebujete prevajalca z medicinskim znanjem.",
+    "desc": "Kaj uredba MDR zahteva pri prevajanju medicinske dokumentacije in navodil za medicinske pripomočke: kateri dokumenti, terminologija in posodobitve.",
     "kind": "art",
     "crumbs": [
       {
@@ -34047,6 +33925,22 @@
           {
             "t": "p",
             "x": "Medicinska terminologija je standardizirana (MedDRA, MedTech Europe, terminologija ISO). Napaka v enoti, odmerku ali kontraindikaciji ni le jezikovna napaka — je varnostno tveganje. Zato ISO 17100 zahteva, da prevod izvaja prevajalec z dokazanim poznavanjem področja, lektoriranje pa opravi drugi strokovnjak."
+          },
+          {
+            "t": "h2",
+            "x": "Terminologija"
+          },
+          {
+            "t": "p",
+            "x": "Uporabljajo se standardi ISO 15223 (simboli), ISO 13485 (sistemi kakovosti) in terminologija EUDAMED. Prevalec mora poznati razliko med pripomočkom, zdravilom in kozmetičnim izdelkom."
+          },
+          {
+            "t": "h2",
+            "x": "Posodobitve"
+          },
+          {
+            "t": "p",
+            "x": "Ob vsaki spremembi pripomočka ali regulative se dokumentacija posodobi. S terminološko bazo so posodobitve hitre in cenejše."
           },
           {
             "t": "h2",
@@ -34681,10 +34575,10 @@
                 "x": "GDPR in prevajanje: varnost osebnih podatkov"
               },
               {
-                "href": "/znanje/prevod-medicinskih-pripomockov/",
+                "href": "/znanje/turizem-prevod-vsebin/",
                 "dir": "next",
                 "lbl": "Naslednji članek",
-                "x": "Prevod dokumentacije medicinskih pripomočkov (MDR)"
+                "x": "Prevod turističnih vsebin: destinacija v tujem jeziku"
               }
             ]
           },
@@ -34980,130 +34874,6 @@
       }
     ],
     "alt": "/en/knowledge/translating-annual-reports-more-than-numbers"
-  },
-  {
-    "path": "/znanje/prevod-medicinskih-pripomockov",
-    "lang": "sl",
-    "title": "Prevod dokumentacije medicinskih pripomočkov (MDR)",
-    "desc": "Prevod dokumentacije medicinskih pripomočkov po MDR: navodila, oznake in tehnična dokumentacija.",
-    "kind": "art",
-    "crumbs": [
-      {
-        "x": "Domov",
-        "href": "/"
-      },
-      {
-        "x": "Znanje",
-        "href": "/znanje/"
-      }
-    ],
-    "h1": "Prevod dokumentacije medicinskih pripomočkov (MDR)",
-    "lead": "Uredba MDR zahteva dokumentacijo v jeziku države uporabe. Kaj to pomeni za proizvajalce in distributerje medicinskih pripomočkov.",
-    "chips": [],
-    "stats": [],
-    "headBtns": [],
-    "cta": {
-      "t": "cta",
-      "h": "Potrebujete prevod s tega področja?",
-      "p": "Pošljite dokument in v enem delovnem dnevu prejmete ponudbo z rokom in ceno.",
-      "btn": "Pošljite povpraševanje",
-      "href": "/kontakt/"
-    },
-    "sections": [
-      {
-        "alt": false,
-        "dark": false,
-        "id": "",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Evropska uredba o medicinskih pripomočkih (MDR 2017/745) predpisuje, da morajo biti navodila za uporabo in oznake pripomočkov na voljo v jeziku države, kjer se pripomoček uporablja."
-          },
-          {
-            "t": "h2",
-            "x": "Kaj zahteva prevod"
-          },
-          {
-            "t": "ul",
-            "checks": false,
-            "items": [
-              "navodila za uporabo (IFU),",
-              "oznake na embalaži,",
-              "tehnična dokumentacija in poročila o kliničnem vrednotenju,",
-              "varnostna poročila in obvestila uporabnikom."
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Terminologija"
-          },
-          {
-            "t": "p",
-            "x": "Uporabljajo se standardi ISO 15223 (simboli), ISO 13485 (sistemi kakovosti) in terminologija EUDAMED. Prevalec mora poznati razliko med pripomočkom, zdravilom in kozmetičnim izdelkom."
-          },
-          {
-            "t": "h2",
-            "x": "Posodobitve"
-          },
-          {
-            "t": "p",
-            "x": "Ob vsaki spremembi pripomočka ali regulative se dokumentacija posodobi. S terminološko bazo so posodobitve hitre in cenejše."
-          },
-          {
-            "t": "pager",
-            "items": [
-              {
-                "href": "/znanje/prevod-farmacevtskih-studij/",
-                "dir": "prev",
-                "lbl": "Prejšnji članek",
-                "x": "Prevod farmacevtskih študij in poročil"
-              },
-              {
-                "href": "/znanje/turizem-prevod-vsebin/",
-                "dir": "next",
-                "lbl": "Naslednji članek",
-                "x": "Prevod turističnih vsebin: destinacija v tujem jeziku"
-              }
-            ]
-          },
-          {
-            "t": "h2",
-            "x": "Sorodni članki"
-          },
-          {
-            "t": "linkcards",
-            "items": [
-              {
-                "h": "Prevajanje medicinske dokumentacije: kaj zahteva uredba MDR",
-                "p": "Evropska uredba o medicinskih pripomočkih (MDR) predpisuje, da morajo biti navodila za uporabo in oznake v jeziku države članice. Kaj to pomeni za prevode in kako se izogniti napakam?",
-                "href": "/znanje/prevajanje-medicinske-dokumentacije-kaj-zahteva-mdr/",
-                "more": "Prevajanje medicinske dokumentacije: kaj zahteva uredba MDR",
-                "meta": "Medicina in farmacija"
-              },
-              {
-                "h": "Prevod poročil farmakovigilance",
-                "p": "Poročila o neželenih učinkih in periodična varnostna poročila zahtevajo natančen prevod v strogih rokih.",
-                "href": "/znanje/farmakovigilanca-prevod/",
-                "more": "Prevod poročil farmakovigilance",
-                "meta": "Medicina in farmacija"
-              },
-              {
-                "h": "Posebnosti slovenske medicinske terminologije",
-                "p": "Latinščina, slovenjenje in uveljavljeni izrazi — zakaj je medicinska terminologija v slovenščini poseben izziv.",
-                "href": "/znanje/medicinska-terminologija-slovenscina/",
-                "more": "Posebnosti slovenske medicinske terminologije",
-                "meta": "Medicina in farmacija"
-              }
-            ],
-            "why": false,
-            "vals": false,
-            "w8": false,
-            "mv": false
-          }
-        ]
-      }
-    ],
-    "alt": "/en/knowledge/translating-medical-device-documentation-mdr"
   },
   {
     "path": "/znanje/prevod-navodil-za-uporabo-strojev",
@@ -38176,10 +37946,10 @@
             "t": "pager",
             "items": [
               {
-                "href": "/znanje/prevod-medicinskih-pripomockov/",
+                "href": "/znanje/prevod-farmacevtskih-studij/",
                 "dir": "prev",
                 "lbl": "Prejšnji članek",
-                "x": "Prevod dokumentacije medicinskih pripomočkov (MDR)"
+                "x": "Prevod farmacevtskih študij in poročil"
               },
               {
                 "href": "/znanje/blagovna-znamka-na-tujem-trgu/",
