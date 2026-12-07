@@ -441,7 +441,7 @@ ${headerHTML(t, home)}
 
 </main>
 
-<a class="fab" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a>
+<aside aria-label="${esc(t.lang === 'sl' ? 'Hiter dostop do ponudbe' : 'Quick access to a quote')}"><a class="fab" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a></aside>
 ${footerHTML(t)}
 
 <script src="/assets/vendor/gsap.min.js" defer></script>
