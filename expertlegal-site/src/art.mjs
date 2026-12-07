@@ -290,6 +290,3 @@ export function badge(top, bottom, color = C.blue, seed = 401) {
     `<text x="75" y="92" text-anchor="middle" class="badge-s">${bottom}</text>`,
   ].join(''));
 }
-
-// Božiček, ki visi na girlandi (izvirna risba; sezonski dodatek na naslovnici)
-const SK = '#F7C9A3', COAT = '#F1511B', COAT_D = '#C93C0D', FUR = '#FFFEFA', DARK = '#2B2540';
