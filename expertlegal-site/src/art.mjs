@@ -316,6 +316,17 @@ export function santa() {
         `<path d="M${f(x - 3)} ${f(y + 22)} h6" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`;
     })
     .join('');
+  // lučke: dve skupini (a/b), ki se izmenično prižigata
+  const lights = [[0.05, C.yellow], [0.17, C.blue], [0.185, null], [0.32, C.pink], [0.40, C.green], [0.5, C.yellow], [0.6, C.blue], [0.68, C.pink], [0.82, C.green], [0.95, C.yellow]]
+    .filter(([, col]) => col)
+    .map(([t, col], i) => {
+      const [x, y] = bez(t);
+      const g = i % 2 ? 'b' : 'a';
+      return `<g class="lamp lamp-${g}"><path d="M${f(x)} ${f(y + 3)} V${f(y + 9)}" stroke="${INK}" stroke-width="2" fill="none"/>` +
+        `<circle class="lamp-glow" cx="${f(x)}" cy="${f(y + 16)}" r="11" fill="${col}" opacity="0"/>` +
+        `<circle class="lamp-bulb" cx="${f(x)}" cy="${f(y + 16)}" r="5" fill="${col}" stroke="${INK}" stroke-width="2"/></g>`;
+    })
+    .join('');
   const pin = (x) => `<path class="ink" pathLength="1" d="${circle(x, 3, 6, 6, 310 + x, 0.6, 9)}" fill="${C.yellow}" stroke="${INK}" stroke-width="2.4"/>`;
   const leg = (cls, hip, d, boot) =>
     `<g class="${cls}" data-hip="${hip}"><path class="ink" pathLength="1" d="${d}" fill="${COAT_D}" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>` +
@@ -345,7 +356,7 @@ export function santa() {
     `<path class="ink" pathLength="1" d="${circle(240, 49, 8, 7.5, 336, 0.6, 10)}" fill="${FUR}" stroke="${INK}" stroke-width="2.4"/>`,
   ].join('');
   return svg('-4 -8 428 276', 'santa-art', [
-    thick(curve, 12, C.green), needles, baubles, pin(2), pin(418),
+    thick(curve, 12, C.green), needles, lights, baubles, pin(2), pin(418),
     `<g class="santa-swing">${body}</g>`,
   ].join(''));
 }

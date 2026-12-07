@@ -314,6 +314,21 @@
         .fromTo('.leg-r', { rotation: 8, svgOrigin: '224 204' }, { rotation: -3, duration: 2.2 }, 0);
     }
 
+    /* Lučke na girlandi: skupini a/b se izmenično prižigata */
+    if (document.querySelector('.lamp')) {
+      gsap.set('.lamp-glow', { opacity: 0 });
+      gsap.set('.lamp-bulb', { opacity: .45 });
+      var lt = gsap.timeline({ delay: 2.2, repeat: -1 });
+      ['a', 'b'].forEach(function (g, i) {
+        var o = g === 'a' ? 'b' : 'a';
+        lt.to('.lamp-' + g + ' .lamp-glow', { opacity: .6, duration: .4 }, i * 1.8)
+          .to('.lamp-' + g + ' .lamp-bulb', { opacity: 1, duration: .4 }, i * 1.8)
+          .to('.lamp-' + o + ' .lamp-glow', { opacity: 0, duration: .4 }, i * 1.8)
+          .to('.lamp-' + o + ' .lamp-bulb', { opacity: .45, duration: .4 }, i * 1.8);
+      });
+      lt.to({}, { duration: 0 }, 3.6);
+    }
+
     /* 3. Razkritje blokov */
     gsap.utils.toArray('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li').forEach(function (el) {
       gsap.from(el, { opacity: 0, y: 36, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
