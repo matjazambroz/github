@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
 import { legal } from './src/legal.mjs';
-import { art, services as svcArt, badge } from './src/art.mjs';
+import { art, services as svcArt, badge, santa } from './src/art.mjs';
 import { glyphWords } from './src/glyphs.mjs';
 import { makeSubpages, loadPages, SERVICE_SLUGS } from './src/subpages.mjs';
 import { makePageArt } from './src/pageart.mjs';
@@ -12,6 +12,8 @@ import { makePageArt } from './src/pageart.mjs';
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
 const SITE = 'https://expertlegal.si';
+// Sezonski dodatek (december): Božiček na girlandi v hero. Za odstranitev nastavi SANTA = false.
+const SANTA = true;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -330,6 +332,7 @@ ${headerHTML(t, home)}
 <section class="hero">
   <div class="hero-pin">
   <div class="wrap hero-grid">
+    ${SANTA ? `<div class="santa" aria-hidden="true">${santa()}</div>` : ''}
     <div class="hero-copy">
       <h1>${t.hero.lines.map((l, i, a) => `<span class="line${i === a.length - 1 ? ' line-last' : ''}"><span class="line-in">${esc(l)}${i === a.length - 1 ? scribble : ''}</span></span>`).join('')}</h1>
       <p class="lead">${esc(t.hero.lead)}</p>

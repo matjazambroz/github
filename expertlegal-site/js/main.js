@@ -292,7 +292,7 @@
     gsap.from(q('.fact'), { opacity: 0, y: 24, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.facts', start: 'top 90%', once: true } });
 
     /* Ilustracije se narišejo ob vstopu v pogled */
-    gsap.utils.toArray('.spot, .globe, .plane, .seal').filter(function (svg) { return !svg.closest('.site-header, .sub'); }).forEach(function (svg) {
+    gsap.utils.toArray('.spot, .globe, .plane, .seal, .santa-art').filter(function (svg) { return !svg.closest('.site-header, .sub'); }).forEach(function (svg) {
       var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
       gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
       var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
@@ -303,6 +303,16 @@
         tl.to(t, { opacity: 1, x: home[i].x, y: home[i].y, duration: .5, ease: 'back.out(2)' }, '-=.5');
       });
     });
+
+    /* Božiček: po risanju se zaziba na girlandi, noge nihajo z zamikom */
+    var sw = document.querySelector('.santa-swing');
+    if (sw) {
+      gsap.set(sw, { svgOrigin: '210 46' });
+      gsap.timeline({ delay: 2.6, repeat: -1, yoyo: true, defaults: { ease: 'sine.inOut' } })
+        .fromTo(sw, { rotation: -4 }, { rotation: 4, duration: 2.2 })
+        .fromTo('.leg-l', { rotation: 4, svgOrigin: '196 204' }, { rotation: -7, duration: 2.2 }, 0)
+        .fromTo('.leg-r', { rotation: 8, svgOrigin: '224 204' }, { rotation: -3, duration: 2.2 }, 0);
+    }
 
     /* 3. Razkritje blokov */
     gsap.utils.toArray('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li').forEach(function (el) {

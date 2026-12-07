@@ -720,3 +720,11 @@ html[data-theme="dark"] .iso-d { display: block; }
   .lrows-s a:hover, .lrows-art a:hover { padding-left: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .read-bar { display: none; } }
+
+/* ---------- sezonsko: Božiček na girlandi (hero) ---------- */
+.hero-grid { position: relative; }
+.santa { --sw: clamp(280px, 28vw, 400px); position: absolute; top: calc(clamp(20px, 2.4vw, 36px) * -1); left: calc(55% - var(--sw) / 2); width: var(--sw); z-index: 2; pointer-events: none; }
+.santa-art { width: 100%; height: auto; overflow: visible; }
+@media (max-width: 1000px) {
+  .santa { position: static; order: -1; width: min(100%, 300px); margin: 0 0 4px auto; }
+}
