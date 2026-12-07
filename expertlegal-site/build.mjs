@@ -13,7 +13,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
 const SITE = 'https://expertlegal.si';
 // Sezonski dodatek (december): Božiček na girlandi v hero. Za odstranitev nastavi SANTA = false.
-const SANTA = true;
+const SANTA = false;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
