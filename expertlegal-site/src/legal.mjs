@@ -1,5 +1,5 @@
 // Pravni dokumenti. Izvirnik so obstoječi dokumenti Amidas (velja od 1. oktobra 2026),
-// prilagojeni tej strani (gostovanje Cloudflare, e-pošta prek Resend, brez analitike in brez piškotkov).
+// prilagojeni tej strani (gostovanje Cloudflare, e-pošta prek Resend, anonimna analitika Cloudflare brez piškotkov).
 // Blok: string = odstavek; array = seznam; {table:[[a,b],...], head:[a,b]}; {h3:'...'}; {note:'...'}
 // Žetoni v besedilu: {{privacy}} {{cookies}} {{terms}} {{email}}
 
@@ -37,7 +37,7 @@ export const legal = {
             'Dokumenti, ki jih pošljete v prevod (npr. pogodbe, spričevala, izvidi, sodni spisi), lahko vsebujejo osebne podatke vas ali tretjih oseb, tudi posebne vrste podatkov (npr. zdravstvene podatke). Te podatke obdelujemo izključno kot obdelovalec v vašem imenu in samo za namen izvedbe prevoda; več v poglavju 7.',
             { h3: 'Podatki, ki se zbirajo samodejno' },
             ['Tehnični podatki: IP-naslov, čas dostopa, zahtevana stran in vrsta brskalnika v dnevnikih omrežja za dostavo spletnega mesta (Cloudflare), za zagotavljanje delovanja in varnosti.',
-             'Obiska spletnega mesta ne merimo z analitičnimi orodji in ne uporabljamo piškotkov (glej {{cookies}}).'],
+             'Obisk spletnega mesta merimo anonimno s storitvijo Cloudflare Web Analytics, ki ne uporablja piškotkov, ne shranjuje podatkov v vaši napravi in ne ustvarja profilov posameznikov (glej {{cookies}}).'],
           ]],
           ['Nameni in pravne podlage', [
             { table: [
@@ -118,14 +118,14 @@ export const legal = {
             'Uporabo ureja 157. člen Zakona o elektronskih komunikacijah (ZEKom-2): za piškotke, ki niso nujno potrebni za delovanje, potrebujemo vašo privolitev.',
           ]],
           ['Naše načelo: čim manj', [
-            { note: 'To spletno mesto v vašem brskalniku ne shranjuje piškotkov ali predpomnilnika service workerja in ne vsebuje oglaševalskih, sledilnih ali analitičnih orodij. Edina izjema je izbira svetle ali temne teme, ki jo shranimo samo, če jo sami izberete (glej spodaj). Zato ob obisku ne prikazujemo pasice za soglasje.' },
+            { note: 'To spletno mesto v vašem brskalniku ne shranjuje piškotkov ali predpomnilnika service workerja in ne vsebuje oglaševalskih ali sledilnih orodij. Obisk merimo samo anonimno brez piškotkov (glej spodaj). Edina izjema je izbira svetle ali temne teme, ki jo shranimo samo, če jo sami izberete (glej spodaj). Zato ob obisku ne prikazujemo pasice za soglasje.' },
           ]],
           ['Kaj shranjujemo v vašem brskalniku', [
             'Če s stikalom v glavi izberete svetlo ali temno temo, si brskalnik to izbiro zapomni v lokalni shrambi (ključ »amidas-theme«, vrednost »light« ali »dark«). To je nastavitev, ki ste jo zahtevali sami, ne vsebuje osebnih podatkov, ne zapusti vaše naprave in je ne uporabljamo za sledenje, zato zanjo ne potrebujemo privolitve. Izbris: izbrišite podatke spletnega mesta v brskalniku. Sicer ne shranjujemo nič: spletno mesto je statično, pisave nalagamo z lastne domene, obrazec za povpraševanje pa podatke pošlje strežniku šele, ko ga oddate.',
             'Omrežje za dostavo spletnega mesta (Cloudflare) lahko ob zahtevi stran zabeleži tehnične podatke (IP-naslov, čas, zahtevana stran, vrsta brskalnika) za varnost in delovanje; več v {{privacy}}.',
           ]],
           ['Statistika obiska', [
-            'Obiska ne merimo. Ne uporabljamo Google Analytics ali podobnih orodij tretjih oseb.',
+            'Obisk merimo s storitvijo Cloudflare Web Analytics (Cloudflare, Inc.). Orodje ne uporablja piškotkov, ne uporablja lokalne shrambe, ne ustvarja prstnih odtisov naprave in ne spremlja posameznikov med spletnimi mesti. Prikazuje le zbirne podatke, npr. število ogledov strani, država obiskovalca, vrsta brskalnika in hitrost nalaganja. Zato zanj ne potrebujemo privolitve. Ne uporabljamo Google Analytics ali orodij za oglaševanje.',
           ]],
           ['Vsebine tretjih oseb', [
             'Nekatere povezave vodijo na zunanja spletna mesta (npr. za preverjanje certifikata ISO). Ko jih odprete, veljajo pravila zasebnosti in piškotkov teh ponudnikov.',
@@ -269,7 +269,7 @@ export const legal = {
             'Documents you send for translation (e.g. contracts, certificates, medical reports, court files) may contain personal data of you or third parties, including special categories of data (e.g. health data). We process this data solely as a processor on your behalf and only to carry out the translation; see section 7.',
             { h3: 'Data collected automatically' },
             ['Technical data: IP address, time of access, requested page and browser type in the logs of the network that delivers the website (Cloudflare), to ensure operation and security.',
-             'We do not measure website visits with analytics tools and do not use cookies (see {{cookies}}).'],
+             'We measure website visits anonymously with Cloudflare Web Analytics, which uses no cookies, stores nothing on your device and builds no profiles of individuals (see {{cookies}}).'],
           ]],
           ['Purposes and legal bases', [
             { table: [
@@ -350,13 +350,13 @@ export const legal = {
             'Their use is governed by Article 157 of the Slovenian Electronic Communications Act (ZEKom-2): for cookies that are not strictly necessary for operation, we need your consent.',
           ]],
           ['Our principle: as little as possible', [
-            { note: 'This website does not store cookies or a service worker cache in your browser and contains no advertising, tracking or analytics tools. The only exception is your choice of light or dark theme, which we store only if you pick one yourself (see below). That is why we do not show a consent banner when you visit.' },
+            { note: 'This website does not store cookies or a service worker cache in your browser and contains no advertising or tracking tools. We only measure visits anonymously, without cookies (see below). The only exception is your choice of light or dark theme, which we store only if you pick one yourself (see below). That is why we do not show a consent banner when you visit.' },
           ]],
           ['What we store in your browser', [
             'If you choose a light or dark theme with the switch in the header, your browser remembers it in local storage (key "amidas-theme", value "light" or "dark"). It is a setting you requested yourself, contains no personal data, never leaves your device and is not used for tracking, so it needs no consent. To remove it, clear the site data in your browser. Otherwise we store nothing: the website is static, fonts are loaded from our own domain, and the enquiry form sends data to the server only when you submit it.',
             'The network that delivers the website (Cloudflare) may log technical data (IP address, time, requested page, browser type) for security and operation when a page is requested; more in the {{privacy}}.',
           ]],
-          ['Visit statistics', ['We do not measure visits. We do not use Google Analytics or similar third-party tools.']],
+          ['Visit statistics', ['We measure visits with Cloudflare Web Analytics (Cloudflare, Inc.). The tool uses no cookies, no local storage, creates no device fingerprints and does not track individuals across websites. It shows only aggregate data, such as page views, visitor country, browser type and loading speed. That is why we do not need consent for it. We do not use Google Analytics or advertising tools.']],
           ['Third-party content', ['Some links lead to external websites (e.g. for verifying an ISO certificate). When you open them, the privacy and cookie rules of those providers apply.']],
           ['How to manage or delete cookies', [
             'You can delete or block cookies and local storage at any time in your browser settings:',

@@ -449,6 +449,7 @@ ${footerHTML(t)}
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/js/main.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9ad205465ae49b48dd973cd7571dee7"}'></script>
 </body>
 </html>
 `;
@@ -531,6 +532,7 @@ ${headerHTML(t, false, alt)}
 </main>
 ${footerHTML(t)}
 <script src="/js/main.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9ad205465ae49b48dd973cd7571dee7"}'></script>
 </body>
 </html>
 `;
@@ -572,6 +574,7 @@ ${headerHTML(t, false, e.path)}
 </main>
 ${footerHTML(t)}
 <script src="/js/main.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9ad205465ae49b48dd973cd7571dee7"}'></script>
 </body>
 </html>
 `;
