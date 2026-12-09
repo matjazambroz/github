@@ -359,9 +359,11 @@
     mmq.add('(max-width: 860px)', function () {
       var st = q('.step');
       st.forEach(function (s) {
-        gsap.set(s, { '--ln': 0, opacity: .55 });
+        var deco = s.querySelectorAll('.step-n, .spot-wrap');
+        gsap.set(s, { '--ln': 0 });
+        gsap.set(deco, { opacity: .5 });
         gsap.timeline({ scrollTrigger: { trigger: s, start: 'top 78%', once: true } })
-          .to(s, { opacity: 1, duration: .35, ease: 'power2.out' })
+          .to(deco, { opacity: 1, duration: .35, ease: 'power2.out' })
           .to(s.querySelector('.step-n'), { backgroundColor: '#FBBC09', duration: .25 }, 0)
           .to(s, { '--ln': 1, duration: .6, ease: 'power2.inOut' }, .1);
       });
