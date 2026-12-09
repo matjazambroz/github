@@ -869,3 +869,8 @@ html[data-theme="dark"] .iso-d { display: block; }
   .fab { padding: 14px 16px; font-size: 1rem; gap: 8px; }
 }
 .theme-btn, .burger, .lang { -webkit-tap-highlight-color: transparent; }
+
+/* povzetek na vrhu članka (za bralce in AI iskalnike) */
+.tldr { margin: 0 0 clamp(28px, 4vw, 44px); padding: clamp(20px, 3vw, 28px) clamp(20px, 3vw, 32px); border-left: 4px solid var(--accent); background: var(--paper-2); border-radius: 0 12px 12px 0; }
+.tldr h2 { font-size: 1.05rem; letter-spacing: .02em; margin: 0 0 10px; }
+.tldr ul { margin: 0; }

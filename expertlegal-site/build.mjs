@@ -1,5 +1,5 @@
 // Statični generator: node build.mjs  ->  dist/index.html (sl), dist/en/index.html (en)
-import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { content } from './src/content.mjs';
@@ -702,6 +702,49 @@ for (const pg of subPages) {
   writeFileSync(join(dir, 'index.html'), html);
 }
 console.log(subPages.length, 'podstrani');
+/* sitemap.xml in llms.txt (za iskalnike in AI iskalnike; dokler je stran noindex, jih robots.txt ne razkrije) */
+{
+  const urls = [];
+  (function walk(d, rel) {
+    for (const f of readdirSync(d, { withFileTypes: true })) {
+      if (f.isDirectory()) walk(join(d, f.name), rel + f.name + '/');
+      else if (f.name === 'index.html') urls.push('/' + rel);
+    }
+  })(dist, '');
+  const altOf = new Map(subPages.filter((p) => p.alt).map((p) => [(p.path.endsWith('/') ? p.path : p.path + '/'), p]));
+  const alt = (u) => { const p = altOf.get(u); return p ? (p.alt.endsWith('/') ? p.alt : p.alt + '/') : null; };
+  const today = new Date().toISOString().slice(0, 10);
+  const xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    .concat(urls.sort().map((u) => {
+      const a = alt(u);
+      const lang = (x) => (x.startsWith('/en/') || x === '/en/' ? 'en' : 'sl');
+      return `<url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod>${a ? `<xhtml:link rel="alternate" hreflang="${lang(u)}" href="${SITE}${u}"/><xhtml:link rel="alternate" hreflang="${lang(a)}" href="${SITE}${a}"/>` : ''}</url>`;
+    }), ['</urlset>']).join('\n');
+  writeFileSync(join(dist, 'sitemap.xml'), xml + '\n');
+  const arts = (lang) => subPages.filter((p) => p.kind === 'art' && p.lang === lang).sort((a, b) => a.title.localeCompare(b.title));
+  const line = (p) => `- [${p.title.replace(/[\[\]]/g, '')}](${SITE}${p.path.endsWith('/') ? p.path : p.path + '/'}): ${p.desc.replace(/\s+/g, ' ').trim()}`;
+  const llms = `# Amidas d.o.o.
+
+> Amidas je družinsko prevajalsko podjetje iz Ljubljane (od leta 1991): prevajanje, sodni prevodi, lektoriranje, tolmačenje in lokalizacija za podjetja in ustanove. Mreža več kot 300 strokovnjakov, certifikata ISO 9001 in ISO 17100. Ponudbo z rokom in ceno pošljemo v enem delovnem dnevu.
+> Amidas is a family-owned translation company from Ljubljana, Slovenia (since 1991): translation, certified (court) translation, proofreading, interpreting and localization for businesses and institutions. Network of 300+ experts, ISO 9001 and ISO 17100 certified.
+
+## Glavne strani
+- [Storitve](${SITE}/storitve/): prevajanje, sodni prevodi, lektoriranje, tolmačenje, lokalizacija
+- [Področja](${SITE}/podrocja/): pravo, medicina, farmacija, tehnika, finance, IT in druga strokovna področja
+- [Kakovost](${SITE}/kakovost/): ISO 9001, ISO 17100, postopek in zagotavljanje kakovosti
+- [Kontakt in povpraševanje](${SITE}/kontakt/)
+- [Services (English)](${SITE}/en/services/)
+- [Contact and quote (English)](${SITE}/en/contact/)
+
+## Znanje (slovenščina)
+${arts('sl').map(line).join('\n')}
+
+## Knowledge base (English)
+${arts('en').map(line).join('\n')}
+`;
+  writeFileSync(join(dist, 'llms.txt'), llms);
+}
+
 for (const d of ['assets', 'css', 'js', 'public']) {
   const src = join(root, d);
   if (!existsSync(src)) continue;

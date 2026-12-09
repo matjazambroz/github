@@ -196,6 +196,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
       case 'linkcards': return ctx.filter && b.items.length > 20 ? (ctx.feat || '') + filterUI(s, b.items) + linkRows(b, { filter: true, lang: ctx.lang }) + `<p class="none" hidden>${esc(s.none)}</p>` : ctx.knowHub && b.items.length <= 8 ? (() => { const f = featuredSl(); const rest = b.items.filter((i) => !f || i.href.replace(/\/$/, '') !== f.path); return featCard(f, s) + linkRows({ ...b, items: rest }, { art: true, lang: ctx.lang }); })() : linkRows(b, { art: ctx.hubArt, lang: ctx.lang });
       case 'faq':
         return `<div class="faq">${b.items.map((f) => `<details><summary>${f.q}</summary><div>${f.a.map((p) => `<p>${p}</p>`).join('')}${f.ul.length ? `<ul class="plain">${f.ul.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}</div></details>`).join('')}</div>`;
+      case 'tldr': return `<aside class="tldr" aria-label="${esc(b.h)}"><h2>${esc(b.h)}</h2><ul class="plain">${b.items.map((x) => `<li>${x}</li>`).join('')}</ul></aside>`;
       case 'table': return table(b, s);
       case 'stats': return `<dl class="stats">${b.items.map((x) => `<div><dt>${esc(x.l)}</dt><dd>${esc(x.v)}</dd></div>`).join('')}</dl>`;
       case 'steps': return `<ol class="rows steps-s">${b.items.map((c, i) => `<li><span class="rn" aria-hidden="true">${pad(i + 1)}</span><div class="rb"><h3>${c.h}</h3><p>${c.p || ''}</p></div></li>`).join('')}</ol>`;
@@ -279,6 +280,23 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
     return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\s]+$/, '') + '…';
   }
 
+
+  /* ---- strukturirani podatki (iskalniki in AI iskalniki): Article, BreadcrumbList, FAQPage ---- */
+  const BUILD_DATE = new Date().toISOString().slice(0, 10);
+  const plain = (x) => String(x || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  function jsonLd(pg, s, url, descr) {
+    if (pg.kind !== 'art') return '';
+    const org = { '@type': 'Organization', name: 'Amidas d.o.o.', url: SITE + '/', logo: SITE + '/assets/og.png' };
+    const crumbs = [{ x: s.home, href: pg.lang === 'en' ? '/en/' : '/' }].concat(pg.crumbs.filter((c) => c.href !== '/' && c.href !== '/en/' && c.x !== s.home)).concat([{ x: pg.h1, href: url }]);
+    const faq = pg.sections.flatMap((sec) => sec.blocks).filter((b) => b.t === 'faq').flatMap((b) => b.items);
+    const graph = [
+      { '@type': 'Article', headline: plain(pg.h1), description: plain(descr), inLanguage: pg.lang, mainEntityOfPage: SITE + url, dateModified: BUILD_DATE, author: org, publisher: org, image: SITE + '/assets/og.png', wordCount: wordCount(pg.sections) + wordCount(pg.lead) },
+      { '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: plain(c.x), item: SITE + c.href })) },
+    ];
+    if (faq.length) graph.push({ '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(f.a.join(' ') + ' ' + (f.ul || []).join('. ')) } })) });
+    return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
+  }
+
   function render(pg) {
     const t = content[pg.lang];
     const s = STR[pg.lang];
@@ -329,6 +347,7 @@ ${alts}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('amidas-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="/css/styles.css">
+${jsonLd(pg, s, url, descr)}
 </head>
 <body class="subpage k-${pg.kind}">
 <a class="skip" href="#main">${esc(t.skip)}</a>
