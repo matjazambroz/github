@@ -83,7 +83,7 @@ export default {
       const nf = FILES['/404.html'];
       return new Response(nf ? nf.body : 'Not found', { status: 404, headers: { 'content-type': nf ? nf.type : 'text/plain; charset=utf-8', 'cache-control': 'no-cache', ...HEADERS } });
     }
-    const cache = HASHED.has(path) || path.startsWith('/assets/fonts/') || path.startsWith('/assets/vendor/') ? 'public, max-age=31536000, immutable'
+    const cache = HASHED.has(path) || path.startsWith('/assets/fonts/') ? 'public, max-age=31536000, immutable'
       : path.startsWith('/assets/') ? 'public, max-age=86400, stale-while-revalidate=604800'
       : 'no-cache';
     const h = { 'content-type': f.type, 'cache-control': cache, etag: f.etag, ...HEADERS };

@@ -329,8 +329,6 @@ ${pg.kind === 'art' ? '<div class="read-bar" aria-hidden="true"></div>' : ''}
 ${main}
 </main>
 ${footerHTML(t)}
-<script src="/assets/vendor/gsap.min.js" defer></script>
-<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9ad205465ae49b48dd973cd7571dee7"}'></script>
 </body>

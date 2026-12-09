@@ -9,10 +9,10 @@ npm run serve         # build + lokalni strežnik na :8090
 
 - `src/content.mjs` — vsa besedila (sl, en). Ničesar ne dodajaj iz glave, samo dejstva podjetja.
 - `build.mjs` — generira HTML in ročno risane SVG ilustracije.
-- `css/styles.css`, `js/main.js` — slogi in GSAP/ScrollTrigger gibanje (spoštuje `prefers-reduced-motion`).
+- `css/styles.css`, `js/main.js` — slogi in gibanje brez knjižnic (Web Animations API) (spoštuje `prefers-reduced-motion`).
 - `public/_headers`, `public/robots.txt` — **noindex**. Odstrani ob javni objavi (tudi `<meta name="robots">` v `build.mjs`).
 - `functions/api/quote.js` — obrazec za ponudbo (Cloudflare Pages Function, Resend). Navodila za nastavitev: `OBRAZEC.md`.
-- Pisava (Albert Sans) in GSAP so lokalno v `assets/`, brez zunanjih zahtev.
+- Pisava (Albert Sans) je lokalno v `assets/`, brez zunanjih zahtev.
 
 ## Objava (Cloudflare Worker, trenutno na 12345.expertlegal.si)
 Pages ni bil uporaben (nalaganje datotek prek povezave seje je bilo zavrnjeno), zato stran streže Worker z vgrajenimi datotekami.

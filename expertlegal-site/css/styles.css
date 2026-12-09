@@ -413,6 +413,7 @@ address a { text-underline-offset: .25em; }
 .nf-art { width: min(100%, 300px); justify-self: end; }
 @media (max-width: 860px) { .nf { grid-template-columns: 1fr; } .nf-art { justify-self: start; width: 200px; } }
 
+.step-n { transition: background-color .25s, color .25s; }
 .step-n.lit { background: #FBBC09; color: #1A1633; }
 /* ---- tema: sistemska nastavitev, ročni preklop brez shranjevanja ---- */
 html[data-theme="dark"] {

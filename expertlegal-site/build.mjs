@@ -446,8 +446,6 @@ ${headerHTML(t, home)}
 <aside aria-label="${esc(t.lang === 'sl' ? 'Hiter dostop do ponudbe' : 'Quick access to a quote')}"><a class="fab" href="#${idContact}">${esc(t.hero.cta)} ${arrow}</a></aside>
 ${footerHTML(t)}
 
-<script src="/assets/vendor/gsap.min.js" defer></script>
-<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9ad205465ae49b48dd973cd7571dee7"}'></script>
 </body>

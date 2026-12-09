@@ -1,4 +1,4 @@
-/* Amidas — gibanje (GSAP + ScrollTrigger) in obrazec. Brez JS je vsa vsebina vidna. */
+/* Amidas — gibanje (Web Animations API) in obrazec, brez knjižnic. Brez JS je vsa vsebina vidna. */
 (function () {
   'use strict';
 
@@ -171,215 +171,297 @@
     }, 2400);
   }
 
-  /* ---------- gibanje ---------- */
-  if (!window.gsap || !window.ScrollTrigger) return;
-  var gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
-  gsap.registerPlugin(ScrollTrigger);
+  /* ---------- gibanje: Web Animations API + IntersectionObserver, brez knjižnic ---------- */
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate || !('IntersectionObserver' in window)) return;
 
-  var mm = gsap.matchMedia();
+  var qa = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var one = function (s) { return document.querySelector(s); };
+  var clamp = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
+  var raf = window.requestAnimationFrame.bind(window);
+  var E = { p2: 'cubic-bezier(.25,.46,.45,.94)', p3: 'cubic-bezier(.215,.61,.355,1)', back: 'cubic-bezier(.34,1.56,.64,1)', sine: 'cubic-bezier(.37,0,.63,1)', io: 'cubic-bezier(.45,0,.55,1)' };
+  var F = { p2: function (t) { return 1 - (1 - t) * (1 - t); }, io: function (t) { return .5 - .5 * Math.cos(Math.PI * t); } };
 
-  /* ---------- podstrani: glava, številke, ilustracije, razkritje vrstic ---------- */
-  if (document.body.classList.contains('subpage')) {
-    mm.add('(prefers-reduced-motion: no-preference)', function () {
-      var qs = gsap.utils.selector(document);
-      var draw = function (svg) {
-        var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
-        if (!inks.length) return;
-        gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
-        var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
-        tints.forEach(function (t, i) { gsap.set(t, { opacity: 0, x: home[i].x - 6, y: home[i].y - 6 }); });
-        var tl = gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 90%', once: true } });
-        tl.to(inks, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.out', stagger: .05 });
-        tints.forEach(function (t, i) { tl.to(t, { opacity: 1, x: home[i].x, y: home[i].y, duration: .5, ease: 'back.out(2)' }, '-=.5'); });
-      };
+  /* tween: preprosto štetje po času (številke, povezava med koraki) */
+  function tween(ms, fn, ef, delay) {
+    var t0 = null;
+    (function step(now) {
+      if (t0 === null) t0 = now + (delay || 0);
+      var k = (now - t0) / ms;
+      if (k < 0) { raf(step); return; }
+      if (k >= 1) { fn(1); return; }
+      fn(ef ? ef(k) : k); raf(step);
+    })(performance.now());
+  }
 
-      /* glava: drobtinice, naslov po besedah, uvod, dejstva, gumbi */
-      var h1 = document.querySelector('.ph h1');
-      var intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
-      if (document.querySelector('.crumbs')) intro.from(qs('.crumbs'), { opacity: 0, y: 10, duration: .5 });
-      if (h1 && !h1.children.length) {
-        var words = h1.textContent.trim().split(/\s+/);
-        h1.setAttribute('aria-label', h1.textContent.trim());
-        h1.innerHTML = words.map(function (w) { return '<span class="w-mask" aria-hidden="true"><span class="w-in">' + w + '</span></span>'; }).join(' ');
-        intro.from(qs('.w-in'), { yPercent: 115, duration: .9, stagger: .06 }, '-=.2');
-      } else if (h1) { intro.from(h1, { opacity: 0, y: 24, duration: .8 }, '-=.2'); }
-      if (document.querySelector('.ph-lead, .ph-facts, .ph .cta-row')) intro.from(qs('.ph-lead, .ph-facts, .ph .cta-row'), { opacity: 0, y: 18, duration: .7, stagger: .1 }, '-=.5');
+  /* drsenje: en poslušalec za vse stvari, ki sledijo drsenju */
+  var scrollers = [], pend = false;
+  var onScroll = function (fn) { scrollers.push(fn); };
+  var offScroll = function (fn) { scrollers = scrollers.filter(function (f) { return f !== fn; }); };
+  var req = function () { if (!pend) { pend = true; raf(function () { pend = false; scrollers.forEach(function (f) { f(); }); }); } };
+  window.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('resize', req);
+  window.addEventListener('load', req);
 
-      /* ilustracije: narišejo se, glava ilustracija pa nato rahlo lebdi */
-      gsap.utils.toArray('.ph-art .spot, .ph-art .globe, .ph-art .plane, .ph-art .seal, .la .spot, .la .globe, .la .plane, .la .seal').forEach(draw);
-      var pa = document.querySelector('.ph-art');
-      if (pa) gsap.to(pa, { y: -8, rotation: -1.2, duration: 3.2, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.5 });
-
-      /* številke štejejo */
-      qs('.stats dd').forEach(function (el) {
-        var m = el.textContent.match(/^(\d[\d.]*)(.*)$/);
-        if (!m) return;
-        var to = parseFloat(m[1]), suf = m[2], o = { v: 0 };
-        el.textContent = '0' + suf;
-        gsap.to(o, { v: to, duration: 1.5, ease: 'power2.out', onUpdate: function () { el.textContent = Math.round(o.v) + suf; },
-          scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
+  /* view: sproži enkrat, ko element vstopi v pogled (ali je že nad njim); sprožitve v istem trenutku dobijo zaporedno številko */
+  var ios = {};
+  function view(el, margin, cb) {
+    var io = ios[margin];
+    if (!io) {
+      io = ios[margin] = new IntersectionObserver(function (en) {
+        var hits = en.filter(function (e) { return e.isIntersecting || (e.rootBounds && e.boundingClientRect.height > 0 && e.boundingClientRect.top < e.rootBounds.top); });
+        hits.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+        hits.forEach(function (e, i) { io.unobserve(e.target); e.target._vcb(i); });
+      }, { rootMargin: margin });
+    }
+    el._vcb = cb;
+    io.observe(el);
+  }
+  /* hold: pokaže začetno stanje, do sprožitve; po koncu se vrne na naravni slog elementa */
+  function hold(el, a, b, d, e, delay) {
+    var an = el.animate([a, b], { duration: d, delay: delay || 0, easing: e || 'linear', fill: 'both' });
+    an.onfinish = function () { an.cancel(); };
+    return an;
+  }
+  function arm(trigger, margin, anims, stagger) {
+    anims.forEach(function (a) { a.pause(); });
+    view(trigger, margin, function (i) {
+      anims.forEach(function (a) {
+        a.effect.updateTiming({ delay: a.effect.getTiming().delay + i * (stagger || 0) });
+        a.play();
       });
-      if (document.querySelector('.stats')) gsap.from(qs('.stats > div'), { opacity: 0, y: 22, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.stats', start: 'top 92%', once: true } });
-
-      /* razdelki: naslov zdrsne, odstavki in bloki se razkrijejo */
-      gsap.utils.toArray('.ps-t h2, .ps-b > p, .ps-b > h2, .ps-b > h3, .ps-b > .act, .ps-b > .tbl, .ps-b > .mv, .ps-b > .flt, .ps-b > .stats, .bq-fig, .cta-band > *, .pager').forEach(function (el) {
-        gsap.from(el, { opacity: 0, y: 28, duration: .85, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
-      });
-      /* vrstice (kartice, povezave, vprašanja, časovnica, kljukice) vstopajo po vrsti */
-      ['.rows > li', '.lrows li', '.faq details', '.tl > li', '.checks li', '.lang-list li'].forEach(function (sel) {
-        var els = qs(sel);
-        if (!els.length) return;
-        gsap.set(els, { opacity: 0, y: 26 });
-        ScrollTrigger.batch(els, { start: 'top 92%', once: true,
-          onEnter: function (b) { gsap.to(b, { opacity: 1, y: 0, duration: .7, ease: 'power2.out', stagger: .08, overwrite: true }); } });
-      });
-      /* številke vrstic se prižgejo */
-      qs('.rn, .ln').forEach(function (el) {
-        gsap.from(el, { color: 'transparent', duration: .6, scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
-      });
-      /* članki: tanek pokazatelj branja */
-      var bar = document.querySelector('.read-bar');
-      if (bar) gsap.fromTo(bar, { scaleX: 0 }, { scaleX: 1, ease: 'none', transformOrigin: '0 50%', scrollTrigger: { trigger: '#main', start: 'top top', end: 'bottom bottom', scrub: .3 } });
-      /* filter: po spremembi se seznam ne sme skriti */
-      var fl = document.getElementById('artfilter');
-      if (fl) fl.addEventListener('input', function () { gsap.set('#artlist li', { opacity: 1, y: 0 }); });
-      if (fl) fl.addEventListener('click', function () { gsap.set('#artlist li', { opacity: 1, y: 0 }); });
-      window.addEventListener('load', function () { ScrollTrigger.refresh(); });
     });
+  }
+  var up = function (y) { return { opacity: 0, transform: 'translateY(' + y + 'px)' }; };
+  var rest = { opacity: 1, transform: 'none' };
+  /* razkritje posameznega elementa */
+  function reveal(sel, y, d, e, margin, stagger) {
+    qa(sel).forEach(function (el) {
+      if (el._rv) return;
+      el._rv = 1;
+      arm(el, margin, [hold(el, up(y), rest, d, e)], stagger);
+    });
+  }
+  /* skupina elementov, ki vstopa po vrsti, ko je viden njihov skupni element */
+  function group(els, trigger, y, d, e, step, margin) {
+    if (!els.length || !trigger) return;
+    arm(trigger, margin, els.map(function (el, j) { return hold(el, up(y), rest, d, e, j * step); }));
+  }
+  /* številka šteje do vrednosti */
+  function count(el, to, suf, ms, margin) {
+    el.textContent = '0' + suf;
+    view(el, margin, function () { tween(ms, function (k) { el.textContent = Math.round(to * k) + suf; }, F.p2); });
+  }
+  /* ilustracija se nariše: črte, nato se barvne ploskve pomaknejo na mesto */
+  function draw(svg, margin) {
+    var inks = qa('.ink', svg), tints = qa('.tint', svg);
+    if (!inks.length) return;
+    var an = [], endInk = 1100 + (inks.length - 1) * 50;
+    inks.forEach(function (p, i) {
+      p.style.strokeDasharray = 1;
+      an.push(p.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 1100, delay: i * 50, easing: E.p2, fill: 'both' }));
+    });
+    tints.forEach(function (t) {
+      var m = /translate\(\s*(-?[\d.]+)[\s,]+(-?[\d.]+)/.exec(t.getAttribute('transform') || ''), x = m ? +m[1] : 0, y = m ? +m[2] : 0;
+      an.push(t.animate([{ opacity: 0, transform: 'translate(' + (x - 6) + 'px,' + (y - 6) + 'px)' }, { opacity: 1, transform: 'translate(' + x + 'px,' + y + 'px)' }], { duration: 500, delay: endInk - 500, easing: E.back, fill: 'both' }));
+    });
+    an.forEach(function (a) { a.onfinish = function () { a.cancel(); }; });
+    arm(svg, margin, an);
+  }
+  var m10 = '0px 0px -10% 0px', m8 = '0px 0px -8% 0px', m12 = '0px 0px -12% 0px';
+
+  /* ---------- podstrani ---------- */
+  if (document.body.classList.contains('subpage')) {
+    /* glava: drobtinice, naslov po besedah, uvod, dejstva, gumbi */
+    var h1 = one('.ph h1'), t = 0;
+    var crumbs = one('.crumbs');
+    if (crumbs) { hold(crumbs, up(10), rest, 500, E.p3); t = 500; }
+    var wEnd = t;
+    if (h1 && !h1.children.length) {
+      var words = h1.textContent.trim().split(/\s+/);
+      h1.setAttribute('aria-label', h1.textContent.trim());
+      h1.innerHTML = words.map(function (w) { return '<span class="w-mask" aria-hidden="true"><span class="w-in">' + w + '</span></span>'; }).join(' ');
+      qa('.w-in', h1).forEach(function (w, i) { hold(w, { transform: 'translateY(115%)' }, { transform: 'none' }, 900, E.p3, t - 200 + i * 60); });
+      wEnd = t - 200 + 900 + (words.length - 1) * 60;
+    } else if (h1) { hold(h1, up(24), rest, 800, E.p3, t - 200); wEnd = t - 200 + 800; }
+    qa('.ph-lead, .ph-facts, .ph .cta-row').forEach(function (el, i) { hold(el, up(18), rest, 700, E.p3, wEnd - 500 + i * 100); });
+
+    /* ilustracije: narišejo se, glava ilustracija pa nato rahlo lebdi */
+    qa('.ph-art .spot, .ph-art .globe, .ph-art .plane, .ph-art .seal, .la .spot, .la .globe, .la .plane, .la .seal').forEach(function (s) { draw(s, '0px 0px -10% 0px'); });
+    var pa = one('.ph-art');
+    if (pa) pa.animate([{ translate: '0 0', rotate: '0deg' }, { translate: '0 -8px', rotate: '-1.2deg' }], { duration: 3200, delay: 1500, easing: E.sine, direction: 'alternate', iterations: Infinity });
+
+    /* številke štejejo */
+    qa('.stats dd').forEach(function (el) {
+      var m = el.textContent.match(/^(\d[\d.]*)(.*)$/);
+      if (m) count(el, parseFloat(m[1]), m[2], 1500, '0px 0px -8% 0px');
+    });
+    var st = one('.stats');
+    if (st) group(qa('.stats > div'), st, 22, 700, E.p2, 100, '0px 0px -8% 0px');
+
+    /* razdelki: odstavki in bloki se razkrijejo; vrstice vstopajo po vrsti */
+    reveal('.ps-t h2, .ps-b > p, .ps-b > h2, .ps-b > h3, .ps-b > .act, .ps-b > .tbl, .ps-b > .mv, .ps-b > .flt, .ps-b > .stats, .bq-fig, .cta-band > *, .pager', 28, 850, E.p3, m10);
+    ['.rows > li', '.lrows li', '.faq details', '.tl > li', '.checks li', '.lang-list li'].forEach(function (sel) { reveal(sel, 26, 700, E.p2, m8, 80); });
+    /* številke vrstic se prižgejo */
+    qa('.rn, .ln').forEach(function (el) {
+      var an = el.animate({ color: ['transparent', getComputedStyle(el).color] }, { duration: 600, fill: 'backwards' });
+      arm(el, m10, [an]);
+    });
+    /* članki: tanek pokazatelj branja */
+    var bar = one('.read-bar'), main = document.getElementById('main');
+    if (bar && main) {
+      onScroll(function () {
+        var top = main.getBoundingClientRect().top + window.pageYOffset, len = main.offsetHeight - window.innerHeight;
+        bar.style.transform = 'scaleX(' + (len > 0 ? clamp((window.pageYOffset - top) / len) : 0) + ')';
+      });
+      req();
+    }
     return;
   }
 
-  mm.add('(prefers-reduced-motion: no-preference)', function () {
-    var q = gsap.utils.selector(document);
+  /* ---------- domača stran ---------- */
 
-    /* 1. Hero: naslov po vrsticah, oblački, pot */
-    var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-    tl.from(q('.eyebrow'), { opacity: 0, y: 14, duration: .6 })
-      .from(q('.line-in'), { yPercent: 110, duration: 1, stagger: .12 }, '-=.3')
-      .from(q('.hero .lead, .cta-row, .note'), { opacity: 0, y: 20, duration: .7, stagger: .1 }, '-=.5')
-      .from(q('.bubble'), { scale: 0, opacity: 0, rotation: -12, duration: .8, ease: 'back.out(1.8)', stagger: .09, transformOrigin: '50% 50%' }, 0.35);
+  /* 1. Hero: naslov po vrsticah, oblački, črta */
+  var eb = one('.eyebrow'), li = qa('.line-in'), t2 = 300;
+  if (eb) hold(eb, up(14), rest, 600, E.p3);
+  li.forEach(function (el, i) { hold(el, { transform: 'translateY(110%)' }, { transform: 'none' }, 1000, E.p3, 300 + i * 120); });
+  var lEnd = 300 + 1000 + Math.max(0, li.length - 1) * 120;
+  qa('.hero .lead, .cta-row, .note').forEach(function (el, i) { hold(el, up(20), rest, 700, E.p3, lEnd - 500 + i * 100); });
+  qa('.bubble').forEach(function (b, i) { hold(b, { scale: 0, opacity: 0, rotate: '-12deg' }, { scale: 1, opacity: 1, rotate: '0deg' }, 800, E.back, 350 + i * 90); });
+  var scr = one('.scribble');
+  if (scr) hold(scr, { transform: 'scaleX(0)' }, { transform: 'none' }, 900, E.p2, 1200).effect.updateTiming({});
+  if (scr) scr.style.transformOrigin = '0% 50%';
+  var tr = one('.hero-trust');
+  if (tr) hold(tr, up(16), rest, 700, E.p2, 1300);
+  var route = one('.route');
+  if (route) hold(route, { opacity: 0 }, { opacity: 1 }, 1200, 'linear', 1100);
 
-    gsap.from(q('.scribble'), { scaleX: 0, transformOrigin: '0% 50%', duration: .9, delay: 1.2, ease: 'power2.out' });
-    gsap.from(q('.hero-trust'), { opacity: 0, y: 16, duration: .7, delay: 1.3, ease: 'power2.out' });
-
-    var route = document.querySelector('.route');
-    if (route) {
-      var len = route.getTotalLength ? route.getTotalLength() : 0;
-      if (len) {
-        // črtkana pot: skrijemo z maskirnim "draw" trikom prek clip (dasharray je že črtkan, zato rišemo z opacity)
-        gsap.fromTo(route, { opacity: 0 }, { opacity: 1, duration: 1.2, delay: 1.1 });
-      }
-    }
-
-    // lebdenje oblačkov
-    q('.bubble').forEach(function (b, i) {
-      gsap.to(b, { y: (i % 2 ? -1 : 1) * (6 + (i % 3) * 3), rotation: (i % 2 ? 1 : -1) * 1.5, duration: 2.6 + i * .35, ease: 'sine.inOut', repeat: -1, yoyo: true, delay: 1.4 + i * .1 });
-    });
-    /* rahel odziv oblačkov na miško (samo kazalec z natančnim premikanjem) */
-    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      var artWrap = document.querySelector('.hero-art-wrap');
-      var bs = q('.bubble').map(function (b, i) { return { to: gsap.quickTo(b, 'x', { duration: .8, ease: 'power3.out' }), k: (i % 3 + 1) * 5 }; });
-      if (artWrap) {
-        artWrap.addEventListener('mousemove', function (e) {
-          var r = artWrap.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5;
-          bs.forEach(function (o, i) { o.to(nx * o.k * (i % 2 ? -1 : 1)); });
-        });
-        artWrap.addEventListener('mouseleave', function () { bs.forEach(function (o) { o.to(0); }); });
-      }
-    }
-    /* Hero: pozdravi se ob drsenju spremenijo v zahvale (pripeto na namizju) */
-    var swap = function (scrollTrigger) {
-      var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: scrollTrigger });
-      q('.bubble').forEach(function (b, i) {
-        var at = i * 0.55;
-        t.to(b.querySelector('.bt1'), { opacity: 0, y: -14, duration: .5 }, at)
-          .fromTo(b.querySelector('.bt2'), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .5 }, at + .35)
-          .fromTo(b, { scale: 1 }, { scale: 1.07, duration: .25, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, at + .25);
+  /* oblački lebdijo, rahlo sledijo miški; pozdravi se spremenijo v zahvale (namizje: samo po času, telefon: ob drsenju) */
+  var hero = one('.hero-art-wrap'), bubs = qa('.bubble');
+  if (hero && bubs.length) {
+    var bt = bubs.map(function (b) { return { b: b, t1: b.querySelector('.bt1'), t2: b.querySelector('.bt2') }; });
+    var N = bubs.length, TOT = (N - 1) * .55 + .85, T0 = performance.now(), last = -1;
+    var deskMq = window.matchMedia('(min-width: 1001px)');
+    var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var mxs = bubs.map(function () { return 0; }), txs = bubs.map(function () { return 0; });
+    var swapApply = function (p) {
+      var tt = p * TOT;
+      bt.forEach(function (o, i) {
+        var at = i * .55, a = clamp((tt - at) / .5), a2 = clamp((tt - at - .35) / .5), sc = clamp((tt - at - .25) / .5);
+        if (o.t1) { o.t1.style.opacity = 1 - a; o.t1.style.translate = '0 ' + (-14 * a).toFixed(2) + 'px'; }
+        if (o.t2) { o.t2.style.opacity = a2; o.t2.style.translate = '0 ' + (14 * (1 - a2)).toFixed(2) + 'px'; }
+        o.b.style.scale = (1 + .07 * (1 - Math.abs(2 * sc - 1))).toFixed(4);
       });
-      t.to(q('.route'), { opacity: .25, duration: 1 }, 0);
-      return t;
+      if (route) route.style.opacity = 1 - .75 * clamp(tt);
     };
-    var heroMq = gsap.matchMedia();
-    heroMq.add('(min-width: 1001px)', function () {
-      // namizje: brez pripenjanja; pozdravi se sami spremenijo v zahvale po uvodni animaciji
-      var t = swap(null);
-      t.pause(0).timeScale(1.5);
-      gsap.delayedCall(3.2, function () { t.play(); });
-    });
-    heroMq.add('(max-width: 1000px)', function () {
-      swap({ trigger: '.hero-art-wrap', start: 'top 75%', end: 'bottom 35%', scrub: .6 });
-    });
-
-    /* 2. Številke štejejo */
-    q('.count').forEach(function (el) {
-      var to = +el.dataset.to, o = { v: 0 };
-      el.textContent = '0';
-      gsap.to(o, { v: to, duration: 1.6, ease: 'power2.out', onUpdate: function () { el.textContent = Math.round(o.v); },
-        scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
-    });
-    gsap.from(q('.fact'), { opacity: 0, y: 24, duration: .7, stagger: .1, ease: 'power2.out', scrollTrigger: { trigger: '.facts', start: 'top 90%', once: true } });
-
-    /* Ilustracije se narišejo ob vstopu v pogled */
-    gsap.utils.toArray('.spot, .globe, .plane, .seal').filter(function (svg) { return !svg.closest('.site-header, .sub'); }).forEach(function (svg) {
-      var inks = svg.querySelectorAll('.ink'), tints = Array.prototype.slice.call(svg.querySelectorAll('.tint'));
-      gsap.set(inks, { strokeDasharray: 1, strokeDashoffset: 1 });
-      var home = tints.map(function (t) { return { x: +gsap.getProperty(t, 'x'), y: +gsap.getProperty(t, 'y') }; });
-      tints.forEach(function (t, i) { gsap.set(t, { opacity: 0, x: home[i].x - 6, y: home[i].y - 6 }); });
-      var tl = gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 88%', once: true } });
-      tl.to(inks, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.out', stagger: .05 });
-      tints.forEach(function (t, i) {
-        tl.to(t, { opacity: 1, x: home[i].x, y: home[i].y, duration: .5, ease: 'back.out(2)' }, '-=.5');
+    var frame = function (now) {
+      var s = (now - T0) / 1000, p;
+      bt.forEach(function (o, i) {
+        var d = s - 1.4 - i * .1, y = 0, r = 0;
+        if (d > 0) { var k = (1 - Math.cos(Math.PI * d / (2.6 + i * .35))) / 2; y = (i % 2 ? -1 : 1) * (6 + (i % 3) * 3) * k; r = (i % 2 ? 1 : -1) * 1.5 * k; }
+        mxs[i] += (txs[i] - mxs[i]) * .08;
+        o.b.style.translate = mxs[i].toFixed(2) + 'px ' + y.toFixed(2) + 'px';
+        o.b.style.rotate = r.toFixed(2) + 'deg';
       });
-    });
+      if (deskMq.matches) p = clamp((s - 3.2) / (TOT / 1.5));
+      else { var rc = hero.getBoundingClientRect(), vh = window.innerHeight; p = clamp((.75 * vh - rc.top) / (.4 * vh + rc.height)); }
+      if (p !== last) { last = p; swapApply(p); }
+    };
+    var running = false;
+    var loop = function (now) { if (!running) return; frame(now); raf(loop); };
+    new IntersectionObserver(function (en) {
+      var v = en[0].isIntersecting;
+      if (v && !running) { running = true; raf(loop); } else if (!v && running) { running = false; raf(frame); }
+    }).observe(hero);
+    if (fine) {
+      hero.addEventListener('mousemove', function (e) {
+        var r = hero.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5;
+        txs.forEach(function (_, i) { txs[i] = nx * (i % 3 + 1) * 5 * (i % 2 ? -1 : 1); });
+      });
+      hero.addEventListener('mouseleave', function () { txs.forEach(function (_, i) { txs[i] = 0; }); });
+    }
+  }
 
-    /* 3. Razkritje blokov */
-    gsap.utils.toArray('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li').forEach(function (el) {
-      gsap.from(el, { opacity: 0, y: 36, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
-    });
-    gsap.utils.toArray('.svc-f, .svc-c, .proof-badges, .proof-text').forEach(function (el) {
-      gsap.from(el, { opacity: 0, y: 22, duration: .7, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
-    });
+  /* 2. Številke štejejo, dejstva vstopajo */
+  qa('.count').forEach(function (el) { count(el, +el.dataset.to, '', 1600, m10); });
+  group(qa('.fact'), one('.facts'), 24, 700, E.p2, 100, m10);
 
-    /* 4. Kakovost: pripeta sekcija, črta se riše, koraki se prižgejo (samo namizje) */
-    var mmq = gsap.matchMedia();
-    mmq.add('(min-width: 861px)', function () {
-      var steps = q('.step');
-      var line = document.querySelector('.steps-line');
-      gsap.set(steps, { opacity: .88 });
-      if (line) gsap.set(line, { scaleX: 0, transformOrigin: '0 50%' });
-      var t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.quality-pin', start: 'top 14%', end: '+=90%', scrub: .6, pin: true, anticipatePin: 1 } });
+  /* ilustracije se narišejo ob vstopu v pogled */
+  qa('.spot, .globe, .plane, .seal').filter(function (s) { return !s.closest('.site-header, .sub'); }).forEach(function (s) { draw(s, m12); });
+
+  /* 3. Razkritje blokov */
+  reveal('.sec-head, .who-col, .iso, .case, .partner, .about-grid > *, .contact-info, .quote, .fields li', 36, 900, E.p3, m12);
+  reveal('.svc-f, .svc-c, .proof-badges, .proof-text', 22, 700, E.p2, m8);
+
+  /* 4. Kakovost: na namizju se sekcija pripne, črta se riše, koraki se prižgejo; na telefonu se povezava nariše navzdol */
+  var pin = one('.quality-pin'), qMq = window.matchMedia('(max-width: 860px)'), qOff = null;
+  var setupQuality = function () {
+    if (qOff) { qOff(); qOff = null; }
+    if (!pin) return;
+    var steps = qa('.step'), line = one('.steps-line'), n = steps.length;
+    var nums = steps.map(function (s) { return s.querySelector('.step-n'); });
+    if (qMq.matches) {
       steps.forEach(function (s, i) {
-        t.to(s, { opacity: 1, duration: .3 }, i * 1)
-          .to(s.querySelector('.step-n'), { backgroundColor: '#FBBC09', duration: .2 }, i * 1);
+        var deco = qa('.step-n, .spot-wrap', s);
+        s.style.setProperty('--ln', 0);
+        var an = deco.map(function (d) { return d.animate([{ opacity: .5 }, { opacity: 1 }], { duration: 350, easing: E.p2, fill: 'both' }); });
+        an.forEach(function (a) { a.onfinish = function () { a.cancel(); }; });
+        arm(s, '0px 0px -22% 0px', an);
+        view(s, '0px 0px -22% 0px', function () {
+          if (nums[i]) nums[i].classList.add('lit');
+          tween(600, function (k) { s.style.setProperty('--ln', k); }, F.io, 100);
+          an.forEach(function (a) { a.play(); });
+        });
       });
-      if (line) t.to(line, { scaleX: 1, duration: steps.length - .4 }, 0);
-    });
+      return;
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'pin-spacer';
+    pin.parentNode.insertBefore(wrap, pin);
+    wrap.appendChild(pin);
+    var tooTall = false, TOTQ = n - .4;
+    var size = function () {
+      var vh = window.innerHeight;
+      tooTall = pin.offsetHeight > vh * .9;
+      wrap.style.height = tooTall ? '' : Math.round(pin.offsetHeight + .9 * vh) + 'px';
+      pin.style.position = tooTall ? '' : 'sticky';
+      pin.style.top = tooTall ? '' : '14vh';
+    };
+    var paint = function (p) {
+      var tt = p * TOTQ;
+      steps.forEach(function (s, i) { s.style.opacity = (.88 + .12 * clamp((tt - i) / .3)).toFixed(3); if (nums[i]) nums[i].classList.toggle('lit', tt >= i + .1); });
+      if (line) { line.style.transformOrigin = '0 50%'; line.style.transform = 'scaleX(' + p.toFixed(4) + ')'; }
+    };
+    var upd = function () {
+      var vh = window.innerHeight;
+      if (tooTall) { paint(1); return; }
+      paint(clamp((.14 * vh - wrap.getBoundingClientRect().top) / (.9 * vh)));
+    };
+    var onResize = function () { size(); upd(); };
+    size(); upd();
+    onScroll(upd);
+    window.addEventListener('resize', onResize);
+    qOff = function () {
+      offScroll(upd);
+      window.removeEventListener('resize', onResize);
+      wrap.parentNode.insertBefore(pin, wrap); wrap.remove();
+      pin.style.position = ''; pin.style.top = '';
+      steps.forEach(function (s, i) { s.style.opacity = ''; if (nums[i]) nums[i].classList.remove('lit'); });
+      if (line) line.style.transform = '';
+    };
+  };
+  setupQuality();
+  if (qMq.addEventListener) qMq.addEventListener('change', setupQuality);
 
-    /* Kakovost na telefonu: povezava med koraki se nariše navzdol, številka se prižge */
-    mmq.add('(max-width: 860px)', function () {
-      var st = q('.step');
-      st.forEach(function (s) {
-        var deco = s.querySelectorAll('.step-n, .spot-wrap');
-        gsap.set(s, { '--ln': 0 });
-        gsap.set(deco, { opacity: .5 });
-        gsap.timeline({ scrollTrigger: { trigger: s, start: 'top 78%', once: true } })
-          .to(deco, { opacity: 1, duration: .35, ease: 'power2.out' })
-          .to(s.querySelector('.step-n'), { backgroundColor: '#FBBC09', duration: .25 }, 0)
-          .to(s, { '--ln': 1, duration: .6, ease: 'power2.inOut' }, .1);
+  /* 5. Jeziki: dva pasova v nasprotni smeri glede na drsenje */
+  var ribbon = one('.ribbon'), tracks = qa('.ribbon-track');
+  if (ribbon && tracks.length) {
+    onScroll(function () {
+      var rc = ribbon.getBoundingClientRect(), vh = window.innerHeight, p = clamp((vh - rc.top) / (vh + rc.height));
+      tracks.forEach(function (tk, i) {
+        var dist = tk.scrollWidth / 2, x = i % 2 === 0 ? -dist * .6 * p : -dist + dist * .6 * p;
+        tk.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,0)';
       });
     });
-
-    /* 5. Jeziki: dva pasova v nasprotni smeri glede na drsenje */
-    var tracks = q('.ribbon-track');
-    tracks.forEach(function (tr, i) {
-      var dir = i % 2 === 0 ? -1 : 1;
-      var dist = tr.scrollWidth / 2;
-      gsap.fromTo(tr, { x: dir === -1 ? 0 : -dist }, { x: dir === -1 ? -dist * .6 : -dist * .4, ease: 'none',
-        scrollTrigger: { trigger: '.ribbon', start: 'top bottom', end: 'bottom top', scrub: .7 } });
-    });
-
-    return function () { mmq.revert(); };
-  });
-
-  // reduced motion ali brez matchMedia: vsebina je že vidna (CSS)
+    req();
+  }
 })();

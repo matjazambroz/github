@@ -44,7 +44,7 @@ Privzeto sledi sistemu (`prefers-color-scheme`), v glavi je gumb za ročni prekl
 Fotografij ni. Vizualni element so **ročno risane SVG ilustracije** (obris v `--ink`, ploskev v barvi znamke,
 rahlo neenakomerne črte) in tipografija. Nič stock fotografij, nič generiranih slik.
 
-## Gibanje (GSAP + ScrollTrigger)
+## Gibanje (Web Animations API + IntersectionObserver, brez knjižnic)
 Samo kjer pojasni spremembo ali vodi pogled:
 1. Hero: v prvem zaslonu so naslov z ročno risano podčrtavo, CTA, znački ISO + reference in številke (brez pripenjanja). Naslov se razkrije po vrsticah, oblački se poženejo in rahlo lebdijo. Pozdravi (Zdravo, Hello …) se na namizju po uvodni animaciji sami spremenijo v zahvale (Hvala, Thank you …); na telefonu se spremenijo ob drsenju. Hero ni pripet.
    Ilustracije po razdelkih (dokument, megafon, svinčnik, lupa, žig, globus, glasba, muzej, jama, letalo, žig 35 let) se ob vstopu v pogled narišejo (`src/art.mjs`).
