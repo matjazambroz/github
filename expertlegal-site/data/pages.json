@@ -41753,8 +41753,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Politike skladnosti so učinkovite le, če jih zaposleni razumejo, zato mednarodne skupine kodekse in notranje predpise prevajajo v jezike vseh držav poslovanja.",
+       "Prevajamo kodekse ravnanja, protikorupcijske in protipranjske politike, predpise o prijavi nepravilnosti ter gradiva za usposabljanja.",
+       "Cilj je razumljivo besedilo, ki ohrani pravno vsebino; raven prilagoditve se dogovori z naročnikom.",
+       "Nekatere politike je treba uskladiti s slovensko ureditvijo (npr. ZZPri); prevod razlike izpostavi."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj je prevod politik skladnosti pomemben"
+     },
+     {
       "t": "p",
-      "x": "Politike skladnosti so učinkovite le, če jih zaposleni razumejo. Zato mednarodne skupine kodekse ravnanja in notranje predpise prevajajo v jezike vseh držav, kjer poslujejo."
+      "x": "Politike skladnosti so učinkovite le, če jih zaposleni razumejo. Kodeks ravnanja, ki ga je zaposleni prebral v tujem jeziku in ga ni zares razumel, ne bo spremenil vedenja, v primeru kršitve pa ne bo pomagal pri dokazovanju, da je družba storila vse, kar je bilo razumno pričakovati. Zato mednarodne skupine kodekse in notranje predpise prevajajo v jezike vseh držav, kjer poslujejo."
+     },
+     {
+      "t": "p",
+      "x": "Zahteve regulatorjev in dobra praksa to dodatno krepijo: pričakuje se, da so politike dostopne v jeziku zaposlenih, da je usposabljanje razumljivo in da imajo zaposleni zaupen kanal za prijavo nepravilnosti."
      },
      {
       "t": "h2",
@@ -41764,10 +41782,13 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "kodeks ravnanja in etični kodeks,",
-       "protikorupcijske in protipranjske politike,",
-       "predpisi o prijavi nepravilnosti (žvižgaštvo),",
-       "gradiva za usposabljanja zaposlenih."
+       "kodeks ravnanja in etični kodeks;",
+       "protikorupcijske in protipranjske politike ter postopke;",
+       "predpise o prijavi nepravilnosti (žvižgaštvo);",
+       "politike o navzkrižju interesov, darilih in gostoljubnosti;",
+       "politike o varstvu osebnih podatkov in informacijski varnosti;",
+       "gradiva za usposabljanja zaposlenih, predstavitve in e-učenje;",
+       "kodekse za dobavitelje in poslovne partnerje."
       ]
      },
      {
@@ -41776,7 +41797,11 @@
      },
      {
       "t": "p",
-      "x": "Kodeks, preveden pretogo, zaposleni ne bodo brali. Cilj je jasno, razumljivo besedilo, ki ohrani pravno vsebino — o ravni prilagoditve se dogovorimo z naročnikom."
+      "x": "Kodeks, preveden pretogo, zaposleni ne bodo brali. Cilj je jasno, razumljivo besedilo, ki ohrani pravno vsebino, a hkrati zveni naravno. O ravni prilagoditve se dogovorimo z naročnikom: nekatere družbe želijo strogo zvestobo izvirniku, druge dopuščajo, da se primeri in izrazi prilagodijo okolju."
+     },
+     {
+      "t": "p",
+      "x": "Posebej pomembna je terminologija: izrazi, kot so »navzkrižje interesov«, »podkupnina«, »darilo«, »žvižgač«, »spodbujanje« in »prikrita korist«, morajo biti dosledni po vseh dokumentih. Ko je izraz v kodeksu preveden drugače kot v politiki ali usposabljanju, zaposleni ne ve, ali gre za isti pojem."
      },
      {
       "t": "h2",
@@ -41784,7 +41809,124 @@
      },
      {
       "t": "p",
-      "x": "Nekatere politike se morajo prilagoditi slovenski ureditvi (npr. postopek prijave nepravilnosti po ZZPri). Prevod te razlike upošteva in jih izpostavi naročniku."
+      "x": "Nekatere politike se morajo prilagoditi slovenski ureditvi, na primer postopek prijave nepravilnosti po zakonu o zaščiti prijaviteljev (ZZPri), pravila o varstvu osebnih podatkov, delovnopravne določbe ali omejitve glede nadzora zaposlenih. Prevod te razlike upošteva in jih izpostavi naročniku, ne da bi sam spreminjal pravni pomen."
+     },
+     {
+      "t": "p",
+      "x": "Če politika vsebuje sklice na tuje zakone, se ti ohranijo in po potrebi doda razlaga ustreznega slovenskega predpisa. Odločitev o vsebinski prilagoditvi sprejme pravna služba družbe ali pravni svetovalec."
+     },
+     {
+      "t": "h2",
+      "x": "Gradiva za usposabljanja"
+     },
+     {
+      "t": "p",
+      "x": "Gradiva za usposabljanja morajo biti razumljiva tudi nepravnikom. Pri e-učenju prevajamo besedilo diapozitivov, pripovedi, kvize in povratne informacije, pri video gradivih pa podnapise ali sinhronizacijo. Primeri iz izvirnika (npr. darila poslovnim partnerjem) se prilagodijo, če niso prepoznavni v lokalnem okolju."
+     },
+     {
+      "t": "p",
+      "x": "Pomembno je, da prevedeni kvizi ostanejo vsebinsko enaki, odgovori pa nedvoumni. Po prevodu priporočamo preizkus v učnem sistemu, da se preveri prikaz in delovanje."
+     },
+     {
+      "t": "h2",
+      "x": "Prijava nepravilnosti in občutljive vsebine"
+     },
+     {
+      "t": "p",
+      "x": "Obrazci in navodila za prijavo nepravilnosti morajo biti jasni, zaupni in lahko dostopni. Prevajamo tudi prijave in poročila preiskav, kjer so zaupnost, natančnost in nevtralnost še pomembnejše. Pri tem delamo v skladu z dogovorom o zaupnosti, brez prenosa podatkov v javna orodja."
+     },
+     {
+      "t": "h2",
+      "x": "Vzdrževanje in posodobitve"
+     },
+     {
+      "t": "p",
+      "x": "Politike se redno spreminjajo. Zato vodimo prevajalski pomnilnik in glosar, ki omogočata, da se pri posodobitvah prevedejo le spremenjeni deli. To znižuje stroške in zagotavlja, da ostane besedilo skladno. Ob večjih spremembah pripravimo pregled, kaj se je spremenilo in kje je treba obvestiti zaposlene."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri prevodu politik"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je nedosleden prevod ključnih pojmov, na primer kadar se »navzkrižje interesov« v kodeksu prevede drugače kot v politiki o darilih. Druga je prevajanje sklicev na zakone brez pojasnila, kaj pomenijo v slovenskem okolju. Tretja je uporaba strojnega prevoda brez pregleda, ki lahko spremeni pomen obveznosti ali prepovedi."
+     },
+     {
+      "t": "p",
+      "x": "Težava je tudi pretirano pravniški ton, zaradi katerega zaposleni kodeksa ne preberejo. Dober prevod je natančen, a berljiv, z jasnimi primeri in kratkimi povedmi, kjer to izvirnik dopušča."
+     },
+     {
+      "t": "h2",
+      "x": "Več jezikov hkrati"
+     },
+     {
+      "t": "p",
+      "x": "Pri mednarodnih skupinah politike prevajamo v več jezikov hkrati. Skupen glosar in enoten slogovni vodnik poskrbita, da so izrazi usklajeni med jeziki, vodja projekta pa spremlja različice, da noben jezik ne zaostaja za izvirnikom. Ob izdaji nove različice politike prejmejo vsi jeziki posodobitev istočasno."
+     },
+     {
+      "t": "p",
+      "x": "Priporočamo tudi, da vsaka jezikovna različica nosi oznako različice in datum, saj je ob preiskavi ali reviziji pomembno dokazati, katero besedilo je veljalo v danem trenutku."
+     },
+     {
+      "t": "h2",
+      "x": "Pregled pravne službe"
+     },
+     {
+      "t": "p",
+      "x": "Priporočamo, da prevedene politike pred objavo pregleda pravna služba ali lokalni skladnostni uradnik. Prevajalec poskrbi za jezikovno natančnost, pravnik pa za vsebinsko ustreznost v lokalnem okolju. Dobro je, da se njuni popravki vrnejo v glosar, tako da se naslednja posodobitev začne z usklajenimi izrazi."
+     },
+     {
+      "t": "h2",
+      "x": "Roki in obseg"
+     },
+     {
+      "t": "p",
+      "x": "Čas prevoda je odvisen od obsega in števila jezikov. Kodeks ravnanja s 30 stranmi v enem jeziku je običajno pripravljen v nekaj delovnih dneh, za več jezikov hkrati delamo vzporedno. Za redna usposabljanja in letne posodobitve se dogovorimo za stalen postopek z napovedanimi roki."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite politiko ali kodeks, povejte ciljne jezike in ali zahtevate strogo zvestobo ali prilagoditev. Če imate glosar ali prejšnje prevode, jih priložite. Pripravimo ponudbo z rokom in po potrebi povežemo s pravnim pregledovalcem."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali prevod kodeksa ravnanja opravite dobesedno?",
+        "a": [
+         "O ravni prilagoditve se dogovorimo z vami. Privzeto ohranimo pravno vsebino, besedilo pa oblikujemo tako, da je razumljivo zaposlenim."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali upoštevate slovensko zakonodajo o prijaviteljih?",
+        "a": [
+         "Prevod izpostavi razlike do slovenske ureditve (npr. ZZPri), vsebinsko odločitev pa sprejme vaša pravna služba."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi gradiva za e-učenje?",
+        "a": [
+         "Da, vključno s kvizi, pripovedmi in podnapisi, in po prevodu preizkusimo prikaz."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako varujete zaupne prijave?",
+        "a": [
+         "S podpisanim dogovorom o zaupnosti, omejenim dostopom in brez uporabe javnih spletnih orodij."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -41877,8 +42019,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Pri prevzemih in združitvah se v nekaj tednih pregleda na tisoče dokumentov; če so v tujem jeziku, je potreben hiter, zaupen in zanesljiv prevod.",
+       "Značilni so zelo kratki roki, velike količine raznolikih dokumentov, najvišja zaupnost in pogosto več jezikov hkrati.",
+       "Vzpostavimo namensko ekipo, enotni slovar, dnevno poročanje in varno izmenjavo datotek.",
+       "Ni vedno treba prevesti vsega: najprej povzetek ključnih delov, nato polni prevod dokumentov, pomembnih za odločitev."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Posebnost prevodov za skrbni pregled"
+     },
+     {
       "t": "p",
-      "x": "Pri prevzemih in združitvah se v nekaj tednih pregleda na tisoče dokumentov. Če so v tujem jeziku, je potreben hiter, zaupen in zanesljiv prevod."
+      "x": "Skrbni pregled (angl. due diligence) je postopek, v katerem kupec ali investitor preveri pravno, finančno, davčno in poslovno stanje tarče. Odvetniki, računovodje in svetovalci pregledajo na tisoče dokumentov v nekaj tednih. Če so dokumenti v tujem jeziku, je odvisnost od prevoda velika: nenatančen ali prepozen prevod lahko pomeni spregledano tveganje ali zamudo pri transakciji."
+     },
+     {
+      "t": "p",
+      "x": "Zato mora biti prevodni postopek organiziran podobno kot sam pregled: hitro, nadzorovano in zaupno."
      },
      {
       "t": "h2",
@@ -41888,10 +42048,12 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "zelo kratki roki (dnevi, ne tedni),",
-       "velike količine raznolikih dokumentov,",
-       "najvišja stopnja zaupnosti,",
-       "pogosto več jezikov hkrati."
+       "zelo kratki roki (dnevi, ne tedni);",
+       "velike količine raznolikih dokumentov: pogodbe, sklepi, zapisniki, licence, spori, finančna poročila;",
+       "najvišja stopnja zaupnosti, saj gre za netržne informacije;",
+       "pogosto več jezikov hkrati;",
+       "sprotni dotok novih dokumentov in spremembe prioritet;",
+       "potreba po enotni terminologiji med številnimi prevajalci."
       ]
      },
      {
@@ -41900,7 +42062,11 @@
      },
      {
       "t": "p",
-      "x": "Vzpostavimo namensko ekipo pod sporazumom o zaupnosti, enotni slovar pojmov in dnevno poročanje o napredku. Datoteke se izmenjujejo prek varnega sistema, dostopi so omejeni in dokumentirani."
+      "x": "Vzpostavimo namensko ekipo pod sporazumom o zaupnosti, enotni slovar pojmov in dnevno poročanje o napredku. Datoteke se izmenjujejo prek varnega sistema, dostopi so omejeni in dokumentirani. Vodja projekta je edina kontaktna točka za naročnika in razporeja dokumente med prevajalce glede na jezik in stroko."
+     },
+     {
+      "t": "p",
+      "x": "Za velike količine uporabljamo prevajalska orodja s pomnilniki in glosarji, ki omogočajo konsistentnost in hitrejše delo pri ponavljajočih se besedilih (npr. standardne pogodbene klavzule). Vsak prevod pregleda drugi strokovnjak, kjer je to potrebno."
      },
      {
       "t": "h2",
@@ -41908,7 +42074,132 @@
      },
      {
       "t": "p",
-      "x": "Ni vedno treba prevesti vsega. Pogosto se najprej naredi povzetek ali prevod ključnih delov, šele nato polni prevod dokumentov, ki so pomembni za odločitev."
+      "x": "Ni vedno treba prevesti vsega. Pogosto se najprej naredi povzetek ali prevod ključnih delov, šele nato polni prevod dokumentov, ki so pomembni za odločitev. Tak pristop prihrani čas in denar ter omogoči, da odvetniki hitro ocenijo, kaj je pomembno."
+     },
+     {
+      "t": "p",
+      "x": "Možnosti so: povzetek v nekaj stavkih (angl. gist), prevod izbranih členov, prevod celotnega dokumenta ali strojni prevod za grob pregled, ki ga potrdi strokovnjak. Priporočamo, da se način prevoda dogovori za vsako vrsto dokumenta posebej, v dogovoru z odvetniki."
+     },
+     {
+      "t": "h2",
+      "x": "Vrste dokumentov"
+     },
+     {
+      "t": "p",
+      "x": "Najpogosteje prevajamo pogodbe z dobavitelji in kupci, najemne pogodbe, kreditne pogodbe, statute in sklepe organov družbe, zapisnike skupščin, delovnopravne pogodbe, licenčne pogodbe in pogodbe o intelektualni lastnini, dokumentacijo o sporih, davčne dokumente ter finančna poročila."
+     },
+     {
+      "t": "p",
+      "x": "Pri pogodbah je pomembna natančna terminologija in prepoznavanje ključnih klavzul: spremembe nadzora, odstop, omejitve odgovornosti, sankcije. Prevajalec s pravnim znanjem klavzule označi, da jih odvetniki hitreje najdejo."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost in varnost"
+     },
+     {
+      "t": "p",
+      "x": "Pred začetkom delo podpišemo sporazum o zaupnosti in prejmemo seznam oseb, ki imajo dostop. Datoteke prejemamo in vračamo po varnih poteh ali v virtualni podatkovni sobi naročnika. Dokumentov ne nalagamo v javna spletna orodja. Po zaključku se datoteke izbrišejo, o čemer prejmete potrdilo."
+     },
+     {
+      "t": "h2",
+      "x": "Poročanje in nadzor stroškov"
+     },
+     {
+      "t": "p",
+      "x": "Naročnik dobi dnevno poročilo: koliko dokumentov je prevedenih, koliko je v delu in kaj čaka. Stroške nadzorujemo z vnaprej dogovorjenim obsegom in ocenjenim zneskom za vsako fazo; ob spremembah obsega vas obvestimo, še preden nastanejo."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je pozno naročilo: ko dokumenti prispejo v podatkovno sobo, so roki že kratki. Druga napaka je prevajanje vsega po vrsti, brez določitve prednosti, tako da pomembni dokumenti čakajo. Tretja je več prevajalcev brez skupnega glosarja, zaradi česar je isti izraz preveden na tri načine."
+     },
+     {
+      "t": "p",
+      "x": "Rešitev je zgodnja priprava: seznam jezikov, načrt prioritet, dogovor o glosarju in kontaktna oseba na obeh straneh. Tako se prevajanje prilagaja pregledu, ne obratno."
+     },
+     {
+      "t": "h2",
+      "x": "Povezava z odvetniki in svetovalci"
+     },
+     {
+      "t": "p",
+      "x": "Prevajalska ekipa naj bo v stiku z odvetniki, ki dokumente pregledujejo. Odvetniki povedo, katere klavzule in podatki jih zanimajo, prevajalci pa jih označijo ali povzamejo. Kadar je besedilo dvoumno, se vprašanje posreduje takoj, ne ob koncu projekta."
+     },
+     {
+      "t": "p",
+      "x": "Ob zaključku naročniku predamo prevedene datoteke, glosar in zapis o spornih mestih, kar je lahko osnova za nadaljnja pogajanja ali morebitne spore."
+     },
+     {
+      "t": "h2",
+      "x": "Jeziki in strokovna področja"
+     },
+     {
+      "t": "p",
+      "x": "Skrbni pregledi se pogosto nanašajo na več držav, zato dokumenti prihajajo v nemščini, italijanščini, hrvaščini, srbščini, angleščini in drugih jezikih. Prevajalce razporedimo po jeziku in stroki: pogodbe prevaja prevajalec s pravnim znanjem, finančna poročila tisti z računovodskim, tehnične dokumente pa strokovnjak s področja. Tako je prevod hitrejši, napake pa redkejše."
+     },
+     {
+      "t": "p",
+      "x": "Pri redkejših jezikih ali kratkih rokih vnaprej potrdimo razpoložljivost, ker je ponudba omejena."
+     },
+     {
+      "t": "h2",
+      "x": "Po zaključku projekta"
+     },
+     {
+      "t": "p",
+      "x": "Po zaključku transakcije ali pregleda pogosto ostane potreba po prevodu dokumentov za integracijo: politike, pogodbe z zaposlenimi, sklepi in notranji predpisi. Glosar in prevajalski pomnilnik iz skrbnega pregleda tedaj prihranita čas in zagotovita doslednost. Po dogovoru jih prejmete ali shranimo za prihodnje projekte."
+     },
+     {
+      "t": "p",
+      "x": "Če pregled zahteva dodatne jezike ali dokumente, ekipo hitro razširimo, ker so postopki in orodja že vzpostavljeni."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Čim prej nas obvestite o načrtovanem skrbnem pregledu: jeziki, predviden obseg, rok in vrsta dokumentov. Že ko poznamo okvirno število strani in ciljne jezike, lahko rezerviramo ekipo. Za nujne projekte nas pokličite."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali lahko prevedete dokumente v nekaj dneh?",
+        "a": [
+         "Da, če kapacitete rezerviramo vnaprej. Za velike obsege delo razdelimo na več prevajalcev z enotnim glosarjem."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali je treba prevesti vse dokumente?",
+        "a": [
+         "Ne nujno. Pogosto zadošča povzetek ali prevod ključnih delov; polni prevod se naredi za dokumente, ki so pomembni za odločitev."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako zagotavljate zaupnost?",
+        "a": [
+         "S sporazumom o zaupnosti, omejenim dostopom, varno izmenjavo datotek in izbrisom po zaključku."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko delate v naši podatkovni sobi?",
+        "a": [
+         "Da, po dogovoru lahko delamo v okolju naročnika."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -42159,8 +42450,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Sodno tolmačenje je uradno tolmačenje, ki ga opravlja zapriseženi sodni tolmač: na sodiščih, pri notarjih, na upravnih enotah in v drugih uradnih postopkih.",
+       "Potrebujete ga pri poroki s tujim državljanom, podpisu pogodbe pri notarju, sodnih obravnavah in postopkih za dovoljenja ali državljanstvo.",
+       "Termin sporočite čim prej; navedite jezik, kraj, trajanje in vsebino postopka. Sodni tolmač ima dolžnost molčečnosti.",
+       "Za zahtevnejše postopke tolmaču vnaprej pošljite ključne dokumente: priprava bistveno dvigne kakovost."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Kaj je sodno tolmačenje"
+     },
+     {
       "t": "p",
-      "x": "Sodno tolmačenje je uradno tolmačenje, ki ga opravlja zapriseženi sodni tolmač — na sodiščih, pri notarjih, na upravnih enotah in v drugih uradnih postopkih."
+      "x": "Sodno tolmačenje je uradno tolmačenje, ki ga opravlja zapriseženi sodni tolmač, imenovan z odločbo ministrstva, pristojnega za pravosodje. Tolmač je zavezan k natančnosti, nepristranskosti in molčečnosti. Njegova navzočnost je zahtevana, kadar zakon ali organ zahteva uradno tolmačenje, da je postopek veljaven in da udeleženec razume, kaj se dogaja."
+     },
+     {
+      "t": "p",
+      "x": "Sodno tolmačenje ni isto kot konferenčno ali poslovno tolmačenje. Pri prvem je poudarek na zvestobi vsaki izjavi in pravni veljavnosti, pri drugih na tekočem prenosu sporočila med udeleženci."
      },
      {
       "t": "h2",
@@ -42170,11 +42479,17 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "poroka s tujim državljanom pred matičarjem,",
-       "podpis pogodbe pri notarju,",
-       "sodna obravnava in zaslišanja,",
-       "postopki pridobitve dovoljenj in državljanstva."
+       "poroka s tujim državljanom pred matičarjem;",
+       "podpis pogodbe pri notarju, kjer ena stranka ne govori slovensko;",
+       "sodna obravnava in zaslišanja (priče, stranke, obdolženci);",
+       "postopki pridobitve dovoljenj in državljanstva;",
+       "zaslišanja pri policiji in tožilstvu;",
+       "uradni postopki pri upravnih enotah in zemljiški knjigi."
       ]
+     },
+     {
+      "t": "p",
+      "x": "V kazenskih in sodnih postopkih ima oseba, ki ne razume jezika postopka, pravico do tolmača. Običajno ga zagotovi sodišče. V drugih postopkih, na primer pri notarju ali poroki, tolmača običajno priskrbi stranka."
      },
      {
       "t": "h2",
@@ -42182,7 +42497,23 @@
      },
      {
       "t": "p",
-      "x": "Termin sporočite čim prej — tudi nujno, a bolje z ozirom na urnik. Navedite jezik, kraj, trajanje in vsebino postopka. Sodni tolmač ima dolžnost molčečnosti."
+      "x": "Termin sporočite čim prej, tudi nujno, a bolje z ozirom na urnik. Navedite jezik, kraj, datum, uro, predvideno trajanje in vsebino postopka. Povejte tudi, kdo vas zahteva (sodišče, notar, matični urad) in morebitne posebnosti, na primer narečje ali govorca z okvaro sluha."
+     },
+     {
+      "t": "p",
+      "x": "Pri naročilu je koristno povedati ime organa in številko zadeve, da se lahko tolmač pripravi in prepreči navzkrižje interesov. Tolmač mora zavrniti delo, če je oseba v družinskem ali drugem razmerju z udeleženci."
+     },
+     {
+      "t": "h2",
+      "x": "Kakšen je potek"
+     },
+     {
+      "t": "p",
+      "x": "Tolmač pride pred začetkom, se predstavi in preveri, ali razume jezik udeleženca. Tolmači konsekutivno, torej po stavkih ali kratkih odlomkih, v prvi osebi, in nič ne doda, izpusti ali spremeni. Če kaj ni razumel, vpraša. Ne svetuje in ne razlaga postopka. Pri daljših postopkih se dogovori o odmorih."
+     },
+     {
+      "t": "p",
+      "x": "Pri notarskih listinah tolmač po potrebi ustno prevede celotno listino stranki, ki jezika ne razume. Pri tem se včasih zahteva tudi pisni prevod, ki ga prav tako pripravi sodni prevajalec."
      },
      {
       "t": "h2",
@@ -42190,7 +42521,108 @@
      },
      {
       "t": "p",
-      "x": "Za zahtevnejše postopke (sodni spor, poslovni podpis) se izplača tolmaču vnaprej poslati ključne dokumente — priprava bistveno dvigne kakovost."
+      "x": "Za zahtevnejše postopke (sodni spor, poslovni podpis) se izplača tolmaču vnaprej poslati ključne dokumente, kot so pogodba, obtožni akt, tožba ali izvedensko mnenje. Priprava bistveno dvigne kakovost, ker tolmač pozna terminologijo in imena. Dokumenti ostanejo zaupni."
+     },
+     {
+      "t": "p",
+      "x": "Če gre za specializirano področje (medicina, gradbeništvo, finance), pomagajte z glosarjem ali razlago ključnih pojmov."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost in etika"
+     },
+     {
+      "t": "p",
+      "x": "Sodni tolmač ima dolžnost molčečnosti: o vsebini postopka ne sme govoriti z nikomer. Delati mora nepristransko in ne sme sprejeti nobene koristi od stranke. Če vidi, da stranka ne razume pomena postopka, tega ne razlaga sam; opozori predsedujočega ali uradno osebo."
+     },
+     {
+      "t": "h2",
+      "x": "Stroški"
+     },
+     {
+      "t": "p",
+      "x": "Cena je odvisna od jezika, trajanja in lokacije. Običajno se obračuna po uri z minimalnim zaračunanim časom, poleg tega pa potni stroški in čas čakanja. Pri sodnih postopkih, kjer tolmača določi sodišče, stroške ureja sodna tarifa. Za jasno ponudbo povejte kraj in predvideno trajanje."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je prepozno naročilo, zlasti za redkejše jezike. Druga je nepopolna informacija: stranka ne pove, ali gre za narečje, za koga bo tolmačeno in kakšen je predvideni potek. Tretja je zamenjava med tolmačenjem in prevodom listin: za podpis pogodbe pri notarju je običajno potreben tolmač, za predložitev listine organu pa overjen pisni prevod."
+     },
+     {
+      "t": "p",
+      "x": "Pogosto se spregleda tudi, da mora biti tolmač nepristranski: sorodnik ali prijatelj stranke običajno ne more nastopati kot sodni tolmač, čeprav govori jezik."
+     },
+     {
+      "t": "h2",
+      "x": "Tolmačenje na daljavo"
+     },
+     {
+      "t": "p",
+      "x": "Pri nekaterih postopkih je mogoče tolmačiti tudi prek video ali telefonske povezave, če to dovoljuje organ. Pomembno je, da je povezava stabilna, zvok razločen in da tolmač vidi vse udeležence. Pred začetkom preverimo opremo in dogovorimo način prekinitve, če se povezava zgodi slabo. Za pravno občutljive postopke je običajno primernejša osebna navzočnost."
+     },
+     {
+      "t": "h2",
+      "x": "Sodno tolmačenje in sodni prevod"
+     },
+     {
+      "t": "p",
+      "x": "Sodno tolmačenje je ustno, sodni prevod pa pisni. Oba opravlja oseba z imenovanjem, vendar gre za različni storitvi. Pogosto ju potrebujete skupaj: na primer pri notarju tolmač ustno prevede listino stranki, nato pa organ zahteva še overjen prevod listine. Zato ob naročilu povejte, katere listine boste še potrebovali, in dogovorimo celoten paket."
+     },
+     {
+      "t": "h2",
+      "x": "Posebnosti posameznih postopkov"
+     },
+     {
+      "t": "p",
+      "x": "Pri poroki tolmač prenese izjave in besedilo obrazca, pri notarju vsebino listine in poduk notarja, pri zaslišanju pa vprašanja in odgovore po vrsti. Pri zasliševanju priče ali obdolženca tolmač ne sme dopolnjevati odgovorov ali pojasnjevati vprašanj. Če meni, da stranka ne razume, o tem obvesti predsedujočega."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pokličite ali pošljite povpraševanje z datumom, krajem, jezikom in vrsto postopka. Potrdimo razpoložljivost, pripravimo ponudbo in tolmača pošljemo na termin. Ob nujnih primerih se dogovorimo še isti dan."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kdo je sodni tolmač?",
+        "a": [
+         "Oseba, ki jo je ministrstvo za pravosodje imenovalo za sodnega tolmača in je zapriseženo; njegova izjava ima pravno veljavnost."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali ga potrebujem pri notarju?",
+        "a": [
+         "Če ena od strank ne govori slovensko, je tolmač običajno potreben, da stranka razume listino pred podpisom."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro lahko pridete?",
+        "a": [
+         "Pri nujnih primerih po dogovoru že isti ali naslednji dan; za redkejše jezike termin rezervirajte čim prej."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali je tolmačenje zaupno?",
+        "a": [
+         "Da. Sodni tolmač je zavezan k molčečnosti glede vsega, kar izve v postopku."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -42283,8 +42715,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Strojno prevajanje s strokovnim urejanjem (MTPE) ponuja privlačno razmerje med ceno, hitrostjo in kakovostjo, a le za nekatere vrste besedil.",
+       "Izplača se pri velikih količinah podobnih tehničnih besedil, internih dokumentih, besedilih s kratko življenjsko dobo in bazah znanja.",
+       "Ne izplača se pri pravnih dokumentih, marketinških vsebinah, besedilih z varnostnimi posledicami in vsem, kar zahteva ustvarjalnost.",
+       "Naročnik dobi besedilo, ki ga je strokovnjak popravil in potrdil, po nižji ceni in v krajšem roku; pred priporočilom ocenimo primernost gradiva."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Kaj je MTPE"
+     },
+     {
       "t": "p",
-      "x": "Strojno prevajanje se je v zadnjih letih izrazito izboljšalo. V kombinaciji s strokovnim urejanjem (post-editing, MTPE) ponuja privlačno razmerje med ceno, hitrostjo in kakovostjo — a le za nekatere vrste besedil."
+      "x": "Strojno prevajanje se je v zadnjih letih izrazito izboljšalo. Nevronski sistemi prevajajo tekoče, pogosto pa tudi napačno na način, ki ga je težko opaziti. V kombinaciji s strokovnim urejanjem (angl. post-editing, MTPE) ponuja privlačno razmerje med ceno, hitrostjo in kakovostjo, a le za nekatere vrste besedil."
+     },
+     {
+      "t": "p",
+      "x": "Pri MTPE stroj pripravi osnutek, prevajalec pa ga pregleda in popravi do dogovorjene ravni kakovosti. Prevajalec ni samo popravljavec: presoja, kje je stroj zadel, kje ne, in kaj je treba prevesti na novo."
      },
      {
       "t": "h2",
@@ -42294,11 +42744,17 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "velike količine podobnih tehničnih besedil,",
-       "interna dokumentacija in vsebine za razumevanje,",
-       "besedila s kratko življenjsko dobo,",
-       "podporna vsebina in baze znanja."
+       "velike količine podobnih tehničnih besedil (priročniki, specifikacije);",
+       "interna dokumentacija in vsebine za razumevanje;",
+       "besedila s kratko življenjsko dobo (npr. novice, posodobitve);",
+       "podporna vsebina in baze znanja;",
+       "besedila, kjer je hitrost pomembnejša od leska;",
+       "ponavljajoča se besedila z ustaljeno terminologijo, kjer je stroj naučen na vaših prevodih."
       ]
+     },
+     {
+      "t": "p",
+      "x": "MTPE je še posebej uspešen, kadar ima naročnik prevajalski pomnilnik in glosar, saj sistem prilagodimo vašim izrazom, rezultat pa je dosleden."
      },
      {
       "t": "h2",
@@ -42306,7 +42762,23 @@
      },
      {
       "t": "p",
-      "x": "Pravni dokumenti, marketinške vsebine, besedila z varnostnimi posledicami in vse, kar zahteva ustvarjalnost. Tam se nevarnost napak ne izplača."
+      "x": "Pravni dokumenti, marketinške vsebine, besedila z varnostnimi posledicami in vse, kar zahteva ustvarjalnost. Tam se nevarnost napak ne izplača. V pogodbi lahko napačen »ne« ali »lahko« spremeni pravni pomen, v zdravstvenih navodilih lahko napaka ogrozi pacienta, v oglasu pa dobeseden prevod uniči učinek."
+     },
+     {
+      "t": "p",
+      "x": "Pri takih besedilih je hitrejši in varnejši klasični prevod, ki ga opravi strokovnjak, nato pa pregleda drugi."
+     },
+     {
+      "t": "h2",
+      "x": "Ravni urejanja"
+     },
+     {
+      "t": "p",
+      "x": "Obstajata dve običajni ravni: lahko urejanje (angl. light post-editing) odpravi napake v pomenu in očitne jezikovne napake, besedilo pa ostane razumljivo, a ne nujno elegantno. Polno urejanje (angl. full post-editing) doseže kakovost, primerljivo s človeškim prevodom: slogovno, terminološko in slovnično brezhibno besedilo."
+     },
+     {
+      "t": "p",
+      "x": "Raven izberemo glede na namen besedila. Interni dokumenti običajno zadostujejo z lahkim urejanjem, besedila za stranke ali javnost zahtevajo polno."
      },
      {
       "t": "h2",
@@ -42314,7 +42786,108 @@
      },
      {
       "t": "p",
-      "x": "Pregledano besedilo, ki ga je strokovnjak popravil in potrdil — po nižji ceni in v krajšem roku. Pred priporočilom ocenimo primernost vašega gradiva."
+      "x": "Pregledano besedilo, ki ga je strokovnjak popravil in potrdil, po nižji ceni in v krajšem roku. Pred priporočilom ocenimo primernost vašega gradiva: preizkusimo stroj na vzorcu, izmerimo količino potrebnih popravkov in na podlagi tega predlagamo postopek in ceno."
+     },
+     {
+      "t": "p",
+      "x": "Prihranek je odvisen od kakovosti strojnega prevoda za dani jezikovni par in vrsto besedila. Pri slovenščini, ki ima bogato obliko besed, je zato prihranek običajno manjši kot pri nekaterih večjih jezikih."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost pri uporabi strojnih sistemov"
+     },
+     {
+      "t": "p",
+      "x": "Javna spletna orodja za strojno prevajanje lahko shranijo in uporabijo besedilo, ki ga vnesete. Za zaupna besedila zato uporabljamo zaprte sisteme ali sisteme, kjer je dogovorjeno, da se besedilo ne shranjuje ali uporablja za učenje. O tem vas obvestimo in sprejmemo vaše usmeritve."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka postopek"
+     },
+     {
+      "t": "p",
+      "x": "Najprej preverimo gradivo in ga razvrstimo po vrsti besedila. Nato izberemo ali prilagodimo stroj, pripravimo glosar in prevajalski pomnilnik ter preizkusimo prevod na vzorcu. Če so rezultati ustrezni, strojni osnutek preda prevajalec, ki ga uredi do dogovorjene ravni. Na koncu opravimo kontrolo kakovosti in dostavimo datoteke v izvirni obliki."
+     },
+     {
+      "t": "p",
+      "x": "Pri ponavljajočih se projektih se postopek sčasoma izboljša, ker prevajalec popravke vrača v pomnilnik in stroj z njimi napreduje."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri MTPE"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je pričakovanje, da stroj prevede brez napak, in naročilo brez ustrezne ravni urejanja. Druga je uporaba MTPE za vsebine, ki jih stroj ne obvlada, kot so šale, slogani ali pravna besedila. Tretja je zanemarjanje terminologije: brez glosarja stroj izrazov ne prevaja dosledno."
+     },
+     {
+      "t": "p",
+      "x": "Zato naročnikom svetujemo, da namen besedila jasno opredelijo, preizkusijo vzorec in šele nato odločijo o obsegu uporabe."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost in merjenje"
+     },
+     {
+      "t": "p",
+      "x": "Kakovost MTPE merimo z vnaprej dogovorjenimi merili: število napak na tisoč besed, delež spremenjenih stavkov in pregled na vzorcu. Naročnik tako vidi, koliko dela je bilo potrebno in ali se postopek izplača. Če je delež popravkov previsok, predlagamo preklop na običajni prevod, saj je pri slabem osnutku urejanje počasnejše od prevajanja."
+     },
+     {
+      "t": "p",
+      "x": "Rezultate beležimo, da lahko stroj in postopek izboljšamo pri naslednjih naročilih."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga je MTPE najprimernejši"
+     },
+     {
+      "t": "p",
+      "x": "MTPE je najprimernejši za podjetja z velikimi, stalnimi količinami tehničnih besedil, kot so proizvajalci, ponudniki programske opreme in storitvena podjetja s podporo uporabnikom. Za posamezna besedila ali kratke projekte običajno ne prinese opaznega prihranka, saj priprava stroja in pomnilnika zahteva čas. Pri dolgoročnem sodelovanju pa se naložba hitro povrne."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite vzorec besedila in povejte, za kaj ga boste uporabili. Pripravimo preizkus in ocenimo, ali je MTPE smiseln, ter predlagamo raven urejanja, rok in ceno."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali je MTPE slabši od običajnega prevoda?",
+        "a": [
+         "Ni nujno, če je izbrana ustrezna raven urejanja in ustrezna vrsta besedila. Pri polnem urejanju je kakovost primerljiva, pri lahkem pa je namenjena razumevanju."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Za katera besedila MTPE ne priporočate?",
+        "a": [
+         "Pravne dokumente, marketinške vsebine, besedila z varnostnimi posledicami in ustvarjalna besedila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Je strojni prevod zaupen?",
+        "a": [
+         "Za zaupna besedila uporabljamo zaprte sisteme brez shranjevanja besedila ali pa strojnega prevajanja ne uporabimo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Koliko prihranim?",
+        "a": [
+         "Odvisno od jezika in vrste besedila. Pred ponudbo opravimo preizkus in izmerimo obseg popravkov."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
