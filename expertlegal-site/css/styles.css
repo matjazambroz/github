@@ -780,3 +780,11 @@ html[data-theme="dark"] .iso-d { display: block; }
 .toc ol { display: block; columns: 1; }
 .toc li { display: block; }
 .feat + .lrows { margin-top: 0; }
+
+/* ---------- telefon: večje tarče za dotik, ozki logotipi ---------- */
+@media (max-width: 860px) {
+  .rows-logos > li { grid-template-columns: minmax(0, 1fr); }
+  /* podčrtana povezava: tarča 44 px, brez spremembe videza */
+  .btn-link { display: inline-block; padding-block: 12px; margin-block: -12px; }
+  .btn-link:has(.arr) { display: inline-flex; padding-block: 12px 12px; margin-block: -12px; background-position: 0 calc(100% - 12px); }
+}
