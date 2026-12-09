@@ -210,10 +210,10 @@
       io = ios[margin] = new IntersectionObserver(function (en) {
         var hits = en.filter(function (e) { return e.isIntersecting || (e.rootBounds && e.boundingClientRect.height > 0 && e.boundingClientRect.top < e.rootBounds.top); });
         hits.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
-        hits.forEach(function (e, i) { io.unobserve(e.target); e.target._vcb(i); });
+        hits.forEach(function (e, i) { io.unobserve(e.target); e.target._vcb[margin](i); });
       }, { rootMargin: margin });
     }
-    el._vcb = cb;
+    (el._vcb = el._vcb || {})[margin] = cb;
     io.observe(el);
   }
   /* hold: pokaže začetno stanje, do sprožitve; po koncu se vrne na naravni slog elementa */
