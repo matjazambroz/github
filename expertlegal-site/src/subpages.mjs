@@ -285,12 +285,13 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
   const BUILD_DATE = new Date().toISOString().slice(0, 10);
   const plain = (x) => String(x || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
   function jsonLd(pg, s, url, descr) {
-    if (pg.kind !== 'art' && pg.kind !== 'svc') return '';
+    if (pg.kind !== 'art' && pg.kind !== 'svc' && !pg.sections.some((sec) => sec.blocks.some((b) => b.t === 'faq'))) return '';
     const org = { '@type': 'Organization', name: 'Amidas d.o.o.', url: SITE + '/', logo: SITE + '/assets/og.png' };
     const crumbs = [{ x: s.home, href: pg.lang === 'en' ? '/en/' : '/' }].concat(pg.crumbs.filter((c) => c.href !== '/' && c.href !== '/en/' && c.x !== s.home)).concat([{ x: pg.h1, href: url }]);
     const faq = pg.sections.flatMap((sec) => sec.blocks).filter((b) => b.t === 'faq').flatMap((b) => b.items);
     const main = pg.kind === 'svc'
       ? { '@type': 'Service', name: plain(pg.h1), description: plain(descr), serviceType: plain(pg.h1), inLanguage: pg.lang, url: SITE + url, provider: org, areaServed: [{ '@type': 'Place', name: 'Slovenia' }, { '@type': 'Country', name: 'European Union' }] }
+      : pg.kind !== 'art' ? { '@type': 'WebPage', name: plain(pg.h1), description: plain(descr), inLanguage: pg.lang, url: SITE + url, publisher: org }
       : { '@type': 'Article', headline: plain(pg.h1), description: plain(descr), inLanguage: pg.lang, mainEntityOfPage: SITE + url, dateModified: BUILD_DATE, author: org, publisher: org, image: SITE + '/assets/og.png', wordCount: wordCount(pg.sections) + wordCount(pg.lead) };
     const graph = [
       main,

@@ -20544,6 +20544,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Since 1991 Amidas has provided language services for companies, the public sector and institutions: translation, proofreading, certified translation, interpreting, transcription, localisation and consulting.",
+       "More than 300 experts, 60+ languages, processes to ISO 9001 and ISO 17100.",
+       "We send a quote with price and deadline within one working day."
+      ]
+     },
+     {
       "t": "linkcards",
       "items": [
        {
@@ -20665,12 +20674,177 @@
         ],
         "href": "/en/services/tender-documentation-translation/",
         "n": "12"
+       },
+       {
+        "h": "Translation from Slovenian into English",
+        "p": "Translations from Slovenian into English written by native English speakers who read the Slovenian original as its own readers do.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/translation-into-english/",
+        "n": "13"
+       },
+       {
+        "h": "Translation into English for exporting companies",
+        "p": "Websites, catalogues and technical documentation that work on foreign markets like the text of a local company.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/translation-into-english-for-exporters/",
+        "n": "14"
+       },
+       {
+        "h": "Translation of annual reports into English",
+        "p": "An annual report in English that is ready by the publication deadline, year after year with the same translator.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/annual-report-translation-into-english/",
+        "n": "15"
+       },
+       {
+        "h": "Translation of EU and international tender applications into English",
+        "p": "Applications, budgets and reports in English that the evaluator reads, delivered by the agreed deadline.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/translation-into-english-for-eu-tenders/",
+        "n": "16"
+       },
+       {
+        "h": "Legal translation into English",
+        "p": "Contracts, decisions and documents in English that keep the legal meaning of the Slovenian original.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/legal-translation-into-english/",
+        "n": "17"
+       },
+       {
+        "h": "Translation of scientific and professional texts into English",
+        "p": "Articles, abstracts and research project applications in English suitable for the reviewer and the international reader.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/scientific-translation-into-english/",
+        "n": "18"
+       },
+       {
+        "h": "Translation into English for tourism and culture",
+        "p": "Texts for visitors from abroad that sound natural and keep the tone of your institution.",
+        "ul": [
+         "Revision to the ISO 17100 standard",
+         "Native English-speaking translators"
+        ],
+        "href": "/en/services/translation-into-english-for-tourism-and-culture/",
+        "n": "19"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Which service to choose"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "The text will be published or submitted: professional translation with revision (or proofreading, if the text is already written).",
+       "A state body or court requires the document: certified (sworn) translation.",
+       "Spoken word at a meeting, conference or negotiation: interpreting; turning a recording into text is transcription.",
+       "A website, shop or app for a foreign market: localisation, with SEO content optimisation where needed.",
+       "An advert, slogan or product name: creative translation (transcreation).",
+       "Lots of content needed quickly: machine translation with translator review.",
+       "Translation into English for export, tenders, annual reports or scientific articles: translation into English by native speakers."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "How we work across all services"
+     },
+     {
+      "t": "p",
+      "x": "Every project has a contact person who leads the process from quote to handover. Translations are done by experts who know the field, reviewed by a second linguist, and terminology is kept in terminology databases and translation memories, so language stays consistent over the years."
+     },
+     {
+      "t": "p",
+      "x": "We treat data confidentially: contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. Files are returned in the original format and layout."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for"
+     },
+     {
+      "t": "p",
+      "x": "Our clients are companies and exporters, public institutes and state institutions, law firms, research institutions, and tourism and cultural organisations. We know the requirements of the business and public sectors, from contracts and tender documentation to international conferences."
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions about our services"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Which services does Amidas offer?",
+        "a": [
+         "Translation, proofreading, interpreting, transcription, certified translation, localisation, machine translation with review, creative translation, SEO content optimisation, terminology management, language consulting, tender documentation translation and translation into English."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "We send a quote with price and deadline within one working day of receiving the text or a description of your need."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How many languages do you translate?",
+        "a": [
+         "More than 60, including less widespread ones. Translators work, as a rule, into their native language."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you ensure quality?",
+        "a": [
+         "We work to ISO 9001 and ISO 17100: translation, revision by a second translator and a final check, plus terminology databases and translation memories."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Are my documents confidential?",
+        "a": [
+         "Yes. Contributors sign a confidentiality statement, and data is processed in line with the GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you handle urgent translations?",
+        "a": [
+         "Yes, we agree the deadline and price for urgent projects separately and state them in the quote."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -21341,6 +21515,26 @@
        "Names in foreign scripts are rendered by transliteration rules or as in the passport; state the spelling when ordering.",
        "An apostille or further legalisation is not part of the translation; if the authority requires one, it must be arranged separately."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Court interpreter or translator"
+     },
+     {
+      "t": "p",
+      "x": "A court interpreter is a person appointed by the Ministry of Justice and authorised to certify translations. An ordinary translator may translate just as well, but an authority will not accept that translation as official. For official procedures always choose a certified translation."
+     },
+     {
+      "t": "p",
+      "x": "A certified translation usually costs more than an uncertified one, because it includes the certification and the interpreter's responsibility for accuracy."
+     },
+     {
+      "t": "h2",
+      "x": "Common documents"
+     },
+     {
+      "t": "p",
+      "x": "We most often certify birth and marriage certificates, citizenship certificates, school certificates and diplomas, extracts from court and business registers, contracts, judgments and notarial deeds. If your document is not on the list, send it and we will tell you whether we can certify it."
      }
     ]
    },
@@ -21434,6 +21628,13 @@
         "q": "Can you translate only part of a document?",
         "a": [
          "Yes, if the authority accepts a partial translation. In the certification the translation must state clearly which part of the document has been translated."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How long does a certified translation take?",
+        "a": [
+         "A short document is often ready within a few working days; the deadline depends on the language and volume. Urgent translations are arranged separately."
         ],
         "ul": []
        }
@@ -21622,6 +21823,22 @@
      {
       "t": "p",
       "x": "As much context as possible: who it is for, where it will be published, what the goal is and which topics to avoid. Good transcreation comes from the brief, not just the text, so clarity of purpose matters more than the volume of material."
+     },
+     {
+      "t": "h2",
+      "x": "Examples of problems with literal translation"
+     },
+     {
+      "t": "p",
+      "x": "A slogan that rhymes in the original loses its rhyme in literal translation. Humour that rests on a local reference fails abroad. A product name may have an inappropriate meaning in another language. Transcreation finds and removes such problems before they go public."
+     },
+     {
+      "t": "h2",
+      "x": "Measuring success"
+     },
+     {
+      "t": "p",
+      "x": "Transcreation is measured by effect: does the target audience understand, feel and respond as you intended. So we suggest tracking market response after launch and telling us your experience, so we can apply it to future campaigns."
      }
     ]
    },
@@ -21715,6 +21932,13 @@
         "q": "Do you translate humour and wordplay?",
         "a": [
          "Yes, but often not literally. We find an equivalent wordplay in the target language or propose another solution that preserves the effect."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How many variants do I receive?",
+        "a": [
+         "Usually two to three variants with a rationale; more by agreement. The number of variants is stated in the quote."
         ],
         "ul": []
        }
@@ -21902,6 +22126,26 @@
      {
       "t": "p",
       "x": "Interpreting can also take place on video-conference platforms. Sound quality is crucial: we recommend separate microphones and a stable connection, and we agree the technical set-up beforehand."
+     },
+     {
+      "t": "h2",
+      "x": "How to prepare for an interpreted meeting"
+     },
+     {
+      "t": "p",
+      "x": "Speak in shorter passages and more slowly than usual; avoid jargon and jokes that are hard to translate. Send presentations in advance. It also helps if the interpreter meets the speakers before the event."
+     },
+     {
+      "t": "p",
+      "x": "With consecutive interpreting the conversation takes roughly half as long again, which you should allow for in the schedule."
+     },
+     {
+      "t": "h2",
+      "x": "Interpreting ethics"
+     },
+     {
+      "t": "p",
+      "x": "The interpreter renders faithfully and completely: does not add, omit or advise. They are neutral and confidential, so both sides can trust that the message is conveyed accurately."
      }
     ]
    },
@@ -21995,6 +22239,13 @@
         "q": "Do you provide the equipment?",
         "a": [
          "By agreement, yes. Tell us the venue and number of participants and we will propose a suitable solution."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How early should I book an interpreter?",
+        "a": [
+         "As early as possible, since availability of interpreters for individual languages is limited, especially for simultaneous interpreting. For urgent cases we check what is possible."
         ],
         "ul": []
        }
@@ -22179,6 +22430,22 @@
      {
       "t": "p",
       "x": "Recommendations are based on your needs. If our service is not the best solution, or you do not need to buy it, we tell you so."
+     },
+     {
+      "t": "h2",
+      "x": "Consulting for tenders"
+     },
+     {
+      "t": "p",
+      "x": "When preparing public procurement for translation services we advise which requirements make sense: ISO 17100, revision by a second translator, confidentiality, deadlines and responsiveness. Quality criteria may matter more than price alone, since incorrect translations cause costlier consequences."
+     },
+     {
+      "t": "h2",
+      "x": "Setting up a process"
+     },
+     {
+      "t": "p",
+      "x": "If you order translations often, we help set up a process: who orders, who approves terminology, where translations are stored and how quality is monitored. The result is a document or short workshop your team can use immediately."
      }
     ]
    },
@@ -22272,6 +22539,13 @@
         "q": "Is the first conversation paid?",
         "a": [
          "The first conversation is without obligation; we prepare a quote for more extensive consulting afterwards."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Does consulting include carrying out the translations?",
+        "a": [
+         "Not necessarily. Consulting can be a standalone service; if you wish, we can also take on the translations themselves."
         ],
         "ul": []
        }
@@ -22855,6 +23129,26 @@
      {
       "t": "p",
       "x": "The most frequent errors are texts that grow in translation and break the interface, variables and tags that a translator accidentally changes, and inconsistent terms across parts of the product. Working in native formats, with protected tags, a terminology base and testing in the real environment, we remove these problems before publication."
+     },
+     {
+      "t": "h2",
+      "x": "Localisation and search"
+     },
+     {
+      "t": "p",
+      "x": "Localised pages also have to be findable. We adapt headings, descriptions and key terms to how people search in the target market, and make sure language tags are correct so search engines show the right version of the page."
+     },
+     {
+      "t": "p",
+      "x": "Well-localised content is also easier for AI assistants to summarise, because it has a clear structure and consistent terminology."
+     },
+     {
+      "t": "h2",
+      "x": "When to start"
+     },
+     {
+      "t": "p",
+      "x": "Localisation is cheapest when planned during development: separated text, a flexible interface and support for different formats. If the product already exists, we review it and propose the smallest changes that let you localise it."
      }
     ]
    },
@@ -22948,6 +23242,13 @@
         "q": "What do you need for a quote?",
         "a": [
          "The site address or source files, target languages and deadline. We send a quote with price and deadline within one working day."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you localise apps too?",
+        "a": [
+         "Yes, we localise mobile and desktop apps directly in the source files (e.g. JSON, XML), so you can return them without manual transfer."
         ],
         "ul": []
        }
@@ -23142,6 +23443,26 @@
      {
       "t": "p",
       "x": "We do not upload documents to public web tools without your permission. The process is designed so that content is not used to train public models, and personal data is processed in line with the GDPR."
+     },
+     {
+      "t": "h2",
+      "x": "How we assess suitability"
+     },
+     {
+      "t": "p",
+      "x": "Before starting we review a text sample: sentence length, technicality, repetition and quality of the source. On that basis we tell you whether machine translation makes sense, which post-editing level we propose and what saving to expect."
+     },
+     {
+      "t": "p",
+      "x": "If machine translation is unsuitable, we tell you rather than sell a service that would not give the desired results."
+     },
+     {
+      "t": "h2",
+      "x": "Difference from free tools"
+     },
+     {
+      "t": "p",
+      "x": "Free web tools do not know your terminology, do not protect confidentiality and include no human control. Our process includes all three: your terms, confidentiality and an expert post-editor."
      }
     ]
    },
@@ -23303,6 +23624,13 @@
         "q": "Can I test it on a sample?",
         "a": [
          "Yes, we recommend a trial on a text sample so we can assess suitability and post-editing level together."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Does machine translation include proofreading?",
+        "a": [
+         "With full post-editing the translator brings the text to human-translation level, then a review follows; separate proofreading need not be ordered."
         ],
         "ul": []
        }
@@ -23489,6 +23817,26 @@
      {
       "t": "p",
       "x": "A well-edited text keeps your voice and tone but is free of errors, consistent in capitalisation, numbers, abbreviations and names, and suited to the target audience. The editor does not change content or alter a technical claim without your confirmation."
+     },
+     {
+      "t": "h2",
+      "x": "Which texts most need an editor"
+     },
+     {
+      "t": "p",
+      "x": "Language editing helps most with texts read by many people or representing a company externally: websites, offers, contracts, annual reports and printed material. An error in such a text costs trust."
+     },
+     {
+      "t": "p",
+      "x": "For translations from a foreign language, editing removes \"translated-sounding\" sentences that are grammatical but sound unnatural in the target language."
+     },
+     {
+      "t": "h2",
+      "x": "Brand style rules"
+     },
+     {
+      "t": "p",
+      "x": "If you have a style guide or term list, send it. The editor applies it during the review, so capitalisation, number style, headings and product names are consistent across all your texts."
      }
     ]
    },
@@ -23582,6 +23930,13 @@
         "q": "Do you edit texts in foreign languages too?",
         "a": [
          "Yes, editing is done by native speakers of the language who also know the subject area of the text."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Does the editor change the content?",
+        "a": [
+         "No. The editor corrects language and style; technical or content ambiguities are flagged and proposed to you for confirmation."
         ],
         "ul": []
        }
@@ -24163,6 +24518,22 @@
      {
       "t": "p",
       "x": "We cannot guarantee a ranking, since it depends on competition, the technical state of the site and algorithms. We do guarantee quality, understandable text prepared linguistically and substantively for a good ranking."
+     },
+     {
+      "t": "h2",
+      "x": "A practical example"
+     },
+     {
+      "t": "p",
+      "x": "A company making \"varnostni ventili\" may be searched for abroad as \"safety valves\" or \"pressure relief valves\", depending on industry and country. If we translate only the first term, the text misses those searching for the second. Reviewing search usage before writing prevents failed optimisation."
+     },
+     {
+      "t": "h2",
+      "x": "Measuring success"
+     },
+     {
+      "t": "p",
+      "x": "The effect of SEO content shows slowly: in visits, time on page and enquiries. We suggest tracking with analytics tools, and we review the results together after a few months and adjust content where needed."
      }
     ]
    },
@@ -24256,6 +24627,13 @@
         "q": "Can you optimise a page that is already translated?",
         "a": [
          "Yes. We review the existing translation, check the terms, and propose or carry out corrections."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How soon do SEO results show?",
+        "a": [
+         "Usually after several weeks or months; speed depends on competition, the age of the site and its technical state."
         ],
         "ul": []
        }
@@ -24449,6 +24827,22 @@
        "Send tender forms in the original format (Word, Excel), not only as PDF.",
        "Tell us which annexes must be certified so we can plan the extra time."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Risks in tenders"
+     },
+     {
+      "t": "p",
+      "x": "The most common risk is delay, so we suggest planning translation ahead and sending the documentation immediately. Another risk is inconsistency between parts of a bid, for instance a different name for the same concept in forms and description. A shared terminology base removes it."
+     },
+     {
+      "t": "h2",
+      "x": "Confidentiality of bids"
+     },
+     {
+      "t": "p",
+      "x": "Bids contain sensitive business data, so confidentiality and a limited circle of contributors are part of the process. Contributors sign a confidentiality statement, and on request we also sign an additional one."
      }
     ]
    },
@@ -24542,6 +24936,13 @@
         "q": "Do you provide fast translation for urgent deadlines?",
         "a": [
          "Yes, if the deadline allows. Urgent translations are agreed separately, with the deadline and price known in advance."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate answers to the contracting authority's clarifications?",
+        "a": [
+         "Yes, short answers and clarifications are translated as a priority, so you do not miss the deadline."
         ],
         "ul": []
        }
@@ -24729,6 +25130,22 @@
      {
       "t": "p",
       "x": "A terminology database is one of the foundations of the ISO 17100 process: translator and reviser work from the same sources, so terms stay consistent across several contributors and several years."
+     },
+     {
+      "t": "h2",
+      "x": "Terminology and brand"
+     },
+     {
+      "t": "p",
+      "x": "Terminology is not just a technical matter: the terms you use are part of your brand voice. A shared collection ensures that you name products, services and procedures the same way in contracts, manuals, on the web and in adverts."
+     },
+     {
+      "t": "h2",
+      "x": "Terminology across several teams"
+     },
+     {
+      "t": "p",
+      "x": "In large organisations terminology is used by translators, lawyers, developers and marketing. The collection becomes a shared reference, and decisions about terms are recorded and justified, so the same discussions are not repeated."
      }
     ]
    },
@@ -24822,6 +25239,13 @@
         "q": "Can you maintain the terminology after the project?",
         "a": [
          "Yes, we update the collection and agree it with your experts with every new piece of content."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Can I use the glossary myself?",
+        "a": [
+         "Yes, you receive the glossary in a format you can use in your own tools and documents."
         ],
         "ul": []
        }
@@ -25008,6 +25432,22 @@
      {
       "t": "p",
       "x": "We transcribe recordings in Slovenian and foreign languages. After transcription, the text can be translated, edited or prepared as subtitles, so you can do everything with one provider."
+     },
+     {
+      "t": "h2",
+      "x": "Uses of transcripts"
+     },
+     {
+      "t": "p",
+      "x": "Transcripts serve as meeting minutes, evidence, a basis for articles and publications, research material and video subtitles. The text is searchable, so you can quote, summarise and translate it."
+     },
+     {
+      "t": "h2",
+      "x": "Confidentiality of recordings"
+     },
+     {
+      "t": "p",
+      "x": "Recordings of meetings and interviews are often sensitive. We handle them confidentially; contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. By agreement we delete recordings once the work is complete."
      }
     ]
    },
@@ -25101,6 +25541,13 @@
         "q": "Is the content confidential?",
         "a": [
          "Yes. Recordings are handled confidentially, contributors sign confidentiality statements, and data is processed in line with the GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you label speakers?",
+        "a": [
+         "Yes, by agreement we label speakers and timestamps; with several speakers, send their names or roles."
         ],
         "ul": []
        }
@@ -26807,6 +27254,26 @@
        "Ignoring existing terminology: terms your company already uses belong in the glossary before translation starts.",
        "Choosing on the lowest price without revision; errors in published text usually cost more than the revision would have."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "What affects price and deadline"
+     },
+     {
+      "t": "p",
+      "x": "Price and deadline depend on volume, language pair, subject difficulty, file format (editable or scan) and the required turnaround. Larger projects with repeated parts are usually more economical, because the translation memory recognises paragraphs already translated."
+     },
+     {
+      "t": "p",
+      "x": "We do not publish a fixed price list because it would mislead; instead we quote every project individually, within one working day."
+     },
+     {
+      "t": "h2",
+      "x": "Why a second translator revises"
+     },
+     {
+      "t": "p",
+      "x": "Translators often miss their own errors. A second linguist reads the text with fresh eyes, compares it with the original and removes inconsistencies a reader would otherwise notice first. Revision is therefore a requirement of ISO 17100, not an optional extra."
      }
     ]
    },
@@ -26900,6 +27367,13 @@
         "q": "Will my text remain confidential?",
         "a": [
          "Yes. Contributors sign confidentiality statements, data is handled in line with the GDPR, and we do not use public machine tools without your permission."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What do I receive as a result?",
+        "a": [
+         "The translated text in the format of the original file, and on request a glossary of the terms used, which you can reuse in later projects."
         ],
         "ul": []
        }
@@ -30452,6 +30926,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Amidas od leta 1991 ponuja jezikovne storitve za podjetja, javni sektor in ustanove: prevajanje, lektoriranje, sodne prevode, tolmačenje, transkripcijo, lokalizacijo in svetovanje.",
+       "Več kot 300 strokovnjakov, več kot 60 jezikov, postopki po standardih ISO 9001 in ISO 17100.",
+       "Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "linkcards",
       "items": [
        {
@@ -30649,6 +31132,101 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Katero storitev izbrati"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Besedilo bo objavljeno ali oddano: strokovno prevajanje z revizijo (ali lektoriranje, če je besedilo že napisano).",
+       "Dokument zahteva državni organ ali sodišče: sodni (overjeni) prevod.",
+       "Govorjena beseda na sestanku, konferenci ali pogajanju: tolmačenje; posnetek pa v besedilo spremeni transkripcija.",
+       "Spletna stran, trgovina ali aplikacija za tuj trg: lokalizacija, po potrebi SEO optimizacija vsebin.",
+       "Oglas, slogan ali ime izdelka: kreativni prevod (transkreacija).",
+       "Veliko vsebin, ki jih potrebujete hitro: strojno prevajanje s pregledom prevajalca.",
+       "Prevod v angleščino za izvoz, razpise, letna poročila ali znanstvene članke: prevajanje v angleščino, ki ga opravijo domači govorci."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Kako delamo pri vseh storitvah"
+     },
+     {
+      "t": "p",
+      "x": "Vsak projekt ima kontaktno osebo, ki vodi postopek od ponudbe do predaje. Prevode opravijo strokovnjaki s poznavanjem področja, pregleda jih drugi jezikoslovec, izrazje pa vzdržujemo v terminoloških bazah in prevajalskih pomnilnikih, da je jezik dosleden tudi čez leta."
+     },
+     {
+      "t": "p",
+      "x": "Podatke obravnavamo zaupno: sodelavci podpišejo izjavo o zaupnosti, osebne podatke pa obdelujemo skladno z GDPR. Datoteke vračamo v izvirni obliki in postavitvi."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo"
+     },
+     {
+      "t": "p",
+      "x": "Naše stranke so podjetja in izvozniki, javni zavodi in državne institucije, odvetniške pisarne, raziskovalne ustanove, turistične in kulturne organizacije. Poznamo zahteve poslovnega in javnega sektorja, od pogodb in razpisne dokumentacije do mednarodnih konferenc."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja o storitvah"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Katere storitve ponuja Amidas?",
+        "a": [
+         "Prevajanje, lektoriranje, tolmačenje, transkripcijo, sodne prevode, lokalizacijo, strojno prevajanje s pregledom, kreativne prevode, SEO optimizacijo vsebin, upravljanje terminologije, jezikovno svetovanje, prevajanje razpisne dokumentacije in prevajanje v angleščino."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu po prejemu besedila ali opisa potrebe."
+        ],
+        "ul": []
+       },
+       {
+        "q": "V koliko jezikov prevajate?",
+        "a": [
+         "V več kot 60 jezikov, tudi manj razširjene. Prevajalci prevajajo praviloma v svoj materni jezik."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako zagotavljate kakovost?",
+        "a": [
+         "Delamo po standardih ISO 9001 in ISO 17100: prevod, revizija drugega prevajalca in zaključna kontrola, terminološke baze in prevajalski pomnilniki."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali so moji dokumenti zaupni?",
+        "a": [
+         "Da. Sodelavci podpišejo izjavo o zaupnosti, podatke obdelujemo skladno z GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali opravljate tudi nujne prevode?",
+        "a": [
+         "Da, rok in ceno za nujne projekte dogovorimo posebej in ju navedemo v ponudbi."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -30917,6 +31495,22 @@
      {
       "t": "p",
       "x": "Čim več konteksta: komu je namenjeno, kje bo objavljeno, kaj je cilj in katerih tem se izogibamo. Dobra transkreacija izhaja iz povzetka, ne le iz besedila, zato bolj kot dolžina gradiva šteje jasnost cilja."
+     },
+     {
+      "t": "h2",
+      "x": "Primeri težav pri dobesednem prevodu"
+     },
+     {
+      "t": "p",
+      "x": "Slogan, ki se v izvirniku rima, se v dobesednem prevodu izgubi. Humor, ki temelji na lokalni referenci, v tujini ne deluje. Ime izdelka ima lahko v drugem jeziku neprimeren pomen. Transkreacija take težave odkrije in odpravi, preden gredo v javnost."
+     },
+     {
+      "t": "h2",
+      "x": "Mere uspešnosti"
+     },
+     {
+      "t": "p",
+      "x": "Transkreacija se meri po učinku: ali ciljna publika razume, začuti in se odzove, kot ste želeli. Zato predlagamo, da po zagonu spremljate odziv na trgu in nam sporočite izkušnje, da jih upoštevamo pri prihodnjih kampanjah."
      }
     ]
    },
@@ -31010,6 +31604,13 @@
         "q": "Ali prevajate tudi humor in besedne igre?",
         "a": [
          "Da, a pogosto ne dobesedno. Poiščemo ustrezno besedno igro v ciljnem jeziku ali predlagamo drugo rešitev, ki ohrani učinek."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Koliko variant prejmem?",
+        "a": [
+         "Običajno dve do tri variante z razlago; po dogovoru več. Število variant navedemo v ponudbi."
         ],
         "ul": []
        }
@@ -31196,6 +31797,26 @@
      {
       "t": "p",
       "x": "Dobro lektorirano besedilo ohrani vaš glas in ton, a je brez napak, dosledno v rabi velike začetnice, števil, kratic in imen ter ustrezno za ciljno publiko. Lektor ne spreminja vsebine in ne posega v strokovno trditev brez vaše potrditve."
+     },
+     {
+      "t": "h2",
+      "x": "Katera besedila najbolj potrebujejo lektorja"
+     },
+     {
+      "t": "p",
+      "x": "Največ koristi ima lektura pri besedilih, ki jih bere veliko ljudi ali ki predstavljajo podjetje navzven: spletne strani, ponudbe, pogodbe, letna poročila in tiskano gradivo. Napaka v takem besedilu pomeni izgubo zaupanja."
+     },
+     {
+      "t": "p",
+      "x": "Ob prevodu iz tujega jezika lektura odstrani »prevajalske« stavke, ki so slovnično pravilni, a v slovenščini zvenijo nenaravno."
+     },
+     {
+      "t": "h2",
+      "x": "Slogovna pravila blagovne znamke"
+     },
+     {
+      "t": "p",
+      "x": "Če imate slogovni priročnik ali seznam izrazov, nam ga pošljite. Lektor ga uporabi pri pregledu, zato so velika začetnica, pisanje števil, naslovi in poimenovanja izdelkov enotni v vseh vaših besedilih."
      }
     ]
    },
@@ -31289,6 +31910,13 @@
         "q": "Ali lektorirate tudi besedila v tujih jezikih?",
         "a": [
          "Da, lektoriranje opravljajo materni govorci ustreznega jezika, ki poznajo tudi strokovno področje besedila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lektor spreminja vsebino?",
+        "a": [
+         "Ne. Lektor popravlja jezik in slog; strokovne ali vsebinske nejasnosti označi in vam jih predlaga v potrditev."
         ],
         "ul": []
        }
@@ -31477,6 +32105,26 @@
      {
       "t": "p",
       "x": "Najpogostejše napake so besedila, ki se ob prevodu podaljšajo in prelomijo vmesnik, spremenljivke in oznake, ki jih prevajalec nehote spremeni, ter nedosledni izrazi v različnih delih izdelka. Z delom v izvornih formatih, zaščitenimi oznakami, terminološko bazo in preizkusom v pravem okolju te težave odpravimo pred objavo."
+     },
+     {
+      "t": "h2",
+      "x": "Lokalizacija in iskanje"
+     },
+     {
+      "t": "p",
+      "x": "Lokalizirane strani morajo biti tudi dobro vidne v iskalnikih. Naslove, opise in ključne izraze prilagodimo temu, kako ljudje na ciljnem trgu iščejo, in poskrbimo za pravilne jezikovne oznake, da iskalniki prikažejo pravo različico strani."
+     },
+     {
+      "t": "p",
+      "x": "Dobro lokalizirana vsebina je tudi lažja za povzemanje umetnointeligenčnim pomočnikom, ker ima jasno strukturo in dosledno terminologijo."
+     },
+     {
+      "t": "h2",
+      "x": "Kdaj začeti"
+     },
+     {
+      "t": "p",
+      "x": "Lokalizacijo je najcenejše načrtovati že pri razvoju: ločena besedila, prožen vmesnik in podpora za različne formate. Če izdelek že obstaja, ga pregledamo in predlagamo najmanjše spremembe, s katerimi ga lahko lokalizirate."
      }
     ]
    },
@@ -31570,6 +32218,13 @@
         "q": "Kaj potrebujete za ponudbo?",
         "a": [
          "Naslov strani ali izvorne datoteke, ciljne jezike in rok. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lokalizirate tudi aplikacije?",
+        "a": [
+         "Da, mobilne in namizne aplikacije lokaliziramo neposredno v izvornih datotekah (npr. JSON, XML), da jih vrnete brez ročnega prenašanja."
         ],
         "ul": []
        }
@@ -32163,6 +32818,22 @@
        "Pošljite razpisne izraze in obrazce v izvirni obliki (Word, Excel), ne le v PDF.",
        "Povejte, katere priloge morajo biti overjene, da načrtujemo dodatni čas."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Tveganja pri razpisih"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejše tveganje so zamude, zato predlagamo, da prevod načrtujete vnaprej in dokumentacijo pošljete takoj. Drugo tveganje so neskladja med deli ponudbe, na primer različno poimenovanje istega pojma v obrazcih in opisu. Skupna terminološka baza to odpravi."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost ponudb"
+     },
+     {
+      "t": "p",
+      "x": "Ponudbe vsebujejo občutljive poslovne podatke, zato so zaupnost in omejen krog sodelavcev del postopka. Sodelavci podpišejo izjavo o zaupnosti, na zahtevo pa podpišemo tudi dodatno izjavo."
      }
     ]
    },
@@ -32256,6 +32927,13 @@
         "q": "Ali zagotovite hiter prevod za nujne roke?",
         "a": [
          "Da, če rok dovoljuje. Nujne prevode dogovorimo posebej, rok in cena sta znana vnaprej."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevedete tudi odgovore na pojasnila naročnika?",
+        "a": [
+         "Da, kratke odgovore in pojasnila prevajamo prednostno, da ne zamudite roka."
         ],
         "ul": []
        }
@@ -34756,6 +35434,26 @@
        "Neupoštevanje obstoječe terminologije: izrazi, ki jih podjetje že uporablja, morajo biti v glosarju že pred prevodom.",
        "Izbira po najnižji ceni brez revizije; napake v objavljenem besedilu so običajno dražje od revizije."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Kaj vpliva na ceno in rok"
+     },
+     {
+      "t": "p",
+      "x": "Na ceno in rok vplivajo obseg besedila, jezikovni par, zahtevnost stroke, oblika datoteke (urejljiva ali sken) in zahtevani rok. Večji projekti z ponavljajočimi se deli so običajno ugodnejši, ker prevajalski pomnilnik prepozna že prevedene odstavke."
+     },
+     {
+      "t": "p",
+      "x": "Cene ne objavljamo kot fiksen cenik, ker bi bil zavajajoč; zato vsak projekt ponudimo posebej, in sicer v enem delovnem dnevu."
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj revizija drugega prevajalca"
+     },
+     {
+      "t": "p",
+      "x": "Prevajalec lastnih napak pogosto ne opazi. Drugi jezikoslovec besedilo prebere z svežim pogledom, primerja ga z izvirnikom in odpravi neskladja, ki bi jih sicer opazil šele bralec. Revizija je zato zahteva standarda ISO 17100, ne dodatna storitev."
      }
     ]
    },
@@ -34849,6 +35547,13 @@
         "q": "Ali bo moje besedilo ostalo zaupno?",
         "a": [
          "Da. Sodelavci podpišejo izjave o zaupnosti, podatke obdelujemo skladno z GDPR, javnih strojnih orodij brez vašega dovoljenja ne uporabljamo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj dobim kot rezultat?",
+        "a": [
+         "Prevedeno besedilo v obliki izvirne datoteke, na zahtevo pa tudi glosar uporabljenih izrazov, ki ga lahko uporabite pri naslednjih projektih."
         ],
         "ul": []
        }
@@ -35031,6 +35736,22 @@
      {
       "t": "p",
       "x": "Uvrstitve v iskalnikih ne moremo zagotoviti, ker je odvisna od konkurence, tehničnega stanja strani in algoritmov. Zagotovimo pa kakovostno, razumljivo besedilo, ki je jezikovno in vsebinsko pripravljeno za dobro uvrstitev."
+     },
+     {
+      "t": "h2",
+      "x": "Primer iz prakse"
+     },
+     {
+      "t": "p",
+      "x": "Podjetje, ki izdeluje »varnostne ventile«, jih na tujem trgu morda išče kot »safety valves« ali »pressure relief valves«, odvisno od panoge in države. Če prevedemo samo prvi izraz, besedilo ne doseže iskalcev drugega. Pregled iskalne rabe pred pisanjem tako prepreči neuspešno optimizacijo."
+     },
+     {
+      "t": "h2",
+      "x": "Merjenje uspeha"
+     },
+     {
+      "t": "p",
+      "x": "Učinek SEO-vsebin se kaže počasi: v obisku, času na strani in povpraševanjih. Predlagamo spremljanje z orodji za analitiko, rezultate pa po nekaj mesecih pregledamo skupaj in vsebine po potrebi popravimo."
      }
     ]
    },
@@ -35124,6 +35845,13 @@
         "q": "Ali lahko optimizirate že prevedeno stran?",
         "a": [
          "Da. Pregledamo obstoječi prevod, preverimo izrazje in predlagamo ali izvedemo popravke."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro se vidijo rezultati SEO?",
+        "a": [
+         "Običajno po več tednih ali mesecih; hitrost je odvisna od konkurence, starosti strani in tehničnega stanja."
         ],
         "ul": []
        }
@@ -35314,6 +36042,26 @@
        "Imena v tujih pisavah prevajamo po pravilih za transliteracijo ali po zapisu v potnem listu; zapis navedite ob naročilu.",
        "Apostila ali dodatna overitev ni del prevoda; če jo zahteva organ, jo je treba urediti posebej."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Sodni tolmač ali prevajalec"
+     },
+     {
+      "t": "p",
+      "x": "Sodni tolmač je oseba, ki jo je imenovalo ministrstvo za pravosodje in je pooblaščena za overjanje prevodov. Običajni prevajalec lahko prevede enako dobro, a njegovega prevoda organ kot uradnega ne bo sprejel. Zato za uradne postopke vedno izberite overjeni prevod."
+     },
+     {
+      "t": "p",
+      "x": "Cena overjenega prevoda je običajno višja od neoverjenega, ker vključuje overitev in odgovornost tolmača za natančnost prevoda."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosti dokumenti"
+     },
+     {
+      "t": "p",
+      "x": "Najpogosteje overjamo rojstne in poročne liste, potrdila o državljanstvu, spričevala in diplome, izpiske iz sodnih in poslovnih registrov, pogodbe, sodbe ter notarske listine. Če dokumenta ni na seznamu, nam ga pošljite in povedali vam bomo, ali ga lahko overimo."
      }
     ]
    },
@@ -35407,6 +36155,13 @@
         "q": "Lahko prevedete tudi samo del dokumenta?",
         "a": [
          "Da, če organ sprejme delni prevod. Pri overitvi mora prevod jasno povedati, kateri del dokumenta je preveden."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako dolgo traja overjeni prevod?",
+        "a": [
+         "Kratek dokument je pogosto pripravljen v nekaj delovnih dneh, rok pa je odvisen od jezika in obsega. Nujne prevode dogovorimo posebej."
         ],
         "ul": []
        }
@@ -35601,6 +36356,26 @@
      {
       "t": "p",
       "x": "Dokumentov ne nalagamo v javna spletna orodja brez vašega dovoljenja. Postopek je zasnovan tako, da se vsebina ne uporablja za učenje javnih modelov, osebni podatki pa so obdelani skladno z GDPR."
+     },
+     {
+      "t": "h2",
+      "x": "Kako ocenimo primernost"
+     },
+     {
+      "t": "p",
+      "x": "Pred začetkom pregledamo vzorec besedila: dolžino stavkov, strokovnost, ponavljanje in kakovost izvirnika. Na tej podlagi povemo, ali je strojno prevajanje smiselno, katero raven redakcije predlagamo in kakšna prihranka lahko pričakujete."
+     },
+     {
+      "t": "p",
+      "x": "Če strojno prevajanje ni primerno, vam to povemo, namesto da bi prodali storitev, ki ne bi dala želenih rezultatov."
+     },
+     {
+      "t": "h2",
+      "x": "Razlika od brezplačnih orodij"
+     },
+     {
+      "t": "p",
+      "x": "Brezplačna spletna orodja ne poznajo vaše terminologije, ne ščitijo zaupnosti in ne vključujejo človeške kontrole. Naš postopek vključuje vse tri: vaše izraze, zaupnost in redakcijo strokovnjaka."
      }
     ]
    },
@@ -35762,6 +36537,13 @@
         "q": "Ali lahko preizkusim na vzorcu?",
         "a": [
          "Da, priporočamo preizkus na vzorcu besedila, da skupaj ocenimo primernost in raven redakcije."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali strojno prevajanje vključuje tudi lektoriranje?",
+        "a": [
+         "Pri polni redakciji prevajalec besedilo uredi do ravni človeškega prevoda, nato sledi pregled; ločenega lektoriranja ni treba naročiti."
         ],
         "ul": []
        }
@@ -35946,6 +36728,22 @@
      {
       "t": "p",
       "x": "Priporočila temeljijo na vaših potrebah. Če za vas ni najboljša rešitev naša storitev ali je ni treba kupiti, vam to povemo."
+     },
+     {
+      "t": "h2",
+      "x": "Svetovanje za razpise"
+     },
+     {
+      "t": "p",
+      "x": "Pri pripravi javnih naročil za prevajalske storitve svetujemo, katere zahteve so smiselne: standard ISO 17100, revizija drugega prevajalca, zaupnost, roki in odzivnost. Merila kakovosti so lahko bolj pomembna od same cene, ker nepravilni prevodi povzročijo dražje posledice."
+     },
+     {
+      "t": "h2",
+      "x": "Vzpostavitev postopka"
+     },
+     {
+      "t": "p",
+      "x": "Če prevode naročate pogosto, pomagamo vzpostaviti postopek: kdo naroča, kdo potrjuje terminologijo, kje se hranijo prevodi in kako se spremlja kakovost. Rezultat je dokument ali kratka delavnica, ki jo vaša ekipa lahko uporablja takoj."
      }
     ]
    },
@@ -36039,6 +36837,13 @@
         "q": "Ali je prvi pogovor plačljiv?",
         "a": [
          "Prvi pogovor je brez obveznosti; ponudbo za obsežnejše svetovanje pripravimo po njem."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali svetovanje vključuje tudi izvedbo prevodov?",
+        "a": [
+         "Ni nujno. Svetovanje je lahko samostojna storitev; če želite, izvedbo prevodov prevzamemo tudi mi."
         ],
         "ul": []
        }
@@ -36226,6 +37031,26 @@
      {
       "t": "p",
       "x": "Tolmačenje lahko poteka tudi na spletnih platformah za videokonference. Pri tem je pomembna kakovost zvoka: priporočamo ločene mikrofone in stabilno povezavo, o tehnični izvedbi pa se dogovorimo vnaprej."
+     },
+     {
+      "t": "h2",
+      "x": "Kako se pripraviti na tolmačen sestanek"
+     },
+     {
+      "t": "p",
+      "x": "Govorite v krajših odsekih in počasneje, kot ste vajeni; izogibajte se žargonu in šalam, ki jih je težko prevesti. Predstavitve pošljite vnaprej. Tolmaču je koristno tudi, če se pred dogodkom spozna z govorci."
+     },
+     {
+      "t": "p",
+      "x": "Pri konsekutivnem tolmačenju se pogovor podaljša približno za polovico, kar upoštevajte v urniku."
+     },
+     {
+      "t": "h2",
+      "x": "Etika tolmačenja"
+     },
+     {
+      "t": "p",
+      "x": "Tolmač prevaja zvesto in v celoti: ne dodaja, ne izpušča in ne svetuje. Je nevtralen in zaupen, zato lahko obe strani zaupata, da je sporočilo preneseno točno."
      }
     ]
    },
@@ -36319,6 +37144,13 @@
         "q": "Ali zagotovite tudi opremo?",
         "a": [
          "Po dogovoru da. Povejte nam prostor in število udeležencev, mi pa predlagamo ustrezno rešitev."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako zgodaj moram naročiti tolmača?",
+        "a": [
+         "Čim prej, ker je razpoložljivost tolmačev za posamezne jezike omejena, še posebej za simultano tolmačenje. Za nujne primere preverimo, kaj je mogoče."
         ],
         "ul": []
        }
@@ -36505,6 +37337,22 @@
      {
       "t": "p",
       "x": "Posnetke prepišemo v slovenščini in tujih jezikih. Po prepisu lahko besedilo prevedemo, lektoriramo ali pripravimo kot podnapise, tako da vse opravite pri enem ponudniku."
+     },
+     {
+      "t": "h2",
+      "x": "Uporaba prepisov"
+     },
+     {
+      "t": "p",
+      "x": "Prepisi služijo kot zapisniki sestankov, dokazno gradivo, osnova za članke in objave, gradivo za raziskave in podnaslovi za videoposnetke. Besedilo je iskalno, zato ga lahko citirate, povzemate in prevajate."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost posnetkov"
+     },
+     {
+      "t": "p",
+      "x": "Posnetki sestankov in razgovorov so pogosto občutljivi. Obravnavamo jih zaupno; sodelavci podpišejo izjavo o zaupnosti, osebne podatke pa obdelujemo skladno z GDPR. Po dogovoru posnetke po končanem delu izbrišemo."
      }
     ]
    },
@@ -36598,6 +37446,13 @@
         "q": "Ali je vsebina zaupna?",
         "a": [
          "Da. Posnetki so obravnavani zaupno, sodelavci podpisujejo izjave o zaupnosti, podatke obdelujemo skladno z GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali označite govorce?",
+        "a": [
+         "Da, po dogovoru označimo govorce in časovne oznake; pri več govorcih nam pošljite njihova imena ali vloge."
         ],
         "ul": []
        }
@@ -36785,6 +37640,22 @@
      {
       "t": "p",
       "x": "Terminološka baza je ena od osnov postopka po standardu ISO 17100: prevajalec in revizor delata z istimi viri, zato so izrazi dosledni tudi pri več sodelavcih in več letih."
+     },
+     {
+      "t": "h2",
+      "x": "Terminologija in blagovna znamka"
+     },
+     {
+      "t": "p",
+      "x": "Terminologija ni samo tehnična zadeva: izrazi, ki jih uporabljate, so del glasu vaše znamke. Skupna zbirka zagotovi, da izdelke, storitve in postopke poimenujete enako v pogodbah, navodilih, na spletu in v oglasih."
+     },
+     {
+      "t": "h2",
+      "x": "Terminologija v več ekipah"
+     },
+     {
+      "t": "p",
+      "x": "Pri velikih organizacijah terminologijo uporabljajo prevajalci, pravniki, razvojniki in marketing. Zbirka postane skupna referenca, odločitve o izrazih pa so zabeležene in utemeljene, zato se ne ponavljajo sprotne razprave."
      }
     ]
    },
@@ -36878,6 +37749,13 @@
         "q": "Ali lahko terminologijo vzdržujete tudi po projektu?",
         "a": [
          "Da, zbirko dopolnjujemo in usklajujemo z vašimi strokovnjaki ob vsaki novi vsebini."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali glosar lahko uporabljam tudi sam?",
+        "a": [
+         "Da, glosar prejmete v obliki, ki jo lahko uporabljate v lastnih orodjih in dokumentih."
         ],
         "ul": []
        }
