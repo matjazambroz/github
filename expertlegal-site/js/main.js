@@ -171,6 +171,11 @@
     }, 2400);
   }
 
+  /* ---------- service worker: samo za stran »Ni povezave« in stran za napako strežnika ---------- */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
+
   /* ---------- gibanje: Web Animations API + IntersectionObserver, brez knjižnic ---------- */
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate || !('IntersectionObserver' in window)) return;
 

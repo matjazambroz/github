@@ -824,3 +824,4 @@ html[data-theme="dark"] .iso-d { display: block; }
   .ph-facts { animation-delay: calc(var(--wn, 4) * 60ms + 740ms); }
   .ph .cta-row { animation-delay: calc(var(--wn, 4) * 60ms + 840ms); }
 }
+.note a[href^="tel"] { white-space: nowrap; }

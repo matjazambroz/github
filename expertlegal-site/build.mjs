@@ -578,12 +578,93 @@ ${footerHTML(t)}
 `;
 }
 
+
+/* ---------- strani za napake in brez povezave (samostojne: vsebujejo svoj CSS, da jih lahko service worker prikaže brez omrežja) ---------- */
+const STATUS = {
+  sl: {
+    offline: { title: 'Ni povezave', code: 'Offline', codeSize: 'clamp(3.4rem, 9vw, 7rem)', h1: 'Zdi se, da ste brez interneta.', lead: 'Preverite povezavo z omrežjem. Stran se bo osvežila, ko se povezava vrne.', retry: 'Poskusite znova', home: 'Na začetno stran' },
+    '503': { title: 'Stran ni dosegljiva', code: '503', h1: 'Stran je trenutno nedosegljiva.', lead: 'Strežnik je začasno preobremenjen ali v vzdrževanju. Poskusite znova čez nekaj minut.', retry: 'Poskusite znova', home: 'Na začetno stran' },
+    help: 'Če se težava ponavlja, nas pokličite na', or: 'ali pišite na',
+  },
+  en: {
+    offline: { title: 'No connection', code: 'Offline', codeSize: 'clamp(3.4rem, 9vw, 7rem)', h1: 'It looks like you are offline.', lead: 'Check your network connection. The page will refresh when the connection returns.', retry: 'Try again', home: 'Go to the home page' },
+    '503': { title: 'Page unavailable', code: '503', h1: 'The page is temporarily unavailable.', lead: 'The server is temporarily overloaded or under maintenance. Please try again in a few minutes.', retry: 'Try again', home: 'Go to the home page' },
+    help: 'If the problem persists, call us at', or: 'or write to',
+  },
+};
+function statusPage(lang, kind) {
+  const t = content[lang], S = STATUS[lang], k = S[kind];
+  const home = lang === 'en' ? '/en/' : '/';
+  const auto = kind === '503' ? 'setTimeout(function(){location.reload()},45000);' : '';
+  return `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(k.title)} — Amidas</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15122A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('amidas-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<style>${INLINE_CSS}</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="${home}" aria-label="Amidas"><img class="logo-d" src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"><img class="logo-w" src="/assets/amidas-logo-bold-white.svg" alt="" width="150" height="38"></a>
+  </div>
+</header>
+<main id="main">
+<section class="wrap nf">
+  <div class="nf-copy">
+    <p class="nf-code" aria-hidden="true"${k.codeSize ? ` style="font-size:${k.codeSize}"` : ''}>${k.code}</p>
+    <h1>${esc(k.h1)}</h1>
+    <p class="lead">${esc(k.lead)}</p>
+    <div class="cta-row"><button class="btn" type="button" id="retry">${esc(k.retry)} ${arrow}</button><a class="btn-link" href="${home}">${esc(k.home)}</a></div>
+    <p class="note">${esc(S.help)} <a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a> ${esc(S.or)} <a href="mailto:${t.contact.email}">${t.contact.email}</a>.</p>
+  </div>
+  <div class="nf-art" aria-hidden="true">${art.plane()}</div>
+</section>
+</main>
+<script>document.getElementById('retry').addEventListener('click',function(){location.reload()});addEventListener('online',function(){location.reload()});${auto}</script>
+</body>
+</html>
+`;
+}
+
+const SW = `/* Amidas: service worker samo za sporočilo ob izgubi povezave ali napaki strežnika. Ne shranjuje obiskanih strani. */
+const V = 'amidas-offline-v1';
+const PRE = ['/offline.html', '/en/offline.html', '/503.html', '/en/503.html', '/assets/amidas-logo-bold-dark.svg', '/assets/amidas-logo-bold-white.svg', '/assets/favicon.svg', '/assets/fonts/albert-sans-latin-wght-normal.woff2', '/assets/fonts/albert-sans-latin-ext-wght-normal.woff2'];
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(PRE)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', (e) => {
+  const r = e.request;
+  if (r.mode !== 'navigate') {
+    // pisava in logotip strani »Ni povezave«: najprej iz predpomnilnika
+    if (PRE.includes(new URL(r.url).pathname)) e.respondWith(caches.match(r).then((c) => c || fetch(r)));
+    return;
+  }
+  const en = new URL(r.url).pathname.startsWith('/en/');
+  const page = (k) => caches.match((en ? '/en/' : '/') + k + '.html');
+  e.respondWith(fetch(r).then((res) => (res.status === 502 || res.status === 503 || res.status === 504 ? page('503').then((p) => p || res) : res)).catch(() => page('offline').then((p) => p || Response.error())));
+});
+`;
+
 /* ---------- izpis ---------- */
 if (existsSync(dist)) rmSync(dist, { recursive: true });
 mkdirSync(join(dist, 'en'), { recursive: true });
 writeFileSync(join(dist, 'index.html'), page(content.sl));
 writeFileSync(join(dist, 'en', 'index.html'), page(content.en));
 writeFileSync(join(dist, '404.html'), notFoundPage());
+for (const lang of ['sl', 'en']) {
+  for (const kind of ['offline', '503']) {
+    mkdirSync(join(dist, ...(lang === 'en' ? ['en'] : [])), { recursive: true });
+    writeFileSync(join(dist, ...(lang === 'en' ? ['en'] : []), kind + '.html'), statusPage(lang, kind));
+  }
+}
+writeFileSync(join(dist, 'sw.js'), SW);
 for (const lang of ['sl', 'en']) {
   for (const key of ['privacy', 'cookies', 'terms']) {
     const dir = join(dist, ...(lang === 'en' ? ['en'] : []), legal[lang].slugs[key]);

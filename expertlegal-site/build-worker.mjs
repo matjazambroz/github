@@ -65,8 +65,7 @@ const HEADERS = {
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
 };
 
-export default {
-  async fetch(request, env, ctx) {
+async function handle(request, env, ctx) {
     const url = new URL(request.url);
     let path = url.pathname;
     if (path === '/api/quote') {
@@ -90,6 +89,19 @@ export default {
     const inm = request.headers.get('if-none-match');
     if (inm && inm.split(',').some((t) => t.trim().replace('W/', '') === f.etag)) return new Response(null, { status: 304, headers: h });
     return new Response(request.method === 'HEAD' ? null : f.text ? f.body : b64(f.body), { headers: h });
+}
+
+// ob nepričakovani napaki: stran 503 (sl ali en po poti), brez shranjevanja v predpomnilnik
+function unavailable(request) {
+  let en = false;
+  try { en = new URL(request.url).pathname.startsWith('/en/'); } catch (e) {}
+  const f = FILES[en ? '/en/503.html' : '/503.html'];
+  return new Response(request.method === 'HEAD' ? null : f ? f.body : 'Service Unavailable', { status: 503, headers: { 'content-type': f ? f.type : 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60', ...HEADERS } });
+}
+
+export default {
+  async fetch(request, env, ctx) {
+    try { return await handle(request, env, ctx); } catch (e) { return unavailable(request); }
   },
 };
 `;
