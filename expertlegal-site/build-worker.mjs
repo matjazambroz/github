@@ -3,6 +3,7 @@
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const dist = join(root, 'dist');
@@ -21,6 +22,30 @@ const files = {};
   }
 })(dist);
 
+// Datoteke, ki se spreminjajo, dobijo v imenu zgoščeno vrednost vsebine (npr. /css/styles.1a2b3c4d.css):
+// brskalnik jih lahko hrani leto dni (immutable), ob spremembi vsebine pa se ime spremeni.
+const sha = (s) => createHash('sha1').update(s).digest('hex');
+const fp = (key) => {
+  const f = files[key];
+  const h = sha(f.body).slice(0, 8);
+  const nk = key.replace(/(\.[a-z0-9]+)$/, '.' + h + '$1');
+  files[nk] = f; // neprinesena imena ostanejo na voljo (no-cache), starejše strani ne ostanejo brez datotek
+  return [key, nk];
+};
+const ren = [];
+ren.push(fp('/assets/menu-art.js'));
+files['/js/main.js'].body = files['/js/main.js'].body.split(ren[0][0]).join(ren[0][1]);
+ren.push(fp('/js/main.js'));
+ren.push(fp('/css/styles.css'));
+const HASHED = new Set(ren.map((r) => r[1]));
+for (const k of Object.keys(files)) {
+  if (!k.endsWith('.html')) continue;
+  let b = files[k].body;
+  for (const [o, n] of ren) b = b.split(o).join(n);
+  files[k] = { ...files[k], body: b };
+}
+for (const k of Object.keys(files)) files[k].etag = '"' + sha(files[k].body).slice(0, 16) + '"';
+
 const redirects = JSON.parse(readFileSync(join(root, 'redirects.json'), 'utf8'));
 const quote = readFileSync(join(root, 'functions/api/quote.js'), 'utf8').replace('export async function onRequestPost(', 'async function onRequestPost(');
 
@@ -31,6 +56,7 @@ const REDIRECTS = ${JSON.stringify(redirects)};
 
 ${quote}
 
+const HASHED = new Set(${JSON.stringify([...HASHED])});
 const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 const HEADERS = {
   'X-Robots-Tag': 'noindex, nofollow, noarchive',
@@ -57,8 +83,13 @@ export default {
       const nf = FILES['/404.html'];
       return new Response(nf ? nf.body : 'Not found', { status: 404, headers: { 'content-type': nf ? nf.type : 'text/plain; charset=utf-8', 'cache-control': 'no-cache', ...HEADERS } });
     }
-    const cache = path.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'no-cache';
-    return new Response(request.method === 'HEAD' ? null : f.text ? f.body : b64(f.body), { headers: { 'content-type': f.type, 'cache-control': cache, ...HEADERS } });
+    const cache = HASHED.has(path) || path.startsWith('/assets/fonts/') || path.startsWith('/assets/vendor/') ? 'public, max-age=31536000, immutable'
+      : path.startsWith('/assets/') ? 'public, max-age=86400, stale-while-revalidate=604800'
+      : 'no-cache';
+    const h = { 'content-type': f.type, 'cache-control': cache, etag: f.etag, ...HEADERS };
+    const inm = request.headers.get('if-none-match');
+    if (inm && inm.split(',').some((t) => t.trim().replace('W/', '') === f.etag)) return new Response(null, { status: 304, headers: h });
+    return new Response(request.method === 'HEAD' ? null : f.text ? f.body : b64(f.body), { headers: h });
   },
 };
 `;

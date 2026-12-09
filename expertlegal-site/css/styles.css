@@ -788,3 +788,9 @@ html[data-theme="dark"] .iso-d { display: block; }
   .btn-link { display: inline-block; padding-block: 12px; margin-block: -12px; }
   .btn-link:has(.arr) { display: inline-flex; padding-block: 12px 12px; margin-block: -12px; background-position: 0 calc(100% - 12px); }
 }
+
+/* Tablici in drugi zasloni na dotik: povezave-gumbi imajo dovolj veliko tarčo */
+@media (pointer: coarse) and (min-width: 861px) {
+  .btn-link { display: inline-block; padding-block: 8px; margin-block: -8px; }
+  .btn-link:has(.arr) { display: inline-flex; padding-block: 8px; margin-block: -8px; background-position: 0 calc(100% - 8px); }
+}
