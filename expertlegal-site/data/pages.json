@@ -32574,6 +32574,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevajanje pravnih in uradnih dokumentov pogosto vključuje obdelavo osebnih podatkov, zato mora biti varstvo podatkov del celotnega postopka naročila.",
+       "Med naročnikom in prevajalskim podjetjem je pogosto potrebna pogodba o obdelavi po 28. členu GDPR.",
+       "Veljata načelo najmanjšega obsega podatkov in omejen dostop: do dokumenta imajo dostop samo osebe, ki ga potrebujejo za delo.",
+       "Osebnih podatkov ne vnašajte v javno dostopna orodja, vključno s tistimi z umetno inteligenco, brez preverjenega dogovora."
+      ]
+     },
+     {
       "t": "h2",
       "x": "GDPR in prevajanje: kako zagotoviti varnost osebnih podatkov"
      },
@@ -32633,26 +32643,70 @@
        {
         "h": "Varstvo podatkov kot del kakovostnega prevoda",
         "p": "Pri izbiri prevajalskega partnerja zato preverite več kot ceno in rok izvedbe. Jasno dogovorjene vloge, nadzorovana uporaba orodij, omejen dostop in določeni roki izbrisa so pomemben del strokovne storitve. Pri pravnih in uradnih dokumentih je kakovosten prevod tisti, ki ohrani pomen izvirnika ter hkrati odgovorno varuje podatke posameznikov."
-       },
-       {
-        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-        "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "meta": "Pravo in uradni dokumenti"
-       },
-       {
-        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-        "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "meta": "Pravo in uradni dokumenti"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali potrebujem pogodbo o obdelavi podatkov s prevajalskim podjetjem?",
+        "a": [
+         "Kadar prevajalsko podjetje v vašem imenu obdeluje osebne podatke, je po 28. členu GDPR potrebna pogodba ali drug pravni akt."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali smem pošiljati dokumente po navadni e-pošti?",
+        "a": [
+         "Priporočamo varen prenos in omejen dostop; o načinu se dogovorite vnaprej, zlasti pri občutljivih podatkih."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajalci uporabljajo javna orodja z umetno inteligenco?",
+        "a": [
+         "Osebnih podatkov ne bi smeli nekritično vnašati v javna orodja; o tem se dogovorite pisno."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kdaj se dokumenti izbrišejo?",
+        "a": [
+         "Rok hrambe in izbris se dogovorita vnaprej; po zaključku projekta se datoteke izbrišejo ali arhivirajo po dogovoru."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
+        "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
+        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
+        "art": "Pravo in uradni dokumenti"
+       },
+       {
+        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
+        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
+        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
+        "art": "Pravo in uradni dokumenti"
+       }
+      ]
      }
     ]
    }
@@ -33422,6 +33476,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Sodno overjen prevod izdela sodni tolmač, imenovan za ustrezni jezik, in ga opremi z overitveno izjavo, podpisom in žigom.",
+       "Overitev potrjuje ujemanje prevoda s predloženim dokumentom, ne resničnosti navedb in ne pristnosti izvirnika.",
+       "Najpogosteje ga zahtevajo osebne listine, dokumenti za študij in zaposlitev, sodne in upravne listine ter poslovna dokumentacija.",
+       "Zahteve določa prejemnik dokumenta, zato jih preverite pred naročilom; po potrebi preverite tudi apostille ali legalizacijo."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Kdaj je sodni prevod potreben?"
      },
@@ -33529,19 +33593,64 @@
        {
         "h": "Najpomembnejši korak je preverjanje zahtev",
         "p": "Sodno overjen prevod zagotavlja formalno potrditev ujemanja prevoda s predloženim dokumentom, ne nadomesti pa drugih zahtevanih potrdil ali overitev. Najzanesljivejši pristop je zato preprost: najprej pridobite jasna navodila ustanove, nato uredite listine in naročite ustrezno obliko prevoda. Pri Amidasu lahko na podlagi dokumentacije in prejetih navodil pomagamo uskladiti izvedbo sodnega prevoda z zahtevami vašega postopka."
-       },
-       {
-        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-        "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "meta": "Pravo in uradni dokumenti"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali je sodni prevod isto kot notarska overitev?",
+        "a": [
+         "Ne. Sodni tolmač potrdi ujemanje prevoda z dokumentom, notar pa overja podpis ali skladnost kopije z izvirnikom."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Koliko časa traja sodni prevod?",
+        "a": [
+         "Krajše listine običajno prevedemo v nekaj delovnih dneh, za nujne primere se dogovorimo za prioritetno obravnavo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali potrebujem tudi apostille?",
+        "a": [
+         "To je odvisno od države in postopka; če je potreben, ga običajno uredite pred prevodom."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali zadošča elektronska različica?",
+        "a": [
+         "Ne vedno: sken papirnega prevoda ni nujno enakovreden elektronsko podpisanemu dokumentu. Preverite zahteve prejemnika."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
+        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
+        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
+        "art": "Pravo in uradni dokumenti"
+       }
+      ]
      }
     ]
    }
@@ -33582,6 +33691,16 @@
     "dark": false,
     "id": "",
     "blocks": [
+     {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevajalskega podjetja ne izberite le po ceni na stran ali besedo; napačen prevod stane več kot ugodna ponudba prihrani.",
+       "Preverite sedem meril: strokovnost za vaše področje, prevajanje v materni jezik, preverljiv postopek kakovosti, doslednost terminologije, zaupnost, jasno ponudbo in odzivnost.",
+       "Dober partner vpraša po namenu besedila, ciljni skupini in obstoječem gradivu, še preden poda ceno.",
+       "Pred večjim naročilom naročite preizkusni prevod ali pilotni projekt in primerjajte rezultat."
+      ]
+     },
      {
       "t": "h2",
       "x": "Na kaj biti pozoren"
@@ -33648,6 +33767,95 @@
      {
       "t": "p",
       "x": "Pri Amidasu poslujemo od leta 1991. Z mrežo več kot 300 preverjenih prevajalcev in lektorjev delamo po standardih ISO 9001 in ISO 17100, ceno in rok pa prejmete v enem delovnem dnevu. Pošljite dokument ali opis projekta in primerjajte sami."
+     },
+     {
+      "t": "h2",
+      "x": "Kako primerjati ponudbe"
+     },
+     {
+      "t": "p",
+      "x": "Ko prejmete več ponudb, jih primerjajte po istih postavkah: cena po besedi ali strani, kaj je v ceni (prevod, pregled, lektura, prelom), rok, popust za ponovitve in dodatni stroški. Zelo nizka cena pogosto pomeni, da pregled drugega strokovnjaka ni vključen ali da se besedilo prevaja strojno brez ustrezne redakcije. Vprašajte, kdo prevaja, kdo pregleda in kako se obravnavajo reklamacije."
+     },
+     {
+      "t": "p",
+      "x": "Priporočamo, da primerjate tudi, kako ponudnik postopa z vašim gradivom: ali vas vpraša po glosarju, referenčnih dokumentih in ciljni publiki. Podjetje, ki teh vprašanj ne postavi, običajno prevaja brez konteksta, kar se pozna na rezultatu."
+     },
+     {
+      "t": "h2",
+      "x": "Preizkusni prevod in prvi projekt"
+     },
+     {
+      "t": "p",
+      "x": "Najzanesljivejši način, da ocenite ponudnika, je preizkus. Pošljite krajši odlomek besedila, ki ga dobro poznate, in primerjajte prevod z izvirnikom: pomen, terminologijo, slog in zapis številk. Še bolje je, da preizkus opravi vaš strokovnjak ali tuji partner, ki prevod uporablja. Kakovost lahko preverite tudi na <a href=\"/kakovost/\">testnem prevodu</a>."
+     },
+     {
+      "t": "p",
+      "x": "Pri večjih ali stalnih naročilih začnite s pilotnim projektom: manjše besedilo, dogovorjen rok, ocena rezultata. Če je vse v redu, nadaljujte z okvirnim dogovorom, ki določa cene, roke, glosar in kontaktne osebe."
+     },
+     {
+      "t": "h2",
+      "x": "Dolgoročno sodelovanje"
+     },
+     {
+      "t": "p",
+      "x": "Prednost dolgoročnega sodelovanja je, da ponudnik spozna vaše podjetje, ton znamke in terminologijo. Prevajalski pomnilnik in glosar sčasoma prihranita čas in denar, kakovost pa se z vsakim projektom izboljšuje. Dogovorite se, kdo je vaša kontaktna oseba, kako hitro odgovarjajo na vprašanja in kako ravnajo z nujnimi naročili."
+     },
+     {
+      "t": "p",
+      "x": "Preverite tudi, ali ponudnik zmore več jezikov in vrst storitev (prevod, lektura, tolmačenje, lokalizacija), saj lahko tako vse potrebe pokrijete pri enem partnerju."
+     },
+     {
+      "t": "h2",
+      "x": "Znaki, da ponudnik ni primeren"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "ne zna povedati, kdo bo prevajal vaše besedilo in kakšne izkušnje ima;",
+       "obljublja nenavadno nizko ceno ali zelo kratek rok brez pojasnila;",
+       "ne ponuja pregleda drugega strokovnjaka;",
+       "ne podpiše dogovora o zaupnosti ali ne pove, kje se hranijo datoteke;",
+       "ne odgovarja na vprašanja o strojnem prevajanju ali uporabi umetne inteligence;",
+       "se izogiba preizkusnemu prevodu ali referencam."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "Pri Amidasu ceno in rok prejmete v enem delovnem dnevu po prejemu dokumenta ali opisa projekta."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali moram naročiti preizkusni prevod?",
+        "a": [
+         "Ni obvezno, a pri večjih ali stalnih naročilih priporočamo preizkus na krajšem odlomku."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali je najcenejša ponudba slaba?",
+        "a": [
+         "Ni nujno, vendar preverite, kaj je v ceni: pregled drugega strokovnjaka, lektura, prelom in zaupnost."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kateri standardi kažejo na kakovostnega ponudnika?",
+        "a": [
+         "Standard ISO 17100 za prevajalske storitve in ISO 9001 za sistem vodenja kakovosti."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "h2",
@@ -33726,6 +33934,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Sodno overjen prevod lahko izdela samo oseba, imenovana za sodnega tolmača za ustrezni jezik; članstvo v združenju ali dolgoletne izkušnje tega ne nadomeščajo.",
+       "Najprej preverite zahteve prejemnika dokumenta: obliko, vezavo, overitev, apostille ali legalizacijo.",
+       "Pomembne so izkušnje s pravno terminologijo, popolna in čitljiva dokumentacija ter jasen rok.",
+       "Preverite tudi zaupnost in varen prenos datotek; uradni dokumenti pogosto vsebujejo občutljive podatke."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Kako izbrati sodnega prevajalca za pravne in uradne dokumente"
      },
@@ -33793,26 +34011,70 @@
        {
         "h": "Končna izbira naj temelji na preverljivih merilih",
         "p": "Zanesljiva izbira združuje ustrezno imenovanje, izkušnje, jasno ponudbo in skrbno ravnanje z dokumenti. Pred potrditvijo naročila uskladite zahteve prejemnika, način overitve, število izvodov in rok. Strokovno voden postopek, kakršnega lahko uskladi prevajalsko podjetje Amidas, pomaga zmanjšati organizacijska tveganja. O sprejemljivosti dokumentacije pa na koncu odloča organ, ki vodi postopek."
-       },
-       {
-        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-        "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "meta": "Pravo in uradni dokumenti"
-       },
-       {
-        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
-        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
-        "more": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
-        "meta": "Pravo in uradni dokumenti"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kako preverim, ali je prevajalec sodni tolmač?",
+        "a": [
+         "Preverite imenovanje za ustrezni jezik pri ministrstvu za pravosodje; seznam sodnih tolmačev je javen."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali sodni tolmač prevaja iz vseh jezikov?",
+        "a": [
+         "Imenovan je za določene jezike; za drug jezik potrebujete drugega sodnega tolmača."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj naj pošljem ob povpraševanju?",
+        "a": [
+         "Dokument, državo uporabe, naziv prejemnika, namen postopka, ciljni jezik in rok."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj če dokument ni čitljiv?",
+        "a": [
+         "Prevajalec označi nečitljive dele in jih ne ugiba; priporočamo, da pošljete boljši sken ali izvirnik."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
+        "p": "Kdaj potrebujete sodno overjeni prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
+        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
+        "art": "Pravo in uradni dokumenti"
+       },
+       {
+        "h": "Sodno overjen prevod za uporabo v tujini: kaj morate preveriti?",
+        "p": "Bo vaš sodno overjen prevod veljal v tujini? Pred naročilom preverite zahteve prejemnika, obliko dokumentov in potrebo po apostillu ali legalizaciji ter zmanjšajte tveganje za zavrnitev, dodatne stroške in zamude.",
+        "href": "/znanje/sodno-overjen-prevod-za-uporabo-v-tujini-kaj-morate-preveriti/",
+        "art": "Pravo in uradni dokumenti"
+       }
+      ]
      }
     ]
    }
@@ -33929,6 +34191,10 @@
      {
       "t": "p",
       "x": "Izberite odlomek, ki ga dobro poznate, in ga preglejte po zgornjem seznamu. Če najdete napake, ki spreminjajo pomen, besedila ne objavljajte brez pregleda. Vzorec naj bo reprezentativen: vključuje naj tehnične dele, številke in daljše stavke. Če je napak veliko, je običajno hitreje in ceneje, da besedilo prevede strokovnjak, kot da ga popravljate."
+     },
+     {
+      "t": "p",
+      "x": "Če imate dostop do govorca ciljnega jezika ali do tujega partnerja, mu pokažite besedilo in ga vprašajte, kje se mu zdi nenaravno ali nejasno. Njegove pripombe pogosto odkrijejo napake, ki jih sami ne bi opazili, in hkrati pokažejo, ali je besedilo primerno za objavo."
      },
      {
       "t": "h2",
@@ -35601,6 +35867,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Preveden uporabniški vmesnik še ne zagotavlja dobre uporabniške izkušnje: uporabnik pričakuje razumljive datume, valute, enote, napake in navodila.",
+       "Internacionalizacija je tehnična priprava programske opreme na več jezikov; lokalizacija je prilagoditev vsebine in funkcij ciljnemu trgu.",
+       "Prevajalec potrebuje kontekst: posnetke zaslona, testno okolje, opise funkcij in omejitve dolžine.",
+       "Testiranje poteka v delujočem izdelku, lokalizacija pa je najcenejša, če je vključena zgodaj v razvojni cikel."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Lokalizacija programske opreme: več kot le prevod besedil"
      },
@@ -35668,33 +35944,76 @@
          "Za prevajalsko podjetje Amidas, ki deluje od leta 1991, sodelovanje pri takšnem projektu pomeni povezovanje jezikovnega znanja z razumevanjem izdelka. Najboljši rezultat nastane, ko naročnik, razvijalci in jezikovni strokovnjaki lokalizacijo načrtujejo skupaj. Takrat programska oprema ni le prevedena, temveč zares uporabna v novem okolju."
         ],
         "p": "Pri rednih posodobitvah je lokalizacija neprekinjen proces. Ekipa potrebuje jasen način predaje novih nizov, obravnave vprašanj, potrjevanja terminologije in vključevanja popravkov. Smiselno je določiti tudi merila kakovosti: število kritičnih jezikovnih napak, delež neprevedenih vsebin in uspešnost ključnih uporabniških opravil."
-       },
-       {
-        "h": "Prevajanje vsebin kibernetske varnosti",
-        "p": "Varnostne politike, odzivni načrti in usposabljanja: prevodi, kjer nejasnost pomeni ranljivost.",
-        "href": "/znanje/kibernetska-varnost-prevod/",
-        "more": "Prevajanje vsebin kibernetske varnosti",
-        "meta": "IT, programska oprema in lokalizacija"
-       },
-       {
-        "h": "Lokalizacija video vsebin: podnapisi in sinhronizacija",
-        "p": "Učni videi, predstavitve in oglasi dosežejo več gledalcev s podnapisi ali sinhronizacijo v ciljnem jeziku.",
-        "href": "/znanje/lokalizacija-video-vsebin/",
-        "more": "Lokalizacija video vsebin: podnapisi in sinhronizacija",
-        "meta": "IT, programska oprema in lokalizacija"
-       },
-       {
-        "h": "Strojno prevajanje z urejanjem (MTPE): kdaj se izplača",
-        "p": "Strojno prevajanje s strokovnim urejanjem je hitro in cenovno ugodno — a ni primerno za vsako besedilo. Kdaj se splača.",
-        "href": "/znanje/strojno-prevajanje-in-postopek-mtpe/",
-        "more": "Strojno prevajanje z urejanjem (MTPE): kdaj se izplača",
-        "meta": "IT, programska oprema in lokalizacija"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kaj je internacionalizacija?",
+        "a": [
+         "Tehnična priprava programske opreme na več jezikov in okolij: ločevanje besedil od kode, podpora za Unicode, različne formate datumov in števil."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali potrebujete dostop do izdelka?",
+        "a": [
+         "Koristen je: s testnim okoljem ali posnetki zaslona prevajalec razume kontekst in pravilno prevede besedila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako rešujete prevode z različnimi spremenljivkami?",
+        "a": [
+         "Priporočamo celotne stavke z označbami namesto sestavljanja povedi iz delov; zahtevnejše primere dogovorimo z razvijalci."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali opravljate tudi testiranje?",
+        "a": [
+         "Da, preverjamo razumljivost, doslednost terminologije, prikaz spremenljivk in lokalne zapise v delujočem izdelku."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Prevajanje vsebin kibernetske varnosti",
+        "p": "Varnostne politike, odzivni načrti in usposabljanja: prevodi, kjer nejasnost pomeni ranljivost.",
+        "href": "/znanje/kibernetska-varnost-prevod/",
+        "art": "IT, programska oprema in lokalizacija"
+       },
+       {
+        "h": "Lokalizacija video vsebin: podnapisi in sinhronizacija",
+        "p": "Učni videi, predstavitve in oglasi dosežejo več gledalcev s podnapisi ali sinhronizacijo v ciljnem jeziku.",
+        "href": "/znanje/lokalizacija-video-vsebin/",
+        "art": "IT, programska oprema in lokalizacija"
+       },
+       {
+        "h": "Strojno prevajanje z urejanjem (MTPE): kdaj se izplača",
+        "p": "Strojno prevajanje s strokovnim urejanjem je hitro in cenovno ugodno — a ni primerno za vsako besedilo. Kdaj se splača.",
+        "href": "/znanje/strojno-prevajanje-in-postopek-mtpe/",
+        "art": "IT, programska oprema in lokalizacija"
+       }
+      ]
      }
     ]
    }
@@ -38464,6 +38783,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Letno poročilo berejo vlagatelji, banke, nadzorni organi in poslovni partnerji; napačno preveden kazalnik ali izraz lahko spremeni razumevanje poslovnih rezultatov.",
+       "Poročilo združuje poslovno poročilo, računovodske izkaze s pojasnili in revizorjevo poročilo; vsaka vsebina zahteva svoj prevajalski pristop.",
+       "Terminologija mora slediti računovodskemu okviru (SRS, MSRP), zapis števil in datumov pa ciljnemu jeziku.",
+       "Zagotovite prevajalca, neodvisnega pregledovalca in vašega strokovnega skrbnika ter načrtujte čas pred objavo."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Prevod letnih poročil: več kot le številke"
      },
@@ -38526,33 +38855,76 @@
          "Za kakovosten prevod je najbolje poskrbeti že med pripravo poročila, ne šele pred objavo. Amidas, prevajalsko podjetje od leta 1991, lahko pri tem sodeluje kot jezikovni partner. Ključ do uporabnega končnega dokumenta pa ostaja premišljen proces: jasen izvirnik, potrjena terminologija, strokovni pregled in dovolj časa za preverjanje podrobnosti."
         ],
         "p": "Neobjavljeno letno poročilo lahko vsebuje poslovno občutljive podatke. Varovanje zaupnosti zato vključuje varen prenos datotek, omejen dostop in jasno dogovorjena pravila uporabe prevajalskih tehnologij. Gradiva ni primerno nalagati v javno dostopna orodja brez preverjenih pogojev obdelave podatkov in ustreznega dovoljenja."
-       },
-       {
-        "h": "Prevajanje finančnih poročil: mednarodni standardi in lokalna pravila",
-        "p": "Letna poročila, revidirana izkazi in prospekti zahtevajo prevajalca, ki razume MSRP in slovensko računovodsko terminologijo. Na kaj biti pozoren?",
-        "href": "/znanje/prevajanje-financnih-porocil-tujina-in-standardi/",
-        "more": "Prevajanje finančnih poročil: mednarodni standardi in lokalna pravila",
-        "meta": "Finance, bančništvo in zavarovalništvo"
-       },
-       {
-        "h": "Prevod dokumentacije skladnosti (compliance)",
-        "p": "Kodeksi ravnanja, protikorupcijske politike in notranji predpisi morajo doseči zaposlene v njihovem jeziku.",
-        "href": "/znanje/skladnost-compliance-prevod/",
-        "more": "Prevod dokumentacije skladnosti (compliance)",
-        "meta": "Finance, bančništvo in zavarovalništvo"
-       },
-       {
-        "h": "Prevod davčne dokumentacije in transfernih cen",
-        "p": "Dokumentacija transfernih cen in davčna poročila zahtevajo natančne prevode, skladne z zahtevami davčnih organov.",
-        "href": "/znanje/davcna-dokumentacija-prevod/",
-        "more": "Prevod davčne dokumentacije in transfernih cen",
-        "meta": "Finance, bančništvo in zavarovalništvo"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali prevajalec pozna računovodske standarde?",
+        "a": [
+         "Delo opravljajo prevajalci z izkušnjami s finančnimi besedili; terminologijo uskladimo z računovodskim okvirom, po katerem je poročilo pripravljeno."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevedete tudi revizorjevo poročilo?",
+        "a": [
+         "Da. Pri njem je posebej pomembna dosledna uporaba standardnih formulacij mnenja."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj če se številke spremenijo tik pred objavo?",
+        "a": [
+         "Pošljite popravljeno različico; s prevajalskim pomnilnikom prevedemo samo spremembe."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako varujete neobjavljena poročila?",
+        "a": [
+         "S sporazumom o zaupnosti, varnim prenosom, omejenim dostopom in izbrisom datotek po zaključku."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Prevajanje finančnih poročil: mednarodni standardi in lokalna pravila",
+        "p": "Letna poročila, revidirana izkazi in prospekti zahtevajo prevajalca, ki razume MSRP in slovensko računovodsko terminologijo. Na kaj biti pozoren?",
+        "href": "/znanje/prevajanje-financnih-porocil-tujina-in-standardi/",
+        "art": "Finance, bančništvo in zavarovalništvo"
+       },
+       {
+        "h": "Prevod dokumentacije skladnosti (compliance)",
+        "p": "Kodeksi ravnanja, protikorupcijske politike in notranji predpisi morajo doseči zaposlene v njihovem jeziku.",
+        "href": "/znanje/skladnost-compliance-prevod/",
+        "art": "Finance, bančništvo in zavarovalništvo"
+       },
+       {
+        "h": "Prevod davčne dokumentacije in transfernih cen",
+        "p": "Dokumentacija transfernih cen in davčna poročila zahtevajo natančne prevode, skladne z zahtevami davčnih organov.",
+        "href": "/znanje/davcna-dokumentacija-prevod/",
+        "art": "Finance, bančništvo in zavarovalništvo"
+       }
+      ]
      }
     ]
    }
@@ -39423,6 +39795,10 @@
       "x": "Če je vloga že napisana in potrebuje samo jezikovni pregled, to lahko opravimo hitreje. Najpomembnejši deli (povzetek, cilji, učinek) imajo prednost."
      },
      {
+      "t": "p",
+      "x": "Pri vlogah za evropske ali nacionalne razpise priporočamo, da prevod načrtujete vsaj teden dni pred oddajo, saj ostane čas za usklajevanje s soavtorji in za zadnje popravke vsebine. Elektronski portali pogosto zavrnejo vlogo po izteku roka brez izjeme, zato je rezerva časa nujna."
+     },
+     {
       "t": "h2",
       "x": "Pogoste jezikovne težave v raziskovalnih vlogah"
      },
@@ -39594,6 +39970,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Jezikovno brezhiben prevod še ne zagotavlja, da bodo obiskovalci stran tudi našli; prevod mora upoštevati ključne besede in iskalni namen v ciljnem jeziku.",
+       "Prevedena ključna beseda ni nujno iskana ključna beseda: uporabniki na ciljnem trgu pogosto uporabljajo drugačne izraze.",
+       "V prevajalski obseg vključite naslove strani, meta opise, alternativna besedila slik, notranje povezave in navigacijo.",
+       "Naraven jezik ima prednost pred kopičenjem izrazov; jezikovna in tehnična priprava (hreflang, URL-ji) morata biti usklajeni."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Prevod spletne strani: zakaj je SEO pomemben že pri prevajanju"
      },
@@ -39655,33 +40041,76 @@
          "Po objavi je smiselno spremljati prikaze in klike v iskalnikih ter izvedena povpraševanja, rezervacije ali nakupe. Rezultati pokažejo, katere vsebine potrebujejo dopolnitev. Prevod spletne strani je tako del dolgoročnega razvoja nastopa na tujem trgu. Za Amidas je pri takšnih projektih ključno povezovanje jezikovne natančnosti, razumevanja ciljne publike in sodelovanja s strokovnjaki za spletno izvedbo."
         ],
         "p": "Najboljše izhodišče je skupen dogovor o ciljnem trgu, občinstvu in ciljih strani. Naročnik prispeva poznavanje ponudbe, strokovnjak za SEO podatke o iskanju, prevajalec pa jezikovno in kulturno presojo. Na tej podlagi nastanejo usmeritve za prevod, terminološki seznam in razporeditev ključnih tem po posameznih straneh."
-       },
-       {
-        "h": "Prevod turističnih vsebin: destinacija v tujem jeziku",
-        "p": "Spletne strani destinacij, hotelov in agencij morajo prepričati v tujem jeziku — prevod, ki prodaja doživetje.",
-        "href": "/znanje/turizem-prevod-vsebin/",
-        "more": "Prevod turističnih vsebin: destinacija v tujem jeziku",
-        "meta": "Marketing, turizem in kultura"
-       },
-       {
-        "h": "Blagovna znamka na tujem trgu: jezikovna kontrola",
-        "p": "Ime, slogan in ton znamke morajo delovati v vsakem jeziku. Kako preveriti in prilagoditi znamko pred vstopom na nov trg.",
-        "href": "/znanje/blagovna-znamka-na-tujem-trgu/",
-        "more": "Blagovna znamka na tujem trgu: jezikovna kontrola",
-        "meta": "Marketing, turizem in kultura"
-       },
-       {
-        "h": "Transkreacija: ko prevod ni dovolj",
-        "p": "Oglasna sporočila, slogani in kampanje zahtevajo ustvarjalno prilagoditev — transkreacija ohranja učinek, ne le pomen.",
-        "href": "/znanje/transkreacija-oglasevalska-sporocila/",
-        "more": "Transkreacija: ko prevod ni dovolj",
-        "meta": "Marketing, turizem in kultura"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali ključne besede samo prevedete?",
+        "a": [
+         "Ne. Najprej preverimo, katere izraze uporabniki na ciljnem trgu dejansko iščejo, nato jih smiselno vključimo v prevod."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj vključite v obseg prevoda spletne strani?",
+        "a": [
+         "Besedila strani, naslove in meta opise, alternativna besedila slik, navigacijo, obrazce, sporočila o napakah in notranje povezave."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali sodelujete z našim SEO strokovnjakom?",
+        "a": [
+         "Da. Uskladimo ključne besede, ciljni trg in cilje posamezne strani ter upoštevamo njegove podatke."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj so hreflang oznake?",
+        "a": [
+         "Oznake v kodi strani, ki iskalniku povedo, kateri jezikovni različici pripada katera stran; vzdržuje jih razvijalec ali SEO strokovnjak."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Prevod turističnih vsebin: destinacija v tujem jeziku",
+        "p": "Spletne strani destinacij, hotelov in agencij morajo prepričati v tujem jeziku — prevod, ki prodaja doživetje.",
+        "href": "/znanje/turizem-prevod-vsebin/",
+        "art": "Marketing, turizem in kultura"
+       },
+       {
+        "h": "Blagovna znamka na tujem trgu: jezikovna kontrola",
+        "p": "Ime, slogan in ton znamke morajo delovati v vsakem jeziku. Kako preveriti in prilagoditi znamko pred vstopom na nov trg.",
+        "href": "/znanje/blagovna-znamka-na-tujem-trgu/",
+        "art": "Marketing, turizem in kultura"
+       },
+       {
+        "h": "Transkreacija: ko prevod ni dovolj",
+        "p": "Oglasna sporočila, slogani in kampanje zahtevajo ustvarjalno prilagoditev — transkreacija ohranja učinek, ne le pomen.",
+        "href": "/znanje/transkreacija-oglasevalska-sporocila/",
+        "art": "Marketing, turizem in kultura"
+       }
+      ]
      }
     ]
    }
@@ -40081,6 +40510,10 @@
      {
       "t": "p",
       "x": "Pošljite seznam tipičnih besedil in okvirni letni obseg. Pripravimo predlog dogovora s cenami, roki in postopkom naročanja ter slovar imen in nazivov ustanove. Za začetek običajno opravimo pilotni prevod nekaj besedil."
+     },
+     {
+      "t": "p",
+      "x": "Če imate že sklenjeno pogodbo z drugim izvajalcem, vam pomagamo pri prevzemu slovarja in pomnilnika, da ne izgubite že uporabljene terminologije."
      },
      {
       "t": "h2",
@@ -40570,6 +41003,10 @@
       "x": "Pošljite informacije o knjigi: naslov, avtor, obseg, področje, rok, jezik. Priložite vzorec besedila. Predlagamo prevajalca, pripravimo pilotni prevod nekaj strani in ponudbo z rokom in ceno. Če založba že ima prevajalca, ponudimo lekturo, strokovni pregled ali korekturo."
      },
      {
+      "t": "p",
+      "x": "Če imate z založbo že izdane knjige iste zbirke, nam pošljite izvod ali besedilo prejšnjega prevoda, da ohranimo slog in terminologijo serije."
+     },
+     {
       "t": "h2",
       "x": "Pogosta vprašanja"
      },
@@ -40827,6 +41264,10 @@
       "x": "Pošljite rokopis, ime revije in navodila avtorjem. Povejte tudi rok oddaje. Pripravimo ponudbo, v kateri je jasno navedeno, ali gre za prevod ali jezikovni pregled, in predlog prevajalca z ustreznega področja."
      },
      {
+      "t": "p",
+      "x": "Če je članek že bil zavrnjen zaradi jezika, priložite pripombe recenzentov: prevajalec lahko prilagodi besedilo tako, da te pripombe neposredno naslovi."
+     },
+     {
       "t": "h2",
       "x": "Pogosta vprašanja"
      },
@@ -40954,6 +41395,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevajanje za evropske institucije in projekte, financirane iz evropskih sredstev, zahteva poznavanje institucionalnega okolja, terminologije in namena dokumenta.",
+       "Pri razpisih je ključno jasno razlikovanje med obveznimi pogoji, merili za ocenjevanje in priporočili.",
+       "Projektna prijava je povezana celota: cilji, dejavnosti, rezultati in kazalniki morajo biti v prevodu dosledni.",
+       "Uporabljamo preverjene vire (IATE, EUR-Lex); prevod načrtujte vnaprej, ne kot zadnji administrativni korak."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Prevodi za evropske institucije: razpisi, projekti in dokumentacija"
      },
@@ -41019,33 +41470,76 @@
        {
         "h": "Pravočasno načrtovanje zmanjšuje tveganja",
         "p": "Največ težav nastane, ko je prevod obravnavan kot zadnji administrativni korak pred oddajo. V časovnico je treba vključiti prevajanje, razreševanje vprašanj, revizijo in vnos besedila v oddajni sistem. Pri obsežnih projektih pomaga postopno prevajanje zaključenih sklopov, če je zagotovljeno zanesljivo upravljanje različic. Za naročnike, ki sodelujejo z Amidasom, je zato koristen zgodnji dogovor o obsegu in postopku dela: jasna priprava omogoča natančen prevod, sledljive odločitve in dokumentacijo, ki ostane usklajena skozi celoten projekt."
-       },
-       {
-        "h": "Prevod projektnih vlog za evropske programe",
-        "p": "Horizon Europe, Interreg, Erasmus+ — projektne vloge za EU programe zahtevajo prepričljivo angleščino in strokovno natančnost.",
-        "href": "/znanje/evropski-projekti-prevod-prijav/",
-        "more": "Prevod projektnih vlog za evropske programe",
-        "meta": "EU, javna uprava in projekti"
-       },
-       {
-        "h": "Večjezična spletna mesta javnih ustanov",
-        "p": "Občine, muzeji, knjižnice in zavodi: kako postaviti in vzdrževati večjezično spletno mesto brez visokih stroškov.",
-        "href": "/znanje/dvojezicne-objave-javnih-zavodov/",
-        "more": "Večjezična spletna mesta javnih ustanov",
-        "meta": "EU, javna uprava in projekti"
-       },
-       {
-        "h": "Sodno tolmačenje: kdaj in kako ga naročiti",
-        "p": "Na sodišču, notariatu ali pri uradnih postopkih potrebujete zapriseženega sodnega tolmača. Kaj morate vedeti.",
-        "href": "/znanje/sodno-tolmacenje/",
-        "more": "Sodno tolmačenje: kdaj in kako ga naročiti",
-        "meta": "EU, javna uprava in projekti"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali uporabljate terminologijo EU?",
+        "a": [
+         "Da. Pri evropskih vsebinah ima prednost preverjena terminologija, ki jo preverjamo v zbirki IATE in na portalu EUR-Lex."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi projektne prijave?",
+        "a": [
+         "Da. Poskrbimo, da so cilji, dejavnosti, rezultati in kazalniki v prevodu povezani in dosledni."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kdaj naj začnem s prevodom?",
+        "a": [
+         "Čim prej, saj roki pri razpisih ne dopuščajo zamikov; načrtujte čas za prevod, vprašanja in pregled."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali opravite revizijo prevoda?",
+        "a": [
+         "Pri zahtevnejši dokumentaciji priporočamo ločen pregled s primerjavo z izvirnikom."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Prevod projektnih vlog za evropske programe",
+        "p": "Horizon Europe, Interreg, Erasmus+ — projektne vloge za EU programe zahtevajo prepričljivo angleščino in strokovno natančnost.",
+        "href": "/znanje/evropski-projekti-prevod-prijav/",
+        "art": "EU, javna uprava in projekti"
+       },
+       {
+        "h": "Večjezična spletna mesta javnih ustanov",
+        "p": "Občine, muzeji, knjižnice in zavodi: kako postaviti in vzdrževati večjezično spletno mesto brez visokih stroškov.",
+        "href": "/znanje/dvojezicne-objave-javnih-zavodov/",
+        "art": "EU, javna uprava in projekti"
+       },
+       {
+        "h": "Sodno tolmačenje: kdaj in kako ga naročiti",
+        "p": "Na sodišču, notariatu ali pri uradnih postopkih potrebujete zapriseženega sodnega tolmača. Kaj morate vedeti.",
+        "href": "/znanje/sodno-tolmacenje/",
+        "art": "EU, javna uprava in projekti"
+       }
+      ]
      }
     ]
    }
@@ -41496,6 +41990,10 @@
       "x": "Pošljite poročilo, povejte, za kakšen namen ga potrebujete (banka, vlagatelj, regulator) in do kdaj. Navedite standard poročanja in morebitne prejšnje prevode, da uporabimo isto terminologijo. Pripravimo ponudbo z rokom in navedbo pregleda."
      },
      {
+      "t": "p",
+      "x": "Če imate prevode iz preteklih let, nam jih pošljite: izhodišče za dosledno terminologijo so izrazi, ki jih vaša revizijska hiša in banka že poznata."
+     },
+     {
       "t": "h2",
       "x": "Pogosta vprašanja"
      },
@@ -41755,6 +42253,10 @@
      {
       "t": "p",
       "x": "Povejte, katere trge in jezike ciljate, pošljite spletno stran ali seznam strani in obstoječe podatke o obisku. Pripravimo predlog raziskave ključnih besed, postopka in cene ter ga po potrebi uskladimo z vašo SEO agencijo ali razvijalcem."
+     },
+     {
+      "t": "p",
+      "x": "Za začetek lahko naročite le raziskavo ključnih besed za nekaj prednostnih strani in jo preverite v praksi, preden se odločite za lokalizacijo celotne strani."
      },
      {
       "t": "h2",
@@ -42423,6 +42925,16 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Sodno overjen prevod, izdelan v Sloveniji, ni samodejno ustrezen za vsak postopek v tujini; zahteve določa organ, ki dokument obravnava.",
+       "Najprej preverite zahteve prejemnika, nato po potrebi apostille ali polno legalizacijo ter obliko in vezavo prevoda.",
+       "Pripravite popolno, čitljivo in dovolj novo dokumentacijo; izbira med izvirnikom, overjeno in navadno kopijo je odvisna od prejemnika.",
+       "Ob naročilu sporočite državo uporabe, naziv prejemnika, namen postopka, jezik in rok."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Kaj morate preveriti pred naročilom?"
      },
@@ -42527,19 +43039,64 @@
          "Najpomembnejše pravilo je preprosto: zahteve preverite pred prevajanjem, ne šele pred oddajo dokumentov. Ustrezno pripravljen sodno overjen prevod je rezultat usklajenih podatkov, pravilnega zaporedja korakov in upoštevanja zahtev organa, ki bo odločal o vaši zadevi."
         ],
         "p": "Amidasu ob povpraševanju posredujte dokument, državo uporabe, naziv prejemnika, namen postopka in njegova pisna navodila. Dodajte zahtevani jezik, število izvodov ter rok, do katerega morate dokumentacijo prejeti. Tako je mogoče pravočasno uskladiti izvedbo in opozoriti na odprta vprašanja."
-       },
-       {
-        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "p": "Kdaj potrebujete sodno overjen prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
-        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
-        "more": "Kaj je sodni prevod in kdaj ga potrebujete?",
-        "meta": "Pravo in uradni dokumenti"
        }
       ],
       "why": false,
       "vals": false,
       "w8": false,
       "mv": false
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kaj je apostille?",
+        "a": [
+         "Potrdilo za javne listine v okviru Haaške konvencije, ki nadomesti zahtevnejšo legalizacijo; potrjuje pristnost podpisa in funkcijo osebe, ki je listino izdala."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali potrebujem fizični sodni prevod ali zadošča elektronski?",
+        "a": [
+         "To določa prejemnik. Sken papirnega prevoda ni nujno enakovreden elektronsko podpisanemu dokumentu."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj pomeni vezava prevoda?",
+        "a": [
+         "Fizična povezava prevoda, dokumenta in izjave sodnega tolmača v celoto."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj naj pošljem za ponudbo?",
+        "a": [
+         "Kakovosten barvni sken dokumenta, državo uporabe, naziv prejemnika, namen, jezik in rok."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Sorodni članki"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Kaj je sodni prevod in kdaj ga potrebujete?",
+        "p": "Kdaj potrebujete sodno overjen prevod in kaj potrjuje sodni tolmač? Spoznajte ključne zahteve za uradne postopke doma in v tujini ter se izognite nepotrebnim stroškom in zamudam.",
+        "href": "/znanje/kaj-je-sodni-prevod-in-kdaj-ga-potrebujete/",
+        "art": "Pravo in uradni dokumenti"
+       }
+      ]
      }
     ]
    }
@@ -42982,6 +43539,10 @@
      {
       "t": "p",
       "x": "Pošljite vzorec besedila in povejte, za kaj ga boste uporabili. Pripravimo preizkus in ocenimo, ali je MTPE smiseln, ter predlagamo raven urejanja, rok in ceno."
+     },
+     {
+      "t": "p",
+      "x": "Pri prvem naročilu vam priporočimo preizkus na vzorcu približno 500 do 1000 besed. Tako brez tveganja vidite, koliko prihranka MTPE prinese za vašo vrsto besedil."
      },
      {
       "t": "h2",
@@ -44049,6 +44610,10 @@
       "x": "Pošljite izvirno sporočilo, brief, ciljne trge in jezike ter kanal objave. Dodajte morebitne slikovne ali video materiale. Pripravimo predlog in ponudbo z navedbo števila različic, ki jih boste prejeli."
      },
      {
+      "t": "p",
+      "x": "Za začetek priporočamo pogovor ali kratek brief: kdo je publika, kaj je cilj kampanje, kje se bo sporočilo objavilo in kaj mora ostati nespremenjeno (npr. ime znamke, slogan v izvirniku)."
+     },
+     {
       "t": "h2",
       "x": "Pogosta vprašanja"
      },
@@ -44258,6 +44823,10 @@
      {
       "t": "p",
       "x": "Turistično besedilo mora biti prijazno in toplo, a ne pretirano. Prazni pridevniki (»čudovit«, »enkraten«, »nepozaben«) bralca utrujajo, zato jih nadomestimo s konkretnimi podrobnostmi: kaj bo gost videl, slišal, okusil. Ton se razlikuje glede na ciljno skupino: družine, pari, športniki, poslovni gostje. Dogovorimo se o njem in pripravimo slogovni vodnik, ki ga uporabljajo vsi."
+     },
+     {
+      "t": "p",
+      "x": "Za turistično ponudbo je pomemben tudi pravopis lastnih imen in dosledna raba nazivov (npr. apartma, soba, glamping), saj gost isti izraz išče pri rezervaciji. Dosledno terminologijo zapišemo v glosar in jo uporabimo na spletni strani, v prospektih in na ponudbi tretjih strani."
      },
      {
       "t": "h2",
@@ -44772,6 +45341,10 @@
       "x": "Varnostni listi so pogosto v obliki Word ali PDF z veliko tabelami in simboli. Prevajamo v izvorni obliki ali pripravimo ponovni prelom, tako da je dokument pripravljen za uporabo. Pri PDF-jih iz sistemov za izdelavo SDS zahtevamo izvoz v urejljivo obliko."
      },
      {
+      "t": "p",
+      "x": "Po prevodu opravimo kontrolo: primerjava razdelkov z izvirnikom, preverjanje stavkov H in P po kodah, pregled številk in enot ter pregled preloma. Naročniku pošljemo prevod skupaj s seznamom opozoril na dvomljiva mesta v izvirniku, če jih je našel prevajalec."
+     },
+     {
       "t": "h2",
       "x": "Pogoste napake"
      },
@@ -45022,6 +45595,10 @@
      {
       "t": "p",
       "x": "Naloga vsebuje neobjavljene izsledke, zato jo obravnavamo kot zaupno. Dela ne nalagamo v javna spletna orodja. Prevajalec ni avtor, saj za vsebino odgovarja avtor naloge. Ker nekatere univerze in revije zahtevajo razkritje uporabe jezikovne pomoči, avtorjem svetujemo, da preverijo pravila."
+     },
+     {
+      "t": "p",
+      "x": "Pred oddajo naloge preverite tudi, ali univerza zahteva podpisano izjavo o izvirnosti in navedbo uporabljenih orodij. Strokovni prevod avtorstva ne spremeni, vendar je jasno razkritje uporabljene pomoči del dobre akademske prakse."
      },
      {
       "t": "h2",
