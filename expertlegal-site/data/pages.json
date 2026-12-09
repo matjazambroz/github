@@ -5312,8 +5312,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Fintech companies without quality localization lose users’ trust: an app that is not in the user’s language looks unprofessional.",
+       "Localization covers the user interface, legal texts (terms and conditions, privacy policy, KYC), help and marketing.",
+       "Hybrid terminology (financial, technical and new) requires an agreed glossary that ensures consistency between the interface and legal texts.",
+       "A continuous localization flow (CI/CD) lets translations follow weekly releases without delay."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Why localization decides trust in fintech"
+     },
+     {
       "t": "p",
-      "x": "Fintech companies enter new markets quickly, but without quality localization they quickly lose users’ trust. An application that is not in the user’s language looks unprofessional and unreliable."
+      "x": "Fintech companies enter new markets quickly, but without quality localization they quickly lose users’ trust. An app that is not in the user’s language looks unprofessional and unreliable, which is especially problematic with money. A user who does not understand a payment notice, a risk warning or loan conditions will not choose the service."
+     },
+     {
+      "t": "p",
+      "x": "Localization is not just translation. It also includes adapting formats (dates, currencies, numbers), payment methods, card names, local regulations and communication style. A mobile app for the German market cannot use the same tone as one for a Spanish or Slovenian user."
      },
      {
       "t": "h2",
@@ -5323,10 +5341,12 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "the user interface and email,",
-       "legal texts: general terms, privacy policy, KYC,",
-       "help content and frequently asked questions,",
-       "marketing content and announcements."
+       "user interface: buttons, menus, error messages, notifications and email;",
+       "legal texts: terms and conditions, privacy policy, KYC (know your customer), credit and payment conditions;",
+       "help content and FAQ, including the support bot;",
+       "marketing content, landing pages, posts and press releases;",
+       "regulatory notices and risk warnings;",
+       "documentation for developers and partners (APIs, integrations)."
       ]
      },
      {
@@ -5335,7 +5355,27 @@
      },
      {
       "t": "p",
-      "x": "Fintech uses hybrid terminology: partly financial, partly technical, partly entirely new. A glossary agreed with the client prevents inconsistencies between the interface and the legal texts."
+      "x": "Fintech uses hybrid terminology: partly financial (interest rate, credit note, payment deferral), partly technical (API, token, authentication) and partly entirely new (neobank, crypto, “buy now, pay later”). For many terms Slovenian has no established equivalent, so a decision must be made before translation: translate the term, keep it in English or add an explanation."
+     },
+     {
+      "t": "p",
+      "x": "A glossary agreed with the client prevents inconsistencies between the interface and legal texts. If the app calls something “limit” and the terms call it “restriction”, the user does not know whether it is the same thing. For financial products this is also legally risky."
+     },
+     {
+      "t": "p",
+      "x": "It is especially important to distinguish registered terms from marketing ones. A concept such as “guarantee”, “insurance” or “deposit” has a precise meaning in financial legislation, so the translator must not use it as a synonym for a similar but legally different concept."
+     },
+     {
+      "t": "h2",
+      "x": "Regulation and legal texts"
+     },
+     {
+      "t": "p",
+      "x": "Fintech is heavily regulated: payment services, electronic money, credit, securities, anti-money-laundering and personal-data protection. Legal texts must meet the requirements of the country where the service is offered, so translating them is usually not enough; a legal review is also needed. Within their task the translator can point out differences they notice, but decisions on legal content are made by the client’s lawyer."
+     },
+     {
+      "t": "p",
+      "x": "We therefore recommend localizing legal texts together with a lawyer in the target market. The translator takes care of the language, the lawyer of the substance."
      },
      {
       "t": "h2",
@@ -5343,7 +5383,84 @@
      },
      {
       "t": "p",
-      "x": "Fintech products are updated weekly. Setting up a continuous localization flow (CI/CD) allows translations to follow development without delay."
+      "x": "Fintech products are updated weekly. Setting up a continuous localization flow (CI/CD) lets translations follow development without delay. Developers publish new strings in the repository, the translation system picks them up, translators translate only new or changed strings, and translations return to the repository automatically."
+     },
+     {
+      "t": "p",
+      "x": "For this to work well, appropriate mechanisms are needed in the code: strings in separate files, support for plural forms, context descriptions and short comments for translators. It also helps for the translator to receive screenshots, as very short messages without context (e.g. “Limit”, “Deposit”) often require different translations depending on where they are used."
+     },
+     {
+      "t": "h2",
+      "x": "Where it most often goes wrong"
+     },
+     {
+      "t": "p",
+      "x": "The first problem is strings without context. A short message such as “Limit”, “Balance” or “Transfer” can have several meanings depending on the screen. Without a screenshot the translator guesses, leading to errors that appear only after release. The second problem is concatenated strings: the developer builds a sentence from several parts that do not match grammatically in other languages. The solution is to use whole strings with variables, not assemblies."
+     },
+     {
+      "t": "p",
+      "x": "The third problem is length: button text five characters long in English can be twice as long in German or Slovenian and does not fit. The interface should therefore be designed to tolerate text expansion of 30 to 40 percent, or shorter variants should be agreed for particularly tight spaces."
+     },
+     {
+      "t": "p",
+      "x": "The fourth problem is formats: date, time, currency, thousands separators and decimal separators differ between countries. If the developer writes them “manually” instead of with locale libraries, errors are not rare. In a financial app a wrong currency or separator can change the meaning of an amount, so checking is mandatory."
+     },
+     {
+      "t": "h2",
+      "x": "Quality and testing"
+     },
+     {
+      "t": "p",
+      "x": "After translation it makes sense to carry out linguistic testing in the product itself: check that text fits the space, notifications are not cut off and date and currency formats are correct. This is done by a localization tester or our translator with prior access to the test environment."
+     },
+     {
+      "t": "p",
+      "x": "Consistency between the app, website, email notifications and support also matters to users. A shared glossary, translation memory and style guide ensure the user experience is the same at all touchpoints."
+     },
+     {
+      "t": "h2",
+      "x": "How to start"
+     },
+     {
+      "t": "p",
+      "x": "Send access to the repository or an export of strings, a list of target languages, existing glossaries and the legal texts to be adapted. For a pilot translation we choose a smaller but typical part of the product, on which we align terminology and style, then continue with the whole and set up a continuous workflow."
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you also translate terms and conditions and privacy policies?",
+        "a": [
+         "Yes. We translate legal texts carefully, but we recommend that your lawyer confirms the content for each market."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Can you join our development process?",
+        "a": [
+         "Yes. We work via the repository or a localization platform and translate only new and changed strings."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you handle short messages without context?",
+        "a": [
+         "We ask for screenshots or descriptions of where they are used. That way we choose the appropriate translation."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How many languages do you support?",
+        "a": [
+         "We translate into all major European and many other languages. We agree the list and deadline after reviewing your product."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -6416,29 +6533,105 @@
     "id": "",
     "blocks": [
      {
-      "t": "p",
-      "x": "Pharmaceutical companies need translations that match regulatory requirements exactly when registering medicines, varying marketing authorisations and communicating with JAZMP and the EMA."
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Registering medicines, marketing-authorization changes and communication with regulators (JAZMP, EMA) require translations consistent with regulatory requirements.",
+       "Terminology must be consistent across all changes and versions of the documentation; for this we use a term base and a permanent team.",
+       "The translation must follow the structure of eCTD modules and the latest version of the reference document.",
+       "Regulatory documents contain trade secrets; work is done under a confidentiality agreement."
+      ]
      },
      {
       "t": "h2",
-      "x": "Characteristics of regulatory translations"
+      "x": "What regulatory documentation is and why its translation is a special task"
+     },
+     {
+      "t": "p",
+      "x": "When registering medicines, changing marketing authorizations and communicating with national and European regulators, pharmaceutical companies need translations that match regulatory requirements precisely. In Slovenia the competent authority is the Agency for Medicinal Products and Medical Devices of the Republic of Slovenia (JAZMP), and at European level the European Medicines Agency (EMA). Documents received by these bodies must be in the prescribed language and format."
+     },
+     {
+      "t": "p",
+      "x": "A regulatory translation differs markedly from a general one: the text is not just a message but part of the evidence dossier. Any inconsistency between versions, between language and structure, or between source and translation can cause a request for clarification, a delay in the procedure or, in extreme cases, rejection."
+     },
+     {
+      "t": "h2",
+      "x": "Features of regulatory translations"
      },
      {
       "t": "ul",
       "checks": false,
       "items": [
-       "Consistent use of official terminology",
-       "Compliance with the structure of eCTD modules",
-       "Precise following of the latest version of the reference document"
+       "consistent use of official terminology (EMA vocabulary, Slovenian terms used by JAZMP);",
+       "compliance with the structure of eCTD modules (common technical document) and prescribed chapter headings;",
+       "precise following of the latest version of the reference document and forms (e.g. QRD templates for the summary of product characteristics and package leaflet);",
+       "preserving references, numbering and cross-links between documents;",
+       "traceability of changes between versions (version comparison, tracked changes)."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "The distinction is also important between documents the regulator requires in Slovenian and those that may be in English. The former are translated with special care, the latter usually are not. Before starting, the translator checks which language each procedure requires."
+     },
+     {
+      "t": "h2",
+      "x": "Why uniformity matters"
+     },
+     {
+      "t": "p",
+      "x": "Terminology must remain the same across all changes. If the original registration uses a particular term for a pharmaceutical form, route of administration or indication, it must be used in all later documents: variations, renewals and supplements. An inconsistency between documents can be read by the regulator as a substantive change."
+     },
+     {
+      "t": "p",
+      "x": "This requires a term base and a permanent team of translators. For each client we maintain a glossary and translation memory storing approved sentences from earlier procedures. When a new change arrives, the same language is used and only what has changed is translated."
+     },
+     {
+      "t": "p",
+      "x": "Consistency also has a practical benefit: it reduces the workload for each next change and at the same time reduces the likelihood of regulator questions."
+     },
+     {
+      "t": "h2",
+      "x": "What happens if the translation is not consistent"
+     },
+     {
+      "t": "p",
+      "x": "An inconsistency in a regulatory translation is not just a language error. If the name of a pharmaceutical form in the summary of product characteristics differs from the name in the package leaflet, the regulator demands a correction, which delays the procedure. If a dose in the translation differs from the original, it is a safety matter. If a response to the regulator uses a different term than the original application, the regulator may conclude that a substantive change has occurred."
+     },
+     {
+      "t": "p",
+      "x": "Therefore the verification process is also important in every translation: comparison with the source, checking numbers, units and doses, checking against the term base and a final review. For more sensitive documents clients often also require a review by their own regulatory department. For this we prepare a bilingual comparison version that simplifies review."
+     },
+     {
+      "t": "p",
+      "x": "We are especially careful with documents that are public: package leaflets, labeling and summaries for healthcare professionals. They are read by patients and doctors, so they must be linguistically clear and professionally consistent."
+     },
+     {
+      "t": "h2",
+      "x": "Typical documents"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "applications for registration of medicines and their changes (variations);",
+       "summary of product characteristics (SmPC), package leaflet and labeling;",
+       "overviews of quality, nonclinical and clinical data (modules 2 and 3);",
+       "responses to regulator questions and letters to agencies;",
+       "manufacturing and quality documentation (GMP), certificates and attestations;",
+       "notices to physicians and pharmacists (DHPC) and safety documents."
       ]
      },
      {
       "t": "h2",
-      "x": "Why consistency matters"
+      "x": "Deadlines and procedures"
      },
      {
       "t": "p",
-      "x": "The prevailing terminology must remain the same through all variations, which requires a terminology base and a permanent team of translators."
+      "x": "Regulatory procedures have fixed deadlines that cannot be extended. A response to a regulator’s question must be submitted within a set time, otherwise the procedure stops or ends with a negative decision. It is therefore important that the translation team knows when to expect work and how large it is."
+     },
+     {
+      "t": "p",
+      "x": "For regular clients we offer agreed availability: reserved capacity, fast response times and a contact person who knows your documents. For urgent responses a translation can then be prepared in a few days, often faster."
      },
      {
       "t": "h2",
@@ -6446,7 +6639,64 @@
      },
      {
       "t": "p",
-      "x": "Regulatory documents often contain trade secrets. Work takes place under a confidentiality agreement, and access to files is limited to the team handling the document."
+      "x": "Regulatory documents often contain trade secrets: composition, manufacturing process, study results. Work is done under a confidentiality agreement, and file access is limited to the team handling the document. For sensitive projects we can work in your environment or restrict file transfer to agreed channels."
+     },
+     {
+      "t": "p",
+      "x": "We ensure quality under ISO 9001 and ISO 17100, which require independent review of translation and traceability of the process."
+     },
+     {
+      "t": "h2",
+      "x": "When to order translation"
+     },
+     {
+      "t": "p",
+      "x": "It makes sense to plan translation of regulatory documents together with the registration timeline. A delay in translation is often a delay of the whole procedure, so we recommend involving the translator once the source is final and reserving capacity for changes in advance. For regular clients this is agreed in a framework agreement."
+     },
+     {
+      "t": "h2",
+      "x": "How to start"
+     },
+     {
+      "t": "p",
+      "x": "Send a list of documents, languages, the deadline and any earlier translations or glossary. After review we prepare a quote within one working day. If you are preparing a first registration or a major change, we recommend consulting us even before drafting the text, so that terms can be aligned with regulatory requirements from the beginning."
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you know the eCTD structure?",
+        "a": [
+         "Yes. We translate documents following the structure of eCTD modules and preserve prescribed headings and cross-links."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also translate responses to JAZMP or EMA questions?",
+        "a": [
+         "Yes, including urgent responses with very short deadlines."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you ensure uniform terminology over the years?",
+        "a": [
+         "With a term base, translation memory and a permanent team of translators who work for you."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Is the translation confidential?",
+        "a": [
+         "Yes. We have signed confidentiality agreements with all translators and file access is restricted."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -10800,21 +11050,45 @@
     "id": "",
     "blocks": [
      {
-      "t": "p",
-      "x": "Pharmacovigilance, the monitoring of medicine safety, is an obligation of every marketing authorisation holder. Reports of adverse reactions and periodic safety update reports (PSURs) require translations within strict regulatory deadlines."
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Pharmacovigilance (monitoring medicine safety) is an obligation of the marketing-authorization holder; reports have strictly defined deadlines.",
+       "Adverse-event reports and periodic safety update reports (PSUR) use standardized terminology (MedDRA, WHO Drug).",
+       "The translator must know the MedDRA hierarchy to choose the right term level; an error affects safety-signal analysis.",
+       "Reports contain patient data; confidentiality and personal-data protection are therefore especially important."
+      ]
      },
      {
       "t": "h2",
-      "x": "Characteristics"
+      "x": "What pharmacovigilance is"
+     },
+     {
+      "t": "p",
+      "x": "Pharmacovigilance is the monitoring of medicine safety after launch on the market. The marketing-authorization holder must collect, assess and report adverse reactions and regularly report to regulators on the benefit-risk balance of the medicine. Obligations are set by European legislation and guidelines on good pharmacovigilance practice (GVP), and data are entered in the European EudraVigilance system."
+     },
+     {
+      "t": "p",
+      "x": "For a company marketing a medicine in several countries, this means adverse-event reports arrive in different languages: from doctors, patients, pharmacists and partners. A report must be understood, evaluated and, where needed, translated into the language in which it is processed or submitted to the regulator."
+     },
+     {
+      "t": "h2",
+      "x": "Features of pharmacovigilance translations"
      },
      {
       "t": "ul",
       "checks": false,
       "items": [
-       "strict, non-negotiable submission deadlines,",
-       "standardised terminology (MedDRA, WHO Drug),",
-       "confidentiality: reports contain patient data."
+       "strict, inflexible submission deadlines: reports of serious adverse events have legally set reporting deadlines;",
+       "standardized terminology: MedDRA dictionary for adverse events and WHO Drug for medicines;",
+       "confidentiality: reports contain patient data that are personal health data;",
+       "accuracy: every detail (dose, date, sequence of events) can influence the causality assessment;",
+       "informal sources: reports from patients and doctors are often written in free language, with errors or colloquial expressions."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Unlike ordinary translations, the goal in pharmacovigilance is the most faithful transfer of information, not a nicer style. The translator does not correct the original, does not add explanations and does not omit unclear data. Where the text is unclear, they flag it or raise a question."
      },
      {
       "t": "h2",
@@ -10822,15 +11096,108 @@
      },
      {
       "t": "p",
-      "x": "Adverse reactions are coded using the MedDRA dictionary. The translator must know the hierarchy of terms to choose the right level of term: an error in coding affects the analysis of safety signals."
-     },
-     {
-      "t": "h2",
-      "x": "How we meet deadlines"
+      "x": "Adverse events are coded according to the MedDRA medical dictionary, which has a hierarchical structure from very specific terms (LLT, PT) to broader concepts (HLT, HLGT, SOC). The translator must know the hierarchy to choose the right level of term: one too broad blurs the meaning, and one too narrow is not necessarily supported by the report’s data. A coding error affects safety-signal analysis, as data are aggregated by code."
      },
      {
       "t": "p",
-      "x": "With pharmacovigilance clients we set up an agreed process: reserved capacity, clear deadlines and direct communication with the team."
+      "x": "MedDRA is also available in Slovenian, but the Slovenian terms are not always the same as those doctors use in everyday speech. The translator must know when the official dictionary term is appropriate and when a descriptive term from the original report, which is coded by the pharmacovigilance team, should be used."
+     },
+     {
+      "t": "p",
+      "x": "The same applies to names of medicines: generic names, brand names and active substances must be written in line with the dictionary and the source, without translating."
+     },
+     {
+      "t": "h2",
+      "x": "Example: translating an adverse-event report"
+     },
+     {
+      "t": "p",
+      "x": "A doctor abroad sends the marketing-authorization holder a free-text report about a patient who developed a rash and elevated body temperature after taking the medicine. The report is written in fast, abbreviated language: with abbreviations, partial sentences and expressions from clinical practice. The translator must turn this into a translation that preserves all data (date, dose, symptoms, course of treatment, outcome) without embellishing or supplementing the text."
+     },
+     {
+      "t": "p",
+      "x": "During translation the translator notes all ambiguities: if it is unclear whether the rash appeared before or after taking the medicine, they flag it. The pharmacovigilance team then requests additional information from the reporter if needed. The translation is therefore not the end point but an intermediate step in the case-assessment process."
+     },
+     {
+      "t": "p",
+      "x": "For the client this means the translator needs instructions on how to handle ambiguities and a contact person for questions. If we agree these in advance, processing time does not lengthen."
+     },
+     {
+      "t": "h2",
+      "x": "Periodic safety update reports (PSUR)"
+     },
+     {
+      "t": "p",
+      "x": "Periodic safety update reports (PSUR or PBRER) are extensive documents summarizing the safety data of a medicine over a given period and assessing the benefit-risk balance. They contain tables, statistics, case descriptions and signal analyses. The translator must preserve the structure, numbers and source references and pay attention to the terminology used throughout the report."
+     },
+     {
+      "t": "p",
+      "x": "Because PSURs repeat, it makes sense to use translation memory: recurring parts (description of the medicine, methodology, legal bases) are the same from report to report and do not need translating again each time. The time saved is invaluable at tight deadlines."
+     },
+     {
+      "t": "h2",
+      "x": "How we ensure deadlines"
+     },
+     {
+      "t": "p",
+      "x": "With pharmacovigilance clients we set up an agreed procedure: reserved capacity, clear deadlines and direct communication with the team. For urgent reports (e.g. serious adverse events that must be reported within a few days) we can work with priority, outside regular working hours, by agreement."
+     },
+     {
+      "t": "p",
+      "x": "The client sends the document with a brief description of priority and deadline. We confirm receipt, assign a translator and return the translation in the agreed time. For larger volumes we offer a team that learns the client’s terminology and becomes ever faster."
+     },
+     {
+      "t": "h2",
+      "x": "Quality review"
+     },
+     {
+      "t": "p",
+      "x": "Every translation of a pharmacovigilance document undergoes independent verification: comparing numbers, dates, doses and medicine names with the source and checking terminology against the glossary. For extensive documents another translator does this, so an error can be found before the document leaves our team."
+     },
+     {
+      "t": "h2",
+      "x": "Confidentiality and personal data"
+     },
+     {
+      "t": "p",
+      "x": "Adverse-event reports contain health data, which are a special category of personal data. Processing is carried out in accordance with the GDPR and the agreement with the client. Only translators working on the document have access, and files are not transferred to public tools. After the work is finished, files are kept only as long as agreed."
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Can you translate an adverse-event report in one day?",
+        "a": [
+         "Yes, for urgent reports we work with priority. The deadline depends on volume, but a report can usually be translated within a few hours to one working day."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you know MedDRA terminology?",
+        "a": [
+         "Yes. Translators working on pharmacovigilance know the MedDRA hierarchy and use the appropriate term level."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also translate periodic safety update reports (PSUR)?",
+        "a": [
+         "Yes, including tables and annexes. We take over recurring parts from translation memory."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you protect patient data?",
+        "a": [
+         "With signed confidentiality agreements, restricted file access and processing in accordance with the GDPR."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -10923,8 +11290,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Applications for Horizon Europe, Interreg, Erasmus+ and LIFE are generally written in English; poor English lowers the score regardless of the quality of the idea.",
+       "Besides translation we offer language editing of the application: clarity, concision and a clear structure matching the evaluation criteria.",
+       "Order translation and editing at least a week before the deadline so the application can pass your review before submission.",
+       "The translator does not write the content for you but ensures the evaluator understands your idea."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Why language decides in European calls"
+     },
+     {
       "t": "p",
-      "x": "European projects are written and submitted, as a rule, in English. Competition is fierce: a badly written application drops out regardless of the quality of the idea."
+      "x": "European projects are written and submitted generally in English. Competition is fierce: far more projects apply to Horizon Europe, Interreg, Erasmus+ or LIFE calls than can be funded. Evaluators, who assess dozens of applications in a short time, are not looking for language errors but for clear content. A poorly written application drops out regardless of the quality of the idea, because the evaluator can hardly tell what the project does, why it matters and how it will succeed."
+     },
+     {
+      "t": "p",
+      "x": "The problem is often that the idea is good but the application is written in English that is understandable yet unnatural. Long sentences, literal translations of Slovenian phrases, unsuitable abbreviations and unclear structure give an impression of immaturity, even when a quality team stands behind it."
      },
      {
       "t": "h2",
@@ -10934,10 +11319,12 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "project applications for Horizon Europe, Interreg, Erasmus+ and LIFE,",
-       "descriptions of work packages and results,",
-       "justifications of the budget and project impact,",
-       "reports and annexes during implementation."
+       "project applications for Horizon Europe, Interreg, Erasmus+, LIFE and other programs;",
+       "descriptions of work packages, tasks, milestones and results;",
+       "budget and impact justifications, including expected effects;",
+       "dissemination, communication and exploitation plans;",
+       "reports and annexes during project implementation;",
+       "partner declarations, letters of support and consortium agreements."
       ]
      },
      {
@@ -10946,15 +11333,112 @@
      },
      {
       "t": "p",
-      "x": "Evaluators browse dozens of applications. Clear, concise and well-organised English increases the chance of success. Besides translation we therefore also offer language editing of applications."
-     },
-     {
-      "t": "h2",
-      "x": "Tender deadlines"
+      "x": "Evaluators browse dozens of applications. Clear, concise and well-structured English increases the chance of success. Besides translation we therefore also offer language editing: shortening sentences, removing repetition, consistent terms and alignment with the vocabulary used by the call. The evaluator looks for answers to the questions posed by the call documentation, so the application must give those answers in the same order and with the same terms."
      },
      {
       "t": "p",
-      "x": "Deadlines are firm, and systems jam on the last day. Order the translation at least a week before the deadline: the application must go through your review before submission."
+      "x": "The “terminological parallel” with the call is also important. If the call speaks of “expected outcomes” and “impacts”, the application must not talk about “results” and “effects” as though they were the same. The evaluator reads such inconsistencies as a departure from requirements."
+     },
+     {
+      "t": "p",
+      "x": "When translating Slovenian texts into English it is important that the translator does not keep Slovenian rhetoric. Slovenian style often uses longer, more indirect sentences, while English call style is direct and structured. Adapting style is not falsification but adaptation to the reader."
+     },
+     {
+      "t": "h2",
+      "x": "Programme terminology"
+     },
+     {
+      "t": "p",
+      "x": "Each programme has its own vocabulary: Horizon Europe uses terms such as work package, deliverable, milestone, TRL, open science and gender dimension; Interreg speaks of programme area, lead partner and cross-border cooperation; Erasmus+ of mobility, strategic partnerships and non-formal learning. The translator must know these terms and use them consistently and in line with official programme documents."
+     },
+     {
+      "t": "p",
+      "x": "If an abbreviation appears in the application, it must be explained on first mention and then used consistently. The translator ensures abbreviations are not duplicated or confused, as this reduces readability, and the form space is often limited by character count."
+     },
+     {
+      "t": "h2",
+      "x": "Common language mistakes in applications"
+     },
+     {
+      "t": "p",
+      "x": "Among the most common problems are overly long sentences in which the core message is lost and unnecessary adjectives (“extremely innovative”, “very important”) that the evaluator cannot verify. Inappropriate use of articles and prepositions is also common; Slovenian speakers often do not notice it, but it disturbs a native reader. With numbers and short descriptions it is important that data are accurate and supported by sources."
+     },
+     {
+      "t": "p",
+      "x": "The second group of errors are “false friends”: Slovenian words that sound like English ones but mean something else (e.g. “aktualen” and “actual”, “evidenca” and “evidence”). The third group is inconsistent terminology: the same concept is called differently in different chapters. All three types of error can be removed with a language review before you submit."
+     },
+     {
+      "t": "p",
+      "x": "If several partners prepare the application, it makes sense to appoint one editor at the start. That way you avoid the last day, when text from seven parts written in seven styles is aligned at great speed."
+     },
+     {
+      "t": "h2",
+      "x": "Call deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Deadlines are inflexible and submission systems stall on the last day. Order translation at least a week before the deadline: the application must pass your review before submission and there must also be time for corrections due to technical form limits. In large projects with several partners it makes sense to involve the translator during writing, so language improves continuously rather than only at the end."
+     },
+     {
+      "t": "p",
+      "x": "If you have several parts of the application written by different partners, it is helpful for one editor to unify them. An application whose tone and terms differ between chapters looks like a patchwork. Unification is often one of the most effective fixes you can make before submission."
+     },
+     {
+      "t": "h2",
+      "x": "How cooperation works"
+     },
+     {
+      "t": "p",
+      "x": "You send the draft application, call documents and evaluator guidance. The translator or editor prepares a translation or a language-edited version, and you check content correctness. If needed, another round of alignment follows. If the application is already in English, we offer language editing only."
+     },
+     {
+      "t": "p",
+      "x": "We do not change the content. Professional decisions, objectives and budget remain yours; our job is to ensure the evaluator understands them as you meant them."
+     },
+     {
+      "t": "h2",
+      "x": "Confidentiality"
+     },
+     {
+      "t": "p",
+      "x": "An application contains data on ideas that are not yet protected and on partners. We have signed confidentiality agreements with all translators and restrict file access to the team working on the project."
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you write applications for us?",
+        "a": [
+         "No. The project team prepares the content. We translate, language-edit and unify the application so it is clear to evaluators."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How long before the deadline should I order translation?",
+        "a": [
+         "At least a week. For larger applications more, so there is time for review and technical form corrections."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also edit applications that are already in English?",
+        "a": [
+         "Yes. We do language editing: shortening, unifying terminology and removing unnatural phrasing."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you know the terminology of individual programmes?",
+        "a": [
+         "Yes. We use the vocabulary of Horizon Europe, Interreg, Erasmus+ and LIFE and align it with the call documents."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
