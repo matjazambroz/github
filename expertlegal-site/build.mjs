@@ -173,7 +173,13 @@ function footerHTML(t) {
   const L = legal[t.lang];
   const f = t.footer;
   const links = ['privacy', 'cookies', 'terms'].map((k) => `<a href="${legalHref(t, k)}">${esc(L.names[k])}</a>`).join('');
-  const nav = t.navLinks.concat(t.footer.extra || []).map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('');
+  const li = (href, label) => `<li><a href="${href}">${esc(label)}</a></li>`;
+  const [svc, ind, ...rest] = t.navLinks;
+  const aboutKids = (rest[rest.length - 1][2] || []);
+  const isContact = (k) => /\/(kontakt|contact)\/$/.test(k.href);
+  const contactKid = aboutKids.find(isContact);
+  // podjetje: Kakovost, Primeri, Znanje, O nas + podstrani razdelka »O nas« (brez kontakta)
+  const company = rest.map(([href, label]) => li(href, label)).join('') + aboutKids.filter((k) => !isContact(k)).map((k) => li(k.href, k.label)).join('');
   const thanks = f.thanks.map((w, i) => `<span${i === 0 ? ' class="th-first"' : ''}>${esc(w)}</span>`).join('');
   return `<footer class="site-footer">
   <div class="wrap">
@@ -181,25 +187,37 @@ function footerHTML(t) {
       <p class="foot-words" aria-hidden="true">${thanks}</p>
     </div>
     <p class="foot-sign">${esc(f.sign)}</p>
-    <div class="foot">
+    <div class="foot-top">
       <div class="foot-brand">
         <img class="logo-d" src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"><img class="logo-w" src="/assets/amidas-logo-bold-white.svg" alt="" width="150" height="38">
         <p>${esc(f.sinceLine)}</p>
         <p>${esc(f.tagline)}</p>
       </div>
+      <a class="btn" href="${t.subContact}">${esc(t.navCta)} ${arrow}</a>
+    </div>
+    <nav class="foot" aria-label="${esc(f.navTitle)}">
+      <details class="foot-col foot-col-svc foot-fold" open>
+        <summary class="foot-h">${esc(svc[1])}</summary>
+        <ul><li class="foot-all"><a href="${svc[0]}">${esc((SUB_ALL[t.lang] || {})[svc[0]] || svc[1])}</a></li>${(svc[2] || []).map((k) => li(k.href, k.label)).join('')}</ul>
+      </details>
+      <details class="foot-col foot-fold" open>
+        <summary class="foot-h">${esc(ind[1])}</summary>
+        <ul><li class="foot-all"><a href="${ind[0]}">${esc((SUB_ALL[t.lang] || {})[ind[0]] || ind[1])}</a></li>${(ind[2] || []).map((k) => li(k.href, k.label)).join('')}</ul>
+      </details>
       <div class="foot-col">
-        <p class="foot-h">${esc(f.navTitle)}</p>
-        <ul>${nav}</ul>
+        <p class="foot-h">${esc(f.companyTitle)}</p>
+        <ul>${company}</ul>
       </div>
-      <div class="foot-col">
+      <div class="foot-col foot-contact">
         <p class="foot-h">${esc(f.contactTitle)}</p>
         <ul>
           <li><a href="${t.contact.phoneHref}">${esc(t.contact.phone)}</a></li>
           <li><a href="mailto:${t.contact.email}">${esc(t.contact.email)}</a></li>
           <li class="foot-addr">${t.contact.address.map(esc).join('<br>')}</li>
+          ${contactKid ? li(contactKid.href, contactKid.label) : ''}
         </ul>
       </div>
-    </div>
+    </nav>
     <div class="foot-bottom">
       <small>${esc(f.legal)}</small>
       <span class="foot-legal">${links}</span>

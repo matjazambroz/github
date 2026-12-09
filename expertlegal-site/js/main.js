@@ -171,6 +171,16 @@
     }, 2400);
   }
 
+  /* ---------- noga: razdelka Storitve in Področja sta na telefonu zloženi, drugje vedno odprta ---------- */
+  var folds = document.querySelectorAll('.foot-fold');
+  if (folds.length && window.matchMedia) {
+    var fmq = window.matchMedia('(max-width: 560px)');
+    var fsync = function () { folds.forEach(function (d) { d.open = !fmq.matches; }); };
+    fsync();
+    if (fmq.addEventListener) fmq.addEventListener('change', fsync);
+    folds.forEach(function (d) { d.addEventListener('toggle', function () { if (!fmq.matches && !d.open) d.open = true; }); });
+  }
+
   /* ---------- service worker: samo za stran »Ni povezave« in stran za napako strežnika ---------- */
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
@@ -201,6 +211,7 @@
   /* drsenje: en poslušalec za vse stvari, ki sledijo drsenju */
   var scrollers = [], pend = false;
   var onScroll = function (fn) { scrollers.push(fn); };
+  var onScrollLate = onScroll;
   var offScroll = function (fn) { scrollers = scrollers.filter(function (f) { return f !== fn; }); };
   var req = function () { if (!pend) { pend = true; raf(function () { pend = false; scrollers.forEach(function (f) { f(); }); }); } };
   window.addEventListener('scroll', req, { passive: true });
@@ -211,20 +222,39 @@
   var late = performance.now() > 1200;
   var seen = function (el) { var r = el.getBoundingClientRect(); return late && r.height > 0 && r.top < window.innerHeight && r.bottom > 0; };
 
-  /* view: sproži enkrat, ko element vstopi v pogled (ali je že nad njim); sprožitve v istem trenutku dobijo zaporedno številko */
-  var ios = {};
+  /* view: sproži enkrat, ko element vstopi v pogled (ali je že nad njim); sprožitve v istem trenutku dobijo zaporedno številko.
+     IntersectionObserver ne sporoči elementa, ki ga hitro drsenje (tipka End, sidro, močan zamah) preskoči iz »pod pogledom« naravnost v »nad pogledom«,
+     zato ob velikem skoku preverimo vse čakajoče elemente sami. */
+  var ios = {}, waiting = [];
+  function fire(ws) {
+    ws.sort(function (a, b) { return a.el.getBoundingClientRect().top - b.el.getBoundingClientRect().top; });
+    ws.forEach(function (w, i) {
+      var k = waiting.indexOf(w);
+      if (k < 0) return;
+      waiting.splice(k, 1);
+      w.io.unobserve(w.el);
+      w.cb(i);
+    });
+  }
   function view(el, margin, cb) {
     var io = ios[margin];
     if (!io) {
       io = ios[margin] = new IntersectionObserver(function (en) {
         var hits = en.filter(function (e) { return e.isIntersecting || (e.rootBounds && e.boundingClientRect.height > 0 && e.boundingClientRect.top < e.rootBounds.top); });
-        hits.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
-        hits.forEach(function (e, i) { io.unobserve(e.target); e.target._vcb[margin](i); });
+        fire(waiting.filter(function (w) { return w.io === io && hits.some(function (e) { return e.target === w.el; }); }));
       }, { rootMargin: margin });
     }
-    (el._vcb = el._vcb || {})[margin] = cb;
+    waiting.push({ el: el, io: io, cb: cb });
     io.observe(el);
   }
+  var lastY = window.pageYOffset;
+  onScrollLate(function () {
+    var y = window.pageYOffset, jump = Math.abs(y - lastY) > window.innerHeight * .6;
+    lastY = y;
+    if (!jump || !waiting.length) return;
+    var vh = window.innerHeight;
+    fire(waiting.filter(function (w) { var r = w.el.getBoundingClientRect(); return r.height > 0 && r.top < vh * .92; }));
+  });
   /* hold: pokaže začetno stanje, do sprožitve; po koncu se vrne na naravni slog elementa */
   function hold(el, a, b, d, e, delay) {
     var an = el.animate([a, b], { duration: d, delay: delay || 0, easing: e || 'linear', fill: 'both' });
