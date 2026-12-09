@@ -2002,6 +2002,13 @@
         "meta": "Science and education"
        },
        {
+        "h": "How to choose the right translation agency for your business",
+        "p": "You cannot choose the right translation company by price alone. Learn seven criteria for assessing expertise, quality, confidentiality and the quote, and find a reliable partner for a successful presence in foreign markets.",
+        "href": "/en/knowledge/how-to-choose-the-right-translation-agency-for-your-business/",
+        "more": "How to choose the right translation agency for your business",
+        "meta": "General"
+       },
+       {
         "h": "How universities and institutes organise translation",
         "p": "From habilitation documents to communicating with foreign partners: how higher education institutions simplify translation.",
         "href": "/en/knowledge/how-universities-and-institutes-organise-translation/",
@@ -2529,6 +2536,16 @@
       "x": "A court-certified translation produced in Slovenia is not automatically suitable for every procedure abroad. The requirements depend on the country, the type of document and above all the authority that will handle the document. With a few timely checks you can reduce the risk of rejection, extra costs and delays."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "A court-certified translation produced in Slovenia is not automatically suitable for every procedure abroad; the requirements are set by the authority handling the document.",
+       "First check the recipient’s requirements, then, where needed, an apostille or full legalization and the form and binding of the translation.",
+       "Prepare complete, legible and sufficiently recent documents; the choice between an original, a certified copy and an ordinary copy depends on the recipient.",
+       "When ordering, state the country of use, the name of the recipient, the purpose of the procedure, the language and the deadline."
+      ]
+     },
+     {
       "t": "h2",
       "x": "What is a court-certified translation?"
      },
@@ -2707,6 +2724,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "Court interpreting: when and how to order it"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is an apostille?",
+        "a": [
+         "A certificate for public documents under the Hague Convention that replaces the more demanding legalization; it confirms the authenticity of the signature and the capacity of the person who issued the document."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do I need a physical certified translation or is an electronic one enough?",
+        "a": [
+         "The recipient decides. A scan of a paper translation is not necessarily equivalent to an electronically signed document."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What does binding of the translation mean?",
+        "a": [
+         "The physical joining of the translation, the document and the court interpreter’s statement into one whole."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What should I send for a quote?",
+        "a": [
+         "A good-quality colour scan of the document, the country of use, the name of the recipient, the purpose, the language and the deadline."
+        ],
+        "ul": []
        }
       ]
      },
@@ -4740,6 +4794,16 @@
       "x": "The General Data Protection Regulation (GDPR) sets the framework for lawful and secure processing of personal data, and in Slovenia it is supplemented by ZVOP-2. For the client and the translation company this means that data protection must be built into the entire course of an order: from preparing the documentation to delivering the translation and deleting working files."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Translating legal and official documents often involves processing personal data, so data protection must be part of the whole ordering process.",
+       "A data processing agreement under Article 28 GDPR is often needed between the client and the translation company.",
+       "Data minimization and restricted access apply: only people who need a document for their work have access to it.",
+       "Do not enter personal data into publicly available tools, including AI tools, without a verified agreement."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Who is the controller and who the processor?"
      },
@@ -4835,6 +4899,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "Translating for hotels and catering"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do I need a data processing agreement with a translation company?",
+        "a": [
+         "When a translation company processes personal data on your behalf, Article 28 GDPR requires a contract or another legal act."
+        ],
+        "ul": []
+       },
+       {
+        "q": "May I send documents by ordinary email?",
+        "a": [
+         "We recommend secure transfer and restricted access; agree on the method in advance, especially for sensitive data."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do translators use public AI tools?",
+        "a": [
+         "Personal data should not be entered uncritically into public tools; agree on this in writing."
+        ],
+        "ul": []
+       },
+       {
+        "q": "When are documents deleted?",
+        "a": [
+         "Retention period and deletion are agreed in advance; after the project ends files are deleted or archived as agreed."
+        ],
+        "ul": []
        }
       ]
      },
@@ -5172,6 +5273,16 @@
       "x": "When submitting documents to a foreign court, administrative office, university or other official body, an ordinary translation is often not enough. The recipient may require a court-certified translation, in which both accuracy of content and a suitable form matter. Choosing the contractor is therefore not only a question of price and deadline. You must check their authorisation, their experience with the type of document and the requirements of the institution that will receive the translation."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "A court-certified translation can be produced only by a person appointed as a court interpreter for the language concerned; membership of an association or many years of experience do not replace this.",
+       "First check the requirements of the document’s recipient: form, binding, certification, apostille or legalization.",
+       "Experience with legal terminology, complete and legible documents and a clear deadline all matter.",
+       "Also check confidentiality and secure file transfer; official documents often contain sensitive data."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Court translator or court interpreter?"
      },
@@ -5285,6 +5396,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "Localizing mobile apps: what you need to know"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How do I check that a translator is a court interpreter?",
+        "a": [
+         "Check the appointment for the relevant language with the Ministry of Justice; the list of court interpreters is public."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Does a court interpreter translate from all languages?",
+        "a": [
+         "They are appointed for specific languages; for another language you need another court interpreter."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What should I send with an enquiry?",
+        "a": [
+         "The document, the country of use, the name of the recipient, the purpose of the procedure, the target language and the deadline."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What if a document is illegible?",
+        "a": [
+         "The translator marks illegible parts and does not guess; we recommend sending a better scan or the original."
+        ],
+        "ul": []
        }
       ]
      },
@@ -9114,6 +9262,16 @@
       "x": "For companies that develop digital products, localization is therefore not merely the last task before release. It is a process that connects development, design, translation and quality assurance. If it is involved early enough, it reduces the number of later corrections and makes international releases more predictable."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "A translated user interface does not guarantee a good user experience: users expect understandable dates, currencies, units, errors and instructions.",
+       "Internationalization is the technical preparation of software for several languages; localization is the adaptation of content and functions to the target market.",
+       "The translator needs context: screenshots, a test environment, descriptions of functions and length limits.",
+       "Testing takes place in the working product, and localization is cheapest when included early in the development cycle."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Translation, localization and internationalization"
      },
@@ -9222,6 +9380,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "Translating clinical trial documentation"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is internationalization?",
+        "a": [
+         "The technical preparation of software for several languages and environments: separating text from code, Unicode support, different date and number formats."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you need access to the product?",
+        "a": [
+         "It helps: with a test environment or screenshots the translator understands context and translates text correctly."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you handle translations with different variables?",
+        "a": [
+         "We recommend whole sentences with placeholders instead of assembling sentences from parts; we agree more demanding cases with developers."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also do testing?",
+        "a": [
+         "Yes, we check comprehensibility, terminology consistency, display of variables and local formats in the working product."
+        ],
+        "ul": []
        }
       ]
      },
@@ -10352,6 +10547,16 @@
       "x": "In marketing, tourism and culture this link is especially important. Texts must at the same time convey information, arouse interest and keep the recognisable voice of the organisation. Translating with SEO in mind joins these aims to the way the target audience searches for information in its own language."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "A linguistically flawless translation does not guarantee visitors will find the site; translation must take keywords and search intent in the target language into account.",
+       "A translated keyword is not necessarily a searched keyword: users in the target market often use different terms.",
+       "Include page titles, meta descriptions, image alt text, internal links and navigation in the translation scope.",
+       "Natural language takes priority over keyword stuffing; the linguistic and technical preparation (hreflang, URLs) must be aligned."
+      ]
+     },
+     {
       "t": "h2",
       "x": "A translated keyword is not necessarily a searched keyword"
      },
@@ -10454,6 +10659,43 @@
      },
      {
       "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you just translate the keywords?",
+        "a": [
+         "No. First we check which terms users in the target market actually search for, then we include them sensibly in the translation."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What do you include in the scope of website translation?",
+        "a": [
+         "Page text, titles and meta descriptions, image alt text, navigation, forms, error messages and internal links."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you work with our SEO specialist?",
+        "a": [
+         "Yes. We align keywords, target market and the goals of each page and take their data into account."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What are hreflang tags?",
+        "a": [
+         "Tags in page code that tell a search engine which language version a page belongs to; they are maintained by the developer or SEO specialist."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
       "x": "Related articles"
      },
      {
@@ -10532,6 +10774,16 @@
      {
       "t": "p",
       "x": "In finance, banking and insurance this is especially important. A wrongly translated indicator, an omitted explanation or inconsistent naming of a risk can change the reader’s understanding of business results. A quality translation must combine professional correctness, linguistic clarity and consistency of the whole document."
+     },
+     {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "The annual report is read by investors, banks, supervisors and business partners; a wrongly translated indicator or term can change the understanding of business results.",
+       "The report combines the business report, financial statements with notes and the auditor’s report; each content requires its own translation approach.",
+       "Terminology must follow the accounting framework (SRS, IFRS), and the notation of numbers and dates the target language.",
+       "Arrange a translator, an independent reviewer and your subject-matter owner, and plan time before publication."
+      ]
      },
      {
       "t": "h2",
@@ -10633,6 +10885,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "Translating project applications for European programmes"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Does the translator know accounting standards?",
+        "a": [
+         "The work is done by translators with experience in financial texts; we align terminology with the accounting framework under which the report was prepared."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also translate the auditor’s report?",
+        "a": [
+         "Yes. Consistent use of the standard wording of the opinion is especially important there."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What if numbers change just before publication?",
+        "a": [
+         "Send the corrected version; with translation memory we translate only the changes."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you protect unpublished reports?",
+        "a": [
+         "With a confidentiality agreement, secure transfer, restricted access and deletion of files after completion."
+        ],
+        "ul": []
        }
       ]
      },
@@ -18915,6 +19204,16 @@
       "x": "Translating for European institutions and for projects financed from European funds requires more than a good knowledge of languages. The translator must understand the institutional environment, the purpose of the document, the specialist terminology and the procedures in which the translation will be used. Tender documentation, a project application or an implementation report have different addressees and different consequences of possible errors. A quality translation therefore combines accuracy of content, terminological consistency and compliance with the client’s instructions."
      },
      {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Translating for European institutions and projects funded from European funds requires knowledge of the institutional environment, terminology and the purpose of the document.",
+       "In tenders, a clear distinction between mandatory conditions, evaluation criteria and recommendations is key.",
+       "A project application is a connected whole: objectives, activities, results and indicators must be consistent in translation.",
+       "We use verified sources (IATE, EUR-Lex); plan translation in advance, not as the last administrative step."
+      ]
+     },
+     {
       "t": "h2",
       "x": "Different documents, different requirements"
      },
@@ -19035,6 +19334,43 @@
      },
      {
       "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you use EU terminology?",
+        "a": [
+         "Yes. For European content verified terminology has priority, which we check in the IATE database and on the EUR-Lex portal."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also translate project applications?",
+        "a": [
+         "Yes. We make sure objectives, activities, results and indicators are connected and consistent in translation."
+        ],
+        "ul": []
+       },
+       {
+        "q": "When should I start with translation?",
+        "a": [
+         "As early as possible, as tender deadlines allow no delays; plan time for translation, questions and review."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you also do a revision of the translation?",
+        "a": [
+         "For more demanding documentation we recommend a separate review with a comparison against the original."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
       "x": "Related articles"
      },
      {
@@ -19113,6 +19449,16 @@
      {
       "t": "p",
       "x": "Because requirements differ by country, institution and type of procedure, it is important to check before ordering what the documentation must contain. That way you avoid unnecessary costs, additional certifications and delays in submitting an application."
+     },
+     {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "A court-certified translation is produced by a court interpreter appointed for the language concerned and supplied with a certification statement, signature and stamp.",
+       "Certification confirms that the translation matches the submitted document, not the truth of its contents or the authenticity of the original.",
+       "It is most often required for personal records, study and employment documents, court and administrative records, and business documentation.",
+       "Requirements are set by the recipient of the document, so check them before ordering; where needed also check the apostille or legalization."
+      ]
      },
      {
       "t": "h2",
@@ -19299,6 +19645,43 @@
         "dir": "next",
         "lbl": "Next article",
         "x": "How to choose a court interpreter for certified translation"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Is a court-certified translation the same as notarization?",
+        "a": [
+         "No. A court interpreter confirms that the translation matches the document, while a notary certifies a signature or that a copy matches the original."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How long does a certified translation take?",
+        "a": [
+         "Shorter documents are usually translated in a few working days; for urgent cases we agree priority handling."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do I also need an apostille?",
+        "a": [
+         "It depends on the country and procedure; if needed, it is usually arranged before translation."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Is an electronic version enough?",
+        "a": [
+         "Not always: a scan of a paper translation is not necessarily equivalent to an electronically signed document. Check the recipient’s requirements."
+        ],
+        "ul": []
        }
       ]
      },
@@ -41649,7 +42032,7 @@
     ]
    }
   ],
-  "alt": ""
+  "alt": "/en/knowledge/how-to-choose-the-right-translation-agency-for-your-business"
  },
  {
   "path": "/znanje/kako-izbrati-sodnega-prevajalca",
@@ -53754,5 +54137,268 @@
    }
   ],
   "alt": "/en/knowledge/translating-medical-records-for-treatment-abroad"
+ },
+ {
+  "path": "/en/knowledge/how-to-choose-the-right-translation-agency-for-your-business",
+  "lang": "en",
+  "title": "How to choose the right translation agency for your business",
+  "desc": "How to choose the right translation company for your needs? Check the key criteria: expertise, quality, confidentiality, price and reliability.",
+  "kind": "art",
+  "crumbs": [
+   {
+    "x": "Home",
+    "href": "/en/"
+   },
+   {
+    "x": "Knowledge",
+    "href": "/en/knowledge/"
+   }
+  ],
+  "h1": "How to choose the right translation agency for your business",
+  "lead": "You cannot choose the right translation company by price alone. Learn seven criteria for assessing expertise, quality, confidentiality and the quote, and find a reliable partner for a successful presence in foreign markets.",
+  "chips": [],
+  "stats": [],
+  "headBtns": [],
+  "cta": {
+   "t": "cta",
+   "h": "How to choose the right translation agency for your business",
+   "p": "Choosing a translation company is a business decision that affects the comprehensibility of your documentation, the reputation of your company and your success in foreign markets.",
+   "btn": "Send an enquiry",
+   "href": "/en/contact/"
+  },
+  "sections": [
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "tldr",
+      "h": "At a glance",
+      "items": [
+       "Do not choose a translation company only by price per page or word; a wrong translation costs more than a cheap quote saves.",
+       "Check seven criteria: expertise in your field, translation into the native language, a verifiable quality process, terminology consistency, confidentiality, a clear quote and responsiveness.",
+       "A good partner asks about the purpose of the text, the target audience and existing material before quoting a price.",
+       "Before a larger order, request a trial translation or pilot project and compare the results."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "What to look out for"
+     },
+     {
+      "t": "p",
+      "x": "Choosing a translation company is a business decision that affects the comprehensibility of your documentation, the reputation of your company and the success of your entry into foreign markets. A wrongly translated instruction can cause problems in using a product, inconsistent terminology confuses business partners, and an unsuitable tone on a website weakens customers’ trust. It therefore makes no sense to compare providers only by price per page or word."
+     },
+     {
+      "t": "p",
+      "x": "Below are seven criteria you can check before you send your first enquiry."
+     },
+     {
+      "t": "cards",
+      "items": [
+       {
+        "h": "Expertise in your field",
+        "ps": [
+         "A translator of legal contracts and a translator of instructions for medical devices are not interchangeable. Ask who will translate your text, what experience they have in your field and whether the company has examples of similar projects."
+        ]
+       },
+       {
+        "h": "Translation into the native language",
+        "ps": [
+         "A text that reads naturally arises when the translator translates into their native language and knows the environment of the target market. For web and marketing texts this is especially important, so check whether the company ensures it."
+        ]
+       },
+       {
+        "h": "A quality process that can be verified",
+        "ps": [
+         "Ask whether a second linguist reviews the translation and whether the company proves its process with international standards. ISO 17100 is the standard for translation services and requires translation by a qualified translator and review by another person. ISO 9001 governs the quality management system in a company."
+        ]
+       },
+       {
+        "h": "Terminology and consistency",
+        "ps": [
+         "In larger and recurring projects consistency is ensured by glossaries and translation memory. Ask whether the company will store your terms and use them in later orders too. That way updates are faster and cheaper and the texts uniform."
+        ]
+       },
+       {
+        "h": "Confidentiality and data security",
+        "ps": [
+         "Contracts, financial reports and medical documentation contain personal data and trade secrets. Check whether the company signs a confidentiality agreement, how it securely receives and stores files and who has access to them. For personal data, processing must comply with the GDPR."
+        ]
+       },
+       {
+        "h": "A clear quote",
+        "ps": [
+         "Compare the whole quote, not only the base price. Important are the method of charging (per page, word or project), the deadline, included services (proofreading, DTP, certification) and the number of corrections. If you receive a quote without anyone seeing your text, the price is usually only an estimate."
+        ]
+       },
+       {
+        "h": "Responsiveness and experience",
+        "ps": [
+         "Check who will be your regular contact person, how quickly they respond and whether the company can also handle urgent projects or several languages at once. Many years of operation and references with similar clients are a good indicator that cooperation will be reliable."
+        ]
+       }
+      ],
+      "why": false,
+      "vals": false,
+      "w8": false,
+      "mv": false
+     },
+     {
+      "t": "p",
+      "x": "At Amidas we have been in business since 1991. With a network of more than 300 vetted translators and proofreaders we work to ISO 9001 and ISO 17100, and you receive a price and deadline within one working day. Send a document or a project description and compare for yourself."
+     },
+     {
+      "t": "h2",
+      "x": "How to compare quotes"
+     },
+     {
+      "t": "p",
+      "x": "When you receive several quotes, compare them by the same items: price per word or page, what is included in the price (translation, review, proofreading, layout), the deadline, a discount for repetitions and additional costs. A very low price often means that review by a second expert is not included or that the text is translated by machine without proper revision. Ask who translates, who reviews and how complaints are handled."
+     },
+     {
+      "t": "p",
+      "x": "We recommend also comparing how a provider treats your material: whether they ask about a glossary, reference documents and the target audience. A company that does not ask these questions usually translates without context, which shows in the result."
+     },
+     {
+      "t": "h2",
+      "x": "Trial translation and the first project"
+     },
+     {
+      "t": "p",
+      "x": "The most reliable way to assess a provider is a test. Send a short passage you know well and compare the translation with the original: meaning, terminology, style and notation of numbers. Even better is for your expert or a foreign partner who uses the translation to do the test. You can also check quality with a <a href=\"/en/quality/\">trial translation</a>."
+     },
+     {
+      "t": "p",
+      "x": "For larger or regular orders start with a pilot project: a smaller text, an agreed deadline, an assessment of the result. If everything is fine, continue with a framework agreement that sets prices, deadlines, glossary and contact persons."
+     },
+     {
+      "t": "h2",
+      "x": "Long-term cooperation"
+     },
+     {
+      "t": "p",
+      "x": "The advantage of long-term cooperation is that the provider gets to know your company, brand tone and terminology. Translation memory and glossary save time and money over time, and quality improves with every project. Agree who your contact person is, how quickly they answer questions and how they handle urgent orders."
+     },
+     {
+      "t": "p",
+      "x": "Also check whether the provider can handle several languages and kinds of service (translation, proofreading, interpreting, localization), so you can cover all needs with one partner."
+     },
+     {
+      "t": "h2",
+      "x": "Signs that a provider is not suitable"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "cannot say who will translate your text and what experience they have;",
+       "promises an unusually low price or a very short deadline without explanation;",
+       "does not offer review by a second expert;",
+       "does not sign a confidentiality agreement or does not say where files are kept;",
+       "does not answer questions about machine translation or the use of artificial intelligence;",
+       "avoids a trial translation or references."
+      ]
+     },
+     {
+      "t": "pager",
+      "items": [
+       {
+        "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
+        "dir": "prev",
+        "lbl": "Previous article",
+        "x": "GDPR and translation: keeping personal data safe"
+       },
+       {
+        "href": "/en/knowledge/how-to-check-the-quality-of-machine-translation/",
+        "dir": "next",
+        "lbl": "Next article",
+        "x": "How to check the quality of machine translation"
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "At Amidas you receive the price and deadline within one working day of receiving the document or project description."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do I have to order a trial translation?",
+        "a": [
+         "It is not mandatory, but for larger or regular orders we recommend a test on a short passage."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Is the cheapest quote a bad one?",
+        "a": [
+         "Not necessarily, but check what is included in the price: review by a second expert, proofreading, layout and confidentiality."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Which standards indicate a quality provider?",
+        "a": [
+         "ISO 17100 for translation services and ISO 9001 for the quality management system."
+        ],
+        "ul": []
+       }
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related articles"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "How to choose a court interpreter for certified translation",
+        "p": "A certified translation is valid only if made by a sworn court interpreter. How to check authorisation and avoid complications?",
+        "href": "/en/knowledge/how-to-choose-a-court-interpreter-for-certified-translation/",
+        "more": "How to choose a court interpreter for certified translation",
+        "meta": "Law and official documents"
+       },
+       {
+        "h": "Technical translation: why terminology consistency is decisive",
+        "p": "In technical documentation a single inconsistency in terminology can mean wrong assembly or a warranty dispute. How we ensure consistency with CAT tools and glossaries.",
+        "href": "/en/knowledge/technical-translation-why-terminology-consistency-is-decisive/",
+        "more": "Technical translation: why terminology consistency is decisive",
+        "meta": "Engineering and manufacturing"
+       },
+       {
+        "h": "GDPR and translation: keeping personal data safe",
+        "p": "Documents for translation often contain personal data. How we ensure GDPR compliance and secure exchange of files.",
+        "href": "/en/knowledge/gdpr-and-translation-keeping-personal-data-safe/",
+        "more": "GDPR and translation: keeping personal data safe",
+        "meta": "Law and official documents"
+       },
+       {
+        "h": "How to check the quality of machine translation",
+        "p": "A fluent text is not yet a correct text. Five checks you can do yourself, and when it is time for an expert.",
+        "href": "/en/knowledge/how-to-check-the-quality-of-machine-translation/",
+        "more": "How to check the quality of machine translation",
+        "meta": "IT, software and localization"
+       }
+      ],
+      "why": false,
+      "vals": false,
+      "w8": false,
+      "mv": false
+     }
+    ]
+   }
+  ],
+  "alt": "/znanje/kako-izbrati-pravo-prevajalsko-agencijo-za-svoje-podjetje"
  }
 ]
