@@ -102,7 +102,7 @@ function heroArt(words, words2, label) {
       const c = BRAND[i];
       const cx = x + bw / 2, cy = y + bh / 2;
       return (
-        `<g class="bubble" data-i="${i}" transform="rotate(${rot} ${cx} ${cy})">` +
+        `<g class="bubble" data-i="${i}" style="--d:${350 + i * 90}ms" transform="rotate(${rot} ${cx} ${cy})">` +
         `<path d="${blob(x + 9, y + 9, bw, bh, 11 + i * 7)}" fill="${c}" opacity=".92"/>` +
         `<path d="${blob(x, y, bw, bh, 31 + i * 5)}" fill="#FFFFFF" stroke="#1A1633" stroke-width="2.4" stroke-linejoin="round"/>` +
         bubbleWord(w, cx, cy, bw, 'bt1') +

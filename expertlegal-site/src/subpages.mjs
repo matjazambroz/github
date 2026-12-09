@@ -43,6 +43,15 @@ const STR = {
 };
 
 // pet slovenskih/angleških storitev, ki imajo ročno ilustracijo na domači strani (po vrstnem redu na domači strani)
+// naslov podstrani: besede so ovite v maske že v HTML, da se uvodna animacija (CSS) zažene ob prvem izrisu in ne čaka na JS
+const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const wordCount0 = (h) => (/[<&]/.test(h) ? 4 : h.trim().split(/\s+/).length);
+function h1Words(h) {
+  if (/[<&]/.test(h)) return `<h1 class="h1-plain">${h}</h1>`;
+  const w = h.trim().split(/\s+/);
+  return `<h1 aria-label="${esc(h.trim())}">${w.map((x, i) => `<span class="w-mask" aria-hidden="true"><span class="w-in" style="--i:${i}">${esc(x)}</span></span>`).join(' ')}</h1>`;
+}
+
 export const SERVICE_SLUGS = {
   sl: ['prevajanje', 'strojno-prevajanje', 'lektoriranje', 'sodni-prevodi', 'tolmacenje', 'transkripcija', 'lokalizacija', 'kreativni-prevod', 'seo-optimizacija-vsebin', 'upravljanje-terminologije', 'svetovanje', 'prevajanje-razpisne-dokumentacije'],
   en: ['translation', 'machine-translation', 'proofreading', 'certified-translation', 'interpreting', 'transcription', 'localization', 'creative-translation', 'seo-content-optimization', 'terminology-management', 'language-consulting', 'tender-documentation-translation'],
@@ -239,7 +248,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
     return `<header class="ph"><div class="wrap">
   <nav class="crumbs" aria-label="${esc(s.crumbs)}"><ol>${crumbs}</ol></nav>
   <div class="ph-grid${a ? ' has-art' : ''}">
-    <div class="ph-copy"><h1>${pg.h1}</h1>${pg.lead ? `<p class="ph-lead">${pg.lead}</p>` : ''}${facts}${btns}</div>
+    <div class="ph-copy" style="--wn:${wordCount0(pg.h1)}">${h1Words(pg.h1)}${pg.lead ? `<p class="ph-lead">${pg.lead}</p>` : ''}${facts}${btns}</div>
     ${a ? `<div class="ph-art spot-wrap" aria-hidden="true">${a}</div>` : ''}
   </div>
   ${stats}

@@ -202,6 +202,10 @@
   window.addEventListener('resize', req);
   window.addEventListener('load', req);
 
+  /* počasna povezava: če se skripta izvede, ko je stran že prikazana, vsebine, ki je že v pogledu, ne skrijemo in ne animiramo znova (brez utripanja) */
+  var late = performance.now() > 1200;
+  var seen = function (el) { var r = el.getBoundingClientRect(); return late && r.height > 0 && r.top < window.innerHeight && r.bottom > 0; };
+
   /* view: sproži enkrat, ko element vstopi v pogled (ali je že nad njim); sprožitve v istem trenutku dobijo zaporedno številko */
   var ios = {};
   function view(el, margin, cb) {
@@ -223,6 +227,7 @@
     return an;
   }
   function arm(trigger, margin, anims, stagger) {
+    if (seen(trigger)) { anims.forEach(function (a) { a.cancel(); }); return; }
     anims.forEach(function (a) { a.pause(); });
     view(trigger, margin, function (i) {
       anims.forEach(function (a) {
@@ -248,6 +253,7 @@
   }
   /* številka šteje do vrednosti */
   function count(el, to, suf, ms, margin) {
+    if (seen(el)) return;
     el.textContent = '0' + suf;
     view(el, margin, function () { tween(ms, function (k) { el.textContent = Math.round(to * k) + suf; }, F.p2); });
   }
@@ -271,20 +277,7 @@
 
   /* ---------- podstrani ---------- */
   if (document.body.classList.contains('subpage')) {
-    /* glava: drobtinice, naslov po besedah, uvod, dejstva, gumbi */
-    var h1 = one('.ph h1'), t = 0;
-    var crumbs = one('.crumbs');
-    if (crumbs) { hold(crumbs, up(10), rest, 500, E.p3); t = 500; }
-    var wEnd = t;
-    if (h1 && !h1.children.length) {
-      var words = h1.textContent.trim().split(/\s+/);
-      h1.setAttribute('aria-label', h1.textContent.trim());
-      h1.innerHTML = words.map(function (w) { return '<span class="w-mask" aria-hidden="true"><span class="w-in">' + w + '</span></span>'; }).join(' ');
-      qa('.w-in', h1).forEach(function (w, i) { hold(w, { transform: 'translateY(115%)' }, { transform: 'none' }, 900, E.p3, t - 200 + i * 60); });
-      wEnd = t - 200 + 900 + (words.length - 1) * 60;
-    } else if (h1) { hold(h1, up(24), rest, 800, E.p3, t - 200); wEnd = t - 200 + 800; }
-    qa('.ph-lead, .ph-facts, .ph .cta-row').forEach(function (el, i) { hold(el, up(18), rest, 700, E.p3, wEnd - 500 + i * 100); });
-
+    /* glava (drobtinice, naslov po besedah, uvod, dejstva, gumbi) animira CSS ob prvem izrisu */
     /* ilustracije: narišejo se, glava ilustracija pa nato rahlo lebdi */
     qa('.ph-art .spot, .ph-art .globe, .ph-art .plane, .ph-art .seal, .la .spot, .la .globe, .la .plane, .la .seal').forEach(function (s) { draw(s, '0px 0px -10% 0px'); });
     var pa = one('.ph-art');
@@ -320,23 +313,9 @@
 
   /* ---------- domača stran ---------- */
 
-  /* 1. Hero: naslov po vrsticah, oblački, črta */
-  var eb = one('.eyebrow'), li = qa('.line-in'), t2 = 300;
-  if (eb) hold(eb, up(14), rest, 600, E.p3);
-  li.forEach(function (el, i) { hold(el, { transform: 'translateY(110%)' }, { transform: 'none' }, 1000, E.p3, 300 + i * 120); });
-  var lEnd = 300 + 1000 + Math.max(0, li.length - 1) * 120;
-  qa('.hero .lead, .cta-row, .note').forEach(function (el, i) { hold(el, up(20), rest, 700, E.p3, lEnd - 500 + i * 100); });
-  qa('.bubble').forEach(function (b, i) { hold(b, { scale: 0, opacity: 0, rotate: '-12deg' }, { scale: 1, opacity: 1, rotate: '0deg' }, 800, E.back, 350 + i * 90); });
-  var scr = one('.scribble');
-  if (scr) hold(scr, { transform: 'scaleX(0)' }, { transform: 'none' }, 900, E.p2, 1200).effect.updateTiming({});
-  if (scr) scr.style.transformOrigin = '0% 50%';
-  var tr = one('.hero-trust');
-  if (tr) hold(tr, up(16), rest, 700, E.p2, 1300);
-  var route = one('.route');
-  if (route) hold(route, { opacity: 0 }, { opacity: 1 }, 1200, 'linear', 1100);
-
+  /* 1. Hero: uvodno gibanje (naslov po vrsticah, uvod, oblački, črta) animira CSS ob prvem izrisu */
   /* oblački lebdijo, rahlo sledijo miški; pozdravi se spremenijo v zahvale (namizje: samo po času, telefon: ob drsenju) */
-  var hero = one('.hero-art-wrap'), bubs = qa('.bubble');
+  var route = one('.route'), hero = one('.hero-art-wrap'), bubs = qa('.bubble');
   if (hero && bubs.length) {
     var bt = bubs.map(function (b) { return { b: b, t1: b.querySelector('.bt1'), t2: b.querySelector('.bt2') }; });
     var N = bubs.length, TOT = (N - 1) * .55 + .85, T0 = performance.now(), last = -1;
@@ -401,6 +380,7 @@
     var nums = steps.map(function (s) { return s.querySelector('.step-n'); });
     if (qMq.matches) {
       steps.forEach(function (s, i) {
+        if (seen(s)) { s.style.setProperty('--ln', 1); if (nums[i]) nums[i].classList.add('lit'); return; }
         var deco = qa('.step-n, .spot-wrap', s);
         s.style.setProperty('--ln', 0);
         var an = deco.map(function (d) { return d.animate([{ opacity: .5 }, { opacity: 1 }], { duration: 350, easing: E.p2, fill: 'both' }); });
