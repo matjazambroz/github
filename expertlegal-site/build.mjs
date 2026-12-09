@@ -635,12 +635,15 @@ function statusPage(lang, kind) {
 }
 
 const SW = `/* Amidas: service worker samo za sporočilo ob izgubi povezave ali napaki strežnika. Ne shranjuje obiskanih strani. */
-const V = 'amidas-offline-v1';
+const V = 'amidas-offline-v2';
 const PRE = ['/offline.html', '/en/offline.html', '/503.html', '/en/503.html', '/assets/amidas-logo-bold-dark.svg', '/assets/amidas-logo-bold-white.svg', '/assets/favicon.svg', '/assets/fonts/albert-sans-latin-wght-normal.woff2', '/assets/fonts/albert-sans-latin-ext-wght-normal.woff2'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(PRE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
   const r = e.request;
+  // Cloudflare Speed Brain vnaprej prenaša strani (Sec-Purpose: prefetch); Worker takšne zahteve zavrne s praznim 503.
+  // Teh ne smemo nadomestiti z našo stranjo, sicer bi brskalnik prikazal 503 ob kliku na povezavo.
+  if (/prefetch|prerender/.test(r.headers.get('Sec-Purpose') || '')) return;
   if (r.mode !== 'navigate') {
     // pisava in logotip strani »Ni povezave«: najprej iz predpomnilnika
     if (PRE.includes(new URL(r.url).pathname)) e.respondWith(caches.match(r).then((c) => c || fetch(r)));
