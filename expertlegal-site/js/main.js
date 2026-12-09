@@ -17,7 +17,8 @@
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('amidas-theme', next); } catch (e) {}
       sync();
-      setTimeout(function () { root.classList.remove('theme-anim'); }, 400);
+      void root.offsetWidth; /* vsi prehodi so za hip izklopljeni, barve se zamenjajo takoj */
+      requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.remove('theme-anim'); }); });
     });
     if (mqDark.addEventListener) mqDark.addEventListener('change', sync);
     sync();

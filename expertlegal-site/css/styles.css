@@ -477,9 +477,8 @@ html[data-theme="dark"] .theme-btn .ic-sun { display: block; }
 @media (max-width: 480px) { .bar-right { gap: 8px; } }
 .bubble path[fill="#FFFFFF"] { fill: var(--bubble-fill); }
 ::selection { background: var(--accent); color: #fff; }
-@media (prefers-reduced-motion: no-preference) {
-  html.theme-anim, html.theme-anim *, html.theme-anim *::before, html.theme-anim *::after { transition: background-color .3s ease, color .3s ease, border-color .3s ease, fill .3s ease, stroke .3s ease !important; }
-}
+/* preklop teme je hipen: za trenutek izklopimo vse prehode in animacije */
+html.theme-anim, html.theme-anim *, html.theme-anim *::before, html.theme-anim *::after { transition: none !important; }
 .about-text a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .22em; }
 .about-text a:hover { color: var(--accent-text); }
 
