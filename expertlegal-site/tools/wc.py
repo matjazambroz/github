@@ -10,5 +10,5 @@ def texts(o):
             if k in('t','href','id','alt','dark','icon','art','more','meta','dir','lbl'):continue
             yield from texts(v)
 for p in d:
-    if p['kind']=='art' and (len(sys.argv)<2 or any(a in p['path'] for a in sys.argv[1:])):
+    if (p['kind']=='art' or p['kind']=='svc' and __import__('os').environ.get('SVC')) and (len(sys.argv)<2 or any(a in p['path'] for a in sys.argv[1:])):
         print(sum(len(t.split()) for t in texts([p['lead'],p['sections']])),p['path'])
