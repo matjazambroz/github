@@ -15,12 +15,18 @@ export async function onRequestPost({ request, env }) {
   if (!d.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email) || fd.get('consent') !== 'on') return json({ ok: false, error: 'invalid' }, 422);
   if (!env.RESEND_API_KEY || !env.QUOTE_TO || !env.QUOTE_FROM) return json({ ok: false, error: 'not-configured' }, 501);
 
+  const r = await sendEnquiry(d, env);
+  return r.ok ? json({ ok: true }) : json({ ok: false, error: 'send-failed' }, 502);
+}
+
+// Skupno pošiljanje povpraševanja (obrazec in MCP): vrne Response iz Resenda
+async function sendEnquiry(d, env, source = '') {
   const rows = [['Ime', d.name], ['Podjetje', d.company], ['E-pošta', d.email], ['Storitev', d.service], ['Jezik', `${d.from} → ${d.to}`], ['Stran', d.lang], ['Sporočilo', d.message]];
-  const html = rows.map(([k, v]) => `<p><strong>${k}:</strong><br>${esc(v).replace(/\n/g, '<br>')}</p>`).join('');
-  const r = await fetch('https://api.resend.com/emails', {
+  if (source) rows.push(['Vir', source]);
+  const html = rows.map(([k, v]) => `<p><strong>${k}:</strong><br>${esc(v || '').replace(/\n/g, '<br>')}</p>`).join('');
+  return fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ from: env.QUOTE_FROM, to: [env.QUOTE_TO], reply_to: d.email, subject: `Povpraševanje: ${d.name}${d.company ? ' (' + d.company + ')' : ''}`, html }),
+    body: JSON.stringify({ from: env.QUOTE_FROM, to: [env.QUOTE_TO], reply_to: d.email, subject: `${source ? '[' + source + '] ' : ''}Povpraševanje: ${d.name}${d.company ? ' (' + d.company + ')' : ''}`, html }),
   });
-  return r.ok ? json({ ok: true }) : json({ ok: false, error: 'send-failed' }, 502);
 }

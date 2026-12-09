@@ -49,12 +49,31 @@ for (const k of Object.keys(files)) files[k].etag = '"' + sha(files[k].body).sli
 const redirects = JSON.parse(readFileSync(join(root, 'redirects.json'), 'utf8'));
 const quote = readFileSync(join(root, 'functions/api/quote.js'), 'utf8').replace('export async function onRequestPost(', 'async function onRequestPost(');
 
+const mcp = readFileSync(join(root, 'functions/mcp.js'), 'utf8');
+const pages = JSON.parse(readFileSync(join(root, 'data/pages.json'), 'utf8'));
+const byPath = Object.fromEntries(pages.map((p) => [p.path, p]));
+const strip = (x) => String(x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim();
+const info = (p) => {
+  const bl = p.sections.flatMap((s) => s.blocks);
+  const t = bl.find((b) => b.t === 'tldr'); const h3 = bl.findIndex((b) => b.t === 'h3'); const ul = h3 >= 0 && bl[h3 + 1] && bl[h3 + 1].t === 'ul' ? bl[h3 + 1].items : [];
+  const faq = bl.filter((b) => b.t === 'faq').flatMap((b) => b.items).map((f) => ({ q: strip(f.q), a: strip(f.a.join(' ')) }));
+  return { path: p.path + '/', name: strip(p.h1), lead: strip(p.lead), tldr: t ? t.items.map(strip) : [], includes: ul.map(strip), faq };
+};
+const SERVICES = pages.filter((p) => p.kind === 'svc' && p.lang === 'sl' && p.alt && byPath[p.alt]).map((p) => {
+  const sl = info(p), en = info(byPath[p.alt]);
+  const mk = (i) => ({ name: i.name, lead: i.lead, path: i.path, tldr: i.tldr, includes: i.includes, faq: i.faq });
+  return { id: p.path.split('/').pop(), sl: mk(sl), en: mk(en) };
+});
+
 const out = `// SAMODEJNO GENERIRANO (build-worker.mjs). Ne urejaj ročno.
 const FILES = ${JSON.stringify(files)};
 // 301: odstranjene (združene) strani
 const REDIRECTS = ${JSON.stringify(redirects)};
 
 ${quote}
+
+const SERVICES = ${JSON.stringify(SERVICES)};
+${mcp}
 
 const HASHED = new Set(${JSON.stringify([...HASHED])});
 const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
@@ -68,6 +87,7 @@ const HEADERS = {
 async function handle(request, env, ctx) {
     const url = new URL(request.url);
     let path = url.pathname;
+    if (path === '/mcp') return handleMcp(request, env);
     if (path === '/api/quote') {
       if (request.method === 'POST') return onRequestPost({ request, env });
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'POST', ...HEADERS } });
