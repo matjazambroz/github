@@ -42980,8 +42980,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Oznaka CE je izjava proizvajalca, da izdelek ustreza evropski zakonodaji; tehnična dokumentacija, ki to dokazuje, mora biti na voljo v jeziku države, kjer se izdelek prodaja.",
+       "Dokumentacija obsega opis izdelka in načrte, analizo tveganj, poročila o preskusih, certifikate ter navodila za uporabo in varnostna navodila.",
+       "Tržni inšpektorati lahko zahtevajo prevod; nepopolna ali napačna dokumentacija lahko pomeni umik izdelka s trga.",
+       "Prevod načrtujte že v fazi razvoja izdelka, ne šele ob izvozu, da se izognete zamudam in dodatnim stroškom."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Kaj pomeni oznaka CE in zakaj jezik šteje"
+     },
+     {
       "t": "p",
-      "x": "Oznaka CE je izjava proizvajalca, da izdelek ustreza evropski zakonodaji. Tehnična dokumentacija, ki to dokazuje, mora biti na voljo v uradnem jeziku države, kjer se izdelek prodaja."
+      "x": "Oznaka CE je izjava proizvajalca, da izdelek ustreza zahtevam evropske zakonodaje, ki zanj velja: direktivam in uredbam o strojih, nizki napetosti, elektromagnetni združljivosti, medicinskih pripomočkih, igračah, radijski opremi in drugim. Proizvajalec s tem prevzame odgovornost za skladnost, dokazuje pa jo s tehnično dokumentacijo."
+     },
+     {
+      "t": "p",
+      "x": "Izdelek se na trgu Evropske unije lahko prodaja le, če so nanj pritrjena ustrezna navodila in varnostne informacije v jeziku, ki ga uporabniki razumejo. Posamezne države določajo, v katerih jezikih morajo biti navodila. V Sloveniji je to praviloma slovenščina. Tehnična dokumentacija mora biti na zahtevo organov na voljo v jeziku, ki ga razumejo."
      },
      {
       "t": "h2",
@@ -42991,11 +43009,18 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "opis izdelka in načrti,",
-       "analiza tveganj in varnostna ocena,",
-       "poročila o preskusih in certifikati,",
-       "navodila za uporabo in varnostna navodila."
+       "opis izdelka, predvidena uporaba in načrti;",
+       "analiza tveganj in varnostna ocena;",
+       "seznam uporabljenih harmoniziranih standardov;",
+       "poročila o preskusih in certifikati priglašenih organov;",
+       "izjava o skladnosti EU;",
+       "navodila za uporabo, namestitev in vzdrževanje ter varnostna navodila;",
+       "oznake na izdelku in embalaži."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Obseg je odvisen od izdelka in veljavne zakonodaje. Pri medicinskih pripomočkih ali strojih z večjim tveganjem je dokumentacija zelo obsežna, pri enostavnejših izdelkih pa krajša."
      },
      {
       "t": "h2",
@@ -43003,15 +43028,128 @@
      },
      {
       "t": "p",
-      "x": "Tržni inšpektorati lahko zahtevajo prevod dokumentacije. Nepopolna ali napačno prevedena dokumentacija lahko pomeni umik izdelka s trga."
-     },
-     {
-      "t": "h2",
-      "x": "Priporočilo"
+      "x": "Tržni inšpektorati lahko zahtevajo prevod dokumentacije. Nepopolna ali napačno prevedena dokumentacija lahko pomeni umik izdelka s trga, prepoved prodaje ali globo. Še pomembnejše je, da napačno preveden varnostni opozorilni stavek lahko povzroči poškodbo uporabnika, kar pa pomeni tudi civilno odgovornost proizvajalca."
      },
      {
       "t": "p",
-      "x": "Prevod tehnične dokumentacije načrtujte že v fazi razvoja izdelka, ne šele ob izvozu — tako se izognete zamudam in dodatnim stroškom."
+      "x": "Pri navodilih za uporabo je pomembna razumljivost: uporabnik mora brez dvoma razumeti, kako izdelek varno namestiti, uporabljati in vzdrževati. Zato prevod opravi prevajalec s tehničnim znanjem, ne le z jezikovnim."
+     },
+     {
+      "t": "h2",
+      "x": "Kaj je treba prevesti"
+     },
+     {
+      "t": "p",
+      "x": "Praviloma se prevajajo navodila za uporabo, varnostna opozorila, oznake na izdelku, izjava o skladnosti in deli dokumentacije, ki jih zahteva organ. Tehnične načrte in poročila o preskusih običajno prevajamo le na zahtevo, saj so pogosto v angleščini, ki jo organi sprejemajo."
+     },
+     {
+      "t": "p",
+      "x": "Pri izjavi o skladnosti EU je treba paziti na natančno besedilo: sklic na direktive, standarde in priglašeni organ morajo ostati dobesedno enaki izvirniku. Vsakršna sprememba lahko pomeni, da izjava ni veljavna."
+     },
+     {
+      "t": "h2",
+      "x": "Terminologija in standardi"
+     },
+     {
+      "t": "p",
+      "x": "Tehnična terminologija mora biti skladna s slovenskimi standardi (SIST) in zakonodajo. Prevajalec uporablja uradne prevode standardov in direktiv ter terminologijo, ki jo uporabljajo slovenski organi. Za posamezne izdelke pripravimo glosar, ki ga uskladi proizvajalec, kar je še posebej pomembno, kadar iste izraze uporabljate v navodilih, na embalaži in v programski opremi."
+     },
+     {
+      "t": "p",
+      "x": "Priporočamo pregled s strani strokovnjaka vašega podjetja, ki preveri tehnično pravilnost, preden se dokumentacija objavi."
+     },
+     {
+      "t": "h2",
+      "x": "Postopek in časovnica"
+     },
+     {
+      "t": "p",
+      "x": "Prevod načrtujte že v fazi razvoja izdelka, ne šele ob izvozu. Če je besedilo končno šele nekaj dni pred prodajo, ni časa za pregled in popravke. Priporočamo, da se ob vsaki spremembi izdelka posodobijo tudi navodila in da se prevedejo samo spremembe, kar je z uporabo prevajalskih pomnilnikov hitreje in ceneje."
+     },
+     {
+      "t": "p",
+      "x": "Pri izvozu v več držav je koristno pripraviti vsa prevode hkrati s skupnim glosarjem in vzdrževati enotno različico izvirnika."
+     },
+     {
+      "t": "h2",
+      "x": "Oblika in postavitev"
+     },
+     {
+      "t": "p",
+      "x": "Navodila so pogosto pripravljena v programih za prelom (InDesign, FrameMaker) ali XML. Prevajamo neposredno v izvorni datoteki ali s pomočjo izvoza, nato pa poskrbimo za prelom: dolžina besedila, simboli, opozorila in slike morajo biti na pravem mestu. Opozorilni simboli in barvne oznake ostanejo skladni s standardi."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je prepozno naročilo prevoda, ko je izdelek že pripravljen za prodajo. Druga je prevod navodil brez tehničnega pregleda: izraz je jezikovno pravilen, a v stroki ne obstaja ali pomeni nekaj drugega. Tretja je nedosledno prevajanje varnostnih opozoril, kjer se različne stopnje (nevarnost, opozorilo, previdnost) prevedejo z istim izrazom."
+     },
+     {
+      "t": "p",
+      "x": "Težavo predstavljajo tudi različice dokumentacije, ko so v obtoku različna besedila navodil za isti izdelek. Zato priporočamo enoten nadzor različic in jasno označevanje."
+     },
+     {
+      "t": "h2",
+      "x": "Odgovornost proizvajalca"
+     },
+     {
+      "t": "p",
+      "x": "Proizvajalec, uvoznik ali distributer, ki izdelek da na trg, odgovarja za skladnost in navodila. Če navodila v slovenščini niso ustrezna, lahko inšpektorat ukrepa proti vsakemu od njih. Pri uvozu iz tretjih držav mora uvoznik preveriti, da ima izdelek ustrezne oznake in navodila. Prevajalec ne prevzema odgovornosti za skladnost izdelka, poskrbi pa, da je prevod zvest izvirniku."
+     },
+     {
+      "t": "h2",
+      "x": "Hramba dokumentacije"
+     },
+     {
+      "t": "p",
+      "x": "Proizvajalec mora tehnično dokumentacijo hraniti določeno obdobje po tem, ko je zadnji izdelek dan na trg, običajno deset let. Zato je smiselno hraniti tudi prevode in različice, ki so veljale ob prodaji. Mi hranimo datoteke po dogovoru ali jih predamo vam skupaj s prevajalskim pomnilnikom."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite seznam dokumentov, ciljne države in jezike, pa tudi vrsto izdelka in direktive, ki zanj veljajo. Povejte, do kdaj morate dokumentacijo imeti. Pripravimo ponudbo in predlagamo postopek, ki vključuje glosar, prevod, strokovni pregled in prelom."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali mora biti tehnična dokumentacija v slovenščini?",
+        "a": [
+         "Navodila za uporabo in varnostne informacije morajo biti v slovenščini. Druge dele dokumentacije lahko organ zahteva v slovenščini ali sprejme v angleščini; o tem odloča pristojni organ."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj če se izdelek spremeni?",
+        "a": [
+         "Posodobite dokumentacijo in prevedite spremembe. Z uporabo prevajalskega pomnilnika se prevedejo samo spremenjeni deli."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi izjavo o skladnosti?",
+        "a": [
+         "Da. Pri izjavi ohranimo natančno besedilo sklicev na direktive in standarde."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali opravljate tudi prelom navodil?",
+        "a": [
+         "Da, prevajamo v izvornih formatih in poskrbimo za postavitev, simbole in opozorila."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -43104,8 +43242,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Dokumentacija za IT izdelke je namenjena razvijalcem, administratorjem ali končnim uporabnikom; vsaka publika zahteva drugačen pristop.",
+       "Razvijalska dokumentacija (API, SDK) pogosto ostane v angleščini, administratorska zahteva natančen prevod, uporabniška popoln prevod, prilagojen ravni znanja.",
+       "Koda, ukazi, imena parametrov, poti datotek in sistemska sporočila ostanejo v izvirni obliki.",
+       "Dokumentacijo v formatih Markdown, DITA ali v CMS prevajamo z ohranitvijo oznak in strukture."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj IT dokumentacija potrebuje poseben pristop"
+     },
+     {
       "t": "p",
-      "x": "Tehniška dokumentacija za IT izdelke je namenjena razvijalcem, administratorjem ali končnim uporabnikom — vsaka publika zahteva drugačen pristop k prevodu."
+      "x": "Tehniška dokumentacija za IT izdelke je namenjena razvijalcem, administratorjem ali končnim uporabnikom. Vsaka publika zahteva drugačen pristop k prevodu: razvijalec želi natančne izraze in primere kode, administrator korake in ukaze, uporabnik preprost jezik in slike zaslonov. Prevajalec mora tehnologijo razumeti, sicer lahko prevede ukaz ali ime gumba napačno."
+     },
+     {
+      "t": "p",
+      "x": "Slab prevod dokumentacije poveča število klicev podpori, upočasni uvajanje izdelka in zmanjša zaupanje v proizvajalca. Dober prevod pa zmanjša stroške podpore in izboljša izkušnjo uporabnika."
      },
      {
       "t": "h2",
@@ -43115,10 +43271,14 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "razvijalska dokumentacija (API, SDK): pogosto ostane v angleščini, prevaja se le spremna besedila,",
-       "administratorska navodila: natančen prevod z ohranitvijo ukazov in parametrov,",
-       "uporabniška navodila: popoln prevod, prilagojen ravi uporabnikovega znanja."
+       "razvijalska dokumentacija (API, SDK): pogosto ostane v angleščini, prevaja se le spremna besedila;",
+       "administratorska navodila: natančen prevod z ohranitvijo ukazov in parametrov;",
+       "uporabniška navodila: popoln prevod, prilagojen ravni uporabnikovega znanja."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Pri razvijalski dokumentaciji je skoraj univerzalna praksa, da ostaja v angleščini, ker razvijalci iščejo po angleških izrazih in primerih. Prevajamo uvod, vodiče za začetek in opise, ne pa referenčnih strani API."
      },
      {
       "t": "h2",
@@ -43126,15 +43286,140 @@
      },
      {
       "t": "p",
-      "x": "Koda, ukazi, imena parametrov, poti datotek in napake, ki jih izpisuje sistem — to ostane v izvirni obliki. Prevalec mora vedeti, kaj je besedilo za uporabnika in kaj je tehnični element."
-     },
-     {
-      "t": "h2",
-      "x": "Orodja"
+      "x": "Koda, ukazi, imena parametrov, poti datotek in napake, ki jih izpisuje sistem, ostanejo v izvirni obliki. Prevajalec mora vedeti, kaj je besedilo za uporabnika in kaj je tehnični element. Primer: v stavku »Zaženite ukaz npm install« se ukaz ne prevaja, razlaga okoli njega pa."
      },
      {
       "t": "p",
-      "x": "Dokumentacija v formatih Markdown, DITA ali CMS sistemih se prevaja z ohranitvijo oznak in strukture. Delo poteka neposredno v izvornih formatih."
+      "x": "Kjer uporabniški vmesnik še ni preveden, ime gumba ostane v angleščini, v oklepaju pa je lahko prevod. Če je vmesnik preveden, se uporabi natančno enak izraz kot v njem; zato je priporočljivo prevajati vmesnik in dokumentacijo skupaj, z istim glosarjem."
+     },
+     {
+      "t": "h2",
+      "x": "Orodja in formati"
+     },
+     {
+      "t": "p",
+      "x": "Dokumentacija v formatih Markdown, DITA, reStructuredText ali CMS sistemih se prevaja z ohranitvijo oznak in strukture. Delo poteka neposredno v izvornih formatih ali prek prevajalskega orodja, ki zaščiti kodo in oznake. Tako se izognemo napakam pri izvozu in uvozu."
+     },
+     {
+      "t": "p",
+      "x": "Za dokumentacijo v repozitoriju (Git) se lahko vključimo v vaš potek dela: prevodi se pošiljajo kot zahtevki za združitev (pull request) ali prek integracije s prevajalskim sistemom. Spremembe v izvirniku samodejno sprožijo prevod samo spremenjenih nizov."
+     },
+     {
+      "t": "h2",
+      "x": "Terminologija in slog"
+     },
+     {
+      "t": "p",
+      "x": "IT terminologija se hitro spreminja, v slovenščini pa pogosto ni enotne rabe. Zato skupaj z naročnikom določimo, katere izraze prevajamo (npr. »datoteka«, »mapa«, »nastavitve«) in katere ohranimo (npr. »API«, »token«, »cache«). Odločitve zapišemo v glosar in jih uporabljamo v vsej dokumentaciji."
+     },
+     {
+      "t": "p",
+      "x": "Slog naj bo jasen, v drugi osebi ali brezosebno, odvisno od vaše smernice. Navodila naj bodo kratka, v ukaznem naklonu in z enim korakom na stavek."
+     },
+     {
+      "t": "h2",
+      "x": "Posodobitve in verzije"
+     },
+     {
+      "t": "p",
+      "x": "Programska oprema se hitro razvija, zato morajo biti prevodi vzdrževani. Zagotovimo prevajalski pomnilnik, ki omogoča, da se ob novi različici prevedejo samo spremembe. Priporočamo tudi jasno označevanje različic dokumentacije, da je vsakemu uporabniku jasno, katera različica izdelka je opisana."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost"
+     },
+     {
+      "t": "p",
+      "x": "Prevode opravijo prevajalci z izkušnjami iz IT. Po prevodu sledi tehnični pregled, po potrebi pa tudi testiranje: preverimo, ali se navodila ujemajo z izdelkom, in ali so zaslonske slike prevedene, kjer je to potrebno. Vsi koraki sledijo standardu ISO 17100."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je prevajanje stvari, ki jih ne bi smeli prevajati: ukazov, imen funkcij ali sistemskih sporočil. Druga je neusklajenost z vmesnikom, ko dokumentacija omenja gumb »Save«, vmesnik pa ga prikazuje kot »Shrani«. Tretja je strojni prevod brez pregleda, ki izkrivlja ukaze ali briše označbe kode."
+     },
+     {
+      "t": "p",
+      "x": "Zato vedno uporabimo prevajalsko orodje, ki ščiti kodo in oznake, in naročnika prosimo za dostop do izdelka ali slik zaslona, da lahko preverimo besedilo v kontekstu."
+     },
+     {
+      "t": "h2",
+      "x": "Lokalizacija zaslonskih slik in videov"
+     },
+     {
+      "t": "p",
+      "x": "Navodila vsebujejo veliko zaslonskih slik. Če je vmesnik preveden, je treba slike zamenjati ali prevesti oznake na njih. Pri videih prevajamo podnapise ali sinhronizacijo, pri interaktivnih vodičih pa besedilo v oblačkih. Priporočamo, da se slike pripravijo z ločenim slojem besedila, da jih je mogoče hitro posodobiti."
+     },
+     {
+      "t": "p",
+      "x": "Vse to dogovorimo ob začetku projekta, skupaj z oblikami datotek in načinom oddaje."
+     },
+     {
+      "t": "h2",
+      "x": "Podpora uporabnikom"
+     },
+     {
+      "t": "p",
+      "x": "Poleg dokumentacije prevajamo tudi baze znanja, odgovore za podporo, sporočila o napakah in obvestila izdelka. Za ta besedila velja ista terminologija kot za navodila, zato jih vključimo v skupen glosar. Tako uporabnik v različnih kanalih zasledi enake izraze in lažje najde rešitev."
+     },
+     {
+      "t": "h2",
+      "x": "Pregled in testiranje"
+     },
+     {
+      "t": "p",
+      "x": "Pri zahtevnejših priročnikih opravimo pregled s strani vašega strokovnjaka ali preizkus korakov na dejanskem izdelku. Tako odkrijemo neustrezne izraze ali razlage, ki se ne ujemajo z delovanjem programa, in jih popravimo pred objavo. Povratne informacije uporabnikov po objavi vnesemo v pomnilnik in glosar."
+     },
+     {
+      "t": "p",
+      "x": "S tem dokumentacija iz različice v različico postaja boljša."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite vzorec dokumentacije, povejte format, ciljne jezike in publiko. Pripravimo ponudbo, predlog glosarja in pilotni prevod nekaj strani. Pri večjih projektih vzpostavimo povezavo z vašim repozitorijem ali CMS."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali prevajate tudi API dokumentacijo?",
+        "a": [
+         "Običajno prevajamo uvodne dele in vodiče, referenčni del pa pustimo v angleščini, ker razvijalci iščejo po angleških izrazih. Po dogovoru prevedemo tudi to."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj se ne prevaja v tehniški dokumentaciji?",
+        "a": [
+         "Koda, ukazi, imena parametrov, poti datotek in sistemska sporočila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "V katerih formatih delate?",
+        "a": [
+         "Markdown, DITA, XML, reStructuredText, HTML, CMS sistemi in drugi. Oznake in struktura se ohranijo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko delate neposredno v našem repozitoriju?",
+        "a": [
+         "Da, po dogovoru se vključimo v vaš potek dela ali uporabimo integracijo s prevajalskim sistemom."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -43227,8 +43512,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "V tehnični dokumentaciji se isti sestavni del skozi stotine strani vedno imenuje enako; ena sama nedoslednost lahko pomeni napačno montažo ali garancijski spor.",
+       "Doslednost zagotavljamo s prevajalskim spominom (TM), terminološko bazo in neodvisno lekturo po pravilu štirih oči (ISO 17100).",
+       "Pogosto prevajamo navodila za uporabo, tehnične specifikacije, varnostne liste, risbe in oznake ter postopke kakovosti.",
+       "Formati InDesign, FrameMaker, AutoCAD ali XML/DITA niso ovira: prevajamo neposredno v izvorni datoteki, zato ostane postavitev nespremenjena."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj je doslednost terminologije tako pomembna"
+     },
+     {
       "t": "p",
-      "x": "Navodila za uporabo stroja, servisni priročniki in varnostni listi imajo eno skupno lastnost: isti sestavni del se skozi stotine strani vedno imenuje enako. Če prevajalec enkrat prevede »coupling« kot sklopko, drugič kot spojko, je dokument neprofesionalen — v najslabšem primeru pa nevaren."
+      "x": "Navodila za uporabo stroja, servisni priročniki in varnostni listi imajo eno skupno lastnost: isti sestavni del se skozi stotine strani vedno imenuje enako. Če prevajalec enkrat prevede »coupling« kot sklopko, drugič kot spojko, je dokument neprofesionalen, v najslabšem primeru pa nevaren. Serviser ne ve, ali gre za en ali dva dela, in lahko naroči napačen del ali ga zamenja."
+     },
+     {
+      "t": "p",
+      "x": "Nedoslednost povzroča tudi pravne in finančne posledice: garancijske zahtevke zaradi napačne montaže, reklamacije, dodatne klice podpori in izgubo ugleda znamke. Zato je terminologija v tehničnih besedilih kakovostno merilo prvega reda."
      },
      {
       "t": "h2",
@@ -43238,10 +43541,24 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "Prevajalski spomin (TM): enkrat prevedeni stavki se ponovno uporabijo, kar zagotavlja enakost in znižuje stroške ponavljajočih besedil.",
-       "Terminološka baza: strankin slovar pojmov, usklajen z internim nazivoslovjem podjetja.",
-       "Neodvisna lektura: drugi strokovnjak preveri pravilo štirih oči po standardu ISO 17100."
+       "prevajalski spomin (TM): enkrat prevedeni stavki se ponovno uporabijo, kar zagotavlja enakost in znižuje stroške ponavljajočih besedil;",
+       "terminološka baza: strankin slovar pojmov, usklajen z internim nazivoslovjem podjetja;",
+       "neodvisna lektura: drugi strokovnjak preveri pravilo štirih oči po standardu ISO 17100;",
+       "samodejni preverjalniki terminologije in števil v prevajalskem orodju;",
+       "pregled po objavi, kjer stranka sporoči popravke, ki se vnesejo v spomin."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Prevajalski spomin in terminološka baza"
+     },
+     {
+      "t": "p",
+      "x": "Prevajalski spomin shranjuje prevedene stavke, ko se isti ali podoben stavek ponovi, ga orodje ponudi prevajalcu. Prihranek je največji pri priročnikih za podobne izdelke ali pri posodobitvah: prevedejo se samo spremembe. Ponovitve (angl. repetitions, matches) se običajno obračunajo z upoštevanim popustom."
+     },
+     {
+      "t": "p",
+      "x": "Terminološka baza je seznam izrazov z navedenimi prevodi, definicijami in opombami o rabi. Pripravimo jo skupaj z vašimi strokovnjaki ali iz obstoječih dokumentov. Baza je tudi naša obveza: ostane vaša last in jo lahko uporabite tudi pri drugih izvajalcih."
      },
      {
       "t": "h2",
@@ -43249,7 +43566,11 @@
      },
      {
       "t": "p",
-      "x": "Navodila za uporabo in vzdrževanje, tehnične specifikacije, varnostne liste (po uredbi REACH/CLP), risbe in oznake, postopke kakovosti ISO 9001 ter vozne in servisne knjižice."
+      "x": "Navodila za uporabo in vzdrževanje, tehnične specifikacije, varnostne liste (po uredbi REACH/CLP), risbe in oznake, postopke kakovosti ISO 9001 ter vozne in servisne knjižice. Prevajamo tudi kataloge delov, nalepke in sporočila v programski opremi strojev, kjer je terminologija enaka kot v navodilih."
+     },
+     {
+      "t": "p",
+      "x": "Pri vsakem dokumentu preverimo, kdo bo bral prevod (serviser, upravljavec, inšpektor) in kakšno stopnjo tehničnega znanja predpostavlja."
      },
      {
       "t": "h2",
@@ -43257,11 +43578,112 @@
      },
      {
       "t": "p",
-      "x": "Tehnična dokumentacija je pogosto v formatih InDesign, FrameMaker, AutoCAD ali XML/DITA. Sodobna orodja omogočajo prevajanje neposredno v izvorni datoteki, zato se ohrani postavitev in se izognemo ročnemu prenašanju besedila."
+      "x": "Tehnična dokumentacija je pogosto v formatih InDesign, FrameMaker, AutoCAD ali XML/DITA. Sodobna orodja omogočajo prevajanje neposredno v izvorni datoteki, zato se ohrani postavitev in se izognemo ročnemu prenašanju besedila. Pri risbah prevedemo besedilo v oznakah in tabelah ter poskrbimo, da je vse čitljivo."
      },
      {
       "t": "p",
-      "x": "Imate tehnično dokumentacijo za prevod? Pošljite nam datoteke in pripravili vam bomo ponudbo z upoštevanim popustom za ponovitve."
+      "x": "Po prevodu opravimo kontrolo preloma: preverimo, ali besedilo ni predolgo, ali so slike in opombe na pravem mestu ter ali so simboli in enote pravilni."
+     },
+     {
+      "t": "h2",
+      "x": "Tipične napake brez doslednosti"
+     },
+     {
+      "t": "p",
+      "x": "Ob prevodu brez terminološke baze se isti izraz prevede na več načinov, različni prevajalci uporabljajo različne ustreznice, številke in enote se zapisujejo nedosledno. Pogosta težava so tudi izrazi, ki se v slovenščini rabijo na več načinov: izbrati je treba enega in ga uporabljati povsod."
+     },
+     {
+      "t": "p",
+      "x": "Rešitev je, da ob začetku sodelovanja pripravimo glosar in ga potrdimo, nato pa ga vzdržujemo ob vsakem novem projektu."
+     },
+     {
+      "t": "h2",
+      "x": "Kako izgleda dober glosar"
+     },
+     {
+      "t": "p",
+      "x": "Dober glosar vsebuje izvirni izraz, izbrani prevod, kratko definicijo, kontekst rabe in prepovedane ali odsvetovane ustreznice. Pri posameznih izrazih zapišemo tudi, ali se uporabi pri izdelku, v programski opremi ali v pravnem besedilu. Glosar se potrdi pri naročniku in postane obvezen za vse prevajalce."
+     },
+     {
+      "t": "p",
+      "x": "Pri večjih podjetjih je glosar povezan z nazivoslovjem, ki ga uporabljajo v konstrukciji, prodaji in servisu. Če se izrazi razlikujejo med oddelki, jih je treba uskladiti, preden se začne prevod."
+     },
+     {
+      "t": "h2",
+      "x": "Standard ISO 17100"
+     },
+     {
+      "t": "p",
+      "x": "Standard ISO 17100 določa zahteve za prevajalske storitve: kvalificiran prevajalec, pregled drugega strokovnjaka, preverjanje besedila in dokumentiran postopek. Za naročnika to pomeni, da je kakovost predvidljiva in preverljiva, ne odvisna od posameznika."
+     },
+     {
+      "t": "p",
+      "x": "Pri tehničnih besedilih dodamo še strokovni pregled s strani naročnikovega strokovnjaka, ki preveri vsebinsko pravilnost izrazov."
+     },
+     {
+      "t": "h2",
+      "x": "Posodobitve in vzdrževanje"
+     },
+     {
+      "t": "p",
+      "x": "Ob vsaki novi različici izdelka ali dokumenta se prevedejo samo spremembe, ostalo prevzame prevajalski spomin. To skrajša rok in zniža strošek, hkrati pa ohrani doslednost. Priporočamo, da spomin in glosar redno vzdržujemo ter popravke strank vnašamo vanju, tako da isti zapis ne ostane v obtoku."
+     },
+     {
+      "t": "h2",
+      "x": "Primer iz prakse"
+     },
+     {
+      "t": "p",
+      "x": "Pri prevodu servisnega priročnika za industrijski stroj se lahko zgodi, da en prevajalec izraz »bearing« prevede kot »ležaj«, drug pa kot »nosilec«. Terminološka baza tako razhajanje prepreči: priročnik ima isti izraz na vseh straneh in serviserji ne ugibajo, kateri del naj zamenjajo."
+     },
+     {
+      "t": "p",
+      "x": "Podobno je pri varnostnih listih: ime snovi, razred nevarnosti in ukrepi prve pomoči morajo biti natančni in enotni, sicer so lahko posledice resne."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Imate tehnično dokumentacijo za prevod? Pošljite nam datoteke in pripravili vam bomo ponudbo z upoštevanim popustom za ponovitve. Če imate obstoječe prevode ali slovar, jih priložite, da jih vključimo v prevajalski spomin."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kaj je prevajalski spomin?",
+        "a": [
+         "Zbirka že prevedenih stavkov, ki jo orodje uporabi pri ponovitvah. Zagotavlja doslednost in znižuje stroške."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali ostane glosar naš?",
+        "a": [
+         "Da. Terminološka baza in prevajalski spomin sta vaša last in ju lahko uporabite tudi drugje."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj pomeni pravilo štirih oči?",
+        "a": [
+         "Prevod opravi en strokovnjak, pregleda pa ga drugi, kar zahteva standard ISO 17100."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate neposredno v InDesign ali FrameMaker?",
+        "a": [
+         "Da. Prevajamo v izvorni datoteki ali prek izvoza in poskrbimo za prelom."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -43354,8 +43776,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Oglasni slogan, ki deluje v enem jeziku, v drugem pogosto nima smisla; transkreacija je ustvarjalni prevod, ki ohranja cilj in učinek sporočila.",
+       "Potrebujete jo pri sloganih in naslovih kampanj, imenih izdelkov za tuje trge, besedilih za družbena omrežja in oglase ter humornih ali kulturno specifičnih sporočilih.",
+       "Transkreator dobi kreativni brief in pripravi več različic, med katerimi naročnik izbere.",
+       "Prevod ohranja vsebino izvirnika, transkreacija ohranja učinek: besedilo se lahko popolnoma spremeni."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj prevod včasih ne zadošča"
+     },
+     {
       "t": "p",
-      "x": "Oglasni slogan, ki deluje v enem jeziku, v drugem pogosto nima smisla. Transkreacija je ustvarjalni prevod, ki ohranja cilj in učinek sporočila — tudi če besedilo popolnoma spremeni."
+      "x": "Oglasni slogan, ki deluje v enem jeziku, v drugem pogosto nima smisla. Besedne igre, rime, kulturne aluzije in humor se ne prenesejo dobesedno. Znani so primeri imen izdelkov, ki v tujem jeziku pomenijo nekaj neprimernega, in sloganov, ki so prevedeni dobesedno in zvenijo smešno ali žaljivo."
+     },
+     {
+      "t": "p",
+      "x": "Transkreacija je ustvarjalni prevod, ki ohranja cilj in učinek sporočila, tudi če besedilo popolnoma spremeni. Transkreator ni le prevajalec, ampak tudi kopirajter: piše tako, kot bi sporočilo nastalo v ciljnem jeziku."
      },
      {
       "t": "h2",
@@ -43365,11 +43805,17 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "oglaski slogani in naslovi kampanj,",
-       "imena izdelkov in storitev za tuje trge,",
-       "besedila za družbena omrežja in oglase,",
-       "humorna ali kulturno specifična sporočila."
+       "oglasni slogani in naslovi kampanj;",
+       "imena izdelkov in storitev za tuje trge;",
+       "besedila za družbena omrežja in oglase;",
+       "humorna ali kulturno specifična sporočila;",
+       "videi, radijski oglasi in zvočni posnetki;",
+       "predstavitve blagovne znamke in zgodbe podjetja."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Za tehnično besedilo ali navodila transkreacija ni potrebna: tam gre za natančnost, ne za ustvarjalnost. Pri sporočilih, ki naj čustveno nagovorijo bralca, je prav obratno."
      },
      {
       "t": "h2",
@@ -43377,7 +43823,15 @@
      },
      {
       "t": "p",
-      "x": "Transkreator dobi kreativni brief: kaj mora sporočilo doseči, kdo je ciljna skupina, kakšen ton želite. Nato ustvari več različic, ki jih naročnik oceni in izbere."
+      "x": "Transkreator dobi kreativni brief: kaj mora sporočilo doseči, kdo je ciljna skupina, kakšen ton želite, česa se izogibati. Pomembno je tudi, da vidi kontekst: sliko, video, mesto objave in morebitne omejitve. Nato ustvari več različic, ki jih naročnik oceni in izbere."
+     },
+     {
+      "t": "p",
+      "x": "Za vsako različico transkreator pripravi kratko razlago (angl. back-translation), ki v preprostem jeziku pove, kaj besedilo pomeni in zakaj je tako oblikovano. Tako lahko tudi naročnik, ki ciljnega jezika ne govori, presodi o ustreznosti."
+     },
+     {
+      "t": "p",
+      "x": "Po izbiri sledi dodelava, preverjanje s pravnikom, če sporočilo vsebuje obljube ali primerjave, in končna lektura."
      },
      {
       "t": "h2",
@@ -43385,7 +43839,120 @@
      },
      {
       "t": "p",
-      "x": "Prevod ohranja vsebino izvirnika. Transkreacija ohranja učinek — besedilo se lahko popolnoma spremeni, če je to potrebno za enak odziv publike."
+      "x": "Prevod ohranja vsebino izvirnika. Transkreacija ohranja učinek: besedilo se lahko popolnoma spremeni, če je to potrebno za enak odziv publike. Prevod meri zvestoba, transkreacijo pa učinkovitost: ali bralec začuti enako, kar je želel sporočiti izvirnik."
+     },
+     {
+      "t": "p",
+      "x": "Zato se tudi obračuna drugače. Prevod se običajno obračunava po besedi, transkreacija pa po uri ali po projektu, ker zahteva več ustvarjalnega dela in več različic."
+     },
+     {
+      "t": "h2",
+      "x": "Ime izdelka in blagovne znamke"
+     },
+     {
+      "t": "p",
+      "x": "Pri imenih izdelkov preverimo več stvari: pomen v ciljnem jeziku, izgovorjavo, asociacije, razpoložljivost imena (znamka, domena) in pravila ciljnega trga. Včasih je najbolje ime ohraniti, včasih ga prilagoditi ali izbrati novega. Preverjanje razpoložljivosti znamke opravi pravnik ali agencija za intelektualno lastnino."
+     },
+     {
+      "t": "h2",
+      "x": "Merjenje učinka"
+     },
+     {
+      "t": "p",
+      "x": "Pri večjih kampanjah je smiselno učinek preizkusiti: A/B testiranje oglasov, fokusne skupine ali pilotna kampanja. Rezultati so dragoceni za izbiro različice in za izboljšanje naslednjih sporočil. Transkreator sodeluje z marketinško ekipo in prilagaja besedilo glede na rezultate."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake"
+     },
+     {
+      "t": "p",
+      "x": "Najpogostejša napaka je naročilo običajnega prevoda tam, kjer je potrebna transkreacija: slogan je preveden dobesedno in izgubi učinek. Druga je pomanjkljiv brief: transkreator ne ve, komu je sporočilo namenjeno, kakšen je ton znamke in kaj je cilj kampanje. Tretja je omejitev števila znakov, ki je ne upošteva nobena različica."
+     },
+     {
+      "t": "p",
+      "x": "Pogosto je težava tudi v pričakovanjih: naročnik pričakuje, da bo besedilo podobno izvirniku, transkreator pa ga je moral spremeniti. Zato priložimo razlago, kaj in zakaj je spremenjeno."
+     },
+     {
+      "t": "h2",
+      "x": "Kulturne razlike"
+     },
+     {
+      "t": "p",
+      "x": "Kulture se razlikujejo po tem, kako neposredno oglašujejo, kako uporabljajo humor, kakšne primerjave so sprejemljive in kako ravnajo z občutljivimi temami. Slovenski bralec je običajno skeptičen do pretiranih obljub, nemški do neutemeljenih trditev, italijanski pa bolj dojemljiv za čustveno nagovarjanje. Transkreator pozna te razlike in jih upošteva pri oblikovanju sporočila."
+     },
+     {
+      "t": "p",
+      "x": "Pozornost zahtevajo tudi barve, simboli, prazniki in zgodovinski dogodki, ki jih sporočilo morda omenja ali na katere se nanaša."
+     },
+     {
+      "t": "h2",
+      "x": "Ton znamke in slogovni vodnik"
+     },
+     {
+      "t": "p",
+      "x": "Za stalne naročnike pripravimo slogovni vodnik znamke za posamezen jezik: kako se nagovarjamo (ti ali vi), kakšen je ton, katere izraze uporabljamo in katerih se izogibamo. Vodnik skrajša čas priprave in zagotavlja, da je znamka prepoznavna v vseh kampanjah in kanalih."
+     },
+     {
+      "t": "p",
+      "x": "Vodnik se dopolnjuje z vsakim projektom, tako da se tudi slog znamke dolgoročno krepi."
+     },
+     {
+      "t": "h2",
+      "x": "Za katere kampanje se izplača"
+     },
+     {
+      "t": "p",
+      "x": "Transkreacija je dražja od običajnega prevoda, zato se izplača tam, kjer ima sporočilo velik doseg ali vpliv: pri glavnih kampanjah, imenih izdelkov in sloganih, ki se uporabljajo več let. Za vsakdanja besedila, kot so opisi izdelkov ali novice, zadostuje kreativni prevod z manjšim številom različic."
+     },
+     {
+      "t": "p",
+      "x": "Pri novih trgih priporočamo, da transkreacijo opravite za ključna sporočila, ostalo pa prevedete in prilagodite po smernicah, ki so nastale med tem delom."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite izvirno sporočilo, brief, ciljne trge in jezike ter kanal objave. Dodajte morebitne slikovne ali video materiale. Pripravimo predlog in ponudbo z navedbo števila različic, ki jih boste prejeli."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kaj je transkreacija?",
+        "a": [
+         "Ustvarjalna prilagoditev sporočila ciljnemu trgu, ki ohrani cilj in učinek izvirnika, ne nujno njegovih besed."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Koliko različic dobim?",
+        "a": [
+         "Običajno dve do tri za vsako sporočilo, po dogovoru tudi več."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali razumem, kaj pomeni besedilo, če ne govorim jezika?",
+        "a": [
+         "Da. Za vsako različico dobite kratko razlago v slovenščini, kaj pomeni in zakaj je tako oblikovana."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali preverite ime izdelka?",
+        "a": [
+         "Preverimo pomen, izgovorjavo in asociacije; razpoložljivost znamke pa naj preveri strokovnjak za intelektualno lastnino."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
