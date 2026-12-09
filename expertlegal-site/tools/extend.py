@@ -8,8 +8,9 @@ P = 'data/pages.json'
 d = json.load(open(P))
 by = {p['path']: p for p in d}
 for f in sys.argv[1:]:
+    f_en = __import__('os').path.basename(f).startswith('en-')
     for a in runpy.run_path(f)['ARTICLES']:
-        p = by[a['path']]
+        p = by[(by[a['path']]['alt'] if f_en else a['path'])]
         blocks = p['sections'][0]['blocks']
         i = next(k for k, b in enumerate(blocks) if b['t'] == 'pager')
         new = [{'t': 'tldr', 'h': a['tldr_h'], 'items': a['tldr']}]

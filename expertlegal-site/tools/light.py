@@ -6,8 +6,9 @@ import json, sys, runpy
 P = 'data/pages.json'
 d = json.load(open(P)); by = {p['path']: p for p in d}
 for f in sys.argv[1:]:
+    f_en = __import__('os').path.basename(f).startswith('en-')
     for a in runpy.run_path(f)['LIGHT']:
-        p = by[a['path']]; bl = p['sections'][0]['blocks']
+        p = by[(by[a['path']]['alt'] if f_en else a['path'])]; bl = p['sections'][0]['blocks']
         if any(b['t'] == 'tldr' for b in bl): continue
         out = []; related = []
         for b in bl:
