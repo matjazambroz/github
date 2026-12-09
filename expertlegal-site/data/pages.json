@@ -816,6 +816,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation of user manuals, safety data sheets, technical specifications, CE declarations of conformity and product documentation.",
+       "We use your terminology databases and translation memories; work in InDesign, FrameMaker, XML and other formats.",
+       "Consistent terminology throughout all documentation; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "Technical texts require consistent terminology throughout the product documentation, from plans to user instructions. We use your terminology databases and translation memories, so terms do not change between versions or years."
      },
@@ -882,6 +891,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why consistency matters in engineering"
+     },
+     {
+      "t": "p",
+      "x": "Technical documentation often runs to hundreds of pages read by many people: developers, service engineers, users and supervisory bodies. If the same part is named differently in different places, errors arise in assembly, maintenance and safety."
+     },
+     {
+      "t": "p",
+      "x": "So in engineering it is not only the correctness of a single sentence that counts, but consistency across all the documentation and product versions. A terminology database and translation memory ensure that terms do not change between versions or years."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the source files (ideally in editable format), existing glossaries and target languages.",
+       "We review the material, identify repeated parts and prepare a quote.",
+       "A translator with technical knowledge translates the text in a translation tool with your terminology.",
+       "Revision by a second expert and a check of numbers, units and references to standards.",
+       "We return the translation in the original layout; DTP is added where needed."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Sending only PDFs when editable files exist: it lengthens the deadline and raises the cost.",
+       "Not sharing terminology the company already uses in other languages.",
+       "Starting translation before the documentation is complete.",
+       "Neglecting safety warnings and declarations of conformity required by law."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/localization/\">localisation</a>, <a href=\"/en/services/terminology-management/\">terminology management</a> and <a href=\"/en/services/machine-translation/\">machine translation with review</a> for large volumes of repetitive content."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for machine and equipment manufacturers, exporters, development departments, construction companies and suppliers."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Which formats do you work in?",
+        "a": [
+         "InDesign, FrameMaker, XML, Word and others, and we return the translation in the same layout as the original."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Can you use our terminology?",
+        "a": [
+         "Yes, we add it to the terminology database and translation memory, so it is applied in all projects."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate safety data sheets and CE declarations?",
+        "a": [
+         "Yes, also certificates, declarations of conformity and safety warnings."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Is machine translation of technical documentation sensible?",
+        "a": [
+         "For large volumes of repetitive text it can be, but always with translator review; for safety-critical texts we advise human translation."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the files or a description of the documentation."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Technical translation: why terminology consistency is decisive",
+        "p": "In technical documentation a single inconsistency in terminology can mean wrong assembly or a warranty dispute.",
+        "href": "/en/knowledge/technical-translation-why-terminology-consistency-is-decisive/",
+        "more": "Technical translation: why terminology consistency is decisive",
+        "meta": "Engineering and manufacturing"
+       },
+       {
+        "h": "CAT tools and translation memory: what they bring the client",
+        "p": "What CAT tools and translation memory are, how they work and what they mean for the client.",
+        "href": "/en/knowledge/cat-tools-and-translation-memory/",
+        "more": "CAT tools and translation memory: what they bring the client",
+        "meta": "Engineering and manufacturing"
+       },
+       {
+        "h": "DTP: a translation that looks like the original",
+        "p": "Catalogues, manuals and brochures need graphic processing after translation.",
+        "href": "/en/knowledge/dtp-a-translation-that-looks-like-the-original/",
+        "more": "DTP: a translation that looks like the original",
+        "meta": "Engineering and manufacturing"
+       }
+      ]
      }
     ]
    }
@@ -968,6 +1146,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation of directives, regulations, project applications, reports and official correspondence in line with official EU terminology (IATE, EUR-Lex).",
+       "Experience with European and national institutions and projects with demanding deadlines (Erasmus+, Horizon, cohesion).",
+       "References to acts are cited as published; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "For institutions, ministries and project offices we translate in line with official EU terminology (IATE, EUR-Lex) and the Slovenian translations of legal acts. References to directives and regulations must be cited as published."
      },
@@ -1034,6 +1221,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why terminology is prescribed in EU texts"
+     },
+     {
+      "t": "p",
+      "x": "In institutional texts there is no room for a \"better\" term: official translations of EU legal acts are already published and must be used consistently. The translator must therefore know IATE and EUR-Lex, the Slovenian translations of directives and regulations, and cite references correctly."
+     },
+     {
+      "t": "p",
+      "x": "Project applications and reports have rules too: the evaluator compares the application with the call criteria, so the wording must match the call documentation. Deadlines are tied to procedures and cannot be moved."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the call documentation, the draft or final text and the submission deadline.",
+       "We prepare a quote, appoint a project manager and translators by field.",
+       "The translator applies EU terminology and the call glossary; references are checked in official collections.",
+       "Revision by a second linguist and a check of formalities (numbering, tables, forms).",
+       "You receive the translated documentation before the deadline; corrections follow if the authority raises questions."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Translating references to EU acts literally instead of using the official titles.",
+       "Starting translation late before the call deadline.",
+       "Inconsistent terminology between parts of an application written by different authors.",
+       "Translating without following the call authority's instructions on format and length."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/tender-documentation-translation/\">tender documentation translation</a>, <a href=\"/en/services/translation-into-english-for-eu-tenders/\">translation of EU tender applications into English</a> and <a href=\"/en/services/certified-translation/\">certified translation</a> for certified annexes."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for ministries, agencies, municipalities, project offices, institutes and companies applying to public calls."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you use EU terminology?",
+        "a": [
+         "Yes, we use official terminology (IATE, EUR-Lex) and published Slovenian translations of legal acts."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate Erasmus+ and Horizon applications?",
+        "a": [
+         "Yes, applications, budgets, reports and contracts for European programmes, also into English."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What if my deadline is very short?",
+        "a": [
+         "Tell us the deadline when you enquire. Work can be split between translators, with terminology coordinated by a project manager."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you provide certified annexes?",
+        "a": [
+         "Yes, where needed we involve court interpreters for certified translations of annexes."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the documentation."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Translations for European institutions: tenders, projects and documentation",
+        "p": "Translations for European institutions and EU-funded projects: tender documents, project applications, terminology and quality assurance.",
+        "href": "/en/knowledge/translations-for-european-institutions/",
+        "more": "Translations for European institutions: tenders, projects and documentation",
+        "meta": "EU, public administration and projects"
+       },
+       {
+        "h": "Translating project applications for European programmes",
+        "p": "Translating and editing project applications for EU programmes: what we translate, the language of the evaluators and tender deadlines.",
+        "href": "/en/knowledge/translating-project-applications-for-eu-programmes/",
+        "more": "Translating project applications for European programmes",
+        "meta": "EU, public administration and projects"
+       },
+       {
+        "h": "Multilingual websites of public institutions",
+        "p": "Municipalities, museums, libraries and institutes: how to set up and maintain a multilingual website without high costs.",
+        "href": "/en/knowledge/multilingual-websites-of-public-institutions/",
+        "more": "Multilingual websites of public institutions",
+        "meta": "EU, public administration and projects"
+       }
+      ]
      }
     ]
    }
@@ -1120,6 +1476,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation of annual reports, financial statements, prospectuses, insurance terms, bank contracts and compliance documents.",
+       "Terminology of IFRS and Slovenian accounting standards and of supervisory institutions; closed, confidential project teams.",
+       "We adapt to your publication calendar; quote with price and deadline within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "We translate financial texts in line with the terminology of the IFRS and Slovenian Accounting Standards and the established terms of supervisory institutions. We know the difference between Slovenian and international practice in naming items."
      },
@@ -1186,6 +1551,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why financial translation does not tolerate mistakes"
+     },
+     {
+      "t": "p",
+      "x": "Financial texts contain numbers that readers treat as fact and terminology that is often named differently in Slovenian and international practice. An error in a balance-sheet item or a term in a prospectus can change the meaning of a report or a legal obligation."
+     },
+     {
+      "t": "p",
+      "x": "Deadlines are often fixed: stock-exchange announcements, reports for the auditor and notices to investors have a set date. So we plan work with your publication calendar and use the same team of translators year after year."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the report or documentation, planned publication dates and existing glossaries.",
+       "We prepare a quote and agree a calendar: drafts, corrections, final version.",
+       "A translator with financial knowledge translates the text using IFRS/Slovenian-standard terminology.",
+       "Revision and a check of numbers, tables and references to accounting standards.",
+       "Handover in the original format (Word, Excel, InDesign); terminology stays stored for the next period."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Sending the report at the last moment without a draft or agreement on changes.",
+       "Changing translators between years, so terms and format differ from last year's report.",
+       "Naming items inconsistently between text and tables.",
+       "Translating sensitive announcements in public web tools."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/annual-report-translation-into-english/\">annual report translation into English</a>, <a href=\"/en/services/translation/\">professional translation</a> and <a href=\"/en/services/terminology-management/\">terminology management</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for banks, insurers, asset managers, audit firms and companies publishing reports for investors."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Which standards do you apply to financial texts?",
+        "a": [
+         "The terminology of International Financial Reporting Standards (IFRS) and Slovenian accounting standards, and established terms of supervisory institutions."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Can the same translator do the report every year?",
+        "a": [
+         "Yes, we recommend it. The same translator and translation memory keep terminology and format consistent year after year."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you protect confidential financial data?",
+        "a": [
+         "We work in closed project teams, contributors sign a confidentiality statement, and data is processed in line with the GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate insurance terms and bank contracts too?",
+        "a": [
+         "Yes, also policies, claims, credit documentation, compliance policies and AML/KYC procedures."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the documentation or a description of your need."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Translating financial reports: international standards and local rules",
+        "p": "Translating financial reports: IFRS and SRS terminology, when you need a certified translation and confidentiality.",
+        "href": "/en/knowledge/translating-financial-reports-standards-and-local-rules/",
+        "more": "Translating financial reports: international standards and local rules",
+        "meta": "Finance, banking and insurance"
+       },
+       {
+        "h": "Translating compliance documentation",
+        "p": "Codes of conduct, anti-corruption policies and internal regulations must reach employees in their language.",
+        "href": "/en/knowledge/translating-compliance-documentation/",
+        "more": "Translating compliance documentation",
+        "meta": "Finance, banking and insurance"
+       },
+       {
+        "h": "Translating tax documentation and transfer pricing",
+        "p": "Transfer pricing documentation and tax reports require precise translations that comply with the requirements of tax authorities.",
+        "href": "/en/knowledge/translating-tax-documentation-and-transfer-pricing/",
+        "more": "Translating tax documentation and transfer pricing",
+        "meta": "Finance, banking and insurance"
+       }
+      ]
      }
     ]
    }
@@ -1272,6 +1806,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Localisation of user interfaces, apps, documentation, APIs, knowledge bases and web shops in JSON, XLIFF, PO and RESX formats.",
+       "We respect length limits, variables and plural forms; the translation is checked in the working interface.",
+       "Consistent terminology across the app, help and marketing; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "With software we translate in code formats (JSON, XLIFF, PO, RESX) and respect length limits, variables and plural forms. We also check the translation in the working interface, not just in a table."
      },
@@ -1338,6 +1881,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why IT translation is not just translating strings"
+     },
+     {
+      "t": "p",
+      "x": "Text in software is part of the product: buttons, error messages and forms must be short, consistent and correctly tied to variables. A translation that is too long or breaks the interface confuses the user or simply does not work."
+     },
+     {
+      "t": "p",
+      "x": "Besides language, formats of dates, currencies, units and addresses, plural forms and word order built by code must be adapted. So the translator works with context (screenshots, a working interface), not just a table of strings."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the source files (JSON, XLIFF, PO, RESX or other), context and target languages.",
+       "We prepare a term list and style guide (tone of address, abbreviations, prohibited terms).",
+       "The translator translates strings with protected variables and tags.",
+       "We check the translation in a working or test interface: lengths, line breaks, characters, sorting.",
+       "Files go back into your development process; for new versions only new or changed text is translated."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Sending strings without context, so the translator guesses the meaning (e.g. \"Post\" as noun or verb).",
+       "Building sentences from several strings, which does not work in other languages.",
+       "Ignoring text expansion: Slovenian and German are often longer than English.",
+       "Separate terminology in the app, help and marketing."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/localization/\">localisation</a>, <a href=\"/en/services/terminology-management/\">terminology management</a> and <a href=\"/en/services/seo-content-optimization/\">SEO content optimisation</a> for web shops."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for software developers, SaaS companies, web shops and agencies launching products on foreign markets."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Which formats do you localise?",
+        "a": [
+         "JSON, XLIFF, PO, RESX, XML, HTML and others; files come back in the same form so you can use them straight away."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you test the localised version?",
+        "a": [
+         "Yes, we check the translation in a working or test interface to catch truncated text, line breaks and wrong characters."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you handle new versions of an app?",
+        "a": [
+         "With a translation memory we translate only new or changed text; the rest carries over from earlier versions."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate documentation and APIs too?",
+        "a": [
+         "Yes, user and developer documentation, API documentation, knowledge bases and support materials."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the files or a description of the product."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Software localization: more than translating texts",
+        "p": "Localization means adapting an application to the language, culture and technical specifics of a market, from date formats to the length of text on buttons.",
+        "href": "/en/knowledge/software-localization-more-than-translating-texts/",
+        "more": "Software localization: more than translating texts",
+        "meta": "IT, software and localization"
+       },
+       {
+        "h": "Translating cybersecurity content",
+        "p": "Security policies, incident response plans and training: translations where ambiguity means a vulnerability.",
+        "href": "/en/knowledge/translating-cybersecurity-content/",
+        "more": "Translating cybersecurity content",
+        "meta": "IT, software and localization"
+       },
+       {
+        "h": "Localizing video content: subtitles and dubbing",
+        "p": "Training videos, presentations and ads reach more viewers with subtitles or dubbing in the target language.",
+        "href": "/en/knowledge/localizing-video-content-subtitles-and-dubbing/",
+        "more": "Localizing video content: subtitles and dubbing",
+        "meta": "IT, software and localization"
+       }
+      ]
      }
     ]
    }
@@ -1424,6 +2136,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation of contracts, court documents, articles of association, general terms and official deeds by translators who know the legal system of the source and target country.",
+       "For official procedures we prepare a certified translation by a court interpreter (stamp, signature, statement).",
+       "Process to ISO 17100 with revision by a second linguist; quote with price and deadline within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "Legal texts are translated by translators who know the legal system of the original and of the target country. The Slovenian \"odškodninska odgovornost\" and the English \"liability\" are not simple equivalents; the translation has to say the same thing in front of a court or a notary too."
      },
@@ -1490,6 +2211,168 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why legal translation is a special requirement"
+     },
+     {
+      "t": "p",
+      "x": "Legal concepts belong to a system: terms from two legal orders rarely overlap completely, so a literal translation often does not say the same thing. The translator must know both systems and choose an equivalent that a judge, notary or contract partner will understand. Where there is none, the concept is explained or left in the original with a note."
+     },
+     {
+      "t": "p",
+      "x": "A legal text is also evidence, and the consequences of an error appear later: in a dispute, enforcement or audit. So for contracts and court documents revision by a second translator is a mandatory part of the process, not an extra."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the document and state the purpose: information, submission to an authority or contractual basis.",
+       "Within one working day you receive a quote with price and deadline; for official documents we advise whether certification is needed.",
+       "A translator with legal knowledge translates the text and applies consistent terminology (contract glossary, legal acts).",
+       "A second linguist checks the translation against the original, followed by a check of numbers, names and article references.",
+       "For official purposes a court interpreter certifies the translation; you collect it in person or receive it by post."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Ordering a contract translation without deciding which language version prevails if the texts differ.",
+       "Sending low-quality scans where signatures, stamps and small print are illegible.",
+       "Ignoring the authority's requirement: some accept only a certified translation, not an ordinary one.",
+       "Using a free machine tool for contracts, which endangers confidentiality and accuracy."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "For official documents see <a href=\"/en/services/certified-translation/\">certified translation</a>, for large legal collections <a href=\"/en/services/terminology-management/\">terminology management</a>, and for English <a href=\"/en/services/legal-translation-into-english/\">legal translation into English</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for law firms, companies, notaries, public institutions and individuals who need contracts, deeds or court documents in another language."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "When do I need a certified translation?",
+        "a": [
+         "When a state body, court, administrative unit, foreign institution or tender authority requires it. For internal use and information certification is normally unnecessary; always check the requirement with the authority."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate contracts I am going to sign?",
+        "a": [
+         "Yes, but for contracts with legal consequences we also advise a legal review of the translation by your lawyer. We provide linguistic and terminological accuracy."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How do you ensure the confidentiality of legal documents?",
+        "a": [
+         "All contributors sign a confidentiality statement, personal data is processed in line with the GDPR, and we do not use public machine tools without your permission."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Who translates legal texts?",
+        "a": [
+         "Translators with legal knowledge and experience with legal texts, and for certified translations court interpreters appointed for the language in question."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How much does a contract translation cost?",
+        "a": [
+         "The price depends on volume, language pair and deadline. We send a quote with price and deadline within one working day."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Certified translation: what it is, which documents need it and when",
+        "p": "What a certified (court) translation is, which official documents need one (personal, study, court, business), what the interpreter confirms, how to order.",
+        "href": "/en/knowledge/what-is-a-certified-translation-and-when-do-you-need-it/",
+        "more": "Certified translation: what it is, which documents need it and when",
+        "meta": "Law and official documents"
+       },
+       {
+        "h": "Certified translation for use abroad: apostille, binding and preparation",
+        "p": "How to prepare a certified translation for use abroad: recipient requirements, apostille and legalisation, binding, original or scan, e-translations.",
+        "href": "/en/knowledge/a-certified-translation-for-use-abroad-what-to-check/",
+        "more": "Certified translation for use abroad: apostille, binding and preparation",
+        "meta": "Law and official documents"
+       }
+      ]
      }
     ]
    }
@@ -1576,6 +2459,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation and transcreation of websites, catalogues, campaigns, tourist guides and exhibition texts that keep tone and effect.",
+       "We account for cultural differences and the search habits of the target market, so texts are also visible in search engines.",
+       "Native speakers of the target language; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "We carry marketing texts across by adapting the message (transcreation): we keep the intent, tone and effect, but not the literal sentence structure. A slogan that works in Slovenian often has to be written anew in German."
      },
@@ -1642,6 +2534,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why literal translation is not enough for marketing"
+     },
+     {
+      "t": "p",
+      "x": "A marketing text must persuade, not just inform. Humour, rhyme, association and tone are usually lost or change meaning in literal translation. So we often write slogans and campaigns anew (transcreation) while keeping the intent and effect."
+     },
+     {
+      "t": "p",
+      "x": "Tourism and culture add another point: a visitor from abroad lacks the context. A name, historical fact or local dish needs an explanation that must not sound like a textbook footnote. A good translation preserves the identity of the institution while guiding the reader."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send a brief (for whom, where, with what goal), the texts and brand guidelines.",
+       "We propose an approach: translation, transcreation or writing anew.",
+       "A native speaker of the target language who knows the field prepares the text (several variants if needed).",
+       "Checks: cultural review, names and slogans, SEO terms for the target market.",
+       "Handover in publishable form (Word, InDesign, HTML) and consistent terminology for later campaigns."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Literal translation of slogans and product names without a cultural check.",
+       "Translating a website without adapting keywords to how people search in the target market.",
+       "Inconsistent brand tone across languages.",
+       "Ordering late, leaving no time for variants and corrections."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/creative-translation/\">creative translation</a>, <a href=\"/en/services/seo-content-optimization/\">SEO content optimisation</a>, <a href=\"/en/services/localization/\">localisation</a> and <a href=\"/en/services/translation-into-english-for-tourism-and-culture/\">English for tourism and culture</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for marketing and advertising agencies, tourism providers, museums, galleries and cultural organisations."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is transcreation?",
+        "a": [
+         "Adapting a message to the target market: it keeps the intent, tone and effect, not the literal sentence structure."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate exhibition texts and guides?",
+        "a": [
+         "Yes, museum texts, exhibition catalogues, tourist guides, accommodation descriptions and menus."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you prepare SEO texts in foreign languages?",
+        "a": [
+         "Yes, texts are adapted to the search habits of the target market; we do not translate keywords literally."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Can I receive several slogan variants?",
+        "a": [
+         "Yes, by agreement the creative translator prepares several variants with a rationale."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the text or brief."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Translating a website: why SEO matters already in translation",
+        "p": "A literal translation of a website is not enough: the keywords by which customers search differ between languages.",
+        "href": "/en/knowledge/translating-a-website-why-seo-matters-already-in-translation/",
+        "more": "Translating a website: why SEO matters already in translation",
+        "meta": "Marketing, tourism and culture"
+       },
+       {
+        "h": "Translating tourism content: a destination in a foreign language",
+        "p": "Translating tourism content: what we translate, cultural adaptation and multilingual SEO.",
+        "href": "/en/knowledge/translating-tourism-content/",
+        "more": "Translating tourism content: a destination in a foreign language",
+        "meta": "Marketing, tourism and culture"
+       },
+       {
+        "h": "A brand on a foreign market: the language check",
+        "p": "Language check of a brand before entering a foreign market: name, slogan, tone and cultural suitability.",
+        "href": "/en/knowledge/brand-on-a-foreign-market-language-check/",
+        "more": "A brand on a foreign market: the language check",
+        "meta": "Marketing, tourism and culture"
+       }
+      ]
      }
     ]
    }
@@ -1728,6 +2789,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation of medicine package leaflets, clinical study protocols, medical device instructions and medical reports by translators with a medical or pharmaceutical background.",
+       "We use EMA terminology and the requirements of regulatory bodies; back translation where needed.",
+       "Process to ISO 17100 and confidential handling; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "We translate medical and pharmaceutical texts with translators who have a medical or pharmaceutical education and who master Latin terminology, official EMA terms and the requirements of regulatory bodies."
      },
@@ -1794,6 +2864,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why medical translation is different"
+     },
+     {
+      "t": "p",
+      "x": "In healthcare, language is part of safety: a wrong dose, contraindication or unit of measure can harm a patient. So the translation is done by an expert who knows the field and the Latin terminology, not a general translator."
+     },
+     {
+      "t": "p",
+      "x": "Documentation often follows prescribed forms and procedures (SmPC, PIL, MDR, clinical studies). The translation must keep the structure, standard sentences and terminology that the regulator expects, yet remain understandable to the patient or doctor it is aimed at."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the document, purpose (regulatory submission, patient, doctor) and target country.",
+       "We prepare a quote and propose suitable translators and any back translation.",
+       "A translator who knows the field translates the text using EMA terminology and your glossaries.",
+       "A second expert revises; for study documentation a review per the prescribed procedure follows.",
+       "You receive the translation in the original format; the terminology is stored for later projects."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Using a machine translator for medicine leaflets or device instructions.",
+       "Sending versions of a document that are still changing; every change causes a new translation and errors.",
+       "Ignoring existing terminology already approved by the regulator.",
+       "Too little time for revision and checks on submission documents."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See also <a href=\"/en/services/translation/\">professional translation</a>, <a href=\"/en/services/terminology-management/\">terminology management</a> and <a href=\"/en/services/proofreading/\">proofreading</a> for patient texts."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for pharmaceutical companies, medical device manufacturers, research institutions, hospitals and clinical centres."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Who translates medical texts?",
+        "a": [
+         "Translators with a medical or pharmaceutical education or many years' experience of the field, who know the terminology and regulatory requirements."
+        ],
+        "ul": []
+       },
+       {
+        "q": "What is back translation?",
+        "a": [
+         "An independent translator translates the translated text back into the source language so you can check that the meaning matches. It is used for patient documents and clinical studies."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate medicine leaflets and device instructions?",
+        "a": [
+         "Yes, including summaries of product characteristics (SmPC), patient leaflets (PIL) and medical device instructions, in line with regulatory requirements."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Are health data protected?",
+        "a": [
+         "Yes. Contributors sign a confidentiality statement, and personal and health data are processed in line with the GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the text or a description of the documentation."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Translating medical documentation: what the MDR requires",
+        "p": "What the MDR requires when translating medical device documentation and instructions for use: which documents, terminology and updates.",
+        "href": "/en/knowledge/translating-medical-documentation-what-the-mdr-requires/",
+        "more": "Translating medical documentation: what the MDR requires",
+        "meta": "Medicine and pharma"
+       },
+       {
+        "h": "Translating pharmacovigilance reports",
+        "p": "Adverse reaction reports and periodic safety reports require precise translation within strict deadlines.",
+        "href": "/en/knowledge/translating-pharmacovigilance-reports/",
+        "more": "Translating pharmacovigilance reports",
+        "meta": "Medicine and pharma"
+       },
+       {
+        "h": "The specifics of Slovenian medical terminology",
+        "p": "Latin, Slovenisation and established terms: why medical terminology in Slovenian is a special challenge.",
+        "href": "/en/knowledge/the-specifics-of-slovenian-medical-terminology/",
+        "more": "The specifics of Slovenian medical terminology",
+        "meta": "Medicine and pharma"
+       }
+      ]
      }
     ]
    }
@@ -1880,6 +3119,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "In short",
+      "items": [
+       "Translation and language editing of articles, dissertations, research applications, textbooks and educational materials according to journal guidelines and citation styles (APA, Chicago, Vancouver).",
+       "For articles intended for publication, native-speaker editing where needed.",
+       "Terminological consistency across a whole teaching set or study; quote within one working day."
+      ]
+     },
+     {
       "t": "p",
       "x": "We translate and edit scientific and academic texts in line with journal guidelines and citation styles (APA, Chicago, Vancouver). For articles intended for publication we often also provide proofreading by a native speaker."
      },
@@ -1946,6 +3194,175 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Why language is a common reason for rejection"
+     },
+     {
+      "t": "p",
+      "x": "Reviewers and editors often reject an article because of its language, even when the research is good. The text must follow the style of the discipline, correct use of tenses, clear structure (IMRaD) and the terminology of the target journal. A literal translation from Slovenian rarely meets these requirements."
+     },
+     {
+      "t": "p",
+      "x": "Educational materials have a different requirement: comprehensibility for the target age group and consistent terms across the textbook, workbook and curriculum. Terminology in science cannot be guessed; the translator must know it or check it with an expert."
+     },
+     {
+      "t": "h2",
+      "x": "How translation works in this field"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "You send the text, the journal or call guidelines and the target audience.",
+       "We prepare a quote and assign a translator from the field.",
+       "The translator translates the text and respects citation style, labels and abbreviations.",
+       "Native-speaker editing and revision; terminology agreed with the author where needed.",
+       "Handover in submission-ready form; corrections after peer review by agreement."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Common mistakes when ordering"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Translating without reading the journal's guidelines on length, style and citation.",
+       "Leaving translation to a general tool that changes technical terms.",
+       "Inconsistent terms between parts of a dissertation or textbook.",
+       "Ordering too late before the article or application deadline."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Related services"
+     },
+     {
+      "t": "p",
+      "x": "See <a href=\"/en/services/scientific-translation-into-english/\">scientific translation into English</a>, <a href=\"/en/services/proofreading/\">proofreading</a> and <a href=\"/en/services/terminology-management/\">terminology management</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Who we work for in this field"
+     },
+     {
+      "t": "p",
+      "x": "We work for universities, institutes, researchers, publishers, schools and educational organisations."
+     },
+     {
+      "t": "h2",
+      "x": "Quality, confidentiality and deadlines"
+     },
+     {
+      "t": "p",
+      "x": "Amidas has operated since 1991 to ISO 9001 and ISO 17100. More than 300 experts for more than 60 languages take part in projects, and every translation is reviewed by a second linguist. All contributors sign a confidentiality statement, and personal data is processed in line with the GDPR. We send a quote with price and deadline within one working day."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Frequently asked questions"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Do you translate scientific articles for international journals?",
+        "a": [
+         "Yes, articles, abstracts and research project applications, following journal guidelines and citation styles."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Who translates the text?",
+        "a": [
+         "Translators who know the scientific field; for publication a native-speaker edit follows where needed."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you translate textbooks and e-learning materials too?",
+        "a": [
+         "Yes, textbooks, workbooks, curricula, accreditation documentation and survey questionnaires."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Do you help with corrections after peer review?",
+        "a": [
+         "Yes, by agreement we translate or edit the corrections that reviewers request."
+        ],
+        "ul": []
+       },
+       {
+        "q": "How quickly do I get a quote?",
+        "a": [
+         "Within one working day of receiving the text."
+        ],
+        "ul": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Expert articles in this field"
+     },
+     {
+      "t": "p",
+      "x": "Practical advice and explanations our clients often need."
+     },
+     {
+      "t": "link",
+      "x": "All articles",
+      "href": "/en/knowledge/"
+     },
+     {
+      "t": "linkcards",
+      "items": [
+       {
+        "h": "Translating scientific articles for international journals",
+        "p": "Language requirements of international journals, abstract and keywords, typical pitfalls and how cooperation with the translator works.",
+        "href": "/en/knowledge/translating-scientific-articles-for-international-journals/",
+        "more": "Translating scientific articles for international journals",
+        "meta": "Science and education"
+       },
+       {
+        "h": "How universities and institutes organise translation",
+        "p": "Typical translation needs of universities and institutes, a framework agreement and document security.",
+        "href": "/en/knowledge/how-universities-and-institutes-organise-translation/",
+        "more": "How universities and institutes organise translation",
+        "meta": "Science and education"
+       },
+       {
+        "h": "Research questionnaires: why translation is not enough",
+        "p": "International research requires culturally and linguistically adapted questionnaires.",
+        "href": "/en/knowledge/research-questionnaires-why-translation-is-not-enough/",
+        "more": "Research questionnaires: why translation is not enough",
+        "meta": "Science and education"
+       }
+      ]
      }
     ]
    }
@@ -28765,6 +30182,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod direktiv, uredb, projektnih prijav, poročil in uradnih dopisov skladno z uradno terminologijo EU (IATE, EUR-Lex).",
+       "Izkušnje z evropskimi in nacionalnimi institucijami ter projekti z zahtevnimi roki (Erasmus+, Horizon, kohezija).",
+       "Sklici na akte so citirani, kot so objavljeni; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Za institucije, ministrstva in projektne pisarne prevajamo skladno z uradno terminologijo EU (IATE, EUR-Lex) in slovenskimi prevodi pravnih aktov. Sklici na direktive in uredbe morajo biti citirani tako, kot so objavljeni."
      },
@@ -28831,6 +30257,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj je pri EU besedilih terminologija predpisana"
+     },
+     {
+      "t": "p",
+      "x": "Pri besedilih institucij ni prostora za »boljši« izraz: uradni prevodi pravnih aktov EU so že objavljeni in jih je treba uporabiti dosledno. Prevajalec mora zato poznati baze IATE in EUR-Lex ter slovenske prevode direktiv in uredb ter pravilno citirati sklice."
+     },
+     {
+      "t": "p",
+      "x": "Projektne prijave in poročila imajo prav tako pravila: ocenjevalec primerja prijavo z merili razpisa, zato mora biti izrazje skladno z razpisno dokumentacijo. Roki so vezani na postopke in jih ni mogoče premakniti."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete dokumentacijo razpisa, osnutek ali končno besedilo in rok oddaje.",
+       "Pripravimo ponudbo, imenujemo vodjo projekta in prevajalce po področjih.",
+       "Prevajalec uporabi terminologijo EU in glosar razpisa; sklice preveri v uradnih zbirkah.",
+       "Revizija drugega jezikoslovca in preverba formalnosti (številčenje, tabele, obrazci).",
+       "Prevedeno dokumentacijo prejmete pred rokom; po potrebi sledijo še popravki po vprašanjih naročnika."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Dobeseden prevod sklicev na akte EU namesto uradnih naslovov.",
+       "Pozen začetek prevajanja pred rokom razpisa.",
+       "Neskladna terminologija med deli prijave, ki jih pišejo različni avtorji.",
+       "Prevod brez upoštevanja navodil razpisnega organa o obliki in omejitvi dolžine."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/prevajanje-razpisne-dokumentacije/\">prevajanje razpisne dokumentacije</a>, <a href=\"/storitve/prevajanje-v-anglescino-eu-razpisi/\">prevajanje prijav na EU razpise v angleščino</a> in <a href=\"/storitve/sodni-prevodi/\">sodne prevode</a> za overjene priloge."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za ministrstva, agencije, občine, projektne pisarne, zavode in podjetja, ki se prijavljajo na javne razpise."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali uporabljate terminologijo EU?",
+        "a": [
+         "Da, uporabljamo uradno terminologijo (IATE, EUR-Lex) in objavljene slovenske prevode pravnih aktov."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi projektne prijave za Erasmus+ in Horizon?",
+        "a": [
+         "Da, prijave, proračune, poročila in pogodbe za evropske programe, tudi v angleščino."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj če imam zelo kratek rok?",
+        "a": [
+         "Povejte nam rok ob povpraševanju. Delo lahko razdelimo med prevajalce, terminologijo usklajuje vodja projekta."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali zagotovite overjene priloge?",
+        "a": [
+         "Da, po potrebi vključimo sodne tolmače za overjene prevode prilog."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu dokumentacije."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -28967,6 +30516,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod letnih poročil, računovodskih izkazov, prospektov, zavarovalnih pogojev, bančnih pogodb in dokumentov skladnosti (compliance).",
+       "Terminologija standardov IFRS in SRS ter nadzornih institucij; zaprte, zaupne projektne skupine.",
+       "Prilagodimo se koledarju objav; ponudba s ceno in rokom v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Finančna besedila prevajamo skladno s terminologijo standardov IFRS in SRS ter z ustaljenimi izrazi nadzornih institucij. Poznamo razliko med slovensko in mednarodno prakso poimenovanja postavk."
      },
@@ -29037,6 +30595,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj finančni prevod ne prenese napak"
+     },
+     {
+      "t": "p",
+      "x": "Finančna besedila vsebujejo številke, ki jih bralec razume kot dejstva, in terminologijo, ki je v slovenski in mednarodni praksi pogosto poimenovana drugače. Napaka v postavki bilance ali izrazu v prospektu lahko spremeni pomen poročila ali pravne obveznosti."
+     },
+     {
+      "t": "p",
+      "x": "Roki so pogosto neprilagodljivi: objave za borzo, poročila za revizorja in obvestila vlagateljem imajo določen datum. Zato delo načrtujemo skupaj z vašim koledarjem objav in uporabljamo isto skupino prevajalcev iz leta v leto."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete poročilo ali dokumentacijo, predvidene datume objave in obstoječe glosarje.",
+       "Pripravimo ponudbo in dogovorimo koledar: osnutki, popravki, končna različica.",
+       "Prevajalec s finančnim znanjem prevede besedilo z uporabo terminologije IFRS/SRS.",
+       "Revizija in preverba številk, tabel in sklicev na računovodske standarde.",
+       "Predaja v obliki izvirnika (Word, Excel, InDesign); terminologija ostane shranjena za naslednje obdobje."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošiljanje poročila v zadnjem trenutku brez osnutka in dogovora o spremembah.",
+       "Menjava prevajalcev med leti, zaradi česar se izrazi in oblika razlikujejo od lanskega poročila.",
+       "Nedosledno poimenovanje postavk med besedilom in tabelami.",
+       "Prevajanje občutljivih objav v javnih spletnih orodjih."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/prevajanje-letnih-porocil-v-anglescino/\">prevajanje letnih poročil v angleščino</a>, <a href=\"/storitve/prevajanje/\">strokovno prevajanje</a> in <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za banke, zavarovalnice, družbe za upravljanje, revizijske hiše in podjetja, ki objavljajo poročila za vlagatelje."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Katere standarde upoštevate pri finančnih besedilih?",
+        "a": [
+         "Terminologijo mednarodnih standardov računovodskega poročanja (IFRS) in slovenskih računovodskih standardov (SRS) ter ustaljene izraze nadzornih institucij."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko poročilo prevaja isti prevajalec vsako leto?",
+        "a": [
+         "Da, to priporočamo. Isti prevajalec in prevajalski pomnilnik zagotavljata dosledno terminologijo in obliko iz leta v leto."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako zaščitite zaupne finančne podatke?",
+        "a": [
+         "Delamo v zaprtih projektnih skupinah, sodelavci podpišejo izjavo o zaupnosti, podatke obdelujemo skladno z GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi zavarovalne pogoje in bančne pogodbe?",
+        "a": [
+         "Da, tudi police, odškodninske zahtevke, kreditno dokumentacijo, politike skladnosti in postopke AML/KYC."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu dokumentacije ali opisa potrebe."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -29205,6 +30886,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Lokalizacija uporabniških vmesnikov, aplikacij, dokumentacije, API-jev, baz znanja in spletnih trgovin v formatih JSON, XLIFF, PO in RESX.",
+       "Upoštevamo omejitve dolžine, spremenljivke in množinske oblike; prevod preverimo v delujočem vmesniku.",
+       "Dosledna terminologija med aplikacijo, pomočjo in trženjem; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Pri programski opremi prevajamo v kodnih formatih (JSON, XLIFF, PO, RESX) in upoštevamo omejitve dolžine, spremenljivke ter množinske oblike. Prevod preverimo tudi v delujočem vmesniku, ne le v tabeli."
      },
@@ -29271,6 +30961,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj IT prevod ni samo prevod nizov"
+     },
+     {
+      "t": "p",
+      "x": "Besedilo v programski opremi je del izdelka: gumbi, sporočila o napakah in obrazci morajo biti kratki, dosledni in pravilno povezani s spremenljivkami. Prevod, ki je preddolg ali prelomi vmesnik, uporabnika zmede ali preprosto ne deluje."
+     },
+     {
+      "t": "p",
+      "x": "Poleg jezika je treba prilagoditi zapise datumov, valut, enot in naslovov, množinske oblike in vrstni red besed, ki ga gradi koda. Zato prevajalec dela s kontekstom (posnetki zaslona, delujoč vmesnik), ne le s tabelo nizov."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete izvorne datoteke (JSON, XLIFF, PO, RESX ali drugo), kontekst in ciljne jezike.",
+       "Pripravimo terminološki seznam in slogovna navodila (ton nagovora, kratice, prepovedani izrazi).",
+       "Prevajalec prevede nize z zaščitenimi spremenljivkami in oznakami.",
+       "Preverimo prevod v delujočem ali testnem vmesniku: dolžine, prelomi, znaki, razvrščanje.",
+       "Datoteke vrnemo v razvojni proces; ob novih različicah prevajamo samo novo ali spremenjeno besedilo."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošiljanje nizov brez konteksta, zaradi česar prevajalec ugiba pomen (npr. »Post« kot samostalnik ali glagol).",
+       "Sestavljanje stavkov iz več nizov, kar v drugih jezikih ne deluje.",
+       "Neupoštevanje podaljšanja besedila: slovenščina in nemščina sta pogosto daljši od angleščine.",
+       "Ločena terminologija v aplikaciji, pomoči in marketingu."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/lokalizacija/\">lokalizacijo</a>, <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a> in <a href=\"/storitve/seo-optimizacija-vsebin/\">SEO optimizacijo vsebin</a> za spletne trgovine."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za razvijalce programske opreme, SaaS podjetja, spletne trgovine in agencije, ki izdelke lansirajo na tujih trgih."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "V katerih formatih lokalizirate?",
+        "a": [
+         "V JSON, XLIFF, PO, RESX, XML, HTML in drugih; datoteke vrnemo v isti obliki, da jih lahko takoj uporabite."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali testirate lokalizirano različico?",
+        "a": [
+         "Da, prevod preverimo v delujočem ali testnem vmesniku, da odkrijemo odrezana besedila, prelome in napačne znake."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako obravnavate nove različice aplikacije?",
+        "a": [
+         "Z prevajalskim pomnilnikom prevajamo samo novo ali spremenjeno besedilo, ostalo se prenese iz prejšnjih različic."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi dokumentacijo in API?",
+        "a": [
+         "Da, uporabniško in razvijalsko dokumentacijo, API-dokumentacijo, baze znanja in gradiva za podporo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu datotek ali opisa izdelka."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -29407,6 +31220,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod in transkreacija spletnih strani, katalogov, kampanj, turističnih vodnikov in razstavnih besedil, ki ohranijo ton in učinek.",
+       "Upoštevamo kulturne razlike in iskalne navade ciljnega trga, zato so besedila tudi vidna v iskalnikih.",
+       "Domači govorci ciljnega jezika; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Trženjska besedila prenašamo s prilagoditvijo sporočila (transkreacija): ohranimo namen, ton in učinek, ne pa dobesedne strukture stavkov. Slogan, ki v slovenščini deluje, je v nemščini pogosto treba napisati na novo."
      },
@@ -29473,6 +31295,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj dobeseden prevod marketingu ne zadošča"
+     },
+     {
+      "t": "p",
+      "x": "Trženjsko besedilo mora prepričati, ne le obvestiti. Humor, rima, asociacija in ton se v dobesednem prevodu običajno izgubijo ali spremenijo pomen. Zato slogane in kampanje pogosto napišemo na novo (transkreacija), medtem ko ohranimo namen in učinek."
+     },
+     {
+      "t": "p",
+      "x": "Pri turizmu in kulturi je pomembna še ena stvar: obiskovalec iz tujine ne pozna konteksta. Naziv, zgodovinski podatek ali lokalna jed potrebuje pojasnilo, ki ne sme zveneti kot opomba v učbeniku. Dober prevod ohrani identiteto ustanove, hkrati pa bralca vodi."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete povzetek (komu, kje, s kakšnim ciljem), besedila in smernice blagovne znamke.",
+       "Predlagamo pristop: prevod, transkreacija ali besedilo na novo.",
+       "Domači govorec ciljnega jezika, ki pozna področje, pripravi besedilo (po potrebi več variant).",
+       "Preverjanje: kulturni pregled, imena in slogani, SEO-izrazi za ciljni trg.",
+       "Predaja v obliki za objavo (Word, InDesign, HTML) in dosledna terminologija za naslednje kampanje."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Dobeseden prevod sloganov in imen izdelkov brez kulturnega preverjanja.",
+       "Prevod spletne strani brez prilagoditve ključnih besed iskanju na ciljnem trgu.",
+       "Neenoten ton blagovne znamke v različnih jezikih.",
+       "Pozno naročilo, zaradi česar ni časa za variante in popravke."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/kreativni-prevod/\">kreativne prevode</a>, <a href=\"/storitve/seo-optimizacija-vsebin/\">SEO optimizacijo vsebin</a>, <a href=\"/storitve/lokalizacija/\">lokalizacijo</a> in <a href=\"/storitve/prevajanje-v-anglescino-turizem-in-kultura/\">angleščino za turizem in kulturo</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za marketinške in oglaševalske agencije, turistične ponudnike, muzeje, galerije in kulturne organizacije."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kaj je transkreacija?",
+        "a": [
+         "Prilagoditev sporočila ciljnemu trgu: ohrani namen, ton in učinek, ne pa dobesedne strukture stavkov."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi razstavna besedila in vodnike?",
+        "a": [
+         "Da, muzejska besedila, kataloge razstav, turistične vodnike, opise nastanitev in jedilnike."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali pripravite SEO-besedila v tujih jezikih?",
+        "a": [
+         "Da, besedila prilagodimo iskalnim navadam ciljnega trga, ne prevajamo ključnih besed dobesedno."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko prejmem več variant sloganov?",
+        "a": [
+         "Da, kreativni prevajalec po dogovoru pripravi več variant z utemeljitvijo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu besedila ali povzetka."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -29655,6 +31600,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod navodil za zdravila, protokolov kliničnih študij, medicinskih pripomočkov in izvidov; prevajalci z zdravstveno ali farmacevtsko izobrazbo.",
+       "Uporabljamo terminologijo EMA in zahteve regulatornih organov; po potrebi povratni prevod (back translation).",
+       "Postopek po ISO 17100 in zaupna obravnava; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Medicinska in farmacevtska besedila prevajamo z prevajalci z zdravstveno ali farmacevtsko izobrazbo, ki obvladajo latinsko terminologijo, uradne izraze EMA in zahteve regulativnih organov."
      },
@@ -29721,6 +31675,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj je medicinski prevod drugačen"
+     },
+     {
+      "t": "p",
+      "x": "V zdravstvu je jezik del varnosti: napačen odmerek, kontraindikacija ali enota merjenja lahko pomeni škodo za bolnika. Zato prevod opravi strokovnjak, ki pozna področje in latinsko terminologijo, ne le splošni prevajalec."
+     },
+     {
+      "t": "p",
+      "x": "Dokumentacija pogosto sledi predpisanim obrazcem in postopkom (SmPC, PIL, MDR, kliničnih študij). Prevod mora ohraniti strukturo, standardne stavke in terminologijo, ki jih regulator pričakuje, hkrati pa mora biti razumljiv bolniku ali zdravniku, ki mu je namenjen."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete dokument, namen (regulatorna oddaja, bolnik, zdravnik) in ciljno državo.",
+       "Pripravimo ponudbo in predlagamo ustrezne prevajalce ter morebitni povratni prevod.",
+       "Prevajalec s poznavanjem področja prevede besedilo z uporabo terminologije EMA in vaših glosarjev.",
+       "Drugi strokovnjak opravi revizijo; pri dokumentaciji za študije sledi pregled po predpisanem postopku.",
+       "Prejmete prevod v izvirni obliki; terminologijo shranimo za naslednje projekte."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Uporaba strojnega prevajalnika za navodila za uporabo zdravil ali pripomočkov.",
+       "Pošiljanje različic dokumenta, ki se še spreminjajo; vsaka sprememba povzroči nov prevod in napake.",
+       "Neupoštevanje obstoječe terminologije, ki jo je regulator že potrdil.",
+       "Premalo časa za revizijo in preverjanje pri dokumentaciji za oddajo."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte tudi <a href=\"/storitve/prevajanje/\">strokovno prevajanje</a>, <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a> in <a href=\"/storitve/lektoriranje/\">lektoriranje</a> za besedila za bolnike."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za farmacevtska podjetja, proizvajalce medicinskih pripomočkov, raziskovalne ustanove, bolnišnice in klinične centre."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kdo prevaja medicinska besedila?",
+        "a": [
+         "Prevajalci z zdravstveno ali farmacevtsko izobrazbo ali večletnimi izkušnjami s tem področjem, ki poznajo terminologijo in zahteve regulatornih organov."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj je povratni prevod?",
+        "a": [
+         "Neodvisen prevajalec prevedeni tekst prevede nazaj v izvirni jezik, da preverite, ali se pomen ujema. Uporablja se pri dokumentih za bolnike in pri kliničnih študijah."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate navodila za uporabo zdravil in pripomočkov?",
+        "a": [
+         "Da, tudi povzetke glavnih značilnosti (SmPC), navodila za bolnike (PIL) in navodila za medicinske pripomočke, skladno z zahtevami regulative."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali so zdravstveni podatki zaščiteni?",
+        "a": [
+         "Da. Sodelavci podpišejo izjavo o zaupnosti, osebne in zdravstvene podatke pa obdelujemo skladno z GDPR."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu besedila ali opisa dokumentacije."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -29857,6 +31934,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod pogodb, sodnih spisov, statutov, splošnih pogojev in uradnih listin; prevajajo prevajalci, ki poznajo pravni sistem izvirnika in ciljne države.",
+       "Za uradne postopke pripravimo sodno overjen prevod, ki ga opravi sodni tolmač (žig, podpis, izjava).",
+       "Postopek po ISO 17100 z revizijo drugega jezikoslovca; ponudba s ceno in rokom v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Pravna besedila prevajajo prevajalci, ki poznajo pravni sistem izvirnika in ciljne države. Slovenski »odškodninska odgovornost« in angleški »liability« nista preprosta dvojnica — prevod mora povedati isto tudi pred sodiščem ali notarjem."
      },
@@ -29923,6 +32009,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj je pravni prevod posebna zahteva"
+     },
+     {
+      "t": "p",
+      "x": "Pravni pojmi so vezani na sistem: izraza iz dveh pravnih redov se redko prekrivata v celoti, zato dobeseden prevod pogosto ne pove istega. Prevajalec mora zato poznati oba sistema in izbrati ustreznik, ki ga bo razumel sodnik, notar ali pogodbeni partner. Kjer ustreznika ni, se pojem pojasni ali pusti v izvirniku z opombo."
+     },
+     {
+      "t": "p",
+      "x": "Pravno besedilo je tudi dokaz in posledice napake se pokažejo pozneje: pri sporu, izvršbi ali reviziji. Zato je pri pogodbah in sodnih spisih revizija drugega prevajalca obvezen del postopka, ne dodatek."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete dokument in povejte namen: informativni prevod, oddaja organu ali pogodbena podlaga.",
+       "V enem delovnem dnevu prejmete ponudbo s ceno in rokom; pri uradnih listinah svetujemo, ali je potrebna overitev.",
+       "Prevajalec s pravnim znanjem prevede besedilo in uporabi enotno terminologijo (glosar pogodb, pravni akti).",
+       "Drugi jezikoslovec preveri prevod proti izvirniku, sledi kontrola številk, imen in sklicev na člene.",
+       "Za uradne namene sodni tolmač prevod overi; prejmete ga osebno ali po pošti."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Naročilo prevoda pogodbe brez opredelitve, katera jezikovna različica prevlada, če se besedili razlikujeta.",
+       "Pošiljanje skenov nizke kakovosti, kjer so podpisi, žigi in drobni tisk nečitljivi.",
+       "Neupoštevanje zahteve organa: nekateri sprejmejo samo overjen prevod, ne navaden.",
+       "Uporaba brezplačnega strojnega orodja za pogodbe, kar ogroža zaupnost in natančnost."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Za uradne dokumente poglejte <a href=\"/storitve/sodni-prevodi/\">sodne prevode</a>, za obsežne pravne zbirke <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a>, za angleščino pa <a href=\"/storitve/prevajanje-v-anglescino-pravna-besedila/\">prevajanje pravnih besedil v angleščino</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za odvetniške pisarne, podjetja, notarje, javne ustanove in posameznike, ki potrebujejo pogodbe, listine ali sodne spise v tujem jeziku."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kdaj potrebujem sodno overjen prevod?",
+        "a": [
+         "Kadar ga zahteva državni organ, sodišče, upravna enota, tuja ustanova ali naročnik razpisa. Za interno rabo in informacijo overitev običajno ni potrebna; zahtevo vedno preverite pri organu."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi pogodbe, ki jih podpisujem?",
+        "a": [
+         "Da, a pri pogodbah, ki imajo pravne posledice, svetujemo tudi pravni pregled prevoda s strani vašega pravnika. Mi zagotovimo jezikovno in terminološko natančnost."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako zagotovite zaupnost pravnih dokumentov?",
+        "a": [
+         "Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR, javnih strojnih orodij brez vašega dovoljenja ne uporabljamo."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kdo prevaja pravna besedila?",
+        "a": [
+         "Prevajalci s pravnim znanjem in izkušnjami s pravnimi besedili, za overjene prevode pa sodni tolmači, imenovani za posamezni jezik."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Koliko stane prevod pogodbe?",
+        "a": [
+         "Cena je odvisna od obsega, jezikovnega para in roka. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -30052,6 +32261,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod navodil za uporabo, varnostnih listov, tehničnih specifikacij, izjav o skladnosti CE in dokumentacije izdelkov.",
+       "Uporabljamo vaše terminološke baze in prevajalske pomnilnike; delo v formatih InDesign, FrameMaker, XML in drugih.",
+       "Dosledna terminologija skozi vso dokumentacijo; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Tehnična besedila zahtevajo dosledno terminologijo skozi celotno dokumentacijo izdelka — od načrtov do navodil za uporabnika. Uporabljamo vaše terminološke baze in prevajalske pomnilnike, zato se izrazi ne spreminjajo med različicami ali leti."
      },
@@ -30118,6 +32336,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj je v tehniki pomembna doslednost"
+     },
+     {
+      "t": "p",
+      "x": "Tehnična dokumentacija pogosto sestavlja več sto strani, ki jih bere več ljudi: razvijalci, serviserji, uporabniki in nadzorni organi. Če se isti del na različnih mestih imenuje različno, nastanejo napake pri montaži, vzdrževanju in varnosti."
+     },
+     {
+      "t": "p",
+      "x": "Zato v tehniki ne velja le pravilnost posameznega stavka, temveč tudi skladnost skozi celotno dokumentacijo in različice izdelka. Terminološka baza in prevajalski pomnilnik zagotavljata, da se izrazi ne spreminjajo med različicami ali leti."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete izvorne datoteke (po možnosti v urejevalnem formatu), obstoječe glosarje in ciljne jezike.",
+       "Pregledamo gradivo, prepoznamo ponavljajoče se dele in pripravimo ponudbo.",
+       "Prevajalec s tehničnim znanjem prevede besedilo v prevajalskem orodju z vašo terminologijo.",
+       "Revizija drugega strokovnjaka in preverba številk, enot in sklicev na standarde.",
+       "Prevod vrnemo v postavitvi izvirnika; po potrebi dodamo DTP obdelavo."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošiljanje samo PDF-ov, ko obstajajo urejevalne datoteke: podaljša rok in poveča strošek.",
+       "Neposredovanje terminologije, ki jo podjetje že uporablja v drugih jezikih.",
+       "Začetek prevajanja, preden je dokumentacija dokončana.",
+       "Zanemarjanje varnostnih opozoril in izjav o skladnosti, ki jih zahteva zakonodaja."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/lokalizacija/\">lokalizacijo</a>, <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a> in <a href=\"/storitve/strojno-prevajanje/\">strojno prevajanje s pregledom</a> za velike količine ponavljajočih se vsebin."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za proizvajalce strojev in opreme, izvozna podjetja, razvojne oddelke, gradbena podjetja in dobavitelje."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "V kakšnih formatih delate?",
+        "a": [
+         "V formatih InDesign, FrameMaker, XML, Word in drugih, prevod pa vrnemo v enaki postavitvi kot izvirnik."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko uporabite našo terminologijo?",
+        "a": [
+         "Da, vključimo jo v terminološko bazo in prevajalski pomnilnik, tako da jo upoštevamo pri vseh projektih."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi varnostne liste in izjave CE?",
+        "a": [
+         "Da, tudi varnostne liste (SDS), certifikate, izjave o skladnosti in varnostna opozorila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali je smiselno strojno prevajanje tehnične dokumentacije?",
+        "a": [
+         "Pri velikih količinah ponavljajočega se besedila je lahko, vendar vedno s pregledom prevajalca; za varnostno kritična besedila svetujemo človeški prevod."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu datotek ali opisa dokumentacije."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
@@ -30286,6 +32627,15 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod in jezikovna ureditev člankov, disertacij, raziskovalnih prijav, učbenikov in izobraževalnih gradiv po navodilih revij in citirnih stilih (APA, Chicago, Vancouver).",
+       "Pri člankih za objavo po potrebi lektura maternega govorca.",
+       "Terminološka doslednost skozi celoten učni sklop ali raziskavo; ponudba v enem delovnem dnevu."
+      ]
+     },
+     {
       "t": "p",
       "x": "Znanstvena in akademska besedila prevajamo ter jezikovno uredimo v skladu z navodili revij in citirnimi stili (APA, Chicago, Vancouver). Pri člankih za objavo pogosto opravimo tudi lekturo maternega govorca."
      },
@@ -30352,6 +32702,129 @@
       "vals": false,
       "w8": false,
       "mv": false
+     }
+    ]
+   },
+   {
+    "alt": true,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Zakaj je jezik pogost razlog za zavrnitev člankov"
+     },
+     {
+      "t": "p",
+      "x": "Recenzenti in uredniki pogosto zavrnejo članek zaradi jezika, četudi je raziskava dobra. Besedilo mora slediti slogu stroke, pravilni rabi časov, jasni strukturi (IMRaD) in terminologiji, ki jo uporablja ciljna revija. Dobeseden prevod iz slovenščine teh zahtev redko izpolni."
+     },
+     {
+      "t": "p",
+      "x": "Izobraževalna gradiva imajo drugačno zahtevo: razumljivost ciljni starostni skupini in doslednost izrazov skozi učbenik, delovni zvezek in učni načrt. Terminologije v znanosti ni mogoče ugibati; prevajalec jo mora poznati ali jo preveriti pri strokovnjaku."
+     },
+     {
+      "t": "h2",
+      "x": "Kako poteka prevod na tem področju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Pošljete besedilo, navodila revije ali razpisa in ciljno publiko.",
+       "Pripravimo ponudbo in določimo ustreznega prevajalca s področja.",
+       "Prevajalec prevede besedilo in upošteva citirni slog, oznake in kratice.",
+       "Lektura maternega govorca in revizija; po potrebi usklajevanje terminologije z avtorjem.",
+       "Predaja v obliki za oddajo; popravke po recenzijah prevzamemo po dogovoru."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste napake pri naročanju"
+     },
+     {
+      "t": "ul",
+      "checks": false,
+      "items": [
+       "Prevod brez branja navodil revije o dolžini, slogu in citiranju.",
+       "Prepuščanje prevajanja splošnemu orodju, ki spreminja strokovne izraze.",
+       "Neusklajeni izrazi med deli disertacije ali učbenika.",
+       "Prepozno naročilo pred rokom oddaje članka ali prijave."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Povezane storitve"
+     },
+     {
+      "t": "p",
+      "x": "Poglejte <a href=\"/storitve/prevajanje-v-anglescino-znanstveni-clanki/\">prevajanje znanstvenih besedil v angleščino</a>, <a href=\"/storitve/lektoriranje/\">lektoriranje</a> in <a href=\"/storitve/upravljanje-terminologije/\">upravljanje terminologije</a>."
+     },
+     {
+      "t": "h2",
+      "x": "Za koga delamo na tem področju"
+     },
+     {
+      "t": "p",
+      "x": "Delamo za univerze, inštitute, raziskovalce, založbe, šole in izobraževalne organizacije."
+     },
+     {
+      "t": "h2",
+      "x": "Kakovost, zaupnost in rok"
+     },
+     {
+      "t": "p",
+      "x": "Amidas posluje od leta 1991 po standardih ISO 9001 in ISO 17100. Pri projektih sodeluje več kot 300 strokovnjakov za več kot 60 jezikov, vsak prevod pa pregleda drugi jezikoslovec. Vsi sodelavci podpišejo izjavo o zaupnosti, osebne podatke obdelujemo skladno z GDPR. Ponudbo s ceno in rokom pošljemo v enem delovnem dnevu."
+     }
+    ]
+   },
+   {
+    "alt": false,
+    "dark": false,
+    "id": "",
+    "blocks": [
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali prevajate znanstvene članke za mednarodne revije?",
+        "a": [
+         "Da, članke, povzetke in prijave raziskovalnih projektov, z upoštevanjem navodil revije in citirnih stilov."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kdo prevaja besedilo?",
+        "a": [
+         "Prevajalci, ki poznajo znanstveno področje; za objavo po potrebi sledi lektura maternega govorca."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi učbenike in e-učna gradiva?",
+        "a": [
+         "Da, učbenike, delovne zvezke, učne načrte, akreditacijsko dokumentacijo in anketne vprašalnike."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali pomagate pri popravkih po recenziji?",
+        "a": [
+         "Da, po dogovoru prevedemo ali jezikovno uredimo popravke, ki jih zahtevajo recenzenti."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako hitro dobim ponudbo?",
+        "a": [
+         "V enem delovnem dnevu po prejemu besedila."
+        ],
+        "ul": []
+       }
+      ]
      }
     ]
    },
