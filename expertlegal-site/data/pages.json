@@ -34225,8 +34225,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod ni zamenjava besed, ampak prenos sporočila med kulturama; kar deluje v Sloveniji, lahko v Nemčiji deluje neodločno, na Japonskem pa žaljivo.",
+       "Razlikujejo se formalnost, ogovarjanje, humor, ironija, odnos do obljub v oglaševanju ter zapis datumov, valut, enot in telefonskih številk.",
+       "Prevajamo izključno v materni jezik, saj le materni govorec ve, kako besedilo v njegovi kulturi zares zveni.",
+       "Kulturna prilagoditev ni olepševanje, ampak pogoj, da sporočilo doseže namen."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Prevod je več kot zamenjava besed"
+     },
+     {
       "t": "p",
-      "x": "Prevod ni zamenjava besed - je prenos sporočila med kulturama. Kar deluje v Sloveniji, lahko v Nemčiji deluje neodločno, na Japonskem pa celo žaljivo."
+      "x": "Prevod ni zamenjava besed, ampak prenos sporočila med kulturama. Kar deluje v Sloveniji, lahko v Nemčiji deluje neodločno, na Japonskem pa celo žaljivo. Enak stavek, ki v enem jeziku zveni samozavestno, v drugem zveni vsiljivo; enaka obljuba, ki je v ZDA običajna oglaševalska retorika, v Skandinaviji deluje nezaupljivo. Dobeseden prevod teh razlik ne upošteva, zato besedilo sicer pomeni isto, deluje pa drugače."
+     },
+     {
+      "t": "p",
+      "x": "Kulturna prilagoditev zato ni olepševanje, ampak pogoj, da sporočilo doseže namen. Cilj prevoda je enak odziv bralca, ne enake besede."
      },
      {
       "t": "h2",
@@ -34234,13 +34252,44 @@
      },
      {
       "t": "ul",
-      "checks": true,
+      "checks": false,
       "items": [
-       "Raven formalnosti in ogovarjanje (tikanje/vikanje)",
-       "Humor, ironija in besedne igre",
-       "Odnos do trditev in obljub v oglaševanju",
-       "Konvencije o oblikah naslavljanja in podpisih"
+       "raven formalnosti in ogovarjanje (tikanje in vikanje, naslavljanje z naslovi, priimki ali imeni);",
+       "humor, ironija in besedne igre, ki se težko prenesejo, včasih pa so v ciljni kulturi nesprejemljive;",
+       "odnos do trditev in obljub v oglaševanju: v nekaterih kulturah so superlativi običajni, v drugih sumljivi;",
+       "konvencije o oblikah naslavljanja v dopisih, podpisih, uvodih in zaključkih;",
+       "raven neposrednosti: nekatere kulture cenijo jasen »ne«, druge se mu izogibajo;",
+       "barve, številke, simboli in podobe, ki imajo v različnih kulturah različne pomene;",
+       "dolžina in struktura besedila: nekje je običajen kratek zapis, drugje daljša utemeljitev."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Teh razlik ni mogoče rešiti s seznamom pravil, ker so odvisne od konteksta: komu je besedilo namenjeno, v kakšnem odnosu je pošiljatelj do prejemnika in kakšen je namen. Zato je pomembna presoja prevajalca, ki ciljno kulturo pozna iz prve roke."
+     },
+     {
+      "t": "h2",
+      "x": "Formalnost in ogovarjanje"
+     },
+     {
+      "t": "p",
+      "x": "V slovenščini se pri ogovarjanju izbira med »ti« in »vi«, v nemščini med »du« in »Sie«, v francoščini med »tu« in »vous«. Ko se v angleščini ta razlika izgubi, mora prevajalec presoditi, katera oblika je primerna ciljnemu bralcu. Napaka je lahko vidna: preveč domač ton v poslovnem dopisu v nemščini zveni nespoštljivo, preveč formalen ton na mladinskem spletnem mestu pa hladno."
+     },
+     {
+      "t": "p",
+      "x": "Odločitev je treba sprejeti za celotno komunikacijo, ne za posamezno besedilo, in jo zapisati v slogovni vodnik. Kupec, ki ga spletna stran naslavlja z »vi«, e-pošta pa s »ti«, dobi vtis neurejenosti."
+     },
+     {
+      "t": "h2",
+      "x": "Humor, ironija in oglaševalske obljube"
+     },
+     {
+      "t": "p",
+      "x": "Humor je med najtežjimi elementi prevoda. Besedne igre se običajno ne dajo prevesti, zato jih nadomestimo z novimi, ki sporočijo isto, ali pa jih izpustimo. Ironija, ki je v enem jeziku očitna, je v drugem lahko razumljena dobesedno, kar povzroči nesporazum. V poslovnih besedilih je zato varneje, da se ironiji izognemo, razen kadar ciljno občinstvo dobro poznamo."
+     },
+     {
+      "t": "p",
+      "x": "Pri oglaševanju so kulturne razlike v odnosu do obljub še pomembnejše. Besedilo, ki v ZDA obljublja »najboljši na svetu«, bi v Nemčiji lahko pritegnilo pravne pomisleke zaradi pravil o primerjalnem oglaševanju, na Japonskem pa bi delovalo pretirano. Transkreacija, torej ustvarjalna prilagoditev sporočila, je v takih primerih ustreznejša od prevoda."
      },
      {
       "t": "h2",
@@ -34248,7 +34297,11 @@
      },
      {
       "t": "p",
-      "x": "Datumi, valute, merske enote in oblike telefonskih številk se prilagodijo lokalnim navadam. Podrobnosti tvorijo vtis profesionalnosti."
+      "x": "Datumi, valute, merske enote in oblike telefonskih številk se prilagodijo lokalnim navadam. Datum »03/04/2025« je v Evropi 3. april, v ZDA pa 4. marec. Decimalna vejica v enem jeziku je v drugem pika. Imperialne enote se v večini držav pretvorijo v metrične. Naslovi, imena in oblike obrazcev (npr. kam se zapiše poštna številka) imajo svoje konvencije."
+     },
+     {
+      "t": "p",
+      "x": "Podrobnosti tvorijo vtis profesionalnosti. Kupec ali partner, ki v besedilu zagleda svoje navade, ima občutek, da ga razumete. Če jih ne vidi, razmišlja, ali bo poslovanje z vami enako nerodno."
      },
      {
       "t": "h2",
@@ -34256,7 +34309,80 @@
      },
      {
       "t": "p",
-      "x": "Zato prevajamo izključno v materni jezik: le materni govorec ve, kako besedilo v njegovi kulturi zares zveni."
+      "x": "Zato prevajamo izključno v materni jezik. Le materni govorec ve, kako besedilo v njegovi kulturi zares zveni, katere zveze so ustaljene in katere zvenijo tuje. Prevajalec, ki prevaja v tuj jezik, lahko ustvari slovnično pravilno, a nenaravno besedilo, ki ga domačin takoj prepozna kot prevod."
+     },
+     {
+      "t": "p",
+      "x": "Pri pomembnih besedilih (spletna stran, oglas, predstavitev za vlagatelje) priporočamo še neodvisen pregled drugega maternega govorca, ki preveri naravnost besedila in kulturno ustreznost. Pri blagovnih znamkah dodamo še slogovni vodnik, ki zagotavlja enoten glas v vseh jezikih."
+     },
+     {
+      "t": "h2",
+      "x": "Primeri iz prakse"
+     },
+     {
+      "t": "p",
+      "x": "Spletna stran slovenskega podjetja se začne z neposrednim nagovorom: »Mi smo najboljši v panogi.« Nemški bralec ta stavek razume kot neutemeljeno trditev in išče dokaze, zato je boljši uvod dejstvo (število let delovanja, referenc, certifikatov). Francoski bralec pričakuje elegantnejši, manj trgovski ton, španski pa topleje naslavljanje. Isti sporočilni namen je torej treba različno zapisati."
+     },
+     {
+      "t": "p",
+      "x": "Drug primer so barve in simboli. Bela barva je v večini Evrope barva čistosti, v nekaterih azijskih kulturah pa barva žalovanja. Številka 4 je na Japonskem in Kitajskem povezana s slabimi pomeni, številka 13 v nekaterih državah z nesrečo. Pri izdelkih za mednarodni trg je treba take stvari preveriti pred tiskom embalaže, ne po njem."
+     },
+     {
+      "t": "p",
+      "x": "Tretji primer so zgodovinske ali lokalne reference: primer, ki ga domači bralec takoj razume (npr. znana osebnost, praznik, TV oddaja), je za tujega bralca nerazumljiv. Prevajalec ga nadomesti z ustrezno referenco iz ciljne kulture ali pa ga razloži."
+     },
+     {
+      "t": "h2",
+      "x": "Kako se pripraviti"
+     },
+     {
+      "t": "p",
+      "x": "Pred prevodom razmislite, komu je besedilo namenjeno, kakšen odziv želite doseči in katerih tem se je treba izogniti. To povejte prevajalcu: namen besedila je za dober prevod enako pomemben kot besedilo samo. Če ciljate na več trgov, pripravite ločen slogovni vodnik za vsak trg; izraz, ki deluje v Avstriji, ne deluje nujno v Švici."
+     },
+     {
+      "t": "h2",
+      "x": "Kulturna prilagoditev v poslovnem svetu"
+     },
+     {
+      "t": "p",
+      "x": "Za podjetja, ki izvažajo, so kulturne razlike včasih odločilnejše od jezikovnih. Kultura poslovnega dopisovanja, pričakovan odzivni čas, način predstavitve cen in garancij ter odnos do pogodb vplivajo na zaupanje. Prevod, ki to upošteva, zmanjša nesporazume in skrajša čas do poslovne odločitve."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Zakaj prevajate samo v materni jezik?",
+        "a": [
+         "Ker le materni govorec zares ve, kako besedilo zveni v njegovi kulturi. Tako se izognemo nenaravnim zvezam in kulturnim zdrsom."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prilagajate tudi datume, valute in enote?",
+        "a": [
+         "Da. Prilagodimo jih lokalnim navadam, razen kadar naročnik zahteva izvirni zapis."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kaj je transkreacija?",
+        "a": [
+         "Ustvarjalna prilagoditev sporočila ciljni kulturi, kadar dobeseden prevod ne deluje. Uporablja se pri oglasih, sloganih in marketinških besedilih."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako se odločite med tikanjem in vikanjem?",
+        "a": [
+         "Skupaj z vami določimo način ogovarjanja za vsak trg in ga zapišemo v slogovni vodnik, da je enak v vseh besedilih."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -34349,8 +34475,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Prevod, jezikovni pregled (proofreading) in lektura so tri različne storitve: prvi prenaša besedilo v drug jezik, drugi popravlja napake, tretja izboljšuje jasnost, slog in strukturo.",
+       "Lektura je nujna pred objavo v slovenskih znanstvenih revijah, pri disertacijah in monografijah; številne revije zahtevajo potrdilo lektorja.",
+       "Pri prevodu znanstvenih besedil priporočamo kombinacijo prevoda in lekture v ciljnem jeziku.",
+       "Lektor ne spreminja znanstvene vsebine; za vsebino odgovarja avtor."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj znanstveno besedilo potrebuje jezikovno obdelavo"
+     },
+     {
       "t": "p",
-      "x": "Znanstveno besedilo v slovenščini ali tujem jeziku mora biti pred objavo jezikovno brezhibno. A kdaj zadošča pregled, kdaj je potrebna lektura — in čemu je namenjen prevod?"
+      "x": "Znanstveno besedilo v slovenščini ali tujem jeziku mora biti pred objavo jezikovno brezhibno. Recenzenti in uredniki hitro prepoznajo besedilo, ki ni bilo jezikovno pregledano: nejasne trditve, nedosledno terminologijo in neustrezen akademski slog. Ti vtisi vplivajo na oceno vsebine, čeprav jezik in znanost nista isto. Odbijanje člankov zaradi jezika je pogosto, še posebej pri avtorjih, ki pišejo v tujem jeziku."
+     },
+     {
+      "t": "p",
+      "x": "Vprašanje je, kdaj zadošča pregled, kdaj je potrebna lektura in čemu je namenjen prevod. Razlika ni samo terminološka, ampak vpliva na ceno, rok in rezultat."
      },
      {
       "t": "h2",
@@ -34360,10 +34504,14 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "prevod: prenos besedila v drug jezik,",
-       "jezikovni pregled (proofreading): popravek napak in gladkost,",
-       "lektura: globlji poseg — jasnost, slog, skladnost in strukturo."
+       "prevod: prenos besedila iz enega jezika v drugega, ob ohranitvi pomena, terminologije in sloga;",
+       "jezikovni pregled (proofreading): popravek slovničnih, črkovalnih in ločilnih napak ter gladkost besedila;",
+       "lektura: globlji poseg, ki vključuje jasnost, slog, skladnost, strukturo odstavkov in doslednost terminologije."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Jezikovni pregled je ustrezen za besedilo, ki je že dobro napisano in potrebuje samo končno čiščenje. Lektura je potrebna, kadar je besedilo sicer razumljivo, vendar je zapisano nejasno, nedosledno ali nenaravno. Prevod potrebujete, kadar je izvirnik v drugem jeziku."
      },
      {
       "t": "h2",
@@ -34371,7 +34519,27 @@
      },
      {
       "t": "p",
-      "x": "Pred objavo v slovenskih znanstvenih revijah, pri disertacijah in monografijah. Številne revije lekturo izrecno zahtevajo in navedejo potrdilo lektorja."
+      "x": "Pred objavo v slovenskih znanstvenih revijah, pri disertacijah, doktorskih nalogah in monografijah. Številne revije lekturo izrecno zahtevajo in navedejo potrdilo lektorja ali izjavo o jezikovni pregledanosti. Podobno zahteva večina univerz pri zagovoru zaključnih del in pri objavi v repozitorijih."
+     },
+     {
+      "t": "p",
+      "x": "Pri tujih revijah se zahteva običajno glasi, da besedilo napiše ali pregleda materni govorec ali strokovnjak z enakovrednim znanjem jezika. Če avtor jezika ne obvlada, je storitev jezikovnega urejanja (language editing) skoraj obvezna. Nekatere revije ponujajo lastne storitve, večina pa dovoljuje zunanjega izvajalca."
+     },
+     {
+      "t": "h2",
+      "x": "Kaj lektor naredi in česa ne"
+     },
+     {
+      "t": "p",
+      "x": "Lektor popravlja jezik, ne vsebine. Dosledno uporablja terminologijo področja, skrbi za jasnost argumenta in strukturo besedila ter opozarja na dvoumnosti. Ne spreminja rezultatov, interpretacij ali navedb virov, razen kadar gre za očitno tipkarsko napako, ki jo označi in potrdi avtor."
+     },
+     {
+      "t": "p",
+      "x": "Pri znanstvenem besedilu lektor upošteva tudi konvencije področja: način navajanja literature, zapis enot, okrajšav, formul in statističnih podatkov. Prav tako ohrani avtorjev glas: cilj ni izničiti osebnega sloga, ampak odpraviti ovire pri branju."
+     },
+     {
+      "t": "p",
+      "x": "Zaželeno je, da lektor in avtor sodelujeta. Spremembe se označijo (sledenje spremembam), avtor jih sprejme ali zavrne in pojasni namero tam, kjer je lektor ni razumel. Tako je končno besedilo avtorjevo."
      },
      {
       "t": "h2",
@@ -34379,7 +34547,92 @@
      },
      {
       "t": "p",
-      "x": "Pri prevodu znanstvenih besedil priporočamo prevod + lekturo v ciljnem jeziku: tako prevod dobi končni jezikovni lesk, ki ga recenzenti opazijo."
+      "x": "Pri prevodu znanstvenih besedil priporočamo prevod in lekturo v ciljnem jeziku. Prevajalec prenese pomen in terminologijo, lektor pa prevodu da končni jezikovni lesk, ki ga recenzenti opazijo. Tak postopek je nekoliko daljši in dražji kot samo prevod, vendar je tveganje za zavrnitev zaradi jezika bistveno manjše."
+     },
+     {
+      "t": "p",
+      "x": "Če je besedilo zapisano v tujem jeziku in ga je pripravil avtor sam, je smiselna lektura v tem jeziku, ki jo opravi materni govorec s strokovnim poznavanjem področja. Če je besedilo že prevedeno, ga lahko neodvisni jezikoslovec pregleda brez izvirnika."
+     },
+     {
+      "t": "h2",
+      "x": "Pogoste jezikovne težave v znanstvenih besedilih"
+     },
+     {
+      "t": "p",
+      "x": "Znanstvena besedila trpijo za značilnimi težavami: predolgi stavki z več podredji, prevelika raba trpnika, nejasno sklicevanje (»to«, »ta«, »slednji«) in nedosledna terminologija. Včasih je isti pojem na različnih mestih poimenovan različno, zato bralec dvomi, ali gre za isto stvar. V tujem jeziku se pojavljajo še napake v členih, predlogih in časih ter dobesedni prevodi slovenskih zvez."
+     },
+     {
+      "t": "p",
+      "x": "Lektor te težave odpravi s skrajšanjem stavkov, razjasnitvijo sklicev in poenotenjem izrazov. Pri tem pazi, da ne izgubi natančnosti: v znanosti je včasih daljši stavek nujen, če vsebuje pogoj, ki ga ni mogoče izpustiti. Namen je bralcu olajšati razumevanje, ne poenostaviti vsebine."
+     },
+     {
+      "t": "p",
+      "x": "Posebna skrb velja povzetkom in naslovom, ki jih bralci in iskalniki berejo prve. Dober povzetek je jasen, samostojen in vsebuje ključne izraze področja, zato mu namenimo posebno pozornost."
+     },
+     {
+      "t": "h2",
+      "x": "Posebnosti po področjih"
+     },
+     {
+      "t": "p",
+      "x": "Medicinska, pravna, tehnična in družboslovna besedila imajo različne konvencije. V medicini je pomembna natančna terminologija in enote, v pravu poimenovanja predpisov in sodnih odločb, v tehniki oznake in standardi, v humanistiki pa slog in citiranje. Lektor mora poznati ta področja ali delati z oseboj, ki jih pozna."
+     },
+     {
+      "t": "p",
+      "x": "Zato pri naročilu potrebujemo podatek o področju, ciljni reviji ali založbi in smernicah za avtorje. S temi podatki lahko uskladimo slog in oblikovanje s pričakovanji urednikov."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite besedilo ali vzorec, navedite namen (revija, disertacija, monografija), ciljni jezik in rok. Po pregledu pripravimo predlog storitve (pregled, lektura ali prevod z lekturo) in ceno. Po delu prejmete besedilo s sledenjem spremembam in, kjer je to potrebno, potrdilo o lekturi."
+     },
+     {
+      "t": "h2",
+      "x": "Zaupnost neobjavljenih rezultatov"
+     },
+     {
+      "t": "p",
+      "x": "Znanstvena besedila pred objavo vsebujejo neobjavljene rezultate, ki so za avtorje in ustanove dragoceni. Lektorji so zavezani k zaupnosti, datoteke pa ostanejo v dogovorjenem okolju. Besedil ne vnašamo v javna spletna orodja in jih ne uporabljamo za namene, ki jih niste odobrili."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Kakšna je razlika med lekturo in jezikovnim pregledom?",
+        "a": [
+         "Pregled popravlja napake in glajenje, lektura posega globlje: jasnost, slog, skladnost in strukturo besedila."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lektor spreminja znanstveno vsebino?",
+        "a": [
+         "Ne. Popravlja jezik, vsebinske odločitve ostajajo avtorjeve."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali izdajate potrdilo o lekturi?",
+        "a": [
+         "Da, kadar ga zahteva revija ali ustanova."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lektorirate tudi besedila v tujih jezikih?",
+        "a": [
+         "Da. Pri tujih jezikih dela lektor, ki je materni govorec in pozna področje."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -34472,8 +34725,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Spletna trgovina v jeziku kupca je pogoj za prodajo; kupci težko kupujejo v jeziku, ki ga ne razumejo dobro.",
+       "Lokalizacija obsega opise izdelkov, vmesnik in postopek nakupa, pravna besedila, e-pošto in SEO elemente.",
+       "Pravna besedila (splošni pogoji, politika vračil, obveščanje potrošnikov) so po zakonodaji EU obvezna in morajo biti v jeziku kupca.",
+       "Katalog se stalno spreminja; potreben je tekoč postopek prevajanja z dogovorjenimi roki in enotno terminologijo."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Zakaj lokalizirati spletno trgovino"
+     },
+     {
       "t": "p",
-      "x": "Spletna trgovina v jeziku kupca ni le lepota — je pogoj za prodajo. Raziskave kažejo, da kupci praviloma ne kupujejo v jeziku, ki ga ne razumejo dobro."
+      "x": "Spletna trgovina v jeziku kupca ni samo lepota, ampak pogoj za prodajo. Kupec, ki besedila ne razume povsem, se ne odloči za nakup, ker se boji napak: napačna velikost, nejasni pogoji vračila ali nerazumljivo dostavo. Lokalizacija zmanjša to negotovost in poveča zaupanje, kar se odraža v več dokončanih nakupih."
+     },
+     {
+      "t": "p",
+      "x": "Lokalizacija je več kot prevod. Vključuje prilagoditev valut, načinov plačila in dostave, velikostnih tabel, davčnih informacij, lokalnih praznikov in pričakovanj. Trgovina, ki je prevedena, ne pa lokalizirana, deluje tuje."
      },
      {
       "t": "h2",
@@ -34483,11 +34754,26 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "opise izdelkov in kategorije,",
-       "vmesnik trgovine in postopek nakupa,",
-       "pravna besedila: splošni pogoji, politika vračil, piškotki,",
-       "e-pošta: potrdilo naročila, opustitev košarice, novice."
+       "opise izdelkov, kategorije, atribute in filtre;",
+       "vmesnik trgovine in postopek nakupa: košarico, blagajno, obrazce, napake;",
+       "pravna besedila: splošne pogoje, politiko vračil, politiko zasebnosti, piškotke in obveščanje potrošnikov;",
+       "e-pošto: potrdilo naročila, obvestilo o odpremi, opomnik o opuščeni košarici, novice;",
+       "strani pomoči, pogosta vprašanja in navodila za velikosti;",
+       "meta opise, naslove strani, URL-je in besedila za slike (SEO);",
+       "ocene kupcev in odgovore, kadar jih želite prikazati v več jezikih."
       ]
+     },
+     {
+      "t": "h2",
+      "x": "Opisi izdelkov"
+     },
+     {
+      "t": "p",
+      "x": "Opis izdelka ima dve nalogi: informirati in prepričati. Prevod mora ohraniti tehnične podatke (dimenzije, materiale, kompatibilnost) in hkrati pritegniti kupca v njegovem jeziku. Če imate katalog z več tisoč izdelki, je ključen prevajalski spomin: ponavljajoči se stavki (materiali, navodila za nego, garancija) se prevedejo enkrat."
+     },
+     {
+      "t": "p",
+      "x": "Pri izdelkih, ki jih sestavlja velik katalog, priporočamo, da prevod razdelite po pomembnosti. Prevedite najprej najbolje prodajane izdelke in kategorije, nato pa postopno dodajajte preostale. Ostalo lahko za začetek ostane v izvornem jeziku z opozorilom, kar je pošteneje kot slab strojni prevod."
      },
      {
       "t": "h2",
@@ -34495,7 +34781,39 @@
      },
      {
       "t": "p",
-      "x": "Neprevedena pravna besedila (obvezna po zakonodaji EU), nedosledni opisi izdelkov, neprilagojene valute in enote ter nepravilna lokalizacija SEO elementov."
+      "x": "Neprevedena pravna besedila, ki so po zakonodaji EU obvezna v jeziku, ki ga razume potrošnik. Nedosledni opisi izdelkov, kjer se isti material ali lastnost na različnih straneh poimenuje različno. Neprilagojene valute in enote, ki kupca prisilijo v preračunavanje. Napačna lokalizacija SEO elementov: naslovi in opisi so prevedeni dobesedno, ključne besede pa se ne ujemajo z iskanjem v ciljnem jeziku."
+     },
+     {
+      "t": "p",
+      "x": "Pogosta past je tudi neprevedena komunikacija po nakupu: potrdilo naročila v prevedeni trgovini je še vedno v izvornem jeziku, ali pa so sporočila o napakah v angleščini. Kupec to dojema kot nezanesljivost."
+     },
+     {
+      "t": "p",
+      "x": "Prav tako je pomembno preveriti, ali so prevedeni nizi vidni v vseh mestih trgovine: v mobilni različici, v e-pošti in v zaledju za podporo uporabnikom."
+     },
+     {
+      "t": "h2",
+      "x": "Pravna in davčna besedila"
+     },
+     {
+      "t": "p",
+      "x": "Splošni pogoji, politika vračil in obveščanje potrošnikov morajo ustrezati zakonodaji države, v kateri prodajate. Prevod ni dovolj: pravila o pravici do odstopa od pogodbe, garanciji in reklamacijah se razlikujejo. Zato priporočamo, da vsebino za vsak trg potrdi pravnik, prevajalec pa poskrbi, da je jezik jasen in dosleden z ostalimi deli trgovine."
+     },
+     {
+      "t": "h2",
+      "x": "Lokalizacija za iskalnike in oglaševanje"
+     },
+     {
+      "t": "p",
+      "x": "Spletna trgovina mora biti vidna tudi v ciljnem jeziku. Kupci v različnih državah iščejo z različnimi izrazi: za isto vrsto obutve v angleščini »sneakers«, »trainers« ali »running shoes«, v nemščini »Turnschuhe« ali »Laufschuhe«. Zato naslove kategorij, opise izdelkov in meta podatke prilagodimo dejanskemu iskanju, ne le dobesednemu prevodu. To velja tudi za oglase: besedilo kampanje v iskalniku ali na družbenih omrežjih je omejeno na nekaj znakov, zato mora vsaka beseda šteti."
+     },
+     {
+      "t": "p",
+      "x": "Tehnično je treba nastaviti tudi jezikovne različice strani (oznake hreflang), prevedene URL-je in ločeno kazalo strani za posamezen jezik. Prevajalec poskrbi za jezik, razvijalec pa za pravilno izvedbo, zato je dobro, da ekipi sodelujeta že pri načrtovanju."
+     },
+     {
+      "t": "p",
+      "x": "Pri velikih katalogih je smiselno razmisliti o prioritetah: najprej se prevedejo kategorije in izdelki, ki jih kupci najpogosteje iščejo, nato pa preostali."
      },
      {
       "t": "h2",
@@ -34503,7 +34821,64 @@
      },
      {
       "t": "p",
-      "x": "Katalog se stalno spreminja. Vzpostavimo postopek, da se novi opisi prevajajo tekoče — z dogovorjenimi roki in enotno terminologijo."
+      "x": "Katalog se stalno spreminja: novi izdelki, sezonske akcije, spremembe cen, nove kategorije. Vzpostavimo postopek, da se novi opisi prevajajo tekoče, z dogovorjenimi roki in enotno terminologijo. Povezava s trgovinsko platformo (Shopify, WooCommerce, Magento, PrestaShop in druge) omogoča avtomatski izvoz novih besedil in uvoz prevodov."
+     },
+     {
+      "t": "p",
+      "x": "Pomembno je tudi, da se prevodi ne prepisujejo ročno pri vsaki spremembi. Če je trgovina povezana z orodjem za lokalizacijo, se spremeni samo besedilo, ki se je spremenilo, in prevajalec ga prevede v kontekstu."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Povejte, katero platformo uporabljate, koliko izdelkov imate in v katere jezike želite. Pošljite izvoz katalogov ali dostop do trgovine, mi pa pripravimo predlog po prioriteti, glosar in ponudbo. Prvi korak je običajno prevod ključnih strani in najbolj prodajanih izdelkov, nato pa postopno razširitev."
+     },
+     {
+      "t": "h2",
+      "x": "Podpora kupcem in povratne informacije"
+     },
+     {
+      "t": "p",
+      "x": "Lokalizacija se ne konča pri košarici. Kupec bo kontaktiral podporo, bral ocene in morda vložil reklamacijo. Predloge odgovorov, strani pomoči in obvestila o vračilih je treba prevesti, saj tam kupec ugotovi, ali mu je podjetje zares blizu. Priporočamo tudi, da se ocene kupcev in pogosta vprašanja redno pregledujejo in iz njih izboljšujejo opisi izdelkov."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali moram prevesti tudi pravna besedila trgovine?",
+        "a": [
+         "Da. Splošni pogoji, politika vračil in obveščanje potrošnikov morajo biti v jeziku kupca in ustrezati lokalni zakonodaji."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali lahko prevedete samo del izdelkov?",
+        "a": [
+         "Da. Priporočamo, da začnete z najbolje prodajanimi izdelki in kategorijami, preostale dodate postopoma."
+        ],
+        "ul": []
+       },
+       {
+        "q": "S katerimi platformami delate?",
+        "a": [
+         "Z vsemi večjimi platformami, vključno s Shopify, WooCommerce, Magento in PrestaShop, prek izvoza ali povezav."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako se spremembe v katalogu prevedejo?",
+        "a": [
+         "Prek prevajalskega spomina prevedemo samo novo ali spremenjeno besedilo, kar skrajša rok in zniža stroške."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
@@ -34596,8 +34971,26 @@
     "id": "",
     "blocks": [
      {
+      "t": "tldr",
+      "h": "Na kratko",
+      "items": [
+       "Tehnični listi in katalogi so prodajno-tehnični dokumenti: morajo prepričati in hkrati podati natančne podatke.",
+       "Pri prevodu je treba ohraniti mersko in standardno natančnost (ISO, EN, DIN), kratice in oznake ter obliko tabel.",
+       "DTP obdelava zagotovi, da je postavitev enaka v vseh jezikih, tudi ko se besedila razlikujejo po dolžini.",
+       "S prevajalskimi spomini se ob novi različici kataloga prevedejo samo spremenjeni deli, kar zmanjša stroške in skrajša roke."
+      ]
+     },
+     {
+      "t": "h2",
+      "x": "Posebnost tehničnih katalogov"
+     },
+     {
       "t": "p",
-      "x": "Tehnični listi in katalogi so prodajno-tehnični dokumenti: morajo prepričati in hkrati podati natančne podatke. Prevod zato združuje tehnično natančnost in pozornost do oblike."
+      "x": "Tehnični listi in katalogi so prodajno-tehnični dokumenti: morajo prepričati in hkrati podati natančne podatke. Kupec jih uporablja za primerjavo izdelkov, izbiro ustreznega modela in preverjanje skladnosti. Napaka v dimenziji, moči ali standardu lahko pomeni napačen nakup, reklamacijo ali celo varnostno težavo. Prevod zato združuje tehnično natančnost in pozornost do oblike."
+     },
+     {
+      "t": "p",
+      "x": "Katalogi pogosto obsegajo več sto strani in se izdajajo v več jezikih hkrati. Če se postopek ne zasnuje dobro, se stroški in roki hitro povečajo."
      },
      {
       "t": "h2",
@@ -34607,10 +35000,29 @@
       "t": "ul",
       "checks": false,
       "items": [
-       "tabele z merskimi enotami in standardi (ISO, EN, DIN),",
-       "kratice in oznake, ki jih ne prevajamo, ampak ohranimo ali razložimo,",
-       "grafična besedila v diagramih in slikah."
+       "tabele z merskimi enotami in standardi (ISO, EN, DIN), kjer se vrednosti ne smejo spremeniti;",
+       "kratice in oznake, ki jih ne prevajamo, ampak ohranimo ali razložimo ob prvi omembi;",
+       "grafična besedila v diagramih in slikah, ki jih je treba prevesti ali zamenjati;",
+       "imena izdelkov, serij in modelov, ki so običajno zaščitena;",
+       "ponavljajoči se opisi lastnosti, ki morajo biti dosledni v vseh izdelkih;",
+       "prilagoditve za lokalni trg: napetost, vtičnice, zahteve glede označevanja in certifikati (npr. CE)."
       ]
+     },
+     {
+      "t": "p",
+      "x": "Pri vsakem projektu pripravimo glosar tehničnih izrazov, ki ga potrdi naročnik. Izrazi, kot so »nazivna moč«, »delovna temperatura«, »stopnja zaščite« ali »nosilnost«, imajo v slovenščini natančne ustreznice, ki jih uporabljajo tudi standardi, zato jih je treba uporabljati dosledno."
+     },
+     {
+      "t": "h2",
+      "x": "Podatki, enote in decimalna ločila"
+     },
+     {
+      "t": "p",
+      "x": "V tehničnih dokumentih so številke najpomembnejši del. Prevajalec ne sme zamenjati ali zaokrožiti nobene vrednosti. Zapisi se prilagodijo ciljnemu jeziku (decimalna vejica ali pika, ločilo tisočic, presledek pred enoto), vrednosti pa ostanejo enake. Če izvirnik vsebuje imperialne enote (palec, funt), se doda metrična vrednost samo po dogovoru z naročnikom, saj je pretvorba lahko tudi pravno pomembna."
+     },
+     {
+      "t": "p",
+      "x": "Posebna past so tolerance in razponi (npr. »10–20 mm« ali »10 do 20 mm«) ter oznake materialov, ki jih je treba prepisati natanko."
      },
      {
       "t": "h2",
@@ -34618,7 +35030,11 @@
      },
      {
       "t": "p",
-      "x": "Pri večjezičnih katalogih se besedila razlikujejo po dolžini — nemščina je praviloma daljša od angleščine. DTP-obdelava zagotovi, da postavitev ostane enaka v vseh jezikih."
+      "x": "Pri večjezičnih katalogih se besedila razlikujejo po dolžini: nemščina je praviloma daljša od angleščine, slovenščina in francoščina pa tudi. DTP obdelava zagotovi, da postavitev ostane enaka v vseh jezikih, tabele se ne preselijo na drugo stran, slike ostanejo ob pripadajočem besedilu, naslovi pa ne pristanejo na dnu strani."
+     },
+     {
+      "t": "p",
+      "x": "Najbolje je delati z izvornimi datotekami (InDesign, FrameMaker, Illustrator). Če imate katalog samo v PDF, ga je mogoče obdelati, vendar je delo zahtevnejše. Če imate podatke v bazi izdelkov (PIM), je smiselno prevajati neposredno iz nje: katalog se potem generira samodejno, kar odpravi ročno prelomitev."
      },
      {
       "t": "h2",
@@ -34626,7 +35042,96 @@
      },
      {
       "t": "p",
-      "x": "S CAT-spomini se ob novi različici kataloga prevedejo le spremenjeni deli, kar zmanjša stroške in skrajša roke."
+      "x": "Z uporabo prevajalskih spominov (CAT) se ob novi različici kataloga prevedejo samo spremenjeni deli. Če se katalog posodablja letno, je običajno več kot polovica besedila ista kot prejšnje leto. To zmanjša stroške in skrajša roke, hkrati pa zagotavlja doslednost med različicami."
+     },
+     {
+      "t": "p",
+      "x": "Pomembno je, da v prevajalski spomin shranimo tudi različice iz prejšnjih let in popravke, ki jih naročnik naredi po prvem prevodu. Tako se napake ne ponavljajo, terminologija pa se iz leta v leto izboljšuje."
+     },
+     {
+      "t": "h2",
+      "x": "Tehnične liste in certifikacijske zahteve"
+     },
+     {
+      "t": "p",
+      "x": "Tehnični listi pogosto vsebujejo oznake in navedbe, ki jih zahteva zakonodaja: oznaka CE, izjava o skladnosti, energijski razred, podatki o varnosti in navodila za uporabo. Te navedbe se v različnih državah razlikujejo in morajo biti v jeziku uporabnika. Prevajalec zato ne sme izpustiti ali spremeniti oznake, lahko pa opozori, da v ciljnem trgu manjka obvezna navedba."
+     },
+     {
+      "t": "p",
+      "x": "Pri izdelkih za mednarodni trg priporočamo, da se tehnični list pripravi po predlogi, ki že predvideva razširitev besedila in dodatna polja za lokalne zahteve. Tako se postopek lokalizacije skrajša, napake pa so redkejše."
+     },
+     {
+      "t": "h2",
+      "x": "Spletni katalogi in podatki o izdelkih"
+     },
+     {
+      "t": "p",
+      "x": "Vse več podjetij objavlja tehnične liste na spletu. Za spletno objavo je treba prevesti tudi meta podatke, kategorije, filtre in imena datotek, ki jih iskalniki preberejo. Priporočamo, da se tehnični podatki prevajajo iz iste baze, ki napaja tiskani katalog, da se izognemo neskladju med različicami."
+     },
+     {
+      "t": "h2",
+      "x": "Kako začeti"
+     },
+     {
+      "t": "p",
+      "x": "Pošljite vzorec kataloga ali tehničnega lista, seznam jezikov in obseg. Predlagamo pilotni prevod nekaj strani, na katerem uskladimo terminologijo in obliko. Po prejemu informacij v enem delovnem dnevu pripravimo ponudbo z rokom in ceno."
+     },
+     {
+      "t": "h2",
+      "x": "Zaščita zaupnih podatkov"
+     },
+     {
+      "t": "p",
+      "x": "Katalogi pred objavo pogosto vsebujejo neobjavljene izdelke in cene. Z naročnikom sklenemo dogovor o zaupnosti, datoteke pa ostanejo v nadzorovanem okolju do končne objave."
+     },
+     {
+      "t": "h2",
+      "x": "Kontrola kakovosti pred tiskom"
+     },
+     {
+      "t": "p",
+      "x": "Pred oddajo v tisk ali objavo opravimo celovit pregled: primerjavo številk in enot z izvirnikom, preverjanje sklicev in kazal, kontrolo prelomov in preflight pisav, slik in barv. Pri katalogih je namreč napaka v tisku trajna, stroški ponatiska pa neprimerno višji od ur pregleda. Zato priporočamo, da se končni PDF pregleda tudi po jezikovni plati, ne le tehnično."
+     },
+     {
+      "t": "p",
+      "x": "Za velike kataloge je smiselno pripraviti kontrolni seznam, ki ga uporabljamo pri vsaki izdaji: preverjanje imen izdelkov, kod, cen, jezikovnih različic in povezav na spletna mesta. Seznam se sčasoma izpopolni in postane del postopka."
+     },
+     {
+      "t": "h2",
+      "x": "Pogosta vprašanja"
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Ali ohranite postavitev kataloga?",
+        "a": [
+         "Da. Z DTP obdelavo poskrbimo, da je postavitev enaka v vseh jezikih, tudi ko je prevedeno besedilo daljše od izvirnika."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako rešite kratice in oznake izdelkov?",
+        "a": [
+         "Ohranimo jih, kjer so zaščitene ali splošno uveljavljene, in jih razložimo ob prvi omembi."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Ali prevajate tudi tehnične risbe?",
+        "a": [
+         "Da. Besedila na risbah prevedemo in vrnemo v obliki, ki jo lahko uporabite."
+        ],
+        "ul": []
+       },
+       {
+        "q": "Kako znižati stroške pri letni posodobitvi?",
+        "a": [
+         "Z uporabo prevajalskega spomina se prevede samo spremenjeno besedilo, ponovitve pa so cenejše."
+        ],
+        "ul": []
+       }
+      ]
      },
      {
       "t": "pager",
