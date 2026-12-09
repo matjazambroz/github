@@ -859,3 +859,6 @@ html[data-theme="dark"] .iso-d { display: block; }
 /* glava: gumbi se ne krčijo, besedilo ne prehaja v novo vrstico */
 .theme-btn, .lang, .burger, .bar-right .btn { flex: none; }
 .bar-right .btn, .nav a { white-space: nowrap; }
+
+/* zelo ozki zasloni (zloženi telefoni, 280 px) */
+@media (max-width: 300px) { .bar { gap: 6px; } .bar-right { gap: 4px; } .logo img { height: 24px; } .container { padding-inline: 12px; } }
