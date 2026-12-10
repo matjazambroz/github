@@ -3,15 +3,15 @@
   'use strict';
 
   /* ---------- tema: sledi sistemu, ročni preklop velja le za ta ogled (izbira se shrani v localStorage; brez nje velja sistem) ---------- */
-  var themeBtn = document.querySelector('.theme-btn');
-  if (themeBtn) {
+  var themeBtns = Array.prototype.slice.call(document.querySelectorAll('.theme-btn'));
+  if (themeBtns.length) {
     var root = document.documentElement, mqDark = window.matchMedia('(prefers-color-scheme: dark)');
     var isDark = function () { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : mqDark.matches; };
     var sync = function () {
-      themeBtn.setAttribute('aria-pressed', String(isDark()));
+      themeBtns.forEach(function (tb) { tb.setAttribute('aria-pressed', String(isDark())); });
       document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', isDark() ? '#15122A' : '#FFFFFF'); });
     };
-    themeBtn.addEventListener('click', function () {
+    var toggle = function () {
       root.classList.add('theme-anim');
       var next = isDark() ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
@@ -19,7 +19,8 @@
       sync();
       void root.offsetWidth; /* vsi prehodi so za hip izklopljeni, barve se zamenjajo takoj */
       requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.remove('theme-anim'); }); });
-    });
+    };
+    themeBtns.forEach(function (tb) { tb.addEventListener('click', toggle); });
     if (mqDark.addEventListener) mqDark.addEventListener('change', sync);
     sync();
   }

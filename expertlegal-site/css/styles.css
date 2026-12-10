@@ -1003,3 +1003,11 @@ html[data-theme="dark"] .site-footer::before { background: radial-gradient(close
 .foot-legal a.to-top:hover svg, .foot-legal a.to-top:focus-visible svg { transform: translateY(-3px); }
 .foot-legal a.to-top:hover, .foot-legal a.to-top:focus-visible { background: var(--accent); color: #fff; border-color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .foot-legal a.to-top:hover svg { transform: none; } }
+
+/* preklop teme: vrstica v burger meniju in v nogi (v glavi ga ni več) */
+.theme-row { width: auto; height: auto; display: inline-flex; align-items: center; gap: .6em; padding: .7em 1.1em; border-radius: 999px; font: 600 1rem/1 var(--sans); }
+.nav-theme { display: none; }
+@media (max-width: 860px) { .nav-theme { display: block; margin-top: 10px; padding-top: 14px; border-top: 1px solid var(--line); } }
+.foot-theme { display: flex; justify-content: center; margin-top: 22px; }
+.site-footer .theme-row { border-color: var(--foot-card-line); background: var(--foot-card); color: var(--ink); font-size: .9rem; }
+.site-footer .theme-row:hover { background: var(--ink); color: var(--paper); }
