@@ -1011,3 +1011,23 @@ html[data-theme="dark"] .site-footer::before { background: radial-gradient(close
 .foot-theme { display: flex; justify-content: center; margin-top: 22px; }
 .site-footer .theme-row { border-color: var(--foot-card-line); background: var(--foot-card); color: var(--ink); font-size: .9rem; }
 .site-footer .theme-row:hover { background: var(--ink); color: var(--paper); }
+
+/* jezik: vrstica z globusom v burger meniju in v nogi; seznam je razširljiv na več jezikov */
+.nav-lang { display: none; }
+.lang-row { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.lang-row .ic-globe { flex: none; }
+.lang-lbl { font-weight: 600; font-size: 1rem; }
+.lang-list { display: inline-flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.lang-list a, .lang-list [aria-current] { display: inline-block; padding: .5em .95em; border: 1.5px solid var(--ink); border-radius: 999px; font: 600 .95rem/1 var(--sans); text-decoration: none; color: var(--ink); transition: background-color .25s, color .25s, transform .25s; }
+.lang-list [aria-current] { background: var(--ink); color: var(--paper); }
+.lang-list a:hover, .lang-list a:focus-visible { background: var(--ink); color: var(--paper); transform: translateY(-2px); }
+.nav .lang-list a, .nav .lang-list [aria-current] { display: inline-block; font-size: .95rem; padding: .5em .95em; }
+@media (max-width: 860px) { .nav-lang { display: block; margin-top: 10px; padding-top: 14px; border-top: 1px solid var(--line); } .nav-lang + .nav-theme { margin-top: 12px; padding-top: 0; border-top: 0; } }
+.foot-theme { flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.site-footer .lang-list a, .site-footer .lang-list [aria-current] { border-color: var(--foot-card-line); background: var(--foot-card); color: var(--ink); font-size: .9rem; }
+.site-footer .lang-list [aria-current] { background: var(--ink); color: var(--paper); }
+.site-footer .lang-list a:hover { background: var(--ink); color: var(--paper); }
+@media (prefers-reduced-motion: reduce) { .lang-list a:hover { transform: none; } }
+.nav .lang-list { flex-direction: row; gap: 8px; }
+.nav .lang-list li { border: 0; padding: 0; margin: 0; }
+.nav .lang-list a::after { content: none; }

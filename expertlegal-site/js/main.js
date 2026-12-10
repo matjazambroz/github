@@ -25,6 +25,12 @@
     sync();
   }
 
+  /* ---------- jezik: izbira obiskovalca se shrani, da samodejna izbira jezika ne prepiše njegove odločitve ---------- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-lang]');
+    if (a) document.cookie = 'amidas-lang=' + a.getAttribute('data-lang') + '; path=/; max-age=31536000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
+  });
+
   /* ---------- ilustracije podmenijev: naložimo posebej, ko je brskalnik prost ---------- */
   var artSlots = document.querySelectorAll('[data-art]');
   if (artSlots.length) {

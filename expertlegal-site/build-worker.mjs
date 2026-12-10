@@ -49,6 +49,16 @@ for (const k of Object.keys(files)) files[k].etag = '"' + sha(files[k].body).sli
 const redirects = JSON.parse(readFileSync(join(root, 'redirects.json'), 'utf8'));
 const quote = readFileSync(join(root, 'functions/api/quote.js'), 'utf8').replace('export async function onRequestPost(', 'async function onRequestPost(');
 
+// Jezikovne različice strani (iz hreflang povezav): pot -> { jezik strani, poti po jezikih }
+const ALT = {};
+for (const [k, f] of Object.entries(files)) {
+  if (!k.endsWith('.html') || !f.text) continue;
+  const lang = (f.body.match(/<html lang="([a-z-]+)"/) || [])[1];
+  const alts = {};
+  for (const m of f.body.matchAll(/<link rel="alternate" hreflang="([a-z-]+)" href="https?:\/\/[^\/"]+([^"]*)"/g)) alts[m[1]] = m[2];
+  if (lang && Object.keys(alts).length > 1) ALT[k.replace(/index\.html$/, '')] = { lang, alts };
+}
+
 const mcp = readFileSync(join(root, 'functions/mcp.js'), 'utf8');
 const pages = JSON.parse(readFileSync(join(root, 'data/pages.json'), 'utf8'));
 const byPath = Object.fromEntries(pages.map((p) => [p.path, p]));
@@ -73,6 +83,7 @@ const REDIRECTS = ${JSON.stringify(redirects)};
 ${quote}
 
 const SERVICES = ${JSON.stringify(SERVICES)};
+const ALT = ${JSON.stringify(ALT)};
 ${mcp}
 
 const HASHED = new Set(${JSON.stringify([...HASHED])});
@@ -84,6 +95,36 @@ const HEADERS = {
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
 };
 
+
+// samodejna izbira jezika: najprej jeziki naprave (Accept-Language), nato jezik države, sicer angleščina.
+// Preusmeri le obiskovalce brez izbire (piškotek amidas-lang) in ne iskalnih ter družabnih robotov.
+const SUPPORTED = ['sl', 'en'];
+const COUNTRY_LANG = { SI: 'sl' };
+const BOT = /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|embedly|whatsapp|telegram|twitter|linkedin|slack|discord|preview|lighthouse|headless/i;
+function preferredLang(request) {
+  const al = (request.headers.get('accept-language') || '').split(',').map((p) => {
+    const [tag, q] = p.trim().split(';q=');
+    return { l: tag.toLowerCase().split('-')[0], q: q === undefined ? 1 : parseFloat(q) || 0 };
+  }).filter((x) => x.l && x.l !== '*' && x.q > 0).sort((a, b) => b.q - a.q);
+  const dev = al.find((x) => SUPPORTED.includes(x.l));
+  if (dev) return dev.l;
+  const c = COUNTRY_LANG[(request.cf && request.cf.country) || ''];
+  return c || 'en';
+}
+function langRedirect(request, url) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') return null;
+  if (url.searchParams.has('nolang')) return null;
+  if (BOT.test(request.headers.get('user-agent') || '')) return null;
+  if (/(?:^|;\s*)amidas-lang=/.test(request.headers.get('cookie') || '')) return null;
+  const p = url.pathname.endsWith('/') ? url.pathname : url.pathname + '/';
+  const e = ALT[p];
+  if (!e) return null;
+  const want = preferredLang(request);
+  if (want === e.lang || !e.alts[want]) return null;
+  const to = e.alts[want];
+  return new Response(null, { status: 302, headers: { location: url.origin + to + url.search, vary: 'Accept-Language, Cookie', 'cache-control': 'no-store', ...HEADERS } });
+}
+
 async function handle(request, env, ctx) {
     const url = new URL(request.url);
     let path = url.pathname;
@@ -93,6 +134,8 @@ async function handle(request, env, ctx) {
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'POST', ...HEADERS } });
     }
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method Not Allowed', { status: 405, headers: HEADERS });
+    const lr = langRedirect(request, url);
+    if (lr) return lr;
     const rd = REDIRECTS[path.endsWith('/') ? path : path + '/'];
     if (rd) return Response.redirect(url.origin + rd, 301);
     if (path.endsWith('/')) path += 'index.html';

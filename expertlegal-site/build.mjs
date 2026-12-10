@@ -143,6 +143,13 @@ const legalHref = (t, key) => `${t.path}${legal[t.lang].slugs[key]}/`;
 const THEME_ICONS = `<svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 const themeRow = (t) => `<button class="theme-btn theme-row" type="button" aria-pressed="false" aria-label="${esc(t.themeLabel)}" title="${esc(t.themeLabel)}">${THEME_ICONS}<span class="theme-txt">${esc(t.lang === 'en' ? 'Light / dark theme' : 'Svetla / temna tema')}</span></button>`;
 
+const LANGS = [{ code: 'sl', name: 'Slovenščina' }, { code: 'en', name: 'English' }]; // nov jezik: dodaj vnos, vsebino in alternativne poti
+const GLOBE = '<svg class="ic-globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9S14.6 18.3 12 21c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+let langLinks = {}; // pot trenutne strani v vsakem jeziku, nastavi jo headerHTML, prebere footerHTML
+const langRow = (t) => `<div class="lang-row">${GLOBE}<span class="lang-lbl">${t.lang === 'en' ? 'Language' : 'Jezik'}</span><ul class="lang-list">${LANGS.map((l) => (l.code === t.lang
+  ? `<li><span aria-current="true">${l.name}</span></li>`
+  : `<li><a href="${langLinks[l.code] || (l.code === 'sl' ? '/' : '/' + l.code + '/')}" data-lang="${l.code}" hreflang="${l.code}" lang="${l.code}">${l.name}</a></li>`)).join('')}</ul></div>`;
+
 function headerHTML(t, home, alt = t.altPath, cur = '') {
   const idContact = idContactOf(t);
   const cur_ = (href) => (cur && (cur === href || cur.startsWith(href)) ? ' aria-current="page"' : '');
@@ -158,12 +165,12 @@ function headerHTML(t, home, alt = t.altPath, cur = '') {
     .join('');
   const ctaHref = home ? `#${idContact}` : t.subContact;
   const altHref = alt;
+  langLinks = { [t.lang]: cur || t.path, [t.altLabel.toLowerCase()]: alt };
   return `<header class="site-header" id="top">
   <div class="wrap bar">
     <a class="logo" href="${t.path}" aria-label="Amidas"><img class="logo-d" src="/assets/amidas-logo-bold-dark.svg" alt="Amidas" width="150" height="38"><img class="logo-w" src="/assets/amidas-logo-bold-white.svg" alt="" width="150" height="38"></a>
-    <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}<li class="nav-theme">${themeRow(t)}</li></ul></nav>
+    <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}<li class="nav-lang">${langRow(t)}</li><li class="nav-theme">${themeRow(t)}</li></ul></nav>
     <div class="bar-right">
-      <a class="lang" href="${altHref}" hreflang="${t.altLabel.toLowerCase()}" lang="${t.altLabel.toLowerCase()}">${t.altLabel}</a>
       <a class="btn btn-sm" href="${ctaHref}">${esc(t.navCta)}</a>
       <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
     </div>
@@ -224,7 +231,7 @@ function footerHTML(t) {
       <small>${esc(f.legal)}</small>
       <span class="foot-legal">${links}<a class="to-top" href="#">${t.lang === 'en' ? 'Back to top' : 'Nazaj na vrh'} <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
     </div>
-    <div class="foot-theme">${themeRow(t)}</div>
+    <div class="foot-theme">${langRow(t)}${themeRow(t)}</div>
   </div>
 </footer>`;
 }
