@@ -31,6 +31,10 @@
     if (a) document.cookie = 'amidas-lang=' + a.getAttribute('data-lang') + '; path=/; max-age=31536000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
   });
 
+  /* spustni izbor jezika v glavi: zapre se ob kliku zunaj in z Escape */
+  document.addEventListener('click', function (e) { document.querySelectorAll('.lang-dd[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') document.querySelectorAll('.lang-dd[open]').forEach(function (d) { d.removeAttribute('open'); }); });
+
   /* ---------- ilustracije podmenijev: naložimo posebej, ko je brskalnik prost ---------- */
   var artSlots = document.querySelectorAll('[data-art]');
   if (artSlots.length) {

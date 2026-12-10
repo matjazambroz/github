@@ -146,9 +146,12 @@ const themeRow = (t) => `<button class="theme-btn theme-row" type="button" aria-
 const LANGS = [{ code: 'sl', name: 'Slovenščina' }, { code: 'en', name: 'English' }]; // nov jezik: dodaj vnos, vsebino in alternativne poti
 const GLOBE = '<svg class="ic-globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9S14.6 18.3 12 21c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
 let langLinks = {}; // pot trenutne strani v vsakem jeziku, nastavi jo headerHTML, prebere footerHTML
-const langRow = (t) => `<div class="lang-row">${GLOBE}<span class="lang-lbl">${t.lang === 'en' ? 'Language' : 'Jezik'}</span><ul class="lang-list">${LANGS.map((l) => (l.code === t.lang
+const langList = (t) => `<ul class="lang-list">${LANGS.map((l) => (l.code === t.lang
   ? `<li><span aria-current="true">${l.name}</span></li>`
-  : `<li><a href="${langLinks[l.code] || (l.code === 'sl' ? '/' : '/' + l.code + '/')}" data-lang="${l.code}" hreflang="${l.code}" lang="${l.code}">${l.name}</a></li>`)).join('')}</ul></div>`;
+  : `<li><a href="${langLinks[l.code] || (l.code === 'sl' ? '/' : '/' + l.code + '/')}" data-lang="${l.code}" hreflang="${l.code}" lang="${l.code}">${l.name}</a></li>`)).join('')}</ul>`;
+const langRow = (t) => `<div class="lang-row">${GLOBE}<span class="lang-lbl">${t.lang === 'en' ? 'Language' : 'Jezik'}</span>${langList(t)}</div>`;
+// namizje: skrajno desno v zgornji navigaciji (v mobilni različici sta v burger meniju)
+const barTools = (t) => `<div class="bar-tools"><details class="lang-dd"><summary aria-label="${t.lang === 'en' ? 'Language' : 'Jezik'}">${GLOBE}<span>${t.lang.toUpperCase()}</span></summary>${langList(t)}</details><button class="theme-btn" type="button" aria-pressed="false" aria-label="${esc(t.themeLabel)}" title="${esc(t.themeLabel)}">${THEME_ICONS}</button></div>`;
 
 function headerHTML(t, home, alt = t.altPath, cur = '') {
   const idContact = idContactOf(t);
@@ -172,6 +175,7 @@ function headerHTML(t, home, alt = t.altPath, cur = '') {
     <nav class="nav" id="nav" aria-label="${esc(t.menu)}"><ul>${nav}<li class="nav-lang">${langRow(t)}</li><li class="nav-theme">${themeRow(t)}</li></ul></nav>
     <div class="bar-right">
       <a class="btn btn-sm" href="${ctaHref}">${esc(t.navCta)}</a>
+      ${barTools(t)}
       <button class="burger" aria-expanded="false" aria-controls="nav"><span class="sr">${esc(t.menu)}</span><i></i><i></i></button>
     </div>
   </div>

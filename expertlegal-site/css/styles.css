@@ -1031,3 +1031,15 @@ html[data-theme="dark"] .site-footer::before { background: radial-gradient(close
 .nav .lang-list { flex-direction: row; gap: 8px; }
 .nav .lang-list li { border: 0; padding: 0; margin: 0; }
 .nav .lang-list a::after { content: none; }
+
+/* orodja v glavi (namizje): jezik in tema skrajno desno */
+.bar-tools { display: flex; align-items: center; gap: 10px; }
+.lang-dd { position: relative; }
+.lang-dd summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .45em; height: 44px; padding: 0 .9em; border: 1.5px solid var(--ink); border-radius: 10px; font: 700 .9rem/1 var(--sans); letter-spacing: .06em; transition: background-color .25s, color .25s, transform .25s, box-shadow .25s; }
+.lang-dd summary::-webkit-details-marker { display: none; }
+.lang-dd summary:hover, .lang-dd[open] summary { background: var(--ink); color: var(--paper); }
+.lang-dd .lang-list { position: absolute; right: 0; top: calc(100% + 10px); flex-direction: column; gap: 6px; padding: 12px; min-width: 180px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 36px rgba(26, 22, 51, .18); z-index: 60; }
+.lang-dd .lang-list a, .lang-dd .lang-list [aria-current] { display: block; text-align: center; }
+@media (max-width: 860px) { .bar-tools { display: none; } }
+.lang-dd .lang-list li, .lang-list li { border: 0; padding: 0; margin: 0; }
+.lang-dd .lang-list li::before { content: none; }
