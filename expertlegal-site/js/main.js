@@ -220,6 +220,20 @@
   var onScrollLate = onScroll;
   var offScroll = function (fn) { scrollers = scrollers.filter(function (f) { return f !== fn; }); };
   var req = function () { if (!pend) { pend = true; raf(function () { pend = false; scrollers.forEach(function (f) { f(); }); }); } };
+
+  /* glava: zmanjšanje in senca ob drsenju, skrije se pri drsenju navzdol, vrne pri drsenju navzgor */
+  (function () {
+    var hd = document.querySelector('.site-header');
+    if (!hd) return;
+    var last = window.pageYOffset || 0;
+    onScroll(function () {
+      var y = window.pageYOffset || 0, nav = document.querySelector('.nav.open, .burger[aria-expanded="true"]');
+      hd.classList.toggle('is-scrolled', y > 24);
+      if (nav || y < 160 || Math.abs(y - last) < 8) { if (nav || y < 160) hd.classList.remove('hdr-hide'); last = y; return; }
+      hd.classList.toggle('hdr-hide', y > last);
+      last = y;
+    });
+  })();
   window.addEventListener('scroll', req, { passive: true });
   window.addEventListener('resize', req);
   window.addEventListener('load', req);

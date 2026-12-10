@@ -877,3 +877,81 @@ html[data-theme="dark"] .iso-d { display: block; }
 .tldr { margin: 0 0 clamp(28px, 4vw, 44px); padding: clamp(20px, 3vw, 28px) clamp(20px, 3vw, 32px); border-left: 4px solid var(--accent); background: var(--paper-2); border-radius: 0 12px 12px 0; }
 .tldr h2 { font-size: 1.05rem; letter-spacing: .02em; margin: 0 0 10px; }
 .tldr ul { margin: 0; }
+
+/* ================= sodobnejši videz: topli gradienti, hover, drsenje ================= */
+:root {
+  --header-grad: linear-gradient(100deg, rgba(255,250,243,.93) 0%, rgba(255,236,214,.93) 52%, rgba(255,221,196,.93) 100%);
+  --page-grad: linear-gradient(180deg, #FFFFFF 0, #FFF9F1 38%, #FFF3E4 100%);
+  --alt-grad: linear-gradient(135deg, #F8EEDC 0%, #FBE4CD 100%);
+  --btn-fill: #FFFFFF;
+  --lift-shadow: 0 12px 26px rgba(212, 66, 15, .26);
+  --card-shadow: 0 14px 34px rgba(26, 22, 51, .12);
+}
+html[data-theme="dark"] {
+  --header-grad: linear-gradient(100deg, rgba(30,24,56,.93) 0%, rgba(42,28,56,.93) 55%, rgba(54,30,52,.93) 100%);
+  --page-grad: linear-gradient(180deg, #15122A 0, #1A1531 45%, #211733 100%);
+  --alt-grad: linear-gradient(135deg, #1F1A38 0%, #2B1E3A 100%);
+  --btn-fill: #2A2547; --lift-shadow: 0 12px 26px rgba(0,0,0,.45); --card-shadow: 0 14px 34px rgba(0,0,0,.4);
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    --header-grad: linear-gradient(100deg, rgba(30,24,56,.93) 0%, rgba(42,28,56,.93) 55%, rgba(54,30,52,.93) 100%);
+    --page-grad: linear-gradient(180deg, #15122A 0, #1A1531 45%, #211733 100%);
+    --alt-grad: linear-gradient(135deg, #1F1A38 0%, #2B1E3A 100%);
+    --btn-fill: #2A2547; --lift-shadow: 0 12px 26px rgba(0,0,0,.45); --card-shadow: 0 14px 34px rgba(0,0,0,.4);
+  }
+}
+
+/* ozadje strani: topel prehod + mehki svetlobni madeži, ki se pri drsenju počasi premikajo */
+body { background: var(--page-grad) fixed, var(--paper); background-color: var(--paper); }
+body::before {
+  content: ""; position: fixed; inset: -10vmax; z-index: -1; pointer-events: none;
+  background: radial-gradient(38vmax 30vmax at 12% 18%, rgba(255, 170, 100, .16), transparent 70%),
+              radial-gradient(34vmax 28vmax at 88% 62%, rgba(251, 188, 9, .13), transparent 70%);
+}
+html[data-theme="dark"] body::before { background: radial-gradient(38vmax 30vmax at 12% 18%, rgba(255,120,70,.10), transparent 70%), radial-gradient(34vmax 28vmax at 88% 62%, rgba(150,90,220,.10), transparent 70%); }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) body::before { background: radial-gradient(38vmax 30vmax at 12% 18%, rgba(255,120,70,.10), transparent 70%), radial-gradient(34vmax 28vmax at 88% 62%, rgba(150,90,220,.10), transparent 70%); } }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body::before { animation: glow-drift linear both; animation-timeline: scroll(root); }
+    @keyframes glow-drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-4vmax, -9vmax, 0) scale(1.12); } }
+  }
+}
+.quality, .proof { background: var(--alt-grad); }
+.callout { background: var(--alt-grad); }
+
+/* glava: topel gradient, ob drsenju se zmanjša in senči; ob drsenju navzdol se skrije, navzgor se vrne */
+.site-header { background: var(--header-grad); border-bottom-color: rgba(212, 66, 15, .18); transition: transform .35s cubic-bezier(.22,.61,.36,1), box-shadow .3s, background .3s; }
+.site-header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(90deg, #D4420F, #FBBC09 55%, #D4420F); opacity: .85; }
+.bar { transition: min-height .3s; }
+.logo img { transition: height .3s; }
+.site-header.is-scrolled { box-shadow: 0 8px 26px rgba(26, 22, 51, .12); }
+.site-header.is-scrolled .bar { min-height: 62px; }
+.site-header.is-scrolled .logo img { height: 32px; }
+.site-header.hdr-hide { transform: translateY(-100%); }
+.nav a { position: relative; border-bottom: 0; }
+.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.22,.61,.36,1); }
+.nav a:hover::after, .nav a[aria-current]::after { transform: scaleX(1); }
+
+/* gumbi: poudarjen prehod. Oranžno polnilo z belim besedilom -> belo polnilo z oranžnim besedilom in okvirom */
+.btn { border: 2px solid var(--accent); transition: background-color .28s, color .28s, border-color .28s, transform .28s cubic-bezier(.22,.61,.36,1), box-shadow .28s; }
+.btn:hover, .btn:focus-visible { background: var(--btn-fill); color: var(--accent); border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--lift-shadow); }
+html[data-theme="dark"] .btn:hover { color: #FF8F63; border-color: #FF8F63; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .btn:hover, html:not([data-theme="light"]) .btn:focus-visible { color: #FF8F63; border-color: #FF8F63; } }
+.btn:active { transform: translateY(-1px); box-shadow: 0 5px 12px rgba(212, 66, 15, .22); transition-duration: .08s; }
+.fab { transition: transform .35s ease, background-color .25s, color .25s; }
+.theme-btn, .lang, .burger { transition: background-color .25s, color .25s, transform .25s, box-shadow .25s, border-color .25s; }
+@media (hover: hover) {
+  .theme-btn:hover, .lang:hover, .burger:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(26, 22, 51, .16); }
+  .fchips a, .fchips button { transition: background-color .25s, color .25s, transform .25s, box-shadow .25s; }
+  .fchips a:hover, .fchips button:hover { transform: translateY(-2px); box-shadow: 0 8px 16px rgba(26, 22, 51, .14); }
+  .lrows li a, .cards > *, .card, .linkcard { transition: transform .3s cubic-bezier(.22,.61,.36,1), box-shadow .3s, background-color .3s; }
+  .cards > *:hover, .card:hover, .linkcard:hover { transform: translateY(-4px); box-shadow: var(--card-shadow); }
+  .lrows li a:hover { transform: translateX(6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn:hover, .btn:focus-visible, .btn:active, .theme-btn:hover, .lang:hover, .burger:hover, .cards > *:hover, .card:hover, .linkcard:hover, .lrows li a:hover, .fchips a:hover, .fchips button:hover { transform: none; }
+  .site-header.hdr-hide { transform: none; }
+  .nav a::after { transition: none; }
+}
+@media (max-width: 860px) { .site-header.hdr-hide { transform: none; } }
