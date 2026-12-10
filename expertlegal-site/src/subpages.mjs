@@ -5,6 +5,7 @@ const STR = {
   sl: {
     home: 'Domov',
     crumbs: 'Drobtinice',
+    catNav: 'Brskajte po kategorijah',
     filterPh: 'Poiščite članek …',
     filterAria: 'Filtriraj članke',
     all: 'Vsi',
@@ -24,6 +25,7 @@ const STR = {
   en: {
     home: 'Home',
     crumbs: 'Breadcrumb',
+    catNav: 'Browse by category',
     filterPh: 'Search articles …',
     filterAria: 'Filter articles',
     all: 'All',
@@ -163,6 +165,22 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
       })
       .join('');
     return `<ul class="lrows${opts.art ? ' lrows-art' : ''}"${opts.filter ? ' id="artlist"' : ''}>${li}</ul>`;
+  }
+
+  // kategorije člankov (znanje): povezave na zbirno stran s prednastavljenim filtrom
+  const KH = { sl: '/znanje', en: '/en/knowledge' };
+  const catInfo = {};
+  for (const l of ['sl', 'en']) {
+    const hub = loadPages().find((p) => p.path === KH[l]);
+    const items = hub ? hub.sections.flatMap((x) => x.blocks).filter((b) => b.t === 'linkcards' && b.items.length > 20).flatMap((b) => b.items) : [];
+    catInfo[l] = { cats: [...new Set(items.map((c) => c.art).filter(Boolean))], of: Object.fromEntries(items.map((c) => [c.href.replace(/\/$/, ''), c.art])) };
+  }
+  function catNav(pg, s) {
+    if (pg.kind !== 'art') return '';
+    const ci = catInfo[pg.lang]; if (!ci || !ci.cats.length || !pg.path.startsWith(KH[pg.lang] + '/')) return '';
+    const cur = ci.of[pg.path];
+    const links = ci.cats.map((c) => `<a href="${KH[pg.lang]}/?k=${encodeURIComponent(c)}"${c === cur ? ' aria-current="true"' : ''}>${esc(c)}</a>`).join('');
+    return `<section class="ps"><div class="wrap"><nav class="catnav" aria-label="${esc(s.catNav)}"><h2 class="in">${esc(s.catNav)}</h2><div class="fchips">${links}</div></nav></div></section>`;
   }
 
   function filterUI(s, items) {
@@ -323,7 +341,7 @@ export function makeSubpages({ esc, arrow, art, svcArt, artFor, SITE, headerHTML
     } else {
       const sctx = { toc: prepToc(pg, s), feat: filterPage && pg.lang === 'en' ? featuredHTML(pg, s) : '', knowHub: pg.path === '/znanje' };
       const body = pg.sections.map((sec) => section(sec, s, { ...sctx, filter: filterPage, kind: pg.kind, lang: pg.lang, hubArt: ['/storitve', '/podrocja', '/zgodbe', '/en/services', '/en/industries', '/en/case-studies'].includes(pg.path) })).join('\n');
-      main = `${head(pg, s)}\n${body}\n${pg.related ? relatedHTML(pg.related) : ''}\n${ctaHTML(pg, s)}`;
+      main = `${head(pg, s)}\n${body}\n${catNav(pg, s)}\n${pg.related ? relatedHTML(pg.related) : ''}\n${ctaHTML(pg, s)}`;
     }
     const html = `<!DOCTYPE html>
 <html lang="${pg.lang}">

@@ -624,6 +624,9 @@ html.theme-anim, html.theme-anim *, html.theme-anim *::before, html.theme-anim *
 .flt input { width: 100%; font: inherit; padding: .85em 1.1em; background: var(--field-bg); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 12px; }
 .flt input::placeholder { color: var(--placeholder); }
 .fchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.catnav h2 { margin-bottom: 16px; }
+.fchips a { font: 600 .95rem/1.2 var(--sans); padding: .55em 1em; border-radius: 999px; border: 1.5px solid var(--ink); background: none; color: var(--ink); text-decoration: none; }
+.fchips a:hover, .fchips a[aria-current="true"] { background: var(--ink); color: var(--paper); }
 .fchips button { font: 600 .95rem/1.2 var(--sans); padding: .55em 1em; border-radius: 999px; border: 1.5px solid var(--ink); background: none; color: var(--ink); cursor: pointer; }
 .fchips button small { font-size: .8em; opacity: .75; margin-left: .25em; }
 .fchips button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }

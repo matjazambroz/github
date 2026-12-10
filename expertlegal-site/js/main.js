@@ -104,6 +104,11 @@
       });
     });
     q.addEventListener('input', run);
+    var kp = (location.search.match(/[?&]k=([^&]+)/) || [])[1];
+    if (kp) {
+      try { kp = decodeURIComponent(kp.replace(/\+/g, ' ')); } catch (e) {}
+      chips.forEach(function (b) { if (b.getAttribute('data-f') === kp) b.click(); });
+    }
   }
 
   /* ---------- plavajoči gumb za ponudbo (telefon): viden, ko hero in obrazec nista v pogledu ---------- */
