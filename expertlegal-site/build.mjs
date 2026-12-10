@@ -220,7 +220,7 @@ function footerHTML(t) {
     </nav>
     <div class="foot-bottom">
       <small>${esc(f.legal)}</small>
-      <span class="foot-legal">${links}</span>
+      <span class="foot-legal">${links}<a class="to-top" href="#">${t.lang === 'en' ? 'Back to top' : 'Nazaj na vrh'} <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
     </div>
   </div>
 </footer>`;
