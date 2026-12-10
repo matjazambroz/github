@@ -19,35 +19,25 @@ Potrebuješ: dostop do Cloudflara (domena `expertlegal.si` je tam), račun pri R
 1. **API Keys → Create API Key**, pravica **Sending access**, omejeno na domeno `expertlegal.si`.
 2. Ključ se prikaže samo enkrat. Shrani ga v upravljalnik gesel. **Ne vstavljaj ga v repozitorij, v klepet ali v kodo.**
 
-## 3. Cloudflare Pages: projekt
-Dve poti, izberi eno.
-
-**A) Povezava z GitHubom (priporočeno, vsak push v vejo gradi stran)**
-1. Cloudflare → **Workers & Pages → Create → Pages → Connect to Git** → repozitorij `matjazambroz/github`.
-2. Nastavitve gradnje:
-   - Root directory: `expertlegal-site`
-   - Build command: `node build.mjs`
-   - Build output directory: `dist`
-3. Funkcija `functions/api/quote.js` je v korenu mape `expertlegal-site/`, zato jo Pages najde sam.
-
-**B) Ročna objava iz računalnika**
+## 3. Cloudflare Worker (kako je stran objavljena)
+Stran streže Worker `expertlegal-si` (datoteka `worker/index.js`, generira jo `node build-worker.mjs`). Ta isti Worker
+obdeluje `POST /api/quote` (obrazec) in `/mcp` (orodje `request_quote` za AI asistente). Objava iz mape `expertlegal-site/`:
 ```bash
-cd expertlegal-site
-node build.mjs
-npx wrangler pages deploy dist --project-name expertlegal-si
+node build.mjs && node build-worker.mjs && npx wrangler deploy
 ```
-Ukaz zaženi v `expertlegal-site/` (ne v `dist/`), ker `wrangler` funkcije jemlje iz mape `functions/` poleg `dist/`.
 
-## 4. Spremenljivke okolja
-Pages → projekt → **Settings → Variables and Secrets** (Production in po želji Preview):
+## 4. Spremenljivke in skrivnosti Workerja
+Cloudflare → **Workers & Pages → expertlegal-si → Settings → Variables and Secrets**:
 
 | Ime | Vrsta | Vrednost |
 |---|---|---|
 | `RESEND_API_KEY` | **Secret** (šifrirano) | ključ iz koraka 2 |
-| `QUOTE_TO` | navadna | `amidas@amidas.si` |
-| `QUOTE_FROM` | navadna | `Amidas spletna stran <povprasevanje@expertlegal.si>` (naslov mora biti na verificirani domeni) |
+| `QUOTE_TO` | Text | `amidas@amidas.si` |
+| `QUOTE_FROM` | Text | `Amidas spletna stran <povprasevanje@expertlegal.si>` (naslov mora biti na verificirani domeni) |
 
-Po spremembi spremenljivk je treba stran **ponovno objaviti** (nov deploy), sicer jih funkcija ne vidi.
+Po **Deploy** v nadzorni plošči so spremenljivke takoj aktivne. Pozor: ukaz `wrangler deploy` ohrani skrivnosti, spremenljivke tipa Text pa lahko
+prepiše, če jih dodate v `wrangler.toml`; zato jih tam ne definirajte.
+Isti nastavitvi omogočata tudi povpraševanja prek `/mcp`.
 
 ## 5. Preizkus
 1. Na objavljeni strani izpolni obrazec (ime, e-pošta, soglasje) in pošlji. Pričakovano: zelena potrditev in e-pošta v `amidas@amidas.si`.

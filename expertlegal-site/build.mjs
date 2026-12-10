@@ -750,6 +750,9 @@ console.log(subPages.length, 'podstrani');
 - [Services (English)](${SITE}/en/services/)
 - [Contact and quote (English)](${SITE}/en/contact/)
 
+## Za AI asistente / For AI assistants
+- MCP (Streamable HTTP): ${SITE}/mcp (orodja / tools: list_services, get_service_details, get_ordering_info, request_quote). Povpraševanje ne vrne cene in ne oddaja naročila; ponudbo pošljemo po e-pošti v enem delovnem dnevu. The enquiry returns no price and places no order; a quote follows by e-mail within one working day.
+
 ## Znanje (slovenščina)
 ${arts('sl').map(line).join('\n')}
 
