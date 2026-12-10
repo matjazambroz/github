@@ -955,3 +955,46 @@ html[data-theme="dark"] .btn:hover { color: #FF8F63; border-color: #FF8F63; }
   .nav a::after { transition: none; }
 }
 @media (max-width: 860px) { .site-header.hdr-hide { transform: none; } }
+
+/* ================= noga: sodobna, pregledna ================= */
+:root { --foot-grad: linear-gradient(160deg, #F6E3C3 0%, #F2D3AE 55%, #EFC39A 100%); --foot-card: rgba(255,255,255,.62); --foot-card-line: rgba(26,22,51,.10); }
+html[data-theme="dark"] { --foot-grad: linear-gradient(160deg, #2A2236 0%, #2B1F3A 55%, #33203A 100%); --foot-card: rgba(255,255,255,.06); --foot-card-line: rgba(255,255,255,.12); }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) { --foot-grad: linear-gradient(160deg, #2A2236 0%, #2B1F3A 55%, #33203A 100%); --foot-card: rgba(255,255,255,.06); --foot-card-line: rgba(255,255,255,.12); } }
+.site-footer { position: relative; background: var(--foot-grad); border-radius: clamp(28px, 4vw, 56px) clamp(28px, 4vw, 56px) 0 0; margin-top: clamp(24px, 4vw, 56px); padding-top: clamp(48px, 7vw, 88px); overflow: clip; }
+.site-footer::before { content: ""; position: absolute; width: 46vmax; height: 46vmax; right: -16vmax; top: -22vmax; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.55), transparent); pointer-events: none; }
+html[data-theme="dark"] .site-footer::before { background: radial-gradient(closest-side, rgba(255,120,70,.18), transparent); }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .site-footer::before { background: radial-gradient(closest-side, rgba(255,120,70,.18), transparent); } }
+.site-footer .wrap { position: relative; }
+.foot-words { font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.foot-sign { margin-top: 20px; font-size: 1.1rem; color: var(--foot-text); }
+
+/* kartica z blagovno znamko in ponudbo */
+.foot-top { margin-top: clamp(32px, 5vw, 56px); padding: clamp(22px, 3vw, 36px); border: 1px solid var(--foot-card-line); border-radius: 24px; background: var(--foot-card); backdrop-filter: blur(6px); box-shadow: 0 10px 30px rgba(26,22,51,.07); }
+.foot-brand p { margin-top: 10px; font-size: .975rem; }
+.foot-brand p:first-of-type { font-weight: 700; color: var(--ink); }
+
+/* stolpci */
+.foot { margin-top: clamp(32px, 4vw, 48px); padding-top: 0; border-top: 0; gap: 36px clamp(24px, 4vw, 56px); }
+.foot-h { position: relative; padding-bottom: 12px; margin-bottom: 16px; font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+.foot-h::after { content: ""; position: absolute; left: 0; bottom: 0; width: 28px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #D4420F, #FBBC09); }
+.foot-col ul { gap: 4px; }
+.foot-col li > a { display: inline-block; padding: 5px 0; font-size: .975rem; color: var(--foot-text); text-decoration: none; position: relative; transition: color .2s, transform .25s cubic-bezier(.22,.61,.36,1); }
+.foot-col li > a:hover, .foot-col li > a:focus-visible { color: var(--accent-text); transform: translateX(4px); text-decoration: none; }
+.foot-all a { font-weight: 700; color: var(--ink); }
+.foot-all a::after { content: " \2192"; display: inline-block; transition: transform .25s; }
+.foot-all a:hover::after { transform: translateX(4px); }
+.foot-contact li:first-of-type a, .foot-contact li:nth-of-type(2) a { font-weight: 600; color: var(--ink); }
+.foot-addr { padding-top: 6px; }
+
+/* spodnja vrstica */
+.foot-bottom { margin-top: clamp(32px, 4vw, 48px); padding: 18px 0 4px; border-top: 1px solid var(--foot-card-line); align-items: center; }
+.foot-legal a { padding: .45em .9em; border: 1px solid var(--foot-card-line); border-radius: 999px; background: var(--foot-card); text-decoration: none; font-size: .9rem; transition: background-color .25s, color .25s, transform .25s, box-shadow .25s; }
+.foot-legal a:hover, .foot-legal a:focus-visible { background: var(--ink); color: var(--paper); transform: translateY(-2px); box-shadow: 0 8px 16px rgba(26,22,51,.16); text-decoration: none; }
+@media (max-width: 860px) { .foot-top { border-radius: 20px; } }
+@media (prefers-reduced-motion: reduce) { .foot-col li > a:hover, .foot-legal a:hover { transform: none; } }
+.foot-all a::after { margin-left: .3em; }
+@media (max-width: 860px) {
+  .foot-fold > summary.foot-h { padding-bottom: 12px; margin-bottom: 0; }
+  .foot-fold > summary.foot-h::after { position: static; left: auto; bottom: auto; background: none; border-radius: 0; width: 10px; height: 10px; }
+  .foot-fold { border-top-color: var(--foot-card-line); }
+}
