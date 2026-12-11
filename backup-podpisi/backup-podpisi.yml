@@ -1,0 +1,76 @@
+# Tedenska varnostna kopija podpisanih dokumentov: R2 (glavni bucket) -> R2 (bucket kopije)
+# Kopirajte v svoj ZASEBNI repozitorij kot: .github/workflows/backup-podpisi.yml
+#
+# Potrebne skrivnosti (Settings -> Secrets and variables -> Actions):
+#   R2_ACCOUNT_ID
+#   R2_SRC_KEY_ID, R2_SRC_SECRET      (token samo za BRANJE glavnega bucketa)
+#   R2_DST_KEY_ID, R2_DST_SECRET      (token za branje+pisanje v bucket kopije)
+#   SMTP_HOST, SMTP_USER, SMTP_PASS, MAIL_TO
+#   HC_PING_URL                       (ping URL iz Healthchecks.io)
+#
+# Zamenjajte imeni bucketov: podpisi (vir) in podpisi-backup (kopija).
+# Vrata 465 = implicitni TLS. Za 587/STARTTLS uporabite smtp://HOST:587 (--ssl-reqd ostane).
+
+name: Backup podpisi R2
+
+on:
+  schedule:
+    - cron: "15 3 * * 0"      # nedelja 03:15 UTC
+  workflow_dispatch:           # rocni zagon za preizkus
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # Vir (samo branje)
+      RCLONE_CONFIG_SRC_TYPE: s3
+      RCLONE_CONFIG_SRC_PROVIDER: Cloudflare
+      RCLONE_CONFIG_SRC_ACCESS_KEY_ID: ${{ secrets.R2_SRC_KEY_ID }}
+      RCLONE_CONFIG_SRC_SECRET_ACCESS_KEY: ${{ secrets.R2_SRC_SECRET }}
+      RCLONE_CONFIG_SRC_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.eu.r2.cloudflarestorage.com
+      RCLONE_CONFIG_SRC_ACL: private
+      # Kopija (pisanje)
+      RCLONE_CONFIG_DST_TYPE: s3
+      RCLONE_CONFIG_DST_PROVIDER: Cloudflare
+      RCLONE_CONFIG_DST_ACCESS_KEY_ID: ${{ secrets.R2_DST_KEY_ID }}
+      RCLONE_CONFIG_DST_SECRET_ACCESS_KEY: ${{ secrets.R2_DST_SECRET }}
+      RCLONE_CONFIG_DST_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.eu.r2.cloudflarestorage.com
+      RCLONE_CONFIG_DST_ACL: private
+    steps:
+      - name: Namesti rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash
+
+      - name: Kopiraj (nikoli ne brisi v kopiji)
+        run: rclone copy SRC:podpisi DST:podpisi-backup --checksum --transfers 4 -v
+
+      - name: Preveri, da je vse iz vira v kopiji
+        run: rclone check SRC:podpisi DST:podpisi-backup --one-way
+
+      - name: Signal Healthchecks (kopija uspela)
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_URL }}
+        run: curl -fsS -m 10 --retry 5 "$HC_PING_URL"
+
+      - name: Obvesti po e-posti ob napaki
+        if: failure()
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          HC_PING_URL: ${{ secrets.HC_PING_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -fsS -m 10 --retry 3 "${HC_PING_URL}/fail" || true
+          printf 'From: %s\nTo: %s\nSubject: BACKUP PODPISOV NI USPEL\nContent-Type: text/plain; charset=utf-8\n\nVarnostna kopija podpisanih dokumentov iz R2 ni uspela.\nPoglejte dnevnik: %s\n' \
+            "$SMTP_USER" "$MAIL_TO" "$RUN_URL" > mail.txt
+          curl --fail --ssl-reqd \
+            --url "smtps://${SMTP_HOST}:465" \
+            --user "${SMTP_USER}:${SMTP_PASS}" \
+            --mail-from "$SMTP_USER" \
+            --mail-rcpt "$MAIL_TO" \
+            --upload-file mail.txt
