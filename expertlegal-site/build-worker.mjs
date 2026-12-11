@@ -115,7 +115,7 @@ function langRedirect(request, url) {
   if (request.method !== 'GET' && request.method !== 'HEAD') return null;
   if (url.searchParams.has('nolang')) return null;
   if (BOT.test(request.headers.get('user-agent') || '')) return null;
-  if (/(?:^|;\s*)amidas-lang=/.test(request.headers.get('cookie') || '')) return null;
+  if (/(?:^|;\\s*)amidas-lang=/.test(request.headers.get('cookie') || '')) return null;
   const p = url.pathname.endsWith('/') ? url.pathname : url.pathname + '/';
   const e = ALT[p];
   if (!e) return null;
