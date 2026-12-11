@@ -427,7 +427,6 @@ ${headerHTML(t, home)}
     </div>
     <div class="langs-list"><ul class="fields">${fields}</ul>${moreLink('langs')}</div>
   </div>
-  <div class="ribbon" aria-hidden="true">${ribbon(t.langs.row1)}${ribbon(t.langs.row2)}</div>
 </section>
 
 <section class="sec cases" id="${idCases}" aria-labelledby="h-c">
