@@ -516,6 +516,7 @@
 (function () {
   var items = document.querySelectorAll('.tl > li');
   if (!items.length) return;
+  var sec = items[0].closest('.ps'); if (sec) sec.classList.add('ps-tl');
   var ticking = false;
   function upd() {
     ticking = false;
@@ -525,6 +526,7 @@
       if (r.bottom > 0 && r.top < window.innerHeight && d < bd) { bd = d; best = li; }
     });
     items.forEach(function (li) { li.classList.toggle('is-active', li === best); });
+    if (best && sec) sec.style.setProperty('--bgh', getComputedStyle(best).getPropertyValue('--h').trim());
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
   window.addEventListener('scroll', req, { passive: true });

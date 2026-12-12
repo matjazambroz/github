@@ -1055,8 +1055,14 @@ html[data-theme="dark"] .tl > li { --tlc: hsl(var(--h) 80% 68%); }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .tl > li { --tlc: hsl(var(--h) 80% 68%); } }
 .tl .yr { color: var(--ink-soft); transition: color .5s, transform .5s; transform-origin: left center; }
 .tl > li::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 4px; border-radius: 4px; background: var(--tlc); opacity: 0; transition: opacity .5s; }
-.tl > li.is-active { background: color-mix(in srgb, var(--tlc) 9%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tlc) 22%, transparent); padding-left: 20px; padding-right: 20px; }
+.tl > li.is-active { padding-left: 20px; padding-right: 20px; }
 .tl > li.is-active::before { opacity: 1; }
 .tl > li.is-active .yr { color: var(--tlc); transform: scale(1.06); }
 .tl > li.is-active .tlb { color: var(--tlc); }
 @media (prefers-reduced-motion: reduce) { .tl > li, .tl .yr, .tl > li::before { transition: none; } }
+
+/* Kronologija: ozadje celotnega razdelka menja barvo */
+.ps-tl { --bgh: 18; background-color: hsl(var(--bgh) 85% 95%); transition: background-color .9s ease; }
+html[data-theme="dark"] .ps-tl { background-color: hsl(var(--bgh) 35% 14%); }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .ps-tl { background-color: hsl(var(--bgh) 35% 14%); } }
+@media (prefers-reduced-motion: reduce) { .ps-tl { transition: none; } }
