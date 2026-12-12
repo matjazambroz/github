@@ -511,3 +511,23 @@
     req();
   }
 })();
+
+/* Kronologija: aktiven je element, ki je najbližje sredini zaslona */
+(function () {
+  var items = document.querySelectorAll('.tl > li');
+  if (!items.length) return;
+  var ticking = false;
+  function upd() {
+    ticking = false;
+    var mid = window.innerHeight * 0.5, best = null, bd = 1e9;
+    items.forEach(function (li) {
+      var r = li.getBoundingClientRect(), d = Math.abs((r.top + r.bottom) / 2 - mid);
+      if (r.bottom > 0 && r.top < window.innerHeight && d < bd) { bd = d; best = li; }
+    });
+    items.forEach(function (li) { li.classList.toggle('is-active', li === best); });
+  }
+  function req() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
+  window.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('resize', req);
+  upd();
+})();
