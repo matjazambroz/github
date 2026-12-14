@@ -25,12 +25,16 @@
   form.open{display:flex}
   label{font-size:12px;color:var(--mute);display:flex;flex-direction:column;gap:4px}
   input{font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink)}
+  .alert{display:none;margin-top:12px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,#e8a317 22%,transparent);border:1px solid #e8a317;font-weight:600;font-size:14px}
+  .alert.on{display:block;animation:pulse 1.2s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.6}}
   .empty{color:var(--mute);margin:12px 0 0}
 </style>
 </head>
 <body>
 <div class="card" id="card">
   <div class="tag"><span class="dot"></span><span id="tag">Naslednji sestanek</span></div>
+  <div class="alert" id="alert" role="alert"></div>
   <div id="view"></div>
   <div class="row">
     <button class="ghost" id="edit" type="button">Uredi</button>
@@ -56,10 +60,21 @@ function fmtCount(ms){
   if(h>0) return h+':'+pad(mi)+':'+pad(se);
   return pad(mi)+':'+pad(se);
 }
+let notified=null;
+function beep(){ try{ const c=new (window.AudioContext||window.webkitAudioContext)(); const o=c.createOscillator(), g=c.createGain(); o.connect(g); g.connect(c.destination); g.gain.value=.15; o.frequency.value=880; o.start(); o.stop(c.currentTime+.4);}catch(e){} }
+function warn(diff){
+  const a=$('alert'), on=m && diff>0 && diff<=5*60000;
+  a.classList.toggle('on',!!on);
+  document.title=on?'⏰ Sestanek čez '+Math.ceil(diff/60000)+' min':'Naslednji sestanek';
+  if(on){ a.textContent='⏰ Sestanek se začne čez manj kot '+Math.ceil(diff/60000)+' min'; 
+    if(notified!==m.when+m.title){ notified=m.when+m.title; beep();
+      try{ if('Notification' in window && Notification.permission==='granted') new Notification('Sestanek čez 5 minut',{body:m.title}); }catch(e){} } }
+}
 function render(){
   const v=$('view'), card=$('card');
-  if(!m){ v.innerHTML='<p class="empty">Ni vnesenega sestanka. Klikni »Uredi«.</p>'; $('tag').textContent='Naslednji sestanek'; card.classList.remove('soon'); return; }
+  if(!m){ warn(0); v.innerHTML='<p class="empty">Ni vnesenega sestanka. Klikni »Uredi«.</p>'; $('tag').textContent='Naslednji sestanek'; card.classList.remove('soon'); return; }
   const start=new Date(m.when), diff=start-Date.now();
+  warn(diff);
   const soon=diff<=10*60000 && diff>-60*60000;
   card.classList.toggle('soon',soon);
   let label, count;
@@ -78,11 +93,13 @@ $('edit').onclick=()=>{
   const f=$('form'); f.classList.toggle('open');
   if(m){ $('f-title').value=m.title; $('f-when').value=m.when; $('f-url').value=m.url||''; }
 };
-$('clear').onclick=()=>{ m=null; save(); $('form').reset(); $('form').classList.remove('open'); render(); };
+$('clear').onclick=()=>{ m=null; notified=null; save(); $('form').reset(); $('form').classList.remove('open'); render(); };
 $('form').onsubmit=e=>{
   e.preventDefault();
   m={title:$('f-title').value.trim(),when:$('f-when').value,url:$('f-url').value.trim()};
-  save(); $('form').classList.remove('open'); render();
+  notified=null; save(); $('form').classList.remove('open');
+  try{ if('Notification' in window && Notification.permission==='default') Notification.requestPermission(); }catch(e){}
+  render();
 };
 render(); setInterval(render,1000);
 </script>
