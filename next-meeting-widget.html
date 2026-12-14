@@ -24,6 +24,7 @@
   form{display:none;margin-top:14px;gap:8px;flex-direction:column}
   form.open{display:flex}
   label{font-size:12px;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+  select{font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink)}
   input{font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink)}
   .alert{display:none;margin-top:12px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,#e8a317 22%,transparent);border:1px solid #e8a317;font-weight:600;font-size:14px}
   .alert.on{display:block;animation:pulse 1.2s ease-in-out infinite}
@@ -44,6 +45,7 @@
     <label>Naslov<input id="f-title" required placeholder="Tedenski sestanek"></label>
     <label>Začetek<input id="f-when" type="datetime-local" required></label>
     <label>Povezava za pridružitev<input id="f-url" type="url" placeholder="https://teams.microsoft.com/l/meetup-join/..."></label>
+    <label>Opozorilo pred začetkom<select id="f-lead"><option value="2">2 minuti</option><option value="5" selected>5 minut</option><option value="10">10 minut</option></select></label>
     <button class="ghost" type="submit">Shrani</button>
   </form>
 </div>
@@ -61,14 +63,15 @@ function fmtCount(ms){
   return pad(mi)+':'+pad(se);
 }
 let notified=null;
+const lead=()=>(m&&m.lead)||5;
 function beep(){ try{ const c=new (window.AudioContext||window.webkitAudioContext)(); const o=c.createOscillator(), g=c.createGain(); o.connect(g); g.connect(c.destination); g.gain.value=.15; o.frequency.value=880; o.start(); o.stop(c.currentTime+.4);}catch(e){} }
 function warn(diff){
-  const a=$('alert'), on=m && diff>0 && diff<=5*60000;
+  const a=$('alert'), on=m && diff>0 && diff<=lead()*60000;
   a.classList.toggle('on',!!on);
   document.title=on?'⏰ Sestanek čez '+Math.ceil(diff/60000)+' min':'Naslednji sestanek';
   if(on){ a.textContent='⏰ Sestanek se začne čez manj kot '+Math.ceil(diff/60000)+' min'; 
     if(notified!==m.when+m.title){ notified=m.when+m.title; beep();
-      try{ if('Notification' in window && Notification.permission==='granted') new Notification('Sestanek čez 5 minut',{body:m.title}); }catch(e){} } }
+      try{ if('Notification' in window && Notification.permission==='granted') new Notification('Sestanek čez '+lead()+' min',{body:m.title}); }catch(e){} } }
 }
 function render(){
   const v=$('view'), card=$('card');
@@ -91,12 +94,12 @@ function render(){
 }
 $('edit').onclick=()=>{
   const f=$('form'); f.classList.toggle('open');
-  if(m){ $('f-title').value=m.title; $('f-when').value=m.when; $('f-url').value=m.url||''; }
+  if(m){ $('f-title').value=m.title; $('f-when').value=m.when; $('f-url').value=m.url||''; $('f-lead').value=m.lead||5; }
 };
 $('clear').onclick=()=>{ m=null; notified=null; save(); $('form').reset(); $('form').classList.remove('open'); render(); };
 $('form').onsubmit=e=>{
   e.preventDefault();
-  m={title:$('f-title').value.trim(),when:$('f-when').value,url:$('f-url').value.trim()};
+  m={title:$('f-title').value.trim(),when:$('f-when').value,url:$('f-url').value.trim(),lead:+$('f-lead').value};
   notified=null; save(); $('form').classList.remove('open');
   try{ if('Notification' in window && Notification.permission==='default') Notification.requestPermission(); }catch(e){}
   render();
