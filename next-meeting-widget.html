@@ -46,6 +46,8 @@
     <label>Začetek<input id="f-when" type="datetime-local" required></label>
     <label>Povezava za pridružitev<input id="f-url" type="url" placeholder="https://teams.microsoft.com/l/meetup-join/..."></label>
     <label>Opozorilo pred začetkom<select id="f-lead"><option value="2">2 minuti</option><option value="5" selected>5 minut</option><option value="10">10 minut</option></select></label>
+    <label>Zvok opozorila (neobvezno, kratka zvočna datoteka)<input id="f-snd" type="file" accept="audio/*"></label>
+    <div class="row" style="margin-top:0"><button class="ghost" id="snd-test" type="button">Preizkusi zvok</button><button class="ghost" id="snd-reset" type="button">Privzeti pisk</button></div>
     <button class="ghost" type="submit">Shrani</button>
   </form>
 </div>
@@ -64,13 +66,16 @@ function fmtCount(ms){
 }
 let notified=null;
 const lead=()=>(m&&m.lead)||5;
+const SKEY='next-meeting-sound-v1';
+let snd=null; try{ snd=localStorage.getItem(SKEY); }catch(e){}
+function playAlert(){ if(snd){ try{ const a=new Audio(snd); a.play().catch(beep); return; }catch(e){} } beep(); }
 function beep(){ try{ const c=new (window.AudioContext||window.webkitAudioContext)(); const o=c.createOscillator(), g=c.createGain(); o.connect(g); g.connect(c.destination); g.gain.value=.15; o.frequency.value=880; o.start(); o.stop(c.currentTime+.4);}catch(e){} }
 function warn(diff){
   const a=$('alert'), on=m && diff>0 && diff<=lead()*60000;
   a.classList.toggle('on',!!on);
   document.title=on?'⏰ Sestanek čez '+Math.ceil(diff/60000)+' min':'Naslednji sestanek';
   if(on){ a.textContent='⏰ Sestanek se začne čez manj kot '+Math.ceil(diff/60000)+' min'; 
-    if(notified!==m.when+m.title){ notified=m.when+m.title; beep();
+    if(notified!==m.when+m.title){ notified=m.when+m.title; playAlert();
       try{ if('Notification' in window && Notification.permission==='granted') new Notification('Sestanek čez '+lead()+' min',{body:m.title}); }catch(e){} } }
 }
 function render(){
@@ -104,6 +109,14 @@ $('form').onsubmit=e=>{
   try{ if('Notification' in window && Notification.permission==='default') Notification.requestPermission(); }catch(e){}
   render();
 };
+$('f-snd').onchange=e=>{
+  const f=e.target.files[0]; if(!f) return;
+  if(f.size>1500000){ alert_('Datoteka je prevelika (največ ~1,5 MB). Izberi krajši posnetek.'); e.target.value=''; return; }
+  const fr=new FileReader(); fr.onload=()=>{ snd=fr.result; try{ localStorage.setItem(SKEY,snd); }catch(x){ alert_('Zvoka ni bilo mogoče shraniti; velja do zaprtja strani.'); } playAlert(); }; fr.readAsDataURL(f);
+};
+function alert_(t){ const a=$('alert'); a.textContent=t; a.classList.add('on'); setTimeout(()=>{a.classList.remove('on');render();},4000); }
+$('snd-test').onclick=playAlert;
+$('snd-reset').onclick=()=>{ snd=null; try{ localStorage.removeItem(SKEY);}catch(e){} $('f-snd').value=''; beep(); };
 render(); setInterval(render,1000);
 </script>
 </body>
