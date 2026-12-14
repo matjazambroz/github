@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naslednji sestanek</title>
-<meta name="claude:search" content="Small widget card showing the next meeting with title, start time, live countdown and a big Join button that opens the meeting link (Meet, Teams, Zoom). Details are entered by hand and remembered in the browser. Dark rounded card; also known as meeting countdown or next event widget.">
+<meta name="claude:search" content="Small widget card showing the next meeting with title, start time, live countdown and a big Join button that opens the meeting link (Microsoft Teams). Details are entered by hand and remembered in the browser. Dark rounded card; also known as meeting countdown or next event widget.">
 <style>
-  :root { color-scheme: light dark; --bg:#f4f1ec; --card:#fff; --ink:#1c1b1a; --mute:#6f6a63; --acc:#2d6cdf; --acc-ink:#fff; --ok:#1f9d55; --line:#e4dfd7; }
-  @media (prefers-color-scheme: dark){ :root{ --bg:#141414; --card:#1f1f1f; --ink:#f2efe9; --mute:#9a948a; --acc:#5b94f5; --acc-ink:#0c1a33; --ok:#4cc17f; --line:#333; } }
+  :root { color-scheme: light dark; --bg:#f4f1ec; --card:#fff; --ink:#1c1b1a; --mute:#6f6a63; --acc:#5b5fc7; --acc-ink:#fff; --ok:#1f9d55; --line:#e4dfd7; }
+  @media (prefers-color-scheme: dark){ :root{ --bg:#141414; --card:#1f1f1f; --ink:#f2efe9; --mute:#9a948a; --acc:#8b8cf0; --acc-ink:#12122e; --ok:#4cc17f; --line:#333; } }
   *{box-sizing:border-box}
   body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px}
   .card{width:100%;max-width:360px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
@@ -39,7 +39,7 @@
   <form id="form">
     <label>Naslov<input id="f-title" required placeholder="Tedenski sestanek"></label>
     <label>Začetek<input id="f-when" type="datetime-local" required></label>
-    <label>Povezava za pridružitev<input id="f-url" type="url" placeholder="https://meet.google.com/..."></label>
+    <label>Povezava za pridružitev<input id="f-url" type="url" placeholder="https://teams.microsoft.com/l/meetup-join/..."></label>
     <button class="ghost" type="submit">Shrani</button>
   </form>
 </div>
@@ -71,7 +71,7 @@ function render(){
   const t=pad(start.getHours())+':'+pad(start.getMinutes());
   const has=!!m.url;
   v.innerHTML='<h1></h1><div class="when">'+day+' ob '+t+'</div><div class="count">'+count+'</div>'+
-    '<a class="join'+(has?'':' off')+'" target="_blank" rel="noopener" '+(has?'href="'+encodeURI(m.url)+'"':'')+'>'+(has?'Pridruži se':'Ni povezave')+'</a>';
+    '<a class="join'+(has?'':' off')+'" target="_blank" rel="noopener" '+(has?'href="'+encodeURI(m.url)+'"':'')+'>'+(has?'Pridruži se v Teams':'Ni povezave')+'</a>';
   v.querySelector('h1').textContent=m.title;
 }
 $('edit').onclick=()=>{
