@@ -72,6 +72,7 @@ input,select,button{font:inherit}
 @media(max-width:760px){.fl{flex-direction:column;align-items:center !important}}
 @media(max-width:1000px){main>section:first-child{display:flex;flex-direction:column}main>section:first-child>.bigc{position:relative !important;order:2;align-self:center;flex:none;width:min(440px,calc(100% - 56px)) !important;height:auto !important;aspect-ratio:1;right:auto !important;top:auto !important;margin:0 0 48px}main>section:first-child>.bigc img{left:-37% !important;top:0 !important;width:150% !important;height:100% !important}main>section:first-child>div:last-child{width:100%}main>section:first-child>div:last-child>div:last-child{padding-bottom:36px !important}}
 .bigc{-webkit-mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.6) 87%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.6) 87%,transparent 100%)}
+@media(max-width:600px){main>section:first-child>.bigc{width:calc(100% - 56px) !important;aspect-ratio:3/2;border-radius:24px !important;-webkit-mask-image:none;mask-image:none}main>section:first-child>.bigc img{left:0 !important;width:100% !important}}
 </style>
 </helmet>
 <div class="rt" data-theme="light" style="width:100%;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);overflow:hidden">
