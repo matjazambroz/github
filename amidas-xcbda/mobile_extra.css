@@ -1,0 +1,32 @@
+
+/* --- telefon: vsak sklop je svoja sekcija v višini zaslona; velikosti sledijo višini (svh) --- */
+.tsel{display:none}
+@media(max-width:760px){
+ #zakaj{min-height:100svh;box-sizing:border-box;justify-content:center !important;padding:clamp(18px,2.4svh,28px) 20px clamp(44px,6.8svh,70px) !important;gap:clamp(12px,1.9svh,22px) !important}
+ #zakaj .ct h2{font-size:clamp(26px,3.8svh,34px) !important}
+ #zakaj [role=tablist]{display:none !important}
+ .zw{gap:clamp(10px,1.6svh,16px) !important}
+ .tsel{display:block;flex:1 1 100%;width:100%;box-sizing:border-box;appearance:none;-webkit-appearance:none;border:2px solid #1F2A4A;border-radius:999px;color:#1F2A4A;font-family:inherit;font-weight:600;font-size:clamp(16px,2.25svh,19px);line-height:1.2;padding:clamp(12px,1.8svh,17px) 52px clamp(12px,1.8svh,17px) 22px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M2 2l6 6 6-6' stroke='%231F2A4A' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 22px center}
+ .tp{padding:clamp(26px,3.6svh,38px) clamp(26px,4.2svh,40px) !important;gap:clamp(12px,1.8svh,20px) !important;border-radius:24px !important;flex:1 1 100% !important;min-height:0 !important}
+ .tp > div{gap:clamp(6px,1svh,12px) !important}
+ .tp h3{font-size:clamp(20px,2.7svh,27px) !important;line-height:1.15 !important}
+ .tp p{font-size:clamp(14.5px,1.95svh,17.5px) !important;line-height:1.4 !important}
+ .tp li{padding:clamp(7px,1.2svh,13px) 0 !important;font-size:clamp(14px,1.9svh,17px);line-height:1.33;gap:10px !important}
+ .tp li > span:first-child{margin-top:.4em !important;width:10px !important;height:10px !important}
+ .tp .pill{align-self:center !important;margin-top:4px !important;min-height:46px}
+ #zgodbe{margin-top:0 !important;min-height:100svh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;--c:clamp(120px,17svh,170px)}
+ #zgodbe .zp{width:100%;padding:clamp(24px,3.6svh,40px) 16px !important;gap:clamp(14px,2.4svh,26px) !important}
+ #zgodbe .ct h2{font-size:clamp(28px,4.1svh,38px) !important}
+ .cr{position:relative;display:block !important}
+ .cc{flex:none !important;width:100% !important}
+ .cr .ar{position:absolute;top:calc(var(--c)/2 - 18px);width:44px;height:44px;z-index:2}
+ .cr .ar:first-child{left:0}
+ .cr .ar:last-child{right:0}
+ .sl{gap:clamp(20px,3.4svh,34px) 10px !important;align-content:flex-start !important}
+ .lc{width:var(--c) !important;height:var(--c) !important;padding:10px !important;font-size:14px !important}
+ .lc img{width:calc(var(--c)*.76) !important;max-width:calc(var(--c)*.76) !important;max-height:calc(var(--c)*.76) !important}
+ .sl h3{font-size:clamp(21px,3.1svh,30px) !important}
+ .sl p{font-size:clamp(15px,2.4svh,21px) !important;line-height:1.42 !important}
+ .sl > div:last-child{gap:clamp(6px,1svh,10px) !important}
+ .sl > div:last-child > div{font-size:clamp(16px,2.3svh,20px) !important}
+}

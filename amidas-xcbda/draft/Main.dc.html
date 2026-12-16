@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Amidas korporativna stran (Language Inspired, tesnejši vzor)</title>
+<meta name="description" content="Amidas d.o.o.: prevajanje, lektoriranje, tolmačenje in sodni prevodi v več kot 60 jezikov. Prevajamo v uspeh.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2300ADEF'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='44' fill='%23fff'%3Ea%3C/text%3E%3C/svg%3E">
+<script src="./support.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;600;800&display=swap">
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:'Outfit',system-ui,sans-serif;font-size:17px;line-height:1.55;font-weight:300}
+[data-theme="light"]{--acc:#00ADEF;--acct:#00ADEF;--card:#fff;--ink:#1A1919;--ink2:#3F3F3F;--ink3:#585858;--line:#E3E3E3;--line2:#8A8A8A;--bg:#F6F6F6;--err:#B3261E;--dk:#1F2A4A;--link:#00678F;--peach:#DCEEF8;--pale:#D9EBF3}
+h1,h2,h3{font-family:'Outfit',sans-serif;font-weight:800;margin:0;letter-spacing:-0.01em;line-height:1.12;text-wrap:balance}
+strong{font-weight:600}
+a{color:var(--link)}a:hover{color:var(--ink)}
+input,select,button{font:inherit}
+:focus-visible{outline:3px solid #1F2A4A;outline-offset:2px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-sizing:border-box;border:2px solid #1A1919;color:var(--ink);background:transparent}
+.pill:hover{background:#1A1919 !important;border-color:#1A1919 !important;color:#fff !important}
+.pf{background:#00ADEF;border-color:#00ADEF;color:#1A1919}.pf:hover{background:#1A1919;border-color:#1A1919;color:#fff}
+.pw{border-color:#fff;color:#fff}.pw:hover{background:#fff !important;border-color:#fff !important;color:#1F2A4A !important}
+.ey{font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--link)}
+.ct{text-align:center;max-width:760px;margin:0 auto}.ct h2,.ct+*+h2{font-size:clamp(28px,3.6vw,40px) !important;margin-top:0 !important}
+.cw{position:absolute;font-weight:600;color:#0B3D57;white-space:nowrap}
+.ar{width:48px;height:48px;border-radius:50%;border:2px solid #1A1919;background:#fff;color:#1A1919;font-size:20px;cursor:pointer;flex:none}.ar:hover{background:#1A1919;color:#fff}
+.tsel{display:none}
+@media(max-width:760px){
+ #potek>div{padding-bottom:24px !important}
+ #zakaj{min-height:100svh;box-sizing:border-box;justify-content:center !important;padding:clamp(18px,2.4svh,28px) 20px clamp(44px,6.8svh,70px) !important;gap:clamp(12px,1.9svh,22px) !important}
+ #zakaj .ct h2{font-size:clamp(26px,3.8svh,34px) !important}
+ #zakaj [role=tablist]{display:none !important}
+ .zw{gap:clamp(10px,1.6svh,16px) !important}
+ .tsel{display:block;flex:1 1 100%;width:100%;box-sizing:border-box;appearance:none;-webkit-appearance:none;border:2px solid #1F2A4A;border-radius:999px;color:#1F2A4A;font-family:inherit;font-weight:600;font-size:clamp(16px,2.25svh,19px);line-height:1.2;padding:clamp(12px,1.8svh,17px) 52px clamp(12px,1.8svh,17px) 22px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M2 2l6 6 6-6' stroke='%231F2A4A' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 22px center}
+ .tp{padding:clamp(26px,3.6svh,38px) clamp(26px,4.2svh,40px) !important;gap:clamp(12px,1.8svh,20px) !important;border-radius:24px !important;flex:1 1 100% !important;min-height:0 !important}
+ .tp > div{gap:clamp(6px,1svh,12px) !important}
+ .tp h3{font-size:clamp(20px,2.7svh,27px) !important;line-height:1.15 !important}
+ .tp p{font-size:clamp(14.5px,1.95svh,17.5px) !important;line-height:1.4 !important}
+ .tp li{padding:clamp(7px,1.2svh,13px) 0 !important;font-size:clamp(14px,1.9svh,17px);line-height:1.33;gap:10px !important}
+ .tp li > span:first-child{margin-top:.4em !important;width:10px !important;height:10px !important}
+ .tp .pill{align-self:center !important;margin-top:4px !important;min-height:46px}
+ #zgodbe{margin-top:0 !important;min-height:100svh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;--c:clamp(120px,17svh,170px)}
+ #zgodbe .zp{width:100%;padding:clamp(24px,3.6svh,40px) 16px !important;gap:clamp(14px,2.4svh,26px) !important}
+ #zgodbe .ct h2{font-size:clamp(28px,4.1svh,38px) !important}
+ .cr{position:relative;display:block !important}
+ .cc{flex:none !important;width:100% !important}
+ .cr .ar{position:absolute;top:calc(var(--c)/2 - 18px);width:44px;height:44px;z-index:2}
+ .cr .ar:first-child{left:0}
+ .cr .ar:last-child{right:0}
+ .sl{gap:clamp(20px,3.4svh,34px) 10px !important;align-content:flex-start !important}
+ .lc{width:var(--c) !important;height:var(--c) !important;padding:10px !important;font-size:14px !important}
+ .lc img{width:calc(var(--c)*.76) !important;max-width:calc(var(--c)*.76) !important;max-height:calc(var(--c)*.76) !important}
+ .sl h3{font-size:clamp(21px,3.1svh,30px) !important}
+ .sl p{font-size:clamp(15px,2.4svh,21px) !important;line-height:1.42 !important}
+ .sl > div:last-child{gap:clamp(6px,1svh,10px) !important}
+ .sl > div:last-child > div{font-size:clamp(16px,2.3svh,20px) !important}
+}
+.cs:nth-child(4n+1) .dot{background:#00ADEF}.cs:nth-child(4n+2) .dot{background:#F1511B}.cs:nth-child(4n+3) .dot{background:#80CC28}.cs:nth-child(4n) .dot{background:#EC008C}
+.circ{position:absolute;border-radius:50%}
+.sg{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}.sg>*{flex:0 0 100%;box-sizing:border-box;min-width:0}
+@media(min-width:620px){.sg>*{flex:0 0 calc((100% - 20px)/2)}}
+@media(min-width:960px){.sg>*{flex:0 0 calc((100% - 40px)/3)}}
+.bg{display:none;align-items:center;justify-content:center;width:48px;height:44px;background:none;border:0;padding:0;cursor:pointer}
+@media(max-width:900px){.wd{display:none !important}.nv{display:none !important}.ph{display:none !important}.bg{display:inline-flex !important}}
+@media(min-width:901px){.tp{min-height:660px}}
+.mm a.ml{color:#0B1F33;text-decoration:none;font-weight:300;font-size:28px;line-height:1.2}.mm a.ml:hover{text-decoration:underline}
+@media(max-width:1000px){.bigc{width:min(820px,130vw) !important;height:min(820px,130vw) !important;right:-45vw !important;top:-55vw !important}}
+@media(max-width:600px){.bigc{width:100vw !important;height:100vw !important;right:-38vw !important;top:-52vw !important}}
+@media(max-width:760px){.fl{flex-direction:column;align-items:center !important}}
+</style>
+</helmet>
+<div class="rt" data-theme="light" style="width:100%;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);overflow:hidden">
+
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="mm" role="dialog" aria-label="Meni" style="position:fixed;inset:0;z-index:100;background:#00ADEF;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:30px;padding-top:112px;box-sizing:border-box;overflow:auto">
+<button type="button" aria-label="Zapri meni" onClick="{{closeMenu}}" style="position:absolute;top:26px;right:24px;width:48px;height:44px;background:none;border:0;cursor:pointer;padding:0"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 4L26 26M26 4L4 26" stroke="#0B1F33" stroke-width="3" stroke-linecap="round" fill="none"></path></svg></button>
+<a class="ml" href="#storitve" onClick="{{closeMenu}}">Storitve</a><a class="ml" href="#zakaj" onClick="{{closeMenu}}">Za koga delamo</a><a class="ml" href="#potek" onClick="{{closeMenu}}">Potek naročila</a><a class="ml" href="#zgodbe" onClick="{{closeMenu}}">Zgodbe</a><a class="ml" href="#faq" onClick="{{closeMenu}}">Vprašanja</a><a class="ml" href="tel:+38613009680" onClick="{{closeMenu}}" style="font-weight:600 !important;margin-top:10px">+386 1 300 96 80</a></div></sc-if>
+
+<main style="display:flex;flex-direction:column;width:100%;flex:1 0 auto">
+<!-- hero -->
+<section style="position:relative;background:#F7F7F7">
+<div class="circ bigc" style="width:820px;height:820px;right:-190px;top:-170px;background:#00ADEF"></div>
+<div class="circ wd" style="width:120px;height:120px;left:47%;top:-50px;background:#F26A21"></div>
+<div class="circ wd" style="width:130px;height:130px;left:49%;bottom:70px;background:#1F2A4A"></div>
+<div class="circ wd" style="width:140px;height:140px;left:44%;bottom:-30px;background:#C2185B"></div>
+<div class="circ wd" style="width:86px;height:86px;right:34px;bottom:70px;background:#FBBC09"></div>
+<div class="wd" aria-hidden="true" style="position:absolute;right:24px;top:150px;width:520px;height:480px"><span class="cw" style="left:8%;top:6%;font-size:30px">prevod</span><span class="cw" style="left:44%;top:2%;font-size:22px">translation</span><span class="cw" style="left:2%;top:20%;font-size:26px">Übersetzung</span><span class="cw" style="left:52%;top:17%;font-size:30px">traduzione</span><span class="cw" style="left:10%;top:36%;font-size:22px">traduction</span><span class="cw" style="left:60%;top:36%;font-size:28px">превод</span><span class="cw" style="left:30%;top:29%;font-size:24px">překlad</span><span class="cw" style="left:4%;top:54%;font-size:28px">fordítás</span><span class="cw" style="left:40%;top:50%;font-size:24px">tłumaczenie</span><span class="cw" style="left:56%;top:63%;font-size:20px">översättning</span><span class="cw" style="left:14%;top:72%;font-size:26px">traducere</span><span class="cw" style="left:46%;top:78%;font-size:30px">vertaling</span><span class="cw" style="left:70%;top:86%;font-size:22px">prijevod</span><span class="cw" style="left:72%;top:10%;font-size:34px">翻訳</span></div>
+<div style="position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:0 28px;box-sizing:border-box">
+<header style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;padding:22px 0">
+<a href="#" aria-label="AMIDAS d.o.o." style="display:block;line-height:0"><img src="/_blob/47369c18e4621c0bbcc7910cc98900e4" alt="AMIDAS d.o.o." width="340" height="86" style="display:block;height:86px;width:auto;max-width:60vw"></a>
+<nav class="nv" aria-label="Glavni meni" style="display:flex;flex-wrap:wrap;gap:8px 30px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase">
+<a href="#storitve" style="color:#1A1919;text-decoration:none">Storitve</a><a href="#zakaj" style="color:#1A1919;text-decoration:none">Za koga</a><a href="#potek" style="color:#1A1919;text-decoration:none">Potek</a><a href="#zgodbe" style="color:#1A1919;text-decoration:none">Zgodbe</a><a href="#faq" style="color:#1A1919;text-decoration:none">Vprašanja</a></nav>
+<a href="tel:+38613009680" class="ph" style="color:#1A1919;font-weight:800;text-decoration:none;font-size:15px">+386 1 300 96 80</a><button type="button" class="bg" aria-label="Odpri meni" onClick="{{openMenu}}"><svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M2 5H42M2 15H42M2 25H42" stroke="#1A1919" stroke-width="4" stroke-linecap="round"></path></svg></button></header>
+<div style="display:flex;flex-wrap:wrap;gap:40px 48px;align-items:center;padding:clamp(24px,5vw,72px) 0 clamp(56px,8vw,110px)">
+<div style="flex:1 1 440px;max-width:600px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<h1 style="font-size:clamp(38px,6.4vw,68px)">Prevajamo v uspeh.</h1>
+<p style="margin:0;font-size:21px;color:#1A1919;max-width:520px">Besede so naša stroka, uspeh pa vaš cilj. Za podjetja in javne ustanove prevajamo, lektoriramo, tolmačimo in opravljamo sodne prevode v več kot 60 jezikov, ena kontaktna oseba pa poskrbi, da terminologija ostane enotna, roki držijo in stroški jasni.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center"><a class="pill" style="background:#1F2A4A;border-color:#1F2A4A;color:#fff">Povpraševanje →</a><a style="color:#1A1919;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer">Poglejte storitve</a></div>
+<div style="color:#1A1919;font-size:16px">Ponudbo prejmete <strong>v 2 delovnih urah</strong>. Brezplačno in brez obveznosti.</div></div>
+</div></div></section>
+
+<!-- dejstva + certifikati -->
+<section id="dejstva" style="background:#F7F7F7"><div style="max-width:1280px;margin:0 auto;padding:clamp(36px,6vw,64px) 28px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px">
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="4"><div style="text-align:center"><div style="font-weight:800;font-size:clamp(40px,7vw,60px);letter-spacing:-0.03em;line-height:1;font-variant-numeric:tabular-nums;color:#1F2A4A">{{f.big}}</div><div style="color:var(--ink3);font-size:16px;margin-top:8px">{{f.small}}</div></div></sc-for></div>
+</div></section>
+
+<!-- storitve -->
+<section id="storitve" style="max-width:1280px;margin:0 auto;padding:clamp(40px,7vw,80px) 28px 24px;box-sizing:border-box;width:100%;display:flex;flex-direction:column;gap:36px">
+<div class="ct"><h2 style="font-size:clamp(30px,5vw,48px);margin-top:10px">Vaš partner za vse jezikovne storitve</h2></div>
+<div class="sg">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="8"><div style="background:#D5EAF4;border-radius:24px;padding:34px 28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;box-sizing:border-box"><h3 style="font-size:clamp(24px,3vw,30px)">{{s.title}}</h3><p style="margin:0;flex:1;color:var(--ink2);max-width:360px">{{s.text}}</p><a class="pill" style="border:2px solid #1A1919;color:#1A1919">Več o storitvi</a></div></sc-for></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px"><p style="margin:0;color:var(--ink2);font-size:18px;text-align:center">Potrebujete kaj drugega? Pošljite nam povpraševanje in gotovo najdemo rešitev za vas.</p></div>
+</section>
+
+<!-- za koga -->
+
+
+<!-- naš pristop (gradient) -->
+<section id="zakaj" style="max-width:1280px;margin:0 auto;padding:clamp(40px,7vw,80px) 28px 24px;box-sizing:border-box;width:100%;display:flex;flex-direction:column;gap:32px">
+<div class="ct"><h2 style="font-size:clamp(30px,5vw,48px);margin-top:10px">Izberite svojo panogo</h2></div>
+<div class="zw" style="display:flex;flex-wrap:wrap;gap:28px 36px;align-items:flex-start"><select class="tsel" aria-label="Izberite panogo" value="{{tabIdx}}" onChange="{{pickTabSel}}"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="7"><option value="{{t.idx}}">{{t.name}}</option></sc-for></select><div role="tablist" aria-orientation="vertical" aria-label="Skupine strank" style="flex:0 1 340px;min-width:260px;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="7"><button type="button" role="tab" aria-selected="{{t.sel}}" onClick="{{t.pick}}" style="cursor:pointer;width:100%;text-align:left;padding:14px 24px;border-radius:999px;font-weight:600;font-size:17px;{{t.style}}">{{t.name}}</button></sc-for></div>
+<div role="tabpanel" class="tp" style="flex:1 1 480px;min-width:0;background:#D5EAF4;border-radius:28px;padding:clamp(24px,4vw,48px);box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<div style="flex:none;min-width:0;display:flex;flex-direction:column;gap:18px;align-items:flex-start"><h3 style="font-size:clamp(26px,3.4vw,36px)">{{tabTitle}}</h3><p style="margin:0;color:var(--ink2);font-size:18px">{{tabText}}</p>
+</div>
+<ul style="flex:none;min-width:0;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:0"><sc-for list="{{tabItems}}" as="i" hint-placeholder-count="5"><li style="display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-top:1px solid rgba(31,42,74,.2)"><span aria-hidden="true" style="flex:none;width:12px;height:12px;border-radius:50%;background:#F1511B;margin-top:9px"></span><span style="color:var(--ink)">{{i.text}}</span></li></sc-for></ul>
+<a class="pill" style="align-self:flex-end;margin-top:auto;background:#1F2A4A;border-color:#1F2A4A;color:#fff">Povpraševanje</a></div></div>
+</section><section style="background:#1F2A4A;color:#fff"><div style="max-width:1280px;margin:0 auto;padding:clamp(48px,8vw,96px) 28px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px 72px;align-items:stretch;justify-content:space-between">
+<div style="flex:0 1 550px;min-width:0;display:flex;flex-direction:column;gap:44px"><h2 style="font-size:clamp(40px,6vw,68px);color:#fff">Naš pristop</h2>
+<div style="display:flex;gap:28px;align-items:center"><div aria-hidden="true" style="flex:none;width:73px;height:73px;border-radius:50% 50% 4px 50%;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="50" height="50" viewBox="0 0 72 72" aria-hidden="true"><text x="36" y="43" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="300" font-size="24" fill="#00678F">ISO</text><circle cx="36" cy="36" r="30" fill="none" stroke="#00678F" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round"></circle></svg></div><div style="flex:1 1 auto;min-width:0"><h3 style="font-size:clamp(22px,2.6vw,28px);color:#fff">Delo po standardih ISO</h3><p style="margin:8px 0 0;font-size:18px;color:#fff">Postopki so urejeni po ISO 9001 in ISO 17100, njihovo izvajanje pa preverja Bureau Veritas.</p></div></div>
+<div style="display:flex;gap:28px;align-items:center"><div style="flex:1 1 auto;min-width:0"><h3 style="font-size:clamp(22px,2.6vw,28px);color:#fff">Ena kontaktna oseba</h3><p style="margin:8px 0 0;font-size:18px;color:#fff">Od povpraševanja do zaključka naročila vas vodi ena oseba, ne glede na jezik in število storitev.</p></div><div aria-hidden="true" style="flex:none;width:73px;height:73px;border-radius:50% 50% 50% 4px;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="50" height="50" viewBox="0 0 72 72" fill="none" stroke="#00678F" stroke-width="2.4" aria-hidden="true"><path transform="translate(22 22) scale(1.17)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path><circle cx="36" cy="36" r="30" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round"></circle></svg></div></div>
+<div style="display:flex;gap:28px;align-items:center"><div aria-hidden="true" style="flex:none;width:73px;height:73px;border-radius:50% 50% 4px 50%;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="50" height="50" viewBox="0 0 72 72" fill="none" stroke="#00678F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="33" width="24" height="18" rx="3"></rect><path d="M29 33v-6a7 7 0 0 1 14 0v6"></path><circle cx="36" cy="36" r="30" stroke-width="2" stroke-dasharray="1 7"></circle></svg></div><div style="flex:1 1 auto;min-width:0"><h3 style="font-size:clamp(22px,2.6vw,28px);color:#fff">Zaupnost podatkov</h3><p style="margin:8px 0 0;font-size:18px;color:#fff">Pogodba o zaupnosti (NDA) za vsa naročila, osebne podatke pa obdelujemo skladno z GDPR.</p></div></div>
+<div style="display:flex;gap:28px;align-items:center"><div style="flex:1 1 auto;min-width:0"><h3 style="font-size:clamp(22px,2.6vw,28px);color:#fff">Prednosti rednega sodelovanja</h3><p style="margin:8px 0 0;font-size:18px;color:#fff">Za redne naročnike in večje projekte se dogovorimo za ugodnejše cene in prednostno obravnavo.</p></div><div aria-hidden="true" style="flex:none;width:73px;height:73px;border-radius:50% 50% 50% 4px;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="50" height="50" viewBox="0 0 72 72" fill="none" stroke="#00678F" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M44 26L28 46"></path><circle cx="29" cy="28" r="4"></circle><circle cx="43" cy="44" r="4"></circle><circle cx="36" cy="36" r="30" stroke-width="2" stroke-dasharray="1 7"></circle></svg></div></div></div>
+<a href="#storitve" style="flex:0 1 368px;align-self:center;min-width:0;min-height:364px;position:relative;overflow:hidden;border-radius:20px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:clamp(24px,3vw,40px);box-sizing:border-box;text-decoration:none;color:#fff;background:#4A2A6E"><img src="/_blob/4011230a5fc320ec089ad690d5d503b1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;filter:blur(2px)"><span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,42,74,.15) 0%,rgba(31,42,74,.85) 100%)"></span>
+<span style="position:relative;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1.1;color:#fff">Kako izbrati pravo jezikovno storitev: popoln vodnik</span><span style="position:relative;font-weight:800;font-size:22px;color:#FBBC09">Blog</span><span style="position:relative;font-size:18px;color:#fff">Odkrijte, kako izbrati idealno jezikovno storitev za vaše podjetje. Spoznajte naše prilagojene rešitve in nasvete strokovnjakov, ki vam bodo pomagali pri pravi odločitvi.</span></a>
+</div></section>
+
+<!-- vaše potovanje z nami -->
+<section id="potek" style="background:#fff"><div style="max-width:1280px;margin:0 auto;padding:clamp(56px,9vw,104px) 28px calc(24px + clamp(40px,7vw,80px));box-sizing:border-box;display:flex;flex-direction:column;gap:56px">
+<div class="ct"><h2>Potek naročila v štirih korakih</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:40px 24px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px"><div style="width:104px;height:104px;border-radius:50%;background:#00ADEF;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;margin-bottom:8px">1</div><h3 style="font-size:19px">Povpraševanje</h3><p style="margin:0;color:var(--ink2);font-size:16px">Naložite dokument ali opišite, kaj potrebujete. Datotek je lahko več.</p></div>
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px"><div style="width:104px;height:104px;border-radius:50%;background:#80CC28;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;margin-bottom:8px">2</div><h3 style="font-size:19px">Ponudba</h3><p style="margin:0;color:var(--ink2);font-size:16px">Ceno in rok dobite v 2 delovnih urah, brezplačno in brez obveznosti.</p></div>
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px"><div style="width:104px;height:104px;border-radius:50%;background:#EC008C;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;margin-bottom:8px">3</div><h3 style="font-size:19px">Izvedba</h3><p style="margin:0;color:var(--ink2);font-size:16px">Delo opravi preverjen in izkušen strokovnjak za vaše področje.</p></div>
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px"><div style="width:104px;height:104px;border-radius:50%;background:#F1511B;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;margin-bottom:8px">4</div><h3 style="font-size:19px">Prevzem</h3><p style="margin:0;color:var(--ink2);font-size:16px">Gradivo prejmete po e-pošti, prek varne povezave ali po dogovoru.</p></div>
+</div></div></section>
+
+<!-- cene -->
+<section id="cene" style="max-width:1280px;margin:0 auto;padding:0 28px 24px;box-sizing:border-box;width:100%;display:flex;flex-direction:column;gap:32px">
+<div style="background:#D5EAF4;border-radius:28px;padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px;min-width:0"><h3 style="font-size:clamp(24px,3.4vw,32px)">Stopite v stik z nami</h3><p style="margin:10px 0 0;color:var(--ink2)">Imate enkratno naročilo ali večje potrebe po jezikovnih storitvah? Pošljite povpraševanje in opišite svoje potrebe.</p></div>
+<a class="pill" style="background:#1F2A4A;border-color:#1F2A4A;color:#fff">Povpraševanje</a></div>
+</section>
+
+<!-- zgodbe -->
+<section id="zgodbe" style="margin-top:clamp(40px,7vw,80px);background:#EFEFEF"><div class="zp" style="max-width:1280px;margin:0 auto;padding:clamp(48px,8vw,88px) 28px;box-sizing:border-box;display:flex;flex-direction:column;gap:36px">
+<div class="ct"><h2 style="font-size:clamp(30px,5vw,48px);margin-top:10px">Kaj o nas pravijo stranke?</h2></div>
+<div class="cr" onMouseEnter="{{holdOn}}" onMouseLeave="{{holdOff}}" onFocus="{{holdOn}}" onBlur="{{holdOff}}" style="display:flex;align-items:center;gap:20px;justify-content:center">
+<button type="button" class="ar" aria-label="Prejšnja zgodba" onClick="{{prevCase}}">←</button>
+<div class="cc" style="flex:1 1 auto;max-width:980px;min-width:0;overflow:hidden"><div style="display:flex;transition:{{trTrans}};transform:{{trackX}}">
+<sc-for list="{{cases}}" as="c" hint-placeholder-count="3"><div class="sl" aria-hidden="{{c.hidden}}" style="flex:0 0 100%;min-width:0;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:28px 48px;padding:4px 0">
+<div class="lc" style="flex:none;width:200px;height:200px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;font-weight:800;font-size:19px;line-height:1.2;color:#1F2A4A"><sc-if value="{{c.hasLogo}}" hint-placeholder-val="{{ true }}"><img src="{{c.logo}}" alt="{{c.client}}" style="width:{{c.lw}};max-height:120px;height:auto;object-fit:contain;display:block"></sc-if><sc-if value="{{c.noLogo}}" hint-placeholder-val="{{ false }}"><span>{{c.client}}</span></sc-if></div>
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:24px">{{c.title}}</h3><p style="margin:0;color:var(--ink2)">{{c.text}}</p>
+<sc-if value="{{c.hasQuote}}" hint-placeholder-val="{{ false }}"><p style="margin:4px 0 0;font-weight:600;color:#1A1919">»{{c.quote}}«</p></sc-if>
+<div style="font-size:16px;font-weight:600;color:var(--ink)">{{c.field}}</div></div></div></sc-for></div></div>
+<button type="button" class="ar" aria-label="Naslednja zgodba" onClick="{{nextCase}}">→</button></div>
+</div></section>
+
+<!-- o nas -->
+<section id="onas" style="max-width:1280px;margin:0 auto;padding:clamp(48px,8vw,96px) 28px;box-sizing:border-box;width:100%;display:flex;flex-wrap:wrap;gap:36px 64px;align-items:center">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px;align-items:flex-start"><h2 style="font-size:clamp(30px,5vw,48px)">35 let prevajamo za slovensko gospodarstvo in državo</h2><p style="margin:0;color:var(--ink2);font-size:18px">Podjetje smo ustanovili leta 1991 kot prvo zasebno prevajalsko podjetje v Sloveniji. Danes smo soustanovitelji evropskega združenja Eulogia, naša direktorica pa predseduje Združenju prevajalskih podjetij Slovenije.</p><a class="pill" style="border:2px solid #1A1919;color:#1A1919">Spoznajte nas →</a></div>
+<div style="flex:1 1 440px;min-width:0"><img src="/_blob/968b610ef28b842c7e202527719dcd43" alt="Dva sodelavca ob računalniku v pisarni" width="1144" height="760" style="display:block;width:100%;height:clamp(240px,34vw,460px);object-fit:cover;object-position:50% 25%;border-radius:28px"></div></section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width:1000px;margin:0 auto;padding:0 28px clamp(48px,8vw,96px);box-sizing:border-box;width:100%;display:flex;flex-direction:column;gap:32px">
+<h2 class="ct" style="font-size:clamp(30px,5vw,48px)">Pogosta vprašanja</h2>
+<div style="display:flex;flex-direction:column;gap:12px">
+<sc-for list="{{faq}}" as="f" hint-placeholder-count="6"><div style="background:#F3F3F3;border-radius:22px;padding:0 26px"><button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.expanded}}" style="width:100%;text-align:left;background:none;border:0;padding:22px 0;font-weight:800;font-size:19px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink)"><span>{{f.q}}</span><span aria-hidden="true" style="flex:none;width:34px;height:34px;border-radius:50%;background:#00ADEF;color:#1A1919;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1">{{f.sign}}</span></button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><div style="padding:0 0 24px;color:var(--ink2)">{{f.a}}</div></sc-if></div></sc-for></div>
+</section>
+
+<!-- CTA -->
+<section style="background:#2F3C5B;color:#fff"><div style="max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,84px) 28px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between">
+<h2 style="font-size:clamp(28px,4.4vw,44px);max-width:760px;color:#fff">Potrebujete ponudbo? Pošljite dokument ali opis projekta, ostalo uredimo mi.</h2>
+<div class="fl" style="display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center"><a class="pill pw" style="border:2px solid #fff;color:#fff">Povpraševanje</a><a href="tel:+38613009680" style="color:#fff;font-weight:800;font-size:18px">+386 1 300 96 80</a></div></div></section>
+
+</main>
+<footer style="background:#fff;color:var(--ink2);font-size:15px"><div style="max-width:1280px;margin:0 auto;padding:56px 28px 36px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:32px 48px;justify-content:space-between">
+<div style="flex:1.4 1 240px;min-width:0"><img src="/_blob/47369c18e4621c0bbcc7910cc98900e4" alt="AMIDAS d.o.o." width="340" height="86" style="display:block;height:86px;width:auto;max-width:100%;margin-bottom:16px">AMIDAS d.o.o.<br>Ukmarjeva ulica 2, 1000 Ljubljana<br>Vhod B II, 3. nadstropje<br>Pon–pet 8–17<br><a href="mailto:amidas@amidas.si" style="color:inherit;font-weight:600;text-decoration:none">amidas@amidas.si</a> · <a href="tel:+38613009680" style="color:inherit;font-weight:600;text-decoration:none">+386 1 300 96 80</a><br>ID za DDV SI50375431</div>
+<div style="flex:1 1 180px;min-width:0"><div style="font-weight:800;color:var(--ink);margin-bottom:10px">Storitve</div>Urejanje prevodov<br>Lokalizacija<br>Prevajanje<br>Sodni prevodi<br>Lektoriranje<br>Tolmačenje</div>
+<div style="flex:1 1 150px;min-width:0"><div style="font-weight:800;color:var(--ink);margin-bottom:10px">O podjetju</div>Potek naročila<br>Zgodbe<br>O nas<br>Kontakt</div>
+<div style="flex:1 1 150px;min-width:0"><div style="font-weight:800;color:var(--ink);margin-bottom:10px">Jeziki</div>Več kot 60 jezikov</div>
+<div style="flex:1 1 150px;min-width:0"><div style="font-weight:800;color:var(--ink);margin-bottom:10px">Pravno</div>Varstvo podatkov<br>Piškotki<br>Splošni pogoji</div></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":7900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    let saved = null; try { saved = localStorage.getItem('amidas-tema'); } catch (e) {}
+    let savedAccent = null; try { savedAccent = localStorage.getItem('amidas-barva'); } catch (e) {}
+    this.state = { industry: '', accent: ['blue', 'orange', 'green'].includes(savedAccent) ? savedAccent : 'blue', dark: saved ? saved === 'dark' : (typeof matchMedia === 'function' && matchMedia('(prefers-color-scheme: dark)').matches), file: '', from: 'slovenščina', to: 'angleščina', email: '', company: '', consent: false, sent: false, err: '', service: 'Prevajanje', faq: 0, tab: 0 };
+  }
+  slideBy(d) {
+    if (this._lk) return; this._lk = true;
+    const n0 = this._n0, p = (this.state.pos == null ? 1 : this.state.pos) + d;
+    this.setState({ pos: p, jump: false });
+    setTimeout(() => { if (p === 0 || p === n0 + 1) { this.setState({ pos: p === 0 ? n0 : 1, jump: true }); setTimeout(() => { this.setState({ jump: false }); this._lk = false; }, 60); } else { this._lk = false; } }, 520);
+  }
+  componentWillUnmount() { clearInterval(this._ap); }
+  componentDidMount() {
+    if (!(typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      this._last = Date.now();
+      this._ap = setInterval(() => { if (document.hidden || this._hold || Date.now() - this._last < (window.innerWidth <= 760 ? 8000 : 13500)) return; this._last = Date.now(); this.slideBy(1); }, 1000);
+    }
+    const el = document.getElementById('dejstva');
+    if (!el || typeof IntersectionObserver !== 'function') return;
+    this.setState({ fa: 0 });
+    const run = () => {
+      if (this._fa) return; this._fa = true;
+      if (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches) { this.setState({ fa: 1 }); return; }
+      const t0 = performance.now(), D = 1800;
+      const step = (t) => { const p = Math.min(1, (t - t0) / D); this.setState({ fa: 1 - Math.pow(1 - p, 3) }); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); run(); } }, { threshold: 0.4 });
+    io.observe(el);
+  }
+  animFacts(list) {
+    const p = this.state.fa == null ? 1 : this.state.fa;
+    return list.map((f) => { const m = /^(\d+)(.*)$/.exec(f.big); return m ? { ...f, big: Math.round(+m[1] * p) + m[2] } : f; });
+  }
+  renderVals() {
+    const s = this.state;
+    const svc = (t, x, flex, dark) => ({ title: t, text: x, flex: flex, bg: dark ? 'var(--dk)' : 'var(--card)', fg: dark ? '#fff' : 'var(--ink)', link: dark ? 'var(--acct)' : 'var(--link)', pick: () => this.setState({ service: t }) });
+    const services = [
+      svc('Urejanje prevodov', 'Pregled in popravljanje strojnih prevodov oz. prevodov, ki jih izdela umetna inteligenca.', '1 1 280px', false),
+      svc('Lokalizacija', 'Prilagoditev prevodov za tuje trge: spletne strani, aplikacije, programska oprema.', '1 1 280px', false),
+      svc('Prevajanje', 'Prevodi strokovnih besedil z upoštevanjem vaše terminologije in visoko natančnostjo.', '2 1 480px', true),
+      svc('Sodni prevodi', 'Sodno overjeni prevodi dokumentov za sodišča, notarje in upravne organe.', '1 1 280px', false),
+      svc('Lektoriranje', 'Jezikovni pregled za brezhibno komunikacijo, kjer si ne želite napak in zdrsov.', '1 1 280px', false),
+      svc('Tolmačenje', 'Tolmačenje v živo ali po spletu za konference, pogajanja in poslovna srečanja.', '1 1 280px', false)
+    ];
+    const tabsData = [
+      { name: 'Javni sektor in državni organi', title: 'Zanesljiv dobavitelj za ministrstva, urade, sodišča in javne zavode.', text: 'Pripravimo vse, kar potrebujete za presojo, razpise in redna naročila.', items: ['Okvirne pogodbe in popusti za večja ali stalna naročila', 'Dokazila za razpise: ISO 9001, ISO 17100, reference', 'Pogodba o zaupnosti (NDA) in obdelava podatkov po GDPR', 'Sodni prevodi z uradno veljavo za sodišča, tožilstva in okrajna sodišča', 'Ena kontaktna oseba za vsa naročila', 'Mesečna poročila o porabi'] },
+      { name: 'Industrija in energetika', title: 'Tehnična besedila, prevedena s poznavanjem stroke.', text: 'Prevaja prevajalec, ki pozna stroko in ga izberemo glede na vaše besedilo.', items: ['Tehnična dokumentacija, navodila, specifikacije', 'Enotna terminologija v vseh dokumentih in jezikih', 'Obsežnejša besedila razdelimo med več prevajalcev', 'Običajno 8 strani na delovni dan', 'Vsak prevod pregleda še drugi jezikoslovec'] },
+      { name: 'Turizem, kultura in dogodki', title: 'Besedila in tolmačenje za goste, obiskovalce in nastopajoče.', text: 'Muzeji, festivali in turistične ustanove nam zaupajo prevode in lektoriranje. Referenčni primeri so na tej strani.', items: ['Prevodi razstavnih besedil, brošur in spletnih strani', 'Lektoriranje v ohranjenem avtorskem tonu ustanove', 'Tolmačenje na prireditvah, konferencah in strokovnih razpravah', 'Hitri roki ob odprtjih in sezonskih kampanjah', 'Več jezikov naenkrat, ena kontaktna oseba'] },
+      { name: 'Finance in zavarovalništvo', title: 'Zaupni dokumenti, prevedeni dosledno in varno.', text: 'Prevodi pogodb, poročil in dokumentacije z enotno terminologijo.', items: ['Pogodba o zaupnosti (NDA) za vsa naročila', 'Dokumenti ostanejo zaupni in jih hranimo eno leto', 'Dosledna terminologija v poročilih in pogojih poslovanja', 'Sodni prevodi z žigom sodnega tolmača', 'Okvirne pogodbe za redna naročila'] },
+      { name: 'Izobraževanje in znanost', title: 'Znanstvena in izobraževalna besedila na ravni stroke.', text: 'Prevajamo in lektoriramo za fakultete, inštitute in raziskovalne projekte.', items: ['Članki, prijave projektov in študijska gradiva', 'Prevajalec s poznavanjem stroke glede na vaše besedilo', 'Lektoriranje pred objavo', 'Enotna terminologija v večjih projektih', 'Popusti za večja ali stalna naročila'] },
+      { name: 'Marketing in komunikacije', title: 'Besedila, ki v vsakem jeziku zvenijo kot vaša blagovna znamka.', text: 'Naravni govorci ciljnega jezika sporočilo prilagodijo trgu, ne le prevedejo besed.', items: ['Glosar in slogovni vodnik vaše blagovne znamke', 'Transkreacija sloganov, oglasov in kampanj', 'Prevodi spletnih strani, optimizirani za iskalnike (SEO)', 'Lektoriranje pred objavo', 'Hitri roki za kampanje in sporočila za javnost'] },
+      { name: 'Pravne službe, odvetništvo', title: 'Zanesljivi prevodi za pravne službe in odvetništvo.', text: 'Za odvetniške pisarne in pravne službe prevajajo prevajalci, ki poznajo pravno terminologijo, sodne prevode z uradno veljavo pa opravijo sodni tolmači.', items: ['Pogodbe, pooblastila in sodne listine', 'Sodno overjeni prevodi z žigom sodnega tolmača', 'Enotna cena sodnih prevodov za vse jezike', 'Zadošča sken dokumenta', 'Dosledna terminologija v vseh dokumentih'] }
+    ];
+    const cur = tabsData[s.tab];
+    const faqs = [
+      ['Koliko časa traja izvedba?', 'Ponudbo z ceno in rokom prejmete v 2 delovnih urah, ne glede na storitev. Pri prevajanju in lektoriranju običajno opravimo 8 strani na delovni dan, pri obsežnejših besedilih in krajših rokih delo razdelimo med več strokovnjakov. Pri tolmačenju in drugih storitvah termin in rok dogovorimo vnaprej. Točen rok vedno navedemo v ponudbi.'],
+      ['Ali podpisujete pogodbo o zaupnosti?', 'Da, pri vseh storitvah. Gradiva varujemo z NDA in jih hranimo eno leto. Osebne podatke obdelujemo skladno z GDPR.'],
+      ['Po katerih standardih delate?', 'Pri vseh storitvah po ISO 9001 in ISO 17100. Delo opravi preverjen in izkušen strokovnjak za vaše področje, postopke pa preverja Bureau Veritas.'],
+      ['Ali ponujate okvirne pogodbe in popuste?', 'Da, za večja ali stalna naročila katere koli storitve. Pošljite povpraševanje in ponudbo prejmete v 2 delovnih urah.'],
+      ['Ali lahko uporabim strojni prevod?', 'Odvisno od vsebine. Pri internih dokumentih je lahko dovolj lažja redakcija, pravne dokumente, slogane in varnostna navodila pa prevede in pregleda človek. Raven izberemo skupaj z vami, preden začnemo.'],
+      ['Kako pošljem dokument in kako prejmem prevod?', 'Dovolj je sken, fotografija ali besedilo, tudi več datotek hkrati. Gradivo prejmete po e-pošti, prek varne povezave ali po dogovoru.']
+    ];
+    const CASES = [
+        { flex: '1.4 1 380px', field: 'Maruša Šinkovič', client: 'Festival Ljubljana', title: 'Festival Ljubljana', text: 'Slovenskih glasbenih dnevov, ki jih organizira Festival Ljubljana, se udeležijo strokovnjaki muzikologi s celega sveta. Že vrsto let nam Amidas zagotavlja izvrstne tolmače, ki poskrbijo, da dogodek poteka nemoteno in se lahko med seboj vsi razumemo.', quote: '', hasQuote: false },
+        { flex: '1.4 1 380px', field: 'Barbara Trnovec', client: 'Pokrajinski muzej Celje', title: 'Pokrajinski muzej Celje', text: 'Zahvaljujem se vam za prijaznost in odzivnost, skratka za res dobro sodelovanje. Z lektorjem nisem bila še nikoli tako zadovoljna.', quote: '', hasQuote: false },
+        { flex: '1 1 300px', field: 'Sabina Paternost', client: 'Postojnska jama d.d.', title: 'Postojnska jama d.d.', text: 'Pomembno nam je, da naše obiskovalce lahko nagovorimo v njihovem jeziku. Amidas nam zagotavlja kakovostne prevode s strani naravnih govorcev, poleg tega pa pokrivajo veliko število jezikov, kar je za nas ključno. Posebej cenimo njihovo hitro odzivnost, kakovost prevodov in prijaznost sodelavcev, zato jih z veseljem priporočamo.', quote: '', hasQuote: false },
+        { flex: '1 1 300px', field: 'Metka Zabret', client: 'Telekom Slovenije', title: 'Telekom Slovenije', text: 'Z Amidasom imamo zelo dobre izkušnje. Zagotovijo nam prevajalca, ki pozna specifike in našo terminologijo. Sodelovanje je prijetno, komunikacija odprta in držijo se dogovorov, zato jim vsako leto znova zaupamo prevod letnega poročila v angleščino in druge prevode tekom leta.', quote: '', hasQuote: false },
+        { flex: '1 1 300px', field: 'Petra Tratnik Dobnikar', client: 'Fraport Slovenija', title: 'Fraport Slovenija', text: 'Naša stroka je specifična in uporablja se veliko posebnih izrazov, zato nam je pomembno, da sodelujemo s stalnim partnerjem. Za Amidas smo se že pred leti odločili na podlagi njihove kakovosti, odzivnosti in cene. Za nas prevajajo besedila za javno objavo in druge pomembne dokumente, všeč pa nam je tudi to, da lahko pri njih dobimo vse prevode in lekture, ki jih potrebujemo. Izkazali so se za zanesljive in prilagodljive, tudi ko imamo za njih kakšno bolj nenavadno prošnjo, vprašanje ali kreativen izziv.', quote: '', hasQuote: false },
+        { flex: '1 1 300px', field: 'Doroteja Mijošek', client: 'Kozmetika Afrodita d.o.o.', title: 'Kozmetika Afrodita d.o.o.', text: 'Amidas je kakovostno, družbeno odgovorno in zanesljivo podjetje, ki ga vedno z veseljem priporočamo naprej. Zagotavljajo nam visoko kakovostne prevode, kar je za nas izjemno pomembno, saj svoje izdelke zastopamo na tujih trgih na visokem nivoju. Poudarila bi odlično razmerje med kakovostjo in ceno ter zanesljivost pri držanju rokov. Inovirajo, sledijo trendom in niso zaspali na lovorikah. So dinamični in hitro odzivni. Želeli bi si še več takšnih podjetij v Sloveniji.', quote: '', hasQuote: false }
+      ];
+    const LOGOS = { 'Festival Ljubljana': '/_blob/646c919f907a54289f30f8d83aa4d595', 'Pokrajinski muzej Celje': '/_blob/719286d42efd62dfe95fa25bb2a7fc2b', 'Postojnska jama d.d.': '/_blob/4bc45dc71e7cb26a9b9123b5e7e80aac', 'Telekom Slovenije': '/_blob/9efa13e23a5c23c5f3946e662b4f8a96', 'Fraport Slovenija': '/_blob/502d887cbf5467052cb883cbc869601e', 'Kozmetika Afrodita d.o.o.': '/_blob/7e2b1ce2a9444693fc49abac87acf2ef' };
+    const n0 = CASES.length, pos = s.pos == null ? 1 : s.pos, ci = ((pos - 1) % n0 + n0) % n0;
+    this._n0 = n0;
+    const slide = (d) => { this._last = Date.now(); this.slideBy(d); };
+    const err = s.err;
+    const menuVals = { menuOpen: !!s.menu, openMenu: () => this.setState({ menu: true }), closeMenu: () => this.setState({ menu: false }) };
+    return {
+      accent: s.accent, accentLabel: { blue: 'Svetlo modra', orange: 'Oranžna', green: 'Zelena' }[s.accent], toggleAccent: () => { const next = { blue: 'orange', orange: 'green', green: 'blue' }[s.accent]; try { localStorage.setItem('amidas-barva', next); } catch (e) {} this.setState({ accent: next }); },
+      pickIndustry: () => this.setState({ industry: cur.name }), hasIndustry: !!s.industry, industry: s.industry,
+      theme: s.dark ? 'dark' : 'light', themeIcon: s.dark ? '☀' : '☾', themeLabel: s.dark ? 'Preklopi na svetlo temo' : 'Preklopi na temno temo', toggleTheme: () => { try { localStorage.setItem('amidas-tema', s.dark ? 'light' : 'dark'); } catch (e) {} this.setState({ dark: !s.dark }); },
+      notSent: !s.sent, sent: s.sent, hasError: !!err, errorText: err, service: s.service, from: s.from, to: s.to, email: s.email, company: s.company, consent: s.consent,
+      fileLabel: s.file ? 'Izbrana datoteka: ' + s.file : 'Izberite datoteko ali povlecite sem',
+      pickFile: (e) => { const f = e.target.files && e.target.files[0]; this.setState({ file: f ? f.name : '' }); },
+      setFrom: (e) => this.setState({ from: e.target.value }),
+      setTo: (e) => this.setState({ to: e.target.value }),
+      setCompany: (e) => this.setState({ company: e.target.value }),
+      setEmail: (e) => this.setState({ email: e.target.value, err: '' }),
+      setConsent: (e) => this.setState({ consent: e.target.checked, err: '' }),
+      submit: (e) => { e.preventDefault(); if (!/^\S+@\S+\.\S+$/.test(this.state.email)) { this.setState({ err: 'Vnesite veljaven e-naslov, da vam lahko pošljemo ponudbo.' }); } else if (!this.state.consent) { this.setState({ err: 'Za pripravo ponudbe potrebujemo vaše soglasje za obdelavo podatkov.' }); } else { this.setState({ sent: true, err: '' }); } },
+      reset: () => this.setState({ industry: '', sent: false, email: '', company: '', file: '', consent: false }),
+      pickFramework: () => this.setState({ service: 'Okvirna pogodba' }),
+      facts: this.animFacts([{ big: '35', small: 'let izkušenj' }, { big: '300+', small: 'preverjenih prevajalcev in lektorjev' }, { big: '60+', small: 'jezikov, predvsem evropskih' }, { big: '2', small: 'delovni uri do ponudbe' }]),
+      badges: [{ text: 'ISO 9001' }, { text: 'ISO 17100' }, { text: 'Preverja Bureau Veritas' }, { text: 'Soustanovitelj združenja Eulogia' }, { text: 'NDA in GDPR' }],
+      services,
+      tabs: tabsData.map((t, i) => ({ idx: String(i), name: t.name, sel: s.tab === i ? 'true' : 'false', pick: () => this.setState({ tab: i }), style: s.tab === i ? 'border:2px solid #1F2A4A;background:#1F2A4A;color:#fff' : 'border:2px solid #1A1919;background:#fff;color:#1A1919' })),
+      tabTitle: cur.title, tabText: cur.text, tabItems: cur.items.map((x) => ({ text: x })),
+      steps: [{ n: '01', title: 'Pošljete povpraševanje', text: 'Naložite sken, fotografijo ali besedilo ali pa opišite, kaj potrebujete. Več datotek hkrati je v redu.' }, { n: '02', title: 'Prejmete ponudbo', text: 'Ceno in rok dobite v 2 delovnih urah.' }, { n: '03', title: 'Potrdite in izvedemo', text: 'Delo opravi strokovnjak za vaše področje. Pri prevodih in lektoriranju ga pregleda še drugi jezikoslovec, projektni vodja pa preveri obliko in številke.' }, { n: '04', title: 'Prevzamete gradivo', text: 'Gradivo prejmete po e-pošti ali prek varne povezave. Sodne prevode lahko prevzamete tudi osebno ali po pošti.' }],
+      aiPoints: [
+        { title: 'Stroj pripravi besedilo, odgovornosti ne prevzame', text: 'Strojni prevod je le prvi korak. Pomen, terminologijo in obliko preverijo ljudje, ki prevzamejo tudi odgovornost za izid.' },
+        { title: 'Vsaka vsebina ni enako tvegana', text: 'Pri internih dokumentih je lahko dovolj lažja redakcija. Pravne dokumente, slogane in varnostna navodila prevede in pregleda človek.' },
+        { title: 'Vaših vsebin ne uporabljamo za učenje javnih modelov', text: 'Vsebine obdelujemo v zaščitenem okolju, skladno z GDPR, in jih ne uporabljamo za učenje javnih modelov.' }
+      ],
+      ...menuVals,
+      cases: [CASES[n0 - 1], ...CASES, CASES[0]].map((c, j) => ({ ...c, no: '', hidden: j === pos ? 'false' : 'true', lw: (c.client === 'Telekom Slovenije' || c.client === 'Fraport Slovenija' ? '164px' : (c.client === 'Kozmetika Afrodita d.o.o.' || c.client === 'Festival Ljubljana' || c.client === 'Pokrajinski muzej Celje' ? '152px' : '128px')), logo: LOGOS[c.client], hasLogo: !!LOGOS[c.client], noLogo: !LOGOS[c.client] })), trackX: 'translateX(' + (-pos * 100) + '%)', trTrans: s.jump ? 'none' : 'transform .5s ease', tabIdx: String(s.tab || 0), pickTabSel: (e) => this.setState({ tab: +e.target.value }), holdOn: () => { this._hold = true; }, holdOff: () => { this._hold = false; this._last = Date.now(); }, prevCase: () => slide(-1), nextCase: () => slide(1),
+      faq: faqs.map((x, i) => ({ q: x[0], a: x[1], open: s.faq === i, expanded: s.faq === i ? 'true' : 'false', sign: s.faq === i ? '–' : '+', toggle: () => this.setState({ faq: s.faq === i ? null : i }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>
