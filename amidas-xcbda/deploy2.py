@@ -11,9 +11,9 @@ for d,_,fs in os.walk('site'):
 js='''const A=%s;
 const H={"X-Robots-Tag":"noindex, nofollow","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer"};
 function dec(b){const s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u}
-export default{fetch(req){let p=new URL(req.url).pathname;if(p==="/index.html")p="/";const k=p==="/"?"/index.html":p;const a=A[k];
+export default{fetch(req){let p=new URL(req.url).pathname;if(p==="/index.html")p="/";if(A[p+"/index.html"])return new Response(null,{status:301,headers:{...H,"Location":p+"/"}});const k=p.endsWith("/")?p+"index.html":p;const a=A[k];
 if(!a)return new Response("Not found",{status:404,headers:H});
-return new Response(dec(a[1]),{headers:{...H,"Content-Type":a[0]+(a[0].startsWith("text/")?"; charset=utf-8":""),"Cache-Control":k==="/index.html"?"no-cache":"public, max-age=3600"}})}}'''%json.dumps(assets)
+return new Response(dec(a[1]),{headers:{...H,"Content-Type":a[0]+(a[0].startsWith("text/")?"; charset=utf-8":""),"Cache-Control":k.endsWith(".html")?"no-cache":"public, max-age=3600"}})}}'''%json.dumps(assets)
 open('worker2.js','w').write(js);print(len(js))
 meta={'main_module':'worker.js','compatibility_date':'2025-01-01'}
 r=subprocess.run(['curl','-s',*AUTH,'-X','PUT',B+'/workers/scripts/'+NAME,'-F','metadata='+json.dumps(meta)+';type=application/json','-F','worker.js=@worker2.js;filename=worker.js;type=application/javascript+module'],capture_output=True,text=True)
