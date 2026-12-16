@@ -2,7 +2,7 @@ import json,re,os
 R=json.load(open('site/_extract.json'))
 src=open('draft/Main.dc.html').read()
 css=re.search(r'<helmet>\s*<style>(.*?)</style>',src,re.S).group(1)
-ext={'4011230a5fc320ec089ad690d5d503b1':'jpg','968b610ef28b842c7e202527719dcd43':'jpg','502d887cbf5467052cb883cbc869601e':'svg','9efa13e23a5c23c5f3946e662b4f8a96':'svg','47369c18e4621c0bbcc7910cc98900e4':'svg'}
+ext={'948d43640c9879286ab42b7c15cf6b63':'jpg','4011230a5fc320ec089ad690d5d503b1':'jpg','968b610ef28b842c7e202527719dcd43':'jpg','502d887cbf5467052cb883cbc869601e':'svg','9efa13e23a5c23c5f3946e662b4f8a96':'svg','47369c18e4621c0bbcc7910cc98900e4':'svg'}
 def fix(h):
     h=re.sub(r'/_blob/([0-9a-f]+)',lambda m:'/img/%s.%s'%(m[1],ext.get(m[1],'png')),h)
     h=re.sub(r'\sdata-dc-tpl="\d+"','',h)

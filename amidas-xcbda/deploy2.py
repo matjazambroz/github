@@ -6,7 +6,7 @@ assets={}
 for d,_,fs in os.walk('site'):
     for f in fs:
         if f.startswith('_'):continue
-        p=os.path.join(d,f);rel='/'+os.path.relpath(p,'site')
+        p=os.path.join(d,f);rel='/'+os.path.relpath(p,'site').replace(os.sep,'/')
         assets[rel]=[mimetypes.guess_type(f)[0] or 'application/octet-stream',base64.b64encode(open(p,'rb').read()).decode()]
 js='''const A=%s;
 const H={"X-Robots-Tag":"noindex, nofollow","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer"};
