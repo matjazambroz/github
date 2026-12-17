@@ -12,6 +12,7 @@ Objavljena kopija je zaščitena s Cloudflare Access (domena amidas.si + izbrani
 | `site/` | Statična kopija, ki se nalaga na Cloudflare (`index.html`, `favicon.svg`, `_headers`, `img/`). |
 | `site/_extract.json` | Izvlečen DOM iz Claude Design (vhod za `build_site.py`, se ne nalaga). |
 | `site/img/` | Slike. Imena (hash) se ujemajo s povezavami `/_blob/<hash>` v osnutku. |
+| `tools/build_tolmacenje.py`, `tools/build_storitve.py` | Zgradita podstrani storitev iz sloga, glave in noge v `site/index.html`. |
 | `build_site.py` | Iz `_extract.json` + CSS iz `draft/Main.dc.html` sestavi `site/index.html` (+ `mobile_extra.js`). |
 | `deploy2.py` | Naloži `site/` kot Cloudflare Worker `xcbda-stran` (datoteke vdelane kot base64). |
 | `mobile_extra.css`, `mobile_extra.js` | Dodatni mobilni slogi in skripta (spustni meni panog). |
