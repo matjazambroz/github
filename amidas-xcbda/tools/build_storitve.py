@@ -52,7 +52,7 @@ def page(slug, name, title, desc, h1, lead, subject, main_h2, main, text, steps,
     body = f'''
 <div class="hero"><div class="tw">{header}
 <div class="hg"><div>
-<div class="ey" style="margin-bottom:14px"><a href="/#storitve" style="text-decoration:none">Storitve</a> / {name}</div>
+<div class="ey" style="margin-bottom:14px"><a href="/storitve/" style="text-decoration:none">Storitve</a> / {name}</div>
 <h1>{h1}</h1>
 <p>{lead}</p>
 <div class="btns"><a class="pill dkp" href="{mail}">Povpraševanje →</a><a class="pill" href="tel:+38613009680">+386 1 300 96 80</a></div>
@@ -323,3 +323,121 @@ page(
      NDA],
     'Kozmetika Afrodita d.o.o.',
     'Vstopate na nov trg? Pripravimo vašo vsebino zanj.')
+
+# ---------------------------------------------------------------- VSE STORITVE
+COMPANIES = ['Festival Ljubljana', 'Pokrajinski muzej Celje', 'Postojnska jama d.d.',
+             'Telekom Slovenije', 'Fraport Slovenija', 'Kozmetika Afrodita d.o.o.']
+
+MAIN = [
+    ('prevajanje', 'Prevajanje', 'Strokovna, pravna, finančna, tehnična in marketinška besedila v več kot 60 jezikih.'),
+    ('sodni-prevodi', 'Sodni prevodi', 'Sodno overjeni prevodi listin za sodišča, notarje, upravne organe, delodajalce in šole.'),
+    ('lektoriranje', 'Lektoriranje', 'Jezikovni pregled slovenskih, angleških in drugih besedil pred objavo ali oddajo.'),
+    ('tolmacenje', 'Tolmačenje', 'Simultano, konsekutivno in šepetano tolmačenje v živo ali po spletu.'),
+    ('strojno-prevajanje', 'Urejanje prevodov', 'Pregled in popravljanje strojnih prevodov in prevodov umetne inteligence.'),
+    ('lokalizacija', 'Lokalizacija', 'Prilagoditev spletnih strani, aplikacij in programske opreme za tuje trge.'),
+]
+
+MORE = [
+    ('transkripcija', 'Transkripcija', 'Zapis govora iz zvočnih in video posnetkov.',
+     'Pretipkamo sestanke, intervjuje, obravnave, predavanja in druge posnetke. Po dogovoru besedilo tudi prevedemo. V povpraševanju navedite dolžino posnetka, jezik, število govorcev in ali želite dobeseden ali jezikovno urejen zapis.'),
+    ('podnaslavljanje', 'Podnaslavljanje', 'Podnapisi za video vsebine v izvirnem ali tujem jeziku.',
+     'Za predstavitvene in izobraževalne filme, intervjuje ter video vsebine na spletu pripravimo časovno usklajene in berljive podnapise. Sporočite dolžino videa, jezike in obliko datoteke, ki jo potrebujete.'),
+    ('dtp', 'Oblikovanje in prelom (DTP)', 'Prevod v enaki postavitvi kot izvirnik.',
+     'Besedila v drugih jezikih so pogosto daljša od izvirnika. Poskrbimo za prelom, tabele, slike in napise, da je prevedena brošura, katalog ali priročnik pripravljen za objavo ali tisk. Pošljite izvirne datoteke.'),
+    ('korektura', 'Korektura', 'Zadnji pregled pred tiskom ali objavo.',
+     'Pri korekturi iščemo tipkarske napake, manjkajoče dele, napake pri deljenju besed in druge spodrsljaje, ki nastanejo pri prelomu. Ne nadomešča lekture, temveč ji sledi.'),
+    ('preverjanje-kakovosti', 'Preverjanje kakovosti prevoda', 'Ocena prevoda, ki ga je pripravil nekdo drug.',
+     'Prevod primerjamo z izvirnikom in preverimo pomen, popolnost, terminologijo in jezik. Dobite pregled napak in priporočilo, ali besedilo zadošča ali potrebuje popravke.'),
+    ('terminologija', 'Upravljanje terminologije', 'Enaki izrazi v vseh dokumentih in jezikih.',
+     'Iz vaših besedil pripravimo slovar izrazov in ga uporabljamo pri vseh naslednjih naročilih. Koristno je za podjetja in ustanove z veliko dokumentacije in več avtorji.'),
+    ('transkreacija', 'Transkreacija', 'Ustvarjalna prilagoditev oglasov in sloganov.',
+     'Kadar dobeseden prevod ne deluje, sporočilo v ciljnem jeziku napišemo na novo, z istim namenom in tonom. Primerno za slogane, kampanje in imena izdelkov.'),
+    ('snemanje', 'Zvočni posnetki', 'Posnetki besedil v tujih jezikih.',
+     'Za predstavitve, vodnike in video vsebine lahko pripravimo zvočni posnetek besedila. Sporočite jezik, dolžino besedila in namen uporabe, da preverimo možnosti.'),
+]
+
+more_css = '''<style>
+.card{display:flex;flex-direction:column;align-items:flex-start}
+.card p{flex:1 0 auto}
+.more{background:#fff;border:2px solid var(--line);border-radius:24px;padding:28px 26px}
+.more h3{font-size:22px;margin-bottom:10px}
+.more details{background:none;padding:0;margin:0}
+.more summary{display:inline-block;list-style:none;font-size:16px;padding:10px 22px;border:2px solid #1A1919;border-radius:999px}
+.more summary::-webkit-details-marker{display:none}
+.more details p{margin-top:16px}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:start}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.st blockquote{background:#F3F3F3;border-radius:24px;padding:30px 28px;margin:0;font-size:17px;text-align:left}
+</style>'''
+
+faq = [
+    ('Kako hitro prejmem ponudbo?', 'Ponudbo s ceno in rokom prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'),
+    ('Koliko časa traja izvedba?', 'Pri prevajanju in lektoriranju običajno opravimo 8 strani na delovni dan, pri obsežnejših besedilih in krajših rokih delo razdelimo med več strokovnjakov. Pri tolmačenju in drugih storitvah se o terminu in roku dogovorimo vnaprej.'),
+    ('Katere jezike pokrivate?', 'Več kot 60 jezikov, predvsem evropskih. Pri posamezni storitvi in redkejšem jeziku najprej preverimo razpoložljivost.'),
+    ('Ali lahko združim več storitev v enem naročilu?', 'Da. Na primer prevod, lekturo in prelom. Vodi vas ena kontaktna oseba.'),
+    NDA,
+    ('Po katerih standardih delate?', 'Postopki so urejeni po standardih ISO 9001 in ISO 17100, njihovo izvajanje pa preverja Bureau Veritas.'),
+    ('Ne vem, katero storitev potrebujem. Kaj naredim?', 'Pošljite besedilo ali opišite, kaj želite doseči. Predlagali vam bomo ustrezno storitev.'),
+]
+
+stories = ''.join(re.search(r'<blockquote>.*?</blockquote>', quote(c), re.S).group(0) for c in COMPANIES)
+main_cards = cards([(n, f'<p>{d}</p><a class="pill dkp" href="/{s}/" aria-label="Več o storitvi {n}">Več o storitvi</a>') for s, n, d in MAIN])
+more_cards = '<div class="mg">' + ''.join(
+    f'<article class="more" id="{s}"><h3>{n}</h3><p>{d}</p><details><summary>Več o storitvi</summary><p>{long}</p>'
+    f'<a href="mailto:amidas@amidas.si?subject={urllib.parse.quote("Povpraševanje: " + n)}">Povpraševanje →</a></details></article>'
+    for s, n, d, long in MORE) + '</div>'
+faq_html = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faq)
+mail = 'mailto:amidas@amidas.si?subject=' + urllib.parse.quote('Povpraševanje')
+
+body = f'''
+<div class="hero"><div class="tw">{header}
+<div class="hg"><div>
+<div class="ey" style="margin-bottom:14px">Storitve</div>
+<h1>Vse jezikovne storitve na enem mestu</h1>
+<p>Od prevoda pogodbe do tolmača na konferenci in podnapisov za video. Izberite storitev in s klikom na »Več o storitvi« preberite, kaj zajema in kako poteka.</p>
+<div class="btns"><a class="pill dkp" href="{mail}">Povpraševanje →</a><a class="pill" href="#zgodbe-strank">Zgodbe strank</a><a class="pill" href="#pogosta-vprasanja">Pogosta vprašanja</a></div>
+</div>
+<img class="hi" src="/img/948d43640c9879286ab42b7c15cf6b63.jpg" alt="Ekipa podjetja Amidas v pisarni">
+</div></div></div>
+
+<section class="sec"><div class="tw"><h2>Glavne storitve</h2>{main_cards}</div></section>
+
+<section class="sec alt"><div class="tw"><h2>Dodatne storitve</h2>{more_cards}
+<p style="margin-top:28px">Potrebujete kaj drugega? Pošljite nam povpraševanje in poiskali bomo rešitev.</p></div></section>
+
+<section class="sec" id="zgodbe-strank"><div class="tw"><h2>Zgodbe strank</h2><div class="st">{stories}</div></div></section>
+
+<section class="sec alt" id="pogosta-vprasanja"><div class="tw"><div class="tn" style="margin:0 auto"><h2>Pogosta vprašanja</h2>{faq_html.replace('<details>', '<details style="background:#fff">')}</div></div></section>
+
+<div class="band"><div class="tw">
+<h2>Povejte, kaj potrebujete. Ponudbo prejmete v 2 delovnih urah.</h2>
+<div class="btns"><a class="pill pw" href="{mail}">Povpraševanje</a><a href="tel:+38613009680" style="color:#fff;font-weight:800;font-size:18px">+386 1 300 96 80</a></div>
+</div></div>
+'''
+
+html = f'''<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Jezikovne storitve Amidas: prevajanje, sodni prevodi, lektoriranje, tolmačenje, lokalizacija, transkripcija, podnaslavljanje, DTP in drugo.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Jezikovne storitve: prevajanje, lektoriranje, tolmačenje | Amidas</title>
+{fonts}
+{style}
+{css}
+{more_css}
+</head>
+<body>
+<div class="rt" data-theme="light" style="min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);overflow:hidden">
+{menu}<main style="flex:1 0 auto">{body}</main>
+{footer}
+</div>
+{script}
+</body>
+</html>
+'''
+os.makedirs('site/storitve', exist_ok=True)
+open('site/storitve/index.html', 'w', encoding='utf-8').write(html)
+print('storitve besed:', len(re.sub(r'<[^>]+>', ' ', body.replace(header, '')).split()))

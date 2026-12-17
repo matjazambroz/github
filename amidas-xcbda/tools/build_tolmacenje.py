@@ -61,7 +61,7 @@ details p{padding-bottom:6px}
 body = f'''
 <div class="hero"><div class="tw">{header}
 <div class="hg"><div>
-<div class="ey" style="margin-bottom:14px"><a href="/#storitve" style="text-decoration:none">Storitve</a> / Tolmačenje</div>
+<div class="ey" style="margin-bottom:14px"><a href="/storitve/" style="text-decoration:none">Storitve</a> / Tolmačenje</div>
 <h1>Tolmačenje: simultano, konsekutivno in šepetano</h1>
 <p>Ko mora sporočilo priti do poslušalcev takoj, potrebujete tolmača. Amidas zagotavlja tolmačenje za konference, pogajanja, sestanke ter kulturne in izobraževalne dogodke po vsej Sloveniji. Tolmač vas lahko spremlja tudi na poti v tujino.</p>
 <div class="btns"><a class="pill dkp" href="{MAIL}">Povpraševanje →</a><a class="pill" href="tel:+38613009680">+386 1 300 96 80</a></div>
