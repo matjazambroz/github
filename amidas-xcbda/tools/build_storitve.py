@@ -354,6 +354,12 @@ MORE = [
      'Kadar dobeseden prevod ne deluje, sporočilo v ciljnem jeziku napišemo na novo, z istim namenom in tonom. Primerno za slogane, kampanje in imena izdelkov.'),
     ('snemanje', 'Zvočni posnetki', 'Posnetki besedil v tujih jezikih.',
      'Za predstavitve, vodnike in video vsebine lahko pripravimo zvočni posnetek besedila. Sporočite jezik, dolžino besedila in namen uporabe, da preverimo možnosti.'),
+    ('razpisna-dokumentacija', 'Prevajanje razpisne dokumentacije', 'Razpisi, ponudbe in dokazila, pripravljeni do roka za oddajo.',
+     'Prevajamo objave razpisov, navodila ponudnikom, tehnične specifikacije, ponudbe, izjave, reference in dokazila. Pravne, finančne in tehnične izraze uskladimo, ohranimo strukturo, tabele in obrazce izvirnika ter po potrebi dodamo sodne prevode prilog.'),
+    ('seo', 'SEO optimizacija vsebin', 'Besedila, ki jih razumejo ljudje in iskalniki.',
+     'Obstoječa ali nova spletna besedila uredimo tako, da jasno odgovarjajo na vprašanja uporabnikov: naslove, opise, strukturo in ključne izraze. Pri večjezičnih straneh ključnih besed ne prevajamo dobesedno, temveč jih prilagodimo posameznemu trgu.'),
+    ('svetovanje', 'Jezikovno svetovanje', 'Kako urediti prevajanje in večjezično komunikacijo.',
+     'Pregledamo vaša besedila, postopke in potrebe ter predlagamo, kje je nujen strokovni prevod in kje zadošča drugačen postopek. Pomagamo pri terminologiji, pomnilnikih prevodov, nadzoru kakovosti in pripravi zahtev za jezikovne projekte.'),
 ]
 
 more_css = '''<style>
