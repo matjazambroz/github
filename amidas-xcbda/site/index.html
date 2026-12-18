@@ -153,6 +153,6 @@ function hd(){hold=true;clearTimeout(to)}function rl(){clearTimeout(to);to=setTi
 ['touchstart','pointerdown','wheel'].forEach(function(e){v.addEventListener(e,hd,{passive:true})});['touchend','touchcancel','pointerup'].forEach(function(e){v.addEventListener(e,rl,{passive:true})});
 function f(ts){if(!t0)t0=ts;var dt=Math.min(ts-t0,64);t0=ts;if(mq.matches&&!rm.matches&&!hold&&!document.hidden){var W=w();if(Math.abs(v.scrollLeft-last)>2)pos=v.scrollLeft;pos+=dt*(window.XCBDA_LG_MOBILE||70)/1000;if(W&&pos>=W)pos-=W;v.scrollLeft=pos;last=v.scrollLeft}requestAnimationFrame(f)}
 requestAnimationFrame(f)})();</script>
-<script src="/layout.js?v=3" defer></script>
+<script src="/layout.js?v=5" defer></script>
 </body>
 </html>

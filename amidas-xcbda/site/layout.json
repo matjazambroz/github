@@ -1,5 +1,5 @@
 {
-  "desktop": {},
-  "mobile": {},
-  "lg": {}
+  "v": 2,
+  "global": { "colors": {}, "fonts": {} },
+  "pages": {}
 }
