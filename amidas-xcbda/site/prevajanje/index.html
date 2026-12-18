@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Prevajanje strokovnih besedil in dokumentov v več kot 60 jezikov. Prevajalsko podjetje iz Ljubljane, standarda ISO 9001 in ISO 17100.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Prevajanje in prevodi: prevajalsko podjetje v Ljubljani | Amidas</title>
+<title>Prevajanje: prevajalsko podjetje v Ljubljani | Amidas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;600;800&display=swap">
 <style>
@@ -41,11 +41,14 @@ input,select,button{font:inherit}
 
 /* --- telefon: vsak sklop je svoja sekcija v višini zaslona; velikosti sledijo višini (svh) --- */
 .tsel{display:none}
-.hd{min-height:100svh;display:flex;flex-direction:column}
+.lmw{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}.lm{position:absolute;height:auto;animation:lmf 7s ease-in-out infinite}.lm-yellow{width:clamp(35px,4.25vw,64px);left:38%;top:31%;--r:-14deg;animation-duration:8s}.lm-blue{width:clamp(40px,4.75vw,71px);left:50%;bottom:13%;--r:12deg;animation-duration:9s;animation-delay:-3s}.lm-green{width:clamp(20px,2.2vw,33px);left:52%;top:22%;--r:18deg;animation-duration:7s;animation-delay:-2s}.lm-orange{width:clamp(35px,4vw,60px);left:5%;bottom:3%;--r:-8deg;animation-duration:10s;animation-delay:-5s}.lm-pink{width:clamp(42px,5vw,75px);right:15%;bottom:8%;--r:-10deg;animation-duration:9s;animation-delay:-1s}@keyframes lmf{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-6px) rotate(calc(var(--r) + 4deg))}}@media(max-width:1000px){.lm-yellow{width:31px;left:auto;right:8%;top:17%}.lm-orange{width:30px;left:auto;right:30%;top:12.5%}.lm-green,.lm-blue{display:none}.lm-pink{width:42px;right:8%;bottom:auto;top:auto;bottom:14px}}@media(prefers-reduced-motion:reduce){.lm{animation:none;transform:rotate(var(--r))}}
+.lg{position:relative;z-index:2;background:#fff;padding:clamp(28px,4vw,44px) 0;overflow:hidden}.lg h2{margin:0 0 clamp(18px,2.4vw,28px);text-align:center;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2,#555)}.lg-v{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.lg-t{display:flex;width:max-content;animation:lgs 45s linear infinite}.lg-t:hover{animation-play-state:paused}.lg ul{display:flex;align-items:center;gap:clamp(40px,6vw,80px);margin:0;padding:0 clamp(24px,3.5vw,48px);list-style:none}.lg li{flex:none;display:flex;align-items:center}.lg img{display:block;height:clamp(44px,4.4vw,60px);width:auto;max-width:180px;object-fit:contain}.lg img.sq{height:clamp(72px,8vw,104px)}@keyframes lgs{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.lg-t{animation:none}.lg-v{overflow-x:auto}}
+@media(max-width:760px){#facts-bg{top:14px !important;left:14px !important;transform:none !important}}
+.hd{display:flex;flex-direction:column}
 .hd>section:first-child{flex:1 0 auto;box-sizing:border-box}
-@media(min-width:1001px){.hd>section:first-child{display:flex}.hd>section:first-child>div:last-child>div:last-child{padding-top:clamp(8px,2.5svh,48px) !important;padding-bottom:clamp(16px,4svh,72px) !important}.hd #dejstva{min-height:clamp(180px,28svh,300px) !important}.hd>section:first-child>div:last-child{flex:1;width:100%;display:flex;flex-direction:column}.hd>section:first-child>div:last-child>div:last-child{flex:1}}
+@media(min-width:1001px){.hd>section:first-child{display:flex}.hd>section:first-child>.bigc{right:calc(max(0px,(100% - 1280px)/2) - 190px) !important}.hd #dejstva{min-height:clamp(180px,28svh,300px) !important}.hd>section:first-child>div:last-child{flex:1;width:100%;display:flex;flex-direction:column}.hd>section:first-child>div:last-child>div:last-child{flex:1}}
 #storitve,#zakaj{min-height:100svh;box-sizing:border-box;justify-content:center}
-#potek{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+#potek{display:flex;flex-direction:column;justify-content:center}#potek>div>div:last-child{width:100%;max-width:1040px;grid-template-columns:repeat(4,1fr) !important}@media(max-width:760px){#potek>div>div:last-child{grid-template-columns:repeat(2,1fr) !important;gap:28px 16px !important}}
 @media(min-width:761px){#storitve,#zakaj{padding-top:clamp(40px,7vw,80px) !important;padding-bottom:clamp(40px,7vw,80px) !important}#potek>div{padding-top:clamp(48px,8vw,96px) !important;padding-bottom:clamp(48px,8vw,96px) !important}}
 @media(max-width:760px){
  #potek>div{padding-bottom:24px !important}
@@ -117,6 +120,16 @@ details p{padding-bottom:6px}
 .band .tw{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between;padding-top:clamp(48px,7vw,84px);padding-bottom:clamp(48px,7vw,84px)}
 .band h2{font-size:clamp(26px,3.8vw,40px);max-width:720px}
 </style>
+<link rel="canonical" href="https://xcbda.expertlegal.si/prevajanje/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sl_SI">
+<meta property="og:site_name" content="Amidas">
+<meta property="og:title" content="Prevajanje: prevajalsko podjetje v Ljubljani | Amidas">
+<meta property="og:description" content="Prevajanje strokovnih besedil in dokumentov v več kot 60 jezikov. Prevajalsko podjetje iz Ljubljane, standarda ISO 9001 in ISO 17100.">
+<meta property="og:url" content="https://xcbda.expertlegal.si/prevajanje/">
+<meta property="og:image" content="https://xcbda.expertlegal.si/img/968b610ef28b842c7e202527719dcd43.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://xcbda.expertlegal.si/#org","name":"AMIDAS d.o.o.","url":"https://xcbda.expertlegal.si/","logo":"https://xcbda.expertlegal.si/img/47369c18e4621c0bbcc7910cc98900e4.svg","telephone":"+38613009680","email":"amidas@amidas.si","vatID":"SI50375431","foundingDate":"1991","address":{"@type":"PostalAddress","streetAddress":"Ukmarjeva ulica 2","postalCode":"1000","addressLocality":"Ljubljana","addressCountry":"SI"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domov","item":"https://xcbda.expertlegal.si/"},{"@type":"ListItem","position":2,"name":"Prevajanje: prevajalsko podjetje v Ljubljani","item":"https://xcbda.expertlegal.si/prevajanje/"}]},{"@type":"Service","name":"Prevajanje besedil in dokumentov v več kot 60 jezikov","description":"Prevajanje strokovnih besedil in dokumentov v več kot 60 jezikov. Prevajalsko podjetje iz Ljubljane, standarda ISO 9001 in ISO 17100.","url":"https://xcbda.expertlegal.si/prevajanje/","provider":{"@id":"https://xcbda.expertlegal.si/#org"},"areaServed":"SI","serviceType":"Prevajanje"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Koliko stane prevajanje?","acceptedAnswer":{"@type":"Answer","text":"Cena je odvisna od jezikov, obsega, zahtevnosti, oblike datoteke in roka. Pošljite dokument in pripravimo ponudbo."}},{"@type":"Question","name":"Kako hitro bom prejel prevod?","acceptedAnswer":{"@type":"Answer","text":"Običajno opravimo 8 strani na delovni dan. Pri obsežnejših besedilih in krajših rokih delo razdelimo med več strokovnjakov. Točen rok je naveden v ponudbi."}},{"@type":"Question","name":"Ali lahko prevajate strojno?","acceptedAnswer":{"@type":"Answer","text":"Da, kadar je besedilo za to primerno. Takrat strojni prevod pregleda in popravi usposobljen prevajalec. Več preberite pod urejanje strojnih prevodov."}},{"@type":"Question","name":"Ali podpisujete pogodbo o zaupnosti?","acceptedAnswer":{"@type":"Answer","text":"Da. Pogodba o zaupnosti (NDA) velja za vsa naročila, osebne podatke pa obdelujemo skladno z GDPR."}}]}]}</script>
 </head>
 <body>
 <div class="rt" data-theme="light" style="min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);overflow:hidden">

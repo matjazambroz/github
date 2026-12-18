@@ -14,6 +14,7 @@ Objavljena kopija je zaščitena s Cloudflare Access (domena amidas.si + izbrani
 | `site/img/` | Slike. Imena (hash) se ujemajo s povezavami `/_blob/<hash>` v osnutku. |
 | `tools/build_tolmacenje.py`, `tools/build_storitve.py` | Zgradita podstrani storitev iz sloga, glave in noge v `site/index.html`. |
 | `tools/build_onas_kontakt.py` | Zgradi strani `/o-nas/` in `/kontakt/` (zaženi po obeh zgornjih). |
+| `tools/seo_oznake.py` | Doda canonical, Open Graph in JSON-LD v vse strani (generatorji ga zaženejo sami). Ob prehodu v živo spremeni `BASE` in odstrani noindex. |
 | `build_site.py` | Iz `_extract.json` + CSS iz `draft/Main.dc.html` sestavi `site/index.html` (+ `mobile_extra.js`). |
 | `deploy2.py` | Naloži `site/` kot Cloudflare Worker `xcbda-stran` (datoteke vdelane kot base64). |
 | `mobile_extra.css`, `mobile_extra.js` | Dodatni mobilni slogi in skripta (spustni meni panog). |

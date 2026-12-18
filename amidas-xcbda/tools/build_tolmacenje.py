@@ -178,3 +178,5 @@ open('site/tolmacenje/index.html', 'w', encoding='utf-8').write(page)
 
 text = re.sub(r'<[^>]+>', ' ', body.replace(header, ''))
 print('besed v vsebini:', len(text.split()))
+import subprocess, sys
+subprocess.run([sys.executable, '-X', 'utf8', 'tools/seo_oznake.py'], check=True)
