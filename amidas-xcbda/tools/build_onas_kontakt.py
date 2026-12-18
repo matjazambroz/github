@@ -103,7 +103,7 @@ onas = f'''
 <div class="facts">
 <div><b>35</b><span>let izkušenj</span></div>
 <div><b>300+</b><span>preverjenih prevajalcev in lektorjev</span></div>
-<div><b>60+</b><span>jezikov, predvsem evropskih</span></div>
+<div><b>6.357</b><span>naročil letos</span></div>
 <div><b>2</b><span>delovni uri do ponudbe</span></div>
 </div></div></section>
 
