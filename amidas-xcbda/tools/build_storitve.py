@@ -124,7 +124,7 @@ NDA = ('Ali podpisujete pogodbo o zaupnosti?',
 # ---------------------------------------------------------------- PREVAJANJE
 page(
     'prevajanje', 'Prevajanje',
-    'Prevajanje in prevodi: prevajalsko podjetje v Ljubljani',
+    'Prevajanje: prevajalsko podjetje v Ljubljani',
     'Prevajanje strokovnih besedil in dokumentov v več kot 60 jezikov. Prevajalsko podjetje iz Ljubljane, standarda ISO 9001 in ISO 17100.',
     'Prevajanje besedil in dokumentov v več kot 60 jezikov',
     'Amidas je prevajalsko podjetje iz Ljubljane. Od leta 1991 prevajamo za podjetja in javne ustanove: pogodbe, letna poročila, navodila za uporabo, spletne strani in marketinška besedila. Prevode praviloma opravijo naravni govorci ciljnega jezika.',
@@ -165,7 +165,7 @@ page(
 # ---------------------------------------------------------------- SODNI PREVODI
 page(
     'sodni-prevodi', 'Sodni prevodi',
-    'Sodni prevodi v Ljubljani: sodno overjeni prevodi dokumentov',
+    'Sodni prevodi v Ljubljani: overjeni prevodi',
     'Sodno overjeni prevodi listin, spričeval in pogodb za sodišča, notarje in upravne organe. Ponudba v 2 delovnih urah.',
     'Sodni prevodi: sodno overjeni prevodi dokumentov',
     'Kadar mora imeti prevod uradno veljavo, ga opravi in overi sodni tolmač. Amidas v Ljubljani pripravi sodno overjene prevode za sodišča, notarje, upravne organe, delodajalce in šole. Dokumente lahko prinesete osebno ali pošljete po pošti, pogosto pa zadostuje sken.',
@@ -208,7 +208,7 @@ page(
 # ---------------------------------------------------------------- LEKTORIRANJE
 page(
     'lektoriranje', 'Lektoriranje',
-    'Lektoriranje in lektura slovenskih, angleških in drugih besedil',
+    'Lektoriranje in lektura besedil',
     'Lektoriranje slovenskih, angleških in drugih tujejezičnih besedil: slovnica, pravopis, slog in terminologija. Ponudba v 2 delovnih urah.',
     'Lektoriranje slovenskih in tujih besedil',
     'Lektura odpravi napake, ki jih avtor po večkratnem branju ne vidi več. Lektoriramo slovenska, angleška in druga tujejezična besedila za podjetja, javne ustanove, založnike in raziskovalce: od letnih poročil do spletnih strani in strokovnih člankov.',
@@ -286,7 +286,7 @@ page(
 # ---------------------------------------------------------------- LOKALIZACIJA
 page(
     'lokalizacija', 'Lokalizacija',
-    'Lokalizacija spletnih strani, aplikacij in programske opreme',
+    'Lokalizacija spletnih strani in aplikacij',
     'Lokalizacija spletnih strani, aplikacij in programske opreme: prevod, prilagoditev trgu in preverjanje prikaza. Več kot 60 jezikov.',
     'Lokalizacija spletnih strani, aplikacij in programske opreme',
     'Lokalizacija je prevod, prilagojen trgu. Poleg jezika upoštevamo navade uporabnikov, zapis datumov, valut in enot, dolžino besedila v gumbih in ton nagovora, da vaš izdelek na tujem trgu deluje domače.',
@@ -429,7 +429,7 @@ html = f'''<!doctype html>
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Jezikovne storitve Amidas: prevajanje, sodni prevodi, lektoriranje, tolmačenje, lokalizacija, transkripcija, podnaslavljanje, DTP in drugo.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Jezikovne storitve: prevajanje, lektoriranje, tolmačenje | Amidas</title>
+<title>Jezikovne storitve: prevajanje in lektoriranje | Amidas</title>
 {fonts}
 {style}
 {css}
@@ -447,3 +447,5 @@ html = f'''<!doctype html>
 os.makedirs('site/storitve', exist_ok=True)
 open('site/storitve/index.html', 'w', encoding='utf-8').write(html)
 print('storitve besed:', len(re.sub(r'<[^>]+>', ' ', body.replace(header, '')).split()))
+import subprocess, sys
+subprocess.run([sys.executable, '-X', 'utf8', 'tools/seo_oznake.py'], check=True)

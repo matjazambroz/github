@@ -131,7 +131,7 @@ onas = f'''
 <div class="btns"><a class="pill pw" href="/kontakt/">Kontakt</a><a href="tel:+38613009680" style="color:#fff;font-weight:800;font-size:18px">+386 1 300 96 80</a></div>
 </div></div>
 '''
-write('o-nas', 'O nas: prvo zasebno prevajalsko podjetje v Sloveniji',
+write('o-nas', 'O nas: prvo zasebno prevajalsko podjetje',
       'Amidas je prevajalsko podjetje iz Ljubljane. Ustanovljeno leta 1991 kot prvo zasebno prevajalsko podjetje v Sloveniji, standarda ISO 9001 in ISO 17100.',
       onas, foot_onas)
 
@@ -149,6 +149,7 @@ kontakt = f'''
 </div></div></div>
 
 <section class="sec"><div class="tw">
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Kako nas dosežete</h2>
 <div class="cards">
 <article class="card"><h3>Telefon</h3><p class="big"><a href="tel:+38613009680">+386 1 300 96 80</a></p><p>Pon–pet 8–17</p></article>
 <article class="card"><h3>E-pošta</h3><p class="big"><a href="mailto:amidas@amidas.si">amidas@amidas.si</a></p><p>Dokument ali opis projekta pošljite kar po e-pošti.</p></article>
@@ -186,3 +187,5 @@ kontakt = f'''
 write('kontakt', 'Kontakt: povpraševanje in ponudba za prevajanje',
       'Kontakt Amidas d.o.o., Ukmarjeva ulica 2, Ljubljana. Telefon +386 1 300 96 80, amidas@amidas.si. Ponudbo prejmete v 2 delovnih urah.',
       kontakt, foot_kontakt)
+import subprocess, sys
+subprocess.run([sys.executable, '-X', 'utf8', 'tools/seo_oznake.py'], check=True)
