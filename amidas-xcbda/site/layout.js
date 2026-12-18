@@ -160,13 +160,17 @@
   document.addEventListener('keydown', function (e) {
     if (e.ctrlKey && e.shiftKey && (e.key === 'L' || e.key === 'l')) { e.preventDefault(); sessionStorage.setItem(SS, '1'); location.reload(); }
   });
-  // skrit dostop: 5 dotikov na logotip v 3 sekundah
+  // skrit dostop: 5 dotikov na logotip v 4 sekundah (ali #uredi v naslovu)
   var taps = [];
-  document.addEventListener('click', function (e) {
-    var l = e.target.closest && e.target.closest('a[href="#"]'); if (!l || !l.querySelector('img[alt^="AMIDAS"]')) return;
-    var n = Date.now(); taps = taps.filter(function (t) { return n - t < 3000; }); taps.push(n);
-    if (taps.length >= 5) { e.preventDefault(); sessionStorage.setItem(SS, '1'); location.reload(); }
-  });
+  function open() { sessionStorage.setItem(SS, '1'); location.hash = ''; location.reload(); }
+  document.addEventListener('pointerup', function (e) {
+    var t = e.target, l = t && t.closest ? t.closest('a') : null;
+    var logo = (t && t.tagName === 'IMG' && /^AMIDAS/.test(t.alt || '')) || (l && l.querySelector('img[alt^="AMIDAS"]'));
+    if (!logo) return;
+    var n = Date.now(); taps = taps.filter(function (x) { return n - x < 4000; }); taps.push(n);
+    if (taps.length >= 5) open();
+  }, true);
+  if (location.hash === '#uredi') { sessionStorage.setItem(SS, '1'); history.replaceState(null, '', location.pathname); editing = true; }
   if (editing) sessionStorage.setItem(SS, '1');
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
   window.addEventListener('load', function () { if (cfg.lg.speed) css(); });
