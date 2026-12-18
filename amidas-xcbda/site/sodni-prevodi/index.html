@@ -41,8 +41,9 @@ input,select,button{font:inherit}
 
 /* --- telefon: vsak sklop je svoja sekcija v višini zaslona; velikosti sledijo višini (svh) --- */
 .tsel{display:none}
-main>section:first-child{min-height:100svh;box-sizing:border-box}
-@media(min-width:1001px){main>section:first-child{display:flex}main>section:first-child>div:last-child{flex:1;width:100%;display:flex;flex-direction:column}main>section:first-child>div:last-child>div:last-child{flex:1}}
+.hd{min-height:100svh;display:flex;flex-direction:column}
+.hd>section:first-child{flex:1 0 auto;box-sizing:border-box}
+@media(min-width:1001px){.hd>section:first-child{display:flex}.hd>section:first-child>div:last-child>div:last-child{padding-top:clamp(8px,2.5svh,48px) !important;padding-bottom:clamp(16px,4svh,72px) !important}.hd #dejstva{min-height:clamp(180px,28svh,300px) !important}.hd>section:first-child>div:last-child{flex:1;width:100%;display:flex;flex-direction:column}.hd>section:first-child>div:last-child>div:last-child{flex:1}}
 #storitve,#zakaj{min-height:100svh;box-sizing:border-box;justify-content:center}
 #potek{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
 @media(min-width:761px){#storitve,#zakaj{padding-top:clamp(40px,7vw,80px) !important;padding-bottom:clamp(40px,7vw,80px) !important}#potek>div{padding-top:clamp(48px,8vw,96px) !important;padding-bottom:clamp(48px,8vw,96px) !important}}
@@ -76,9 +77,9 @@ main>section:first-child{min-height:100svh;box-sizing:border-box}
  .sl > div:last-child{gap:clamp(6px,1svh,10px) !important}
  .sl > div:last-child > div{font-size:clamp(16px,2.3svh,20px) !important}
 }
-@media(max-width:1000px){main>section:first-child{display:flex;flex-direction:column}main>section:first-child>.bigc{position:relative !important;order:2;align-self:center;flex:none;width:min(440px,calc(100% - 56px)) !important;height:auto !important;aspect-ratio:1;right:auto !important;top:auto !important;margin:0 0 48px}main>section:first-child>.bigc img{left:-37% !important;top:0 !important;width:150% !important;height:100% !important}main>section:first-child>div:last-child{width:100%}main>section:first-child>div:last-child>div:last-child{padding-bottom:36px !important}}
+@media(max-width:1000px){.hd>section:first-child{display:flex;flex-direction:column}.hd>section:first-child>.bigc{position:relative !important;order:2;align-self:center;flex:none;width:min(440px,calc(100% - 56px)) !important;height:auto !important;aspect-ratio:1;right:auto !important;top:auto !important;margin:0 0 48px}.hd>section:first-child>.bigc img{left:-37% !important;top:0 !important;width:150% !important;height:100% !important}.hd>section:first-child>div:last-child{width:100%}.hd>section:first-child>div:last-child>div:last-child{padding-bottom:36px !important}}
 .bigc{-webkit-mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.6) 87%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,rgba(0,0,0,.6) 87%,transparent 100%)}
-@media(max-width:600px){main>section:first-child>.bigc{width:calc(100% - 56px) !important;aspect-ratio:3/2;border-radius:24px !important;-webkit-mask-image:none;mask-image:none}main>section:first-child>.bigc img{left:0 !important;width:100% !important}}
+@media(max-width:600px){.hd>section:first-child>.bigc{width:calc(100% - 56px) !important;aspect-ratio:3/2;border-radius:24px !important;-webkit-mask-image:none;mask-image:none}.hd>section:first-child>.bigc img{left:0 !important;width:100% !important}}
 </style>
 <style>
 .tw{max-width:1280px;margin:0 auto;padding:0 28px;box-sizing:border-box}
