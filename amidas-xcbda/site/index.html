@@ -41,6 +41,8 @@ input,select,button{font:inherit}
 
 /* --- telefon: vsak sklop je svoja sekcija v višini zaslona; velikosti sledijo višini (svh) --- */
 .tsel{display:none}
+main>section:first-child{min-height:100svh;box-sizing:border-box}
+@media(min-width:1001px){main>section:first-child{display:flex}main>section:first-child>div:last-child{flex:1;width:100%;display:flex;flex-direction:column}main>section:first-child>div:last-child>div:last-child{flex:1}}
 #storitve,#zakaj{min-height:100svh;box-sizing:border-box;justify-content:center}
 #potek{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
 @media(min-width:761px){#storitve,#zakaj{padding-top:clamp(40px,7vw,80px) !important;padding-bottom:clamp(40px,7vw,80px) !important}#potek>div{padding-top:clamp(48px,8vw,96px) !important;padding-bottom:clamp(48px,8vw,96px) !important}}
