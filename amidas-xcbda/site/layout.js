@@ -160,6 +160,13 @@
   document.addEventListener('keydown', function (e) {
     if (e.ctrlKey && e.shiftKey && (e.key === 'L' || e.key === 'l')) { e.preventDefault(); sessionStorage.setItem(SS, '1'); location.reload(); }
   });
+  // skrit dostop: 5 dotikov na logotip v 3 sekundah
+  var taps = [];
+  document.addEventListener('click', function (e) {
+    var l = e.target.closest && e.target.closest('a[href="#"]'); if (!l || !l.querySelector('img[alt^="AMIDAS"]')) return;
+    var n = Date.now(); taps = taps.filter(function (t) { return n - t < 3000; }); taps.push(n);
+    if (taps.length >= 5) { e.preventDefault(); sessionStorage.setItem(SS, '1'); location.reload(); }
+  });
   if (editing) sessionStorage.setItem(SS, '1');
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
   window.addEventListener('load', function () { if (cfg.lg.speed) css(); });
