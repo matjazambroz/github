@@ -106,12 +106,16 @@
       '#ly header button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer}#ly .b{padding:10px 12px}#ly details{border:1px solid #e3e3e3;border-radius:10px;margin:0 0 6px;padding:0 10px}' +
       '#ly summary{cursor:pointer;font-weight:700;padding:8px 0}#ly .ly-r{display:grid;grid-template-columns:78px 1fr 52px 18px;gap:6px;align-items:center;margin:4px 0}#ly .ly-r input[type=number]{width:52px;padding:2px 4px;border:1px solid #bbb;border-radius:6px;font:inherit}' +
       '#ly .ly-r input[type=range]{width:100%;accent-color:#e5007d}#ly .ly-r i{font-style:normal;color:#777;font-size:11px}#ly .hide{display:flex;gap:6px;align-items:center;margin:6px 0 8px}' +
+      '#ly.mini{width:auto;max-height:none;overflow:hidden}#ly.mini .b,#ly.mini .bt{display:none}#ly.mini header{border-radius:16px;gap:14px}' +
       '#ly .bt{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-top:1px solid #eee;position:sticky;bottom:0;background:#fff}#ly .bt button{flex:1 1 auto;font:inherit;font-weight:700;padding:7px 10px;border-radius:999px;border:2px solid #1A1919;background:#fff;cursor:pointer}' +
       '#ly .bt button.p{background:#1A1919;color:#fff}#ly small{color:#666;display:block;margin:0 0 8px}.ly-hl{outline:3px dashed #e5007d!important;outline-offset:-3px}');
     P = el('div', { id: 'ly' });
     P.appendChild(st);
     var hd = el('header', {}, '<span>Urejanje postavitve · <span id="ly-m"></span></span>');
-    var x = el('button', { type: 'button', title: 'Zapri' }, '×'); hd.appendChild(x); P.appendChild(hd);
+    var mn = el('button', { type: 'button', title: 'Skrči ploščo' }, '–'); var x = el('button', { type: 'button', title: 'Zapri' }, '×');
+    var bx = el('span', {}); bx.appendChild(mn); bx.appendChild(x); hd.appendChild(bx); P.appendChild(hd);
+    function mini(on) { P.classList.toggle('mini', on); mn.textContent = on ? '+' : '–'; mn.title = on ? 'Razširi ploščo' : 'Skrči ploščo'; try { sessionStorage.setItem('xcbda-mini', on ? '1' : ''); } catch (e) { } }
+    mn.addEventListener('click', function () { mini(!P.classList.contains('mini')); });
     var b = el('div', { class: 'b' });
     b.appendChild(el('small', {}, 'Vrednosti za namizje (nad 760 px) in telefon (do 760 px) so ločene: urejate tisto, ki ustreza širini okna. Sprememba se vidi takoj; shranjena je v tem brskalniku, za objavo prenesite layout.json.'));
     var rows = [];
@@ -147,6 +151,7 @@
     P.appendChild(bt);
     x.addEventListener('click', function () { sessionStorage.removeItem(SS); localStorage.getItem(LS); location.href = location.pathname; });
     document.body.appendChild(P);
+    if (sessionStorage.getItem('xcbda-mini') === '1') mini(true);
     var m = P.querySelector('#ly-m');
     function setM() { m.textContent = mode() === 'mobile' ? 'telefon' : 'namizje'; rows.forEach(function (r) { r[0]._sync(); r[1]._sync(); r[2]._sync(); r[3].checked = !!(cfg[mode()][r[4].key] || {}).hide; }); }
     setM(); addEventListener('resize', setM);
