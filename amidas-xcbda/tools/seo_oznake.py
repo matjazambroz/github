@@ -1,4 +1,4 @@
-"""Doda SEO oznake v vse site/**/index.html (idempotentno): canonical, Open Graph,
+"""Doda v vse site/**/index.html (idempotentno) skripto urejevalnika /layout.js ter SEO oznake: canonical, Open Graph,
 Twitter card in JSON-LD (Organization, Service, BreadcrumbList, FAQPage).
 
 Zaženi po build_tolmacenje.py, build_storitve.py in build_onas_kontakt.py (to jih zaženejo same).
@@ -24,6 +24,10 @@ def clean(s):
 
 def process(path):
     s = open(path, encoding='utf-8', newline='').read()
+    if 'src="/layout.js' not in s:
+        assert s.count('</body>') == 1, path
+        s = s.replace('</body>', '<script src="/layout.js?v=5" defer></script>' + ('\r\n' if '\r\n' in s else '\n') + '</body>')
+        open(path, 'w', encoding='utf-8', newline='').write(s)
     if 'rel="canonical"' in s:
         return False
     rel = os.path.relpath(os.path.dirname(path), 'site').replace(os.sep, '/')
