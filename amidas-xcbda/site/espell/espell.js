@@ -4,7 +4,11 @@ try{var t=localStorage.getItem(K);if(t)r.setAttribute('data-theme',t)}catch(e){}
 function ready(f){d.readyState==='loading'?d.addEventListener('DOMContentLoaded',f):f()}
 ready(function(){
  var hd=d.getElementById('hd'),tt=d.getElementById('tt'),mt=d.getElementById('mt');
- function sc(){d.body.classList.toggle('scroll-y',(window.scrollY||0)>40)}
+ var ly=window.scrollY||0;
+ function sc(){var y=window.scrollY||0;d.body.classList.toggle('scroll-y',y>40);
+  if(hd.classList.contains('open')||hd.querySelector('.has-sub.open')||y<=80){hd.classList.remove('away')}
+  else if(y>ly+4){hd.classList.add('away')}else if(y<ly-4){hd.classList.remove('away')}
+  ly=y}
  sc();window.addEventListener('scroll',sc,{passive:true});
  function dark(){var a=r.getAttribute('data-theme');return a?a==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}
  tt.addEventListener('click',function(){var n=dark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem(K,n)}catch(e){}});
