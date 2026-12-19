@@ -153,7 +153,7 @@ header .tel{font-weight:500;white-space:nowrap}
 .pur{color:var(--pri);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:1.25em;margin-bottom:.25em}
 .logos{overflow:hidden;margin:2em 0 6rem;border-radius:.75em;background:var(--logobg);padding:1em 0}
 .logos .lt{text-align:center;color:var(--dim);font-size:.875em;text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin:0 0 1em}
-.logos ul{display:flex;gap:3.5em;align-items:center;width:max-content;margin:0;padding:0;list-style:none;animation:lgs 110s linear infinite}
+.logos ul{display:flex;gap:3.5em;align-items:center;width:max-content;margin:0;padding:0;list-style:none;animation:lgs 45s linear infinite}
 .logos:hover ul{animation-play-state:paused}
 .logos li{margin:0;padding:0;flex:none}
 .logos img{height:3.5em;width:auto;max-width:9em;object-fit:contain;display:block}
