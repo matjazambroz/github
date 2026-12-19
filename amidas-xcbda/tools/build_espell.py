@@ -222,6 +222,9 @@ footer address{font-style:normal;line-height:1.6}
 .main-header.sub{padding:11em 0 5em;margin-bottom:4em}
 .crumb{font-size:.875em;margin:0 0 1em;opacity:.85}.crumb a{text-decoration:underline}
 .prose{max-width:46em;margin:0 auto 5rem}.prose h2{margin:2em 0 .5em;font-size:1.5em}.prose p{margin:0 0 1em}.prose ul{margin:0 0 1.25em;padding-left:1.25em}.prose li{margin:.3em 0}
+.prose ol{margin:0 0 1.25em;padding-left:1.4em}.prose details{border-top:1px solid var(--brd);padding:.7em 0}.prose details:last-of-type{border-bottom:1px solid var(--brd)}.prose summary{cursor:pointer;font-weight:600}.prose details p{margin:.6em 0 0}
+.prose a{color:var(--pri);text-decoration:underline}.pq{margin:1.5em 0;padding:1em 1.25em;border-left:4px solid var(--pri);background:var(--panel);border-radius:.5em}.pq::before,.pq::after{display:none!important;content:none!important}.pq span{display:block;font-size:1.125em;padding:0;margin:0}.pq cite{display:block;margin-top:.5em;font-style:normal;font-size:.875em;color:var(--dim)}
+.ctaline{margin:1.5em 0 0}.ctaline a{font-weight:600}
 .sub-links{max-width:46em;margin:0 auto 5rem}.sub-links h2{font-size:1.25em;margin:0 0 .75em}.chips{display:flex;flex-wrap:wrap;gap:.6em}
 .chips a{border:1px solid var(--brd);border-radius:3em;padding:.45em 1.1em;background:var(--panel)}.chips a:hover{border-color:var(--pri);color:var(--pri)}
 .note{font-size:.8em;color:var(--dim);text-align:center;margin:-3rem 0 4rem}
@@ -351,15 +354,27 @@ print('OK', len(PAGE), 'logotipov', len(LOGOS), 'zgodb', len(STORIES), 'vprašan
 import sys
 sys.path.insert(0, str(R / 'tools'))
 from espell_panoge_besedila import PAGES
+def md(t):
+    t = esc(t)
+    t = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
+    return t
+
 head, rest = PAGE.split('<main role="main">', 1)
 tail = '</main>' + rest.split('</main>', 1)[1]
 for n, i, d in PAN:
     pg = PAGES[i]
     body = ''
+    faq_items = []
     for k, v in pg['body']:
-        if k == 'h2': body += f'<h2>{esc(v)}</h2>'
-        elif k == 'p': body += f'<p>{esc(v)}</p>'
-        else: body += '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in v) + '</ul>'
+        if k == 'h2': body += f'<h2>{md(v)}</h2>'
+        elif k == 'p': body += f'<p>{md(v)}</p>'
+        elif k == 'ul': body += '<ul>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ul>'
+        elif k == 'ol': body += '<ol>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ol>'
+        elif k == 'quote': body += f'<blockquote class="pq"><span>{esc(v[0])}</span><cite>{esc(v[1])}</cite></blockquote>'
+        elif k == 'faq':
+            faq_items = v
+            body += ''.join(f'<details><summary>{esc(q)}</summary><p>{md(a)}</p></details>' for q, a in v)
+        elif k == 'cta': body += f'<p class="ctaline"><b>{md(v)}</b> <a href="/kontakt/">Povpraševanje {ARR}</a></p>'
     others = ''.join(f'<a href="/espell/panoge/{j}/">{esc(m)}</a>' for m, j, _ in PAN if j != i)
     svc = ''.join(f'<a href="{u}">{esc(m)}</a>' for m, _, u in SERV)
     main = (f'<main role="main"><div class="main-header sub"><div class="post-image"><img src="/espell/img/{i}.webp" alt="" width="800" height="533" fetchpriority="high"></div>'
@@ -369,7 +384,13 @@ for n, i, d in PAN:
             f'<div class="sub-links"><h2>Storitve</h2><div class="chips">{svc}</div></div>'
             f'<div class="sub-links"><h2>Druge panoge</h2><div class="chips">{others}</div></div>'
             f'<section id="povprasevanje"><div class="cta"><h2>Potrebujete ponudbo? Pošljite dokument ali opis projekta, ostalo uredimo mi.</h2><div class="acts"><a class="btn" href="/kontakt/">Povpraševanje {ARR}</a><a href="tel:+38613009680">+386 1 300 96 80</a></div></div></section>')
-    pg_html = head.replace('<title>Amidas v slogu espell (osnutek)</title>', f'<title>{esc(pg["h1"])} (osnutek)</title>') + main + tail
+    h = head.replace('<title>Amidas v slogu espell (osnutek)</title>', f'<title>{esc(pg.get("meta_title") or pg["h1"] + " (osnutek)")}</title>')
+    if pg.get('meta_desc'):
+        h = h.replace('<meta name="robots"', f'<meta name="description" content="{esc(pg["meta_desc"])}">\n<meta name="robots"', 1)
+    if faq_items:
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', a)}} for q, a in faq_items]}
+        h = h.replace('</head>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n</head>', 1)
+    pg_html = h + main + tail
     d_out = R / 'site/espell/panoge' / i
     d_out.mkdir(parents=True, exist_ok=True)
     (d_out / 'index.html').write_text(pg_html, encoding='utf-8')
