@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Prevajanje za marketing in komunikacije (osnutek)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@300..700&display=swap">
+<script src="/espell/espell.js?v=3"></script>
+<style>
+:root{--bg:#fff;--txt:#211d1e;--pri:#a073dd;--hvr:#a87dff;--btn:#a073dd;--card:#f7f7f7;--lp:#eee6ff;--brd:#ccc;--dim:#595857;--dark:#211d1e;--panel:#fff;--panelt:#a073dd;--logobg:transparent;--pad:2rem;color-scheme:light}
+[data-theme="dark"]{--bg:#151213;--txt:#f3eff1;--pri:#b794ee;--hvr:#cdb0ff;--card:#231f20;--lp:#2b2340;--brd:#403a3c;--dim:#bdb7ba;--panel:#231f20;--panelt:#cdb0ff;--logobg:#fff;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151213;--txt:#f3eff1;--pri:#b794ee;--hvr:#cdb0ff;--card:#231f20;--lp:#2b2340;--brd:#403a3c;--dim:#bdb7ba;--panel:#231f20;--panelt:#cdb0ff;--logobg:#fff;color-scheme:dark}}
+*{box-sizing:border-box;word-break:break-word;scroll-margin-top:7rem}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Red Hat Text',system-ui,sans-serif;background:var(--bg);color:var(--txt);font-size:16px;line-height:1.25;min-height:100vh;min-width:20rem;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+header,main,footer{width:100%}main{line-height:1.5;flex:1 1}
+h1,h2,h3,h4,h5,h6{line-height:1.25;margin-top:0;margin-bottom:.5em;padding:0;font-weight:500}
+h1{font-size:2.5em}h2{font-size:2em}h3{font-size:1.5em}h6{font-size:1.25em}
+p,ul,ol{margin:1em 0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;height:auto;vertical-align:top}figure{margin:0}
+ul.menu,ul.menu ul,ul.menu li,footer ul,footer li{margin:0;padding:0;list-style:none}
+.cw{max-width:80rem;margin:0 auto;padding:0 1rem}
+:focus-visible{outline:3px solid var(--hvr);outline-offset:2px}
+.ico{display:inline-block;line-height:1;position:relative;width:1em;height:1em}
+.ico-angle-right::before{content:'';position:absolute;top:.2em;left:.1em;display:block;border-left:2px solid;border-bottom:2px solid;width:.5em;height:.5em;transform:rotate(-135deg)}
+.btn{color:#fff;background:var(--btn);border-radius:3em;display:inline-flex;gap:.5em;text-decoration:none!important;padding:.75em 1.5em;justify-content:center;align-items:center;text-align:center;font:500 1em/1.25 inherit;font-family:inherit;min-width:8em;border:1px solid var(--btn);cursor:pointer}
+.btn:hover{background:var(--hvr);border-color:var(--hvr);color:#fff}
+.btn.out{background:none;color:inherit;border-color:var(--pri)}.btn.out:hover{border-color:var(--hvr);color:var(--hvr)}
+.btn.wh{background:none;color:#fff;border-color:#fff}.btn.wh:hover{background:#fff;color:var(--dark);border-color:#fff}
+.btn:has(.ico){justify-content:space-between}
+/* header */
+header{position:fixed;top:0;left:0;width:100%;z-index:10;color:#fff}
+header .cw,header .menu{display:flex;align-items:center}
+header .cw{gap:1.5em;min-height:5em}header .pad{flex:1 1}
+header .logo img{display:block;height:2.5em;width:auto;filter:grayscale(1) brightness(0) invert(1);object-fit:contain}
+header .logo:hover img{filter:none}
+header .menu{gap:var(--pad)}header .menu a{display:inline-block;padding:.5em 0}
+body.scroll-y header{background:var(--dark)}
+header{transition:transform .3s ease,background .3s}header.away{transform:translateY(-100%)}
+.tt,.menu-toggle{font:inherit;background:none;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:3em;cursor:pointer;min-width:0;width:2.5em;height:2.5em;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.tt:hover,.menu-toggle:hover{background:#fff;color:var(--dark)}
+.menu-toggle{font-size:1.25rem;display:none}
+.ico-menu{display:block;width:calc(1em - 4px);height:4px;margin:calc(.5em - 2px) 0;position:relative}
+.ico-menu:before,.ico-menu:after{content:'';position:absolute;left:-2px;width:100%}
+.ico-menu,.ico-menu:before,.ico-menu:after{border:2px solid;transition:transform .2s}
+.ico-menu:before{top:-.375em}.ico-menu:after{bottom:-.375em}
+.open .ico-menu{transform:rotate(45deg)}.open .ico-menu:before{top:-2px}.open .ico-menu:after{transform:rotate(-90deg);bottom:-2px}
+header .tel{font-weight:500;white-space:nowrap}
+.sub-menu{list-style:none;margin:0;padding:0}.sub-menu a:hover{text-decoration:underline}
+ .mega span,.mega img{display:none}
+@media (min-width:80em){
+ header .logo{margin-right:1.5em}
+ header .menu>.has-sub{position:static}
+ header .menu>.has-sub>a{padding-right:2em}
+ header .menu>.has-sub>a::after{content:'';position:absolute;right:.2em;top:calc(50% - .5em);display:block;border-left:2px solid;border-bottom:2px solid;width:.5em;height:.5em;transform:rotate(-45deg)}
+ header .menu>.has-sub>.sub-menu{position:absolute;z-index:10;left:0;right:0;top:100%;background:var(--panel);color:var(--panelt);padding:2em max(1.5em,calc((100% - 78em)/2)) 2.5em;box-shadow:0 1em 1.5em #0003;border-radius:0 0 1.5em 1.5em;display:grid;gap:1.5em 2em;list-style:none;margin:0}
+ .m-pan{grid-template-columns:repeat(4,1fr)}.m-sv{grid-template-columns:repeat(3,1fr)}
+ .mega a{display:block;height:100%;padding:.25em}
+ .mega img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:.75em;margin-bottom:.6em}
+ .mega b{display:block;font-weight:600;font-size:1.0625em;margin-bottom:.25em}
+ .mega span{display:block;font-size:.875em;color:var(--dim);line-height:1.45}
+ .mega a:hover b{color:var(--pri);text-decoration:underline}
+ header .menu>.has-sub:not(.open)>.sub-menu{display:none}
+}
+@media (max-width:79.99em){
+ .menu-toggle{display:inline-flex}
+ header:not(.open) .menu{display:none}
+ header .menu{position:absolute;z-index:10;top:5em;left:0;width:100%;flex-direction:column;align-items:flex-start;gap:var(--pad);padding:.75em 1.5em 3em;background:var(--panel);color:var(--panelt);min-height:50vh;border-bottom:1px solid var(--brd);overflow:auto;max-height:calc(100vh - 5em)}
+ header .menu>li{width:100%}
+ header .menu>.has-sub>a{pointer-events:none;color:var(--txt);text-transform:uppercase;font-size:1.125em}
+}
+@media (max-width:40em){header .tel{display:none}}
+@media (max-width:30em){header .logo img{height:2em}header .cw{gap:.75em}}
+/* hero */
+.main-header{background:var(--dark);color:#fff;margin:0 0 6em;padding:14em 0 6em;position:relative;overflow:hidden;clip-path:ellipse(150% 100% at 50% 0%)}
+.main-header .cw{position:relative;z-index:1;max-width:40em}
+.main-header .post-image{position:absolute;top:-5em;left:0;right:0;bottom:0;filter:brightness(.8)}
+.main-header .post-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.main-header .post-desc{margin-bottom:1.5em;font-size:1.125em}
+.main-header .acts{display:flex;gap:1em;flex-wrap:wrap}
+@media (min-width:80em){.main-header{clip-path:ellipse(100% 100% at 50% 0%)}}
+@media (max-width:40em){.main-header{clip-path:ellipse(200% 100% at 50% 0%)}h1{font-size:2em}}
+/* body */
+.main-body>section{margin:0 0 6rem}
+.main-body h2.c{text-align:center}
+.over{display:inline-block;margin:0 0 .5rem;text-transform:uppercase;font-weight:600;font-size:.875em;background:var(--pri);color:var(--bg);padding:.25em .5em;border-radius:.5em}
+.pur{color:var(--pri);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:1.25em;margin-bottom:.25em}
+.logos{overflow:hidden;margin:2em 0 6rem;border-radius:.75em;background:var(--logobg);padding:1em 0}
+.logos .lt{text-align:center;color:var(--dim);font-size:.875em;text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin:0 0 1em}
+.logos ul{display:flex;gap:3.5em;align-items:center;width:max-content;margin:0;padding:0;list-style:none;animation:lgs 45s linear infinite}
+.logos:hover ul{animation-play-state:paused}
+.logos li{margin:0;padding:0;flex:none}
+.logos img{height:3.5em;width:auto;max-width:9em;object-fit:contain;display:block}
+@keyframes lgs{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.logos ul{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.content-list{display:grid;justify-content:center;gap:1.5em;grid-template-columns:repeat(auto-fill,min(100%,18.375em));margin:0}
+.list-item{max-width:40em;display:flex;flex-direction:column;justify-content:stretch;background:var(--card);padding:1em;border-radius:.75em}
+.list-item .post-image{margin:-1em -1em 1em}
+.list-item .post-image img{border-radius:.75em .75em 0 0;aspect-ratio:3/2;object-fit:cover;width:100%}
+.list-item .post-title{flex:1 1;font-size:1.125em}
+.list-item .post-desc{height:4.5em;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3}
+.post-more a{display:inline-flex;gap:1em;align-items:center;margin-top:1em;font-weight:500;color:var(--pri)}
+.post-more a:hover{color:var(--hvr)}
+.list-item.pn .post-desc{height:6em;-webkit-line-clamp:4;line-clamp:4}
+.list-item.sv{background:var(--lp)}
+.content-list.sl3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:60em){.content-list.sl3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:38em){.content-list.sl3{grid-template-columns:1fr}}
+.list-item.sv .post-desc{height:auto;display:block;-webkit-line-clamp:unset}
+.content-list.l-normal{grid-template-columns:repeat(auto-fill,min(100%,22em));gap:2em}
+.content-list.l-normal .list-item{background:none;padding:0}
+.content-list.l-normal .post-image{margin:0 0 1em}
+.content-list.l-normal .post-image img{border-radius:.75em}
+.content-list.l-normal .post-desc{height:4.5em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:var(--pad);text-align:center;background:var(--dark);color:#fff;border-radius:.75em;padding:3em 2em}
+.facts b{display:block;font-size:3em;font-weight:500;color:#b794ee;line-height:1.1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:1.5em;counter-reset:s}
+.step{background:var(--lp);border-radius:.75em;padding:1.5em}
+.step i{font-style:normal;display:flex;align-items:center;justify-content:center;width:2.5em;height:2.5em;border-radius:50%;background:var(--btn);color:#fff;font-weight:600;margin-bottom:1em}
+.step h3{font-size:1.25em}.step p{margin:0}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:3em var(--pad)}
+blockquote{position:relative;margin:0;padding:0 0 0 5rem;min-height:4rem;line-height:1.35;font-size:1.25em;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+blockquote::before{content:'\201c';display:flex;align-items:center;font-size:6rem;color:var(--pri);font-weight:900;position:absolute;top:0;left:0;height:calc(100% - .5em);width:4rem;border-right:4px solid;padding-top:.5em}
+blockquote cite{font-style:normal;font-size:.8em;color:var(--dim);margin-top:1em}blockquote cite b{color:var(--txt);font-weight:600}
+.company{display:flex;gap:var(--pad);background:var(--card);padding:2em;border-radius:.75em}
+.company>div{flex:1 1;min-width:0}.company .img{display:flex;align-items:flex-end;justify-content:center}
+.company .img img{margin-bottom:-2em;max-height:24em;width:auto}
+.company .bts{display:flex;flex-direction:column;gap:1em;margin-top:2em}
+@media (max-width:60em){.company{flex-direction:column}}
+.faq{max-width:48rem;margin:0 auto}
+.faq details{border-bottom:1px solid var(--brd);padding:1em 0}
+.faq summary{cursor:pointer;font-weight:500;font-size:1.125em;list-style:none;display:flex;justify-content:space-between;gap:1em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--pri);font-size:1.5em;line-height:1}
+.faq details[open] summary::after{content:'\2013'}
+.faq p{margin:.75em 0 0}
+.main-body h2.wide a{color:inherit}
+.cta{background:var(--lp);border-radius:.75em;padding:3em 2em;display:flex;flex-wrap:wrap;gap:1.5em 3em;align-items:center;justify-content:space-between}
+.cta h2{margin:0;max-width:34rem}
+.cta .acts{display:flex;gap:1em;align-items:center;flex-wrap:wrap}
+.cta .acts a:not(.btn){font-weight:600;color:var(--pri)}
+/* footer */
+footer{background:var(--dark);color:#fff;margin-top:12em;padding:0 0 4em;position:relative}
+footer::before{content:'';height:6em;display:block;clip-path:ellipse(75% 6em at 50% 100%);background:var(--dark);position:absolute;top:-6em;left:0;width:100%}
+@media (min-width:80em){footer::before{clip-path:ellipse(60% 6em at 50% 100%)}}
+footer .cols{display:flex;flex-wrap:wrap;gap:var(--pad);padding-top:2em}
+footer .cols>div{flex:1 1 11em}
+footer h6{text-transform:uppercase;font-size:1em;font-weight:600;margin:0 0 .5em}
+footer a{display:inline-block;padding:.35em 0}footer a:hover{color:#b794ee}
+footer .outro{display:flex;align-items:center;justify-content:space-between;gap:var(--pad);flex-wrap:wrap;margin-top:3em;color:#b794ee}
+footer .outro img{height:2.5em;width:auto;filter:brightness(0) invert(1)}
+footer address{font-style:normal;line-height:1.6}
+.main-header.sub{padding:11em 0 5em;margin-bottom:4em}
+.crumb{font-size:.875em;margin:0 0 1em;opacity:.85}.crumb a{text-decoration:underline}
+.prose{max-width:46em;margin:0 auto 5rem}.prose h2{margin:2em 0 .5em;font-size:1.5em}.prose p{margin:0 0 1em}.prose ul{margin:0 0 1.25em;padding-left:1.25em}.prose li{margin:.3em 0}
+.sub-links{max-width:46em;margin:0 auto 5rem}.sub-links h2{font-size:1.25em;margin:0 0 .75em}.chips{display:flex;flex-wrap:wrap;gap:.6em}
+.chips a{border:1px solid var(--brd);border-radius:3em;padding:.45em 1.1em;background:var(--panel)}.chips a:hover{border-color:var(--pri);color:var(--pri)}
+.note{font-size:.8em;color:var(--dim);text-align:center;margin:-3rem 0 4rem}
+</style>
+</head>
+<body>
+<header id="hd"><nav class="cw">
+<a class="logo" href="/"><img src="/img/47369c18e4621c0bbcc7910cc98900e4.svg" alt="AMIDAS d.o.o." width="340" height="86"></a>
+<ul class="menu" id="menu"><li class="has-sub"><a href="/espell/#panoge">Panoge</a><ul class="sub-menu mega m-pan"><li><a href="/espell/panoge/javni-sektor/"><img src="/espell/img/javni-sektor.webp" alt="" loading="lazy" width="800" height="533"><b>Javni sektor in državni organi</b><span>Zanesljiv dobavitelj za ministrstva, urade, sodišča in javne zavode.</span></a></li><li><a href="/espell/panoge/industrija/"><img src="/espell/img/industrija.webp" alt="" loading="lazy" width="800" height="533"><b>Industrija in energetika</b><span>Tehnična besedila, prevedena s poznavanjem stroke.</span></a></li><li><a href="/espell/panoge/turizem/"><img src="/espell/img/turizem.webp" alt="" loading="lazy" width="800" height="533"><b>Turizem, kultura in dogodki</b><span>Besedila in tolmačenje za goste, obiskovalce in nastopajoče.</span></a></li><li><a href="/espell/panoge/finance/"><img src="/espell/img/finance.webp" alt="" loading="lazy" width="800" height="533"><b>Finance in zavarovalništvo</b><span>Zaupni dokumenti, prevedeni dosledno in varno.</span></a></li><li><a href="/espell/panoge/znanost/"><img src="/espell/img/znanost.webp" alt="" loading="lazy" width="800" height="533"><b>Izobraževanje in znanost</b><span>Znanstvena in izobraževalna besedila na ravni stroke.</span></a></li><li><a href="/espell/panoge/marketing/"><img src="/espell/img/marketing.webp" alt="" loading="lazy" width="800" height="533"><b>Marketing in komunikacije</b><span>Besedila, ki v vsakem jeziku zvenijo kot vaša blagovna znamka.</span></a></li><li><a href="/espell/panoge/pravo/"><img src="/espell/img/pravo.webp" alt="" loading="lazy" width="800" height="533"><b>Pravne službe, odvetništvo</b><span>Zanesljivi prevodi za pravne službe in odvetništvo.</span></a></li></ul></li><li class="has-sub"><a href="/storitve/">Storitve</a><ul class="sub-menu mega m-sv"><li><a href="/strojno-prevajanje/"><b>Urejanje prevodov</b><span>Pregled in popravljanje strojnih prevodov oz.</span></a></li><li><a href="/lokalizacija/"><b>Lokalizacija</b><span>Prilagoditev prevodov za tuje trge: spletne strani, aplikacije, programska oprema.</span></a></li><li><a href="/prevajanje/"><b>Prevajanje</b><span>Prevodi strokovnih besedil z upoštevanjem vaše terminologije in visoko natančnostjo.</span></a></li><li><a href="/sodni-prevodi/"><b>Sodni prevodi</b><span>Sodno overjeni prevodi dokumentov za sodišča, notarje in upravne organe.</span></a></li><li><a href="/lektoriranje/"><b>Lektoriranje</b><span>Jezikovni pregled za brezhibno komunikacijo, kjer si ne želite napak in zdrsov.</span></a></li><li><a href="/tolmacenje/"><b>Tolmačenje</b><span>Tolmačenje v živo ali po spletu za konference, pogajanja in poslovna srečanja.</span></a></li></ul></li><li><a href="/espell/#blog">Blog</a></li><li><a href="/o-nas/">O nas</a></li><li><a href="/kontakt/">Kontakt</a></li></ul>
+<div class="pad"></div>
+<a class="tel" href="tel:+38613009680">+386 1 300 96 80</a>
+<button class="tt" id="tt" type="button" aria-label="Preklopi svetlo in temno temo" title="Svetla / temna tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="menu-toggle" id="mt" type="button" aria-label="Meni" aria-expanded="false" aria-controls="menu"><span class="ico-menu"></span></button>
+</nav></header>
+<main role="main"><div class="main-header sub"><div class="post-image"><img src="/espell/img/marketing.webp" alt="" width="800" height="533" fetchpriority="high"></div><div class="cw"><p class="crumb"><a href="/espell/">Domov</a> / <a href="/espell/#panoge">Panoge</a></p><h1>Prevajanje za marketing in komunikacije</h1><div class="post-desc">Trženjsko prevajanje, transkreacija in večjezično trženje za agencije in trženjske oddelke podjetij, ki rastejo na tujih trgih.</div><div class="acts"><a class="btn" href="/kontakt/">Povpraševanje <span class="ico ico-angle-right"></span></a></div></div></div><div class="main-body cw"><article class="prose"><p>Ne glede na to, ali delate v agenciji za digitalno trženje ali v trženjskem oddelku podjetja, so mednarodne kampanje odvisne od široke palete specializiranih talentov. Blagovna znamka, vizualna podoba, spletno oblikovanje, pisanje besedil, SEO, družbena omrežja, video, analitika in avtomatizacija trženja zahtevajo različna znanja še preden razmislimo o večjezični izvedbi.</p><h2>Lokalizirano digitalno trženje in izziv globalnih talentov</h2><p>Ko morajo kampanje delovati na več trgih, se izziv bistveno razširi. Lokalizirano digitalno trženje lahko zahteva copywriterje v ciljni državi, transkreatorje, pregledovalce, strokovnjake za večjezični SEO, strokovnjake za lokalizacijo multimedije, prevajalce podnapisov, glasovne govorce in lokalne svetovalce za trg. Za globalna podjetja in agencije to pomeni iskanje in vodenje primernih virov v več deset državah in jezikih.</p><p>Uspešne mednarodne kampanje so močno odvisne od poznavanja lokalnega trga, ustvarjalnih talentov in tehnične koordinacije v vsakem jeziku in na vsakem trgu, ki ga želijo doseči.</p><p>To delo lahko opravimo interno, ga oddamo agencijam ali vodimo po hibridnem modelu. V vsakem primeru pa mora nekdo poiskati, preizkusiti, uvesti, uskladiti in voditi prave ustvarjalne in tehnične vire za vsak trg. Pri večjem obsegu to postane precejšnja operativna naloga.</p><h2>Trženjsko prevajanje, transkreacija in prilagoditev lokalnemu trgu</h2><p>Trženjske vsebine ne moremo obravnavati kot preprost prevod. Sporočilo mora zveneti naravno, prepričljivo in kulturno ustrezno, hkrati pa mora ostati dejansko točno in vizualno usklajeno z izvirno kampanjo.</p><p>Glavni izziv trženjskega prevajanja je ravnovesje med natančnostjo in ustvarjalno prilagoditvijo. Opisi izdelkov in storitev lahko zahtevajo podrobno tehnično ali poslovno znanje, naslovi, kampanjska sporočila, pozivi k dejanju in besedila za družbena omrežja pa se pogosto morajo za lokalno občinstvo na novo zasnovati.</p><p>Dobesedni prevod lahko oslabi kampanjo, popači sporočilo ali naredi vsebino oddaljeno od ciljnega trga. Zato učinkovito večjezično trženje pogosto zahteva transkreacijo, pisanje besedil, pregled v ciljni državi in jasne povratne zanke z naročnikovo trženjsko ali lokalno ekipo.</p><p>Upravljanje glasu blagovne znamke pomaga ohranjati prepoznavnost kampanj na vseh trgih. Smernice za ton komuniciranja, potrjena terminologija, kontekst kampanje in lokalne povratne informacije zagotavljajo, da prilagojena vsebina v vsakem jeziku zveni naravno, ne da bi se oddaljila od izvirne blagovne znamke.</p><p>Pri zelo občutljivih sporočilih blagovne znamke, naslovih kampanj ali izjavah o vrednotah lahko več prevajalcev ali transkreatorjev pripravi alternativne različice. Te lahko nato ovrednotimo, o njih razpravljamo in jih dokončamo z majhno jezikovno fokusno skupino ali v posvetovanju z naročnikovimi lokalnimi pregledovalci.</p><p class="note" style="text-align:left;margin:2em 0 0">Osnutek: besedilo je slovenski prevod strani espell.com/industry/marketing, skrajšan in brez trditev podjetja espell. Samo za interni predogled.</p></article><div class="sub-links"><h2>Storitve</h2><div class="chips"><a href="/strojno-prevajanje/">Urejanje prevodov</a><a href="/lokalizacija/">Lokalizacija</a><a href="/prevajanje/">Prevajanje</a><a href="/sodni-prevodi/">Sodni prevodi</a><a href="/lektoriranje/">Lektoriranje</a><a href="/tolmacenje/">Tolmačenje</a></div></div><div class="sub-links"><h2>Druge panoge</h2><div class="chips"><a href="/espell/panoge/javni-sektor/">Javni sektor in državni organi</a><a href="/espell/panoge/industrija/">Industrija in energetika</a><a href="/espell/panoge/turizem/">Turizem, kultura in dogodki</a><a href="/espell/panoge/finance/">Finance in zavarovalništvo</a><a href="/espell/panoge/znanost/">Izobraževanje in znanost</a><a href="/espell/panoge/pravo/">Pravne službe, odvetništvo</a></div></div><section id="povprasevanje"><div class="cta"><h2>Potrebujete ponudbo? Pošljite dokument ali opis projekta, ostalo uredimo mi.</h2><div class="acts"><a class="btn" href="/kontakt/">Povpraševanje <span class="ico ico-angle-right"></span></a><a href="tel:+38613009680">+386 1 300 96 80</a></div></div></section></main>
+<footer><div class="cw"><div class="cols">
+<div><h6>Storitve</h6><ul><li><a href="/strojno-prevajanje/">Urejanje prevodov</a></li><li><a href="/lokalizacija/">Lokalizacija</a></li><li><a href="/prevajanje/">Prevajanje</a></li><li><a href="/sodni-prevodi/">Sodni prevodi</a></li><li><a href="/lektoriranje/">Lektoriranje</a></li><li><a href="/tolmacenje/">Tolmačenje</a></li></ul></div>
+<div><h6>O podjetju</h6><ul><li><a href="/#potek">Potek naročila</a></li><li><a href="/#zgodbe">Zgodbe</a></li><li><a href="/o-nas/">O nas</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></div>
+<div><h6>Kontakt</h6><address>AMIDAS d.o.o.<br>Ukmarjeva ulica 2, 1000 Ljubljana<br>Vhod B II, 3. nadstropje<br>Pon–pet 8–17<br><a href="mailto:amidas@amidas.si">amidas@amidas.si</a><br><a href="tel:+38613009680">+386 1 300 96 80</a><br>ID za DDV SI50375431</address></div>
+</div><div class="outro"><a href="/"><img src="/img/47369c18e4621c0bbcc7910cc98900e4.svg" alt="AMIDAS d.o.o." width="340" height="86"></a><div>AMIDAS d.o.o. 2026 <span>© Vse pravice pridržane.</span></div></div></div></footer>
+</body>
+</html>

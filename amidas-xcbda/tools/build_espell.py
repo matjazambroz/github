@@ -217,6 +217,11 @@ footer a{display:inline-block;padding:.35em 0}footer a:hover{color:#b794ee}
 footer .outro{display:flex;align-items:center;justify-content:space-between;gap:var(--pad);flex-wrap:wrap;margin-top:3em;color:#b794ee}
 footer .outro img{height:2.5em;width:auto;filter:brightness(0) invert(1)}
 footer address{font-style:normal;line-height:1.6}
+.main-header.sub{padding:11em 0 5em;margin-bottom:4em}
+.crumb{font-size:.875em;margin:0 0 1em;opacity:.85}.crumb a{text-decoration:underline}
+.prose{max-width:46em;margin:0 auto 5rem}.prose h2{margin:2em 0 .5em;font-size:1.5em}.prose p{margin:0 0 1em}.prose ul{margin:0 0 1.25em;padding-left:1.25em}.prose li{margin:.3em 0}
+.sub-links{max-width:46em;margin:0 auto 5rem}.sub-links h2{font-size:1.25em;margin:0 0 .75em}.chips{display:flex;flex-wrap:wrap;gap:.6em}
+.chips a{border:1px solid var(--brd);border-radius:3em;padding:.45em 1.1em;background:var(--panel)}.chips a:hover{border-color:var(--pri);color:var(--pri)}
 .note{font-size:.8em;color:var(--dim);text-align:center;margin:-3rem 0 4rem}
 """
 
@@ -228,9 +233,9 @@ def mega(n, d, u, img=None):
     return f'<li><a href="{u}">{im}<b>{esc(n)}</b><span>{esc(d.split(". ")[0].rstrip("."))}.</span></a></li>'
 
 menu = ('<ul class="menu" id="menu">'
-        '<li class="has-sub"><a href="#panoge">Panoge</a><ul class="sub-menu mega m-pan">' + ''.join(mega(n, d, '/#zakaj', i) for n, i, d in PAN) + '</ul></li>'
+        '<li class="has-sub"><a href="/espell/#panoge">Panoge</a><ul class="sub-menu mega m-pan">' + ''.join(mega(n, d, f'/espell/panoge/{i}/', i) for n, i, d in PAN) + '</ul></li>'
         '<li class="has-sub"><a href="/storitve/">Storitve</a><ul class="sub-menu mega m-sv">' + ''.join(mega(n, d, u) for n, d, u in SERV) + '</ul></li>'
-        '<li><a href="#blog">Blog</a></li><li><a href="/o-nas/">O nas</a></li><li><a href="/kontakt/">Kontakt</a></li></ul>')
+        '<li><a href="/espell/#blog">Blog</a></li><li><a href="/o-nas/">O nas</a></li><li><a href="/kontakt/">Kontakt</a></li></ul>')
 
 logos_html = ''.join(f'<li><img src="{u}" alt="{esc(n)}" loading="lazy"></li>' for n, u in LOGOS)
 logos_html = logos_html + logos_html.replace('<li>', '<li aria-hidden="true">').replace(' alt="', ' data-a="').replace('loading="lazy"', 'loading="lazy" alt=""')
@@ -239,9 +244,9 @@ serv_html = ''.join(
     f'<article class="list-item sv"><h3 class="post-title">{esc(n)}</h3><div class="post-desc">{esc(d)}</div>'
     f'<div class="post-more"><a href="{u}">Več o storitvi {ARR}</a></div></article>' for n, d, u in SERV)
 pan_html = ''.join(
-    f'<article class="list-item pn"><div class="post-image"><a href="/#zakaj"><img src="/espell/img/{i}.webp" alt="" loading="lazy" width="800" height="533"></a></div>'
-    f'<h3 class="post-title"><a href="/#zakaj">{esc(n)}</a></h3><div class="post-desc">{esc(d)}</div>'
-    f'<div class="post-more"><a href="/#zakaj">Več {ARR}</a></div></article>' for n, i, d in PAN)
+    f'<article class="list-item pn"><div class="post-image"><a href="/espell/panoge/{i}/"><img src="/espell/img/{i}.webp" alt="" loading="lazy" width="800" height="533"></a></div>'
+    f'<h3 class="post-title"><a href="/espell/panoge/{i}/">{esc(n)}</a></h3><div class="post-desc">{esc(d)}</div>'
+    f'<div class="post-more"><a href="/espell/panoge/{i}/">Več {ARR}</a></div></article>' for n, i, d in PAN)
 facts_html = ''.join(f'<div><b>{a}</b>{esc(b)}</div>' for a, b in FACTS)
 steps_html = ''.join(f'<div class="step"><i>{k}</i><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for k, (a, b) in enumerate(STEPS, 1))
 quotes_html = ''.join(f'<blockquote><span>{esc(p)}</span><cite><b>{esc(w)}</b>, {esc(n)}</cite></blockquote>' for n, p, w in STORIES[:4])
@@ -265,7 +270,7 @@ PAGE = f'''<!doctype html>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@300..700&display=swap">
-<script src="/espell/espell.js?v=2"></script>
+<script src="/espell/espell.js?v=3"></script>
 <style>{CSS}</style>
 </head>
 <body>
@@ -324,7 +329,7 @@ ready(function(){
  var subs=[].slice.call(d.querySelectorAll('.has-sub'));
  subs.forEach(function(li){
   li.addEventListener('mouseenter',function(){if(window.innerWidth>=1280){subs.forEach(function(x){x.classList.remove('open')});li.classList.add('open')}});
-  li.querySelector('a').addEventListener('click',function(e){if(window.innerWidth>=1280&&li.querySelector('.sub-menu')&&this.getAttribute('href')==='#panoge'&&!li.classList.contains('open')){e.preventDefault();li.classList.add('open')}});
+  li.querySelector('a').addEventListener('click',function(e){if(window.innerWidth>=1280&&li.querySelector('.sub-menu')&&this.getAttribute('href')==='/espell/#panoge'&&!li.classList.contains('open')){e.preventDefault();li.classList.add('open')}});
  });
  hd.addEventListener('mouseleave',function(){subs.forEach(function(x){x.classList.remove('open')})});
  d.addEventListener('keydown',function(e){if(e.key==='Escape'){hd.classList.remove('open');subs.forEach(function(x){x.classList.remove('open')})}});
@@ -338,3 +343,43 @@ out.mkdir(parents=True, exist_ok=True)
 (out / 'index.html').write_text(PAGE, encoding='utf-8')
 (out / 'espell.js').write_text(JS, encoding='utf-8')
 print('OK', len(PAGE), 'logotipov', len(LOGOS), 'zgodb', len(STORIES), 'vprašanj', len(FAQ))
+
+
+# --- podstrani panog
+import sys
+sys.path.insert(0, str(R / 'tools'))
+from espell_panoge_besedila import PAGES
+PAGES = dict(PAGES)
+PAGES['javni-sektor'] = {
+    'src': None,
+    'h1': 'Prevajanje za javni sektor in državne organe',
+    'lead': PAN[0][2],
+    'body': [],
+}
+head, rest = PAGE.split('<main role="main">', 1)
+tail = '</main>' + rest.split('</main>', 1)[1]
+for n, i, d in PAN:
+    pg = PAGES[i]
+    body = ''
+    for k, v in pg['body']:
+        if k == 'h2': body += f'<h2>{esc(v)}</h2>'
+        elif k == 'p': body += f'<p>{esc(v)}</p>'
+        else: body += '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in v) + '</ul>'
+    if pg['src']:
+        body += f'<p class="note" style="text-align:left;margin:2em 0 0">Osnutek: besedilo je slovenski prevod strani {pg["src"]}, skrajšan in brez trditev podjetja espell. Samo za interni predogled.</p>'
+    else:
+        body += '<p class="note" style="text-align:left;margin:2em 0 0">Osnutek: espell nima ustrezne strani za javni sektor, zato je besedilo naše in je še kratko.</p>'
+    others = ''.join(f'<a href="/espell/panoge/{j}/">{esc(m)}</a>' for m, j, _ in PAN if j != i)
+    svc = ''.join(f'<a href="{u}">{esc(m)}</a>' for m, _, u in SERV)
+    main = (f'<main role="main"><div class="main-header sub"><div class="post-image"><img src="/espell/img/{i}.webp" alt="" width="800" height="533" fetchpriority="high"></div>'
+            f'<div class="cw"><p class="crumb"><a href="/espell/">Domov</a> / <a href="/espell/#panoge">Panoge</a></p><h1>{esc(pg["h1"])}</h1><div class="post-desc">{esc(pg["lead"])}</div>'
+            f'<div class="acts"><a class="btn" href="/kontakt/">Povpraševanje {ARR}</a></div></div></div>'
+            f'<div class="main-body cw"><article class="prose">{body}</article>'
+            f'<div class="sub-links"><h2>Storitve</h2><div class="chips">{svc}</div></div>'
+            f'<div class="sub-links"><h2>Druge panoge</h2><div class="chips">{others}</div></div>'
+            f'<section id="povprasevanje"><div class="cta"><h2>Potrebujete ponudbo? Pošljite dokument ali opis projekta, ostalo uredimo mi.</h2><div class="acts"><a class="btn" href="/kontakt/">Povpraševanje {ARR}</a><a href="tel:+38613009680">+386 1 300 96 80</a></div></div></section>')
+    pg_html = head.replace('<title>Amidas v slogu espell (osnutek)</title>', f'<title>{esc(pg["h1"])} (osnutek)</title>') + main + tail
+    d_out = R / 'site/espell/panoge' / i
+    d_out.mkdir(parents=True, exist_ok=True)
+    (d_out / 'index.html').write_text(pg_html, encoding='utf-8')
+print('podstrani', len(PAN))
