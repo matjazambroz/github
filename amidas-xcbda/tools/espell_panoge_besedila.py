@@ -1,125 +1,100 @@
-# Besedila podstrani panog za /espell/. Slovenski prevod z espell.com/industry/* (marec 2026 stanje strani).
-# Opuščeno: vse, kar so trditve podjetja espell (certifikati ISO, število jezikov, modeli virov, nazivi ekip),
-# ker jih za AMIDAS ne smemo trditi. Ostaja splošni opis panoge. Ključ = id slike/panoge v build_espell.py.
+# Lastna besedila podstrani panog za /espell/ (AMIDAS d.o.o.).
+# Trditve (točke »Kaj vam ponujamo«, ISO, 35 let, 2 uri, NDA, GDPR) so z naslovnice site/index.html.
+# Splošna pojasnila o panogi so brez številk in brez trditev o posameznih naročnikih.
 # Bloki: ('h2', besedilo) | ('p', besedilo) | ('ul', [točke])
 
+SKUPNO = [
+ ('h2', 'Kako poteka naročilo'),
+ ('ul', ['Povpraševanje: naložite dokument ali opišite, kaj potrebujete. Datotek je lahko več.',
+         'Ponudba: ceno in rok dobite v 2 delovnih urah, brezplačno in brez obveznosti.',
+         'Izvedba: delo opravi preverjen in izkušen strokovnjak za vaše področje.',
+         'Prevzem: gradivo prejmete po e-pošti, prek varne povezave ali po dogovoru.']),
+ ('h2', 'Zakaj AMIDAS'),
+ ('ul', ['Prvo zasebno prevajalsko podjetje v Sloveniji, ustanovljeno leta 1991.',
+         'Postopki so urejeni po ISO 9001 in ISO 17100, njihovo izvajanje pa preverja Bureau Veritas.',
+         'Ena kontaktna oseba vas vodi od povpraševanja do zaključka naročila, ne glede na jezik in število storitev.',
+         'Pogodba o zaupnosti (NDA) za vsa naročila, osebne podatke pa obdelujemo skladno z GDPR.']),
+]
+
+def _page(h1, lead, intro, ponudba_h, ponudba, razlaga=None):
+    body = [('p', t) for t in intro]
+    body += [('h2', ponudba_h), ('ul', ponudba)]
+    if razlaga:
+        body += razlaga
+    return {'src': None, 'h1': h1, 'lead': lead, 'body': body + SKUPNO}
+
 PAGES = {
- 'industrija': {
-  'src': 'espell.com/industry/engineering-and-manufacturing',
-  'h1': 'Tehnično prevajanje za industrijo in proizvodnjo',
-  'lead': 'Prevodi za avtomobilsko, proizvodno in industrijsko vsebino. Natančni uporabniški priročniki in večjezična tehnična dokumentacija, ki jo prevajajo strokovnjaki za jezik in stroko.',
-  'body': [
-   ('p', 'Dokumentacija izdelkov, uporabniški priročniki, tehnične specifikacije, programski vmesniki. Vsak element mora biti jasen, natančen in dosleden v vseh jezikih, da podpira proizvodnjo, skladnost s predpisi in uporabnike na več trgih. Podjetja iz inženirstva in proizvodnje delujejo v okolju, kjer natančnost ni izbirna.'),
-   ('p', 'V praksi to pogosto pomeni obvladovanje velikih količin večjezične tehnične vsebine v tesnih rokih. Skupine za dokumentacijo delajo z izdelki, ki se razvijajo, s pogostimi posodobitvami in v več oblikah datotek, hkrati pa mora terminologija ostati dosledna in usklajena s tehničnimi standardi.'),
-   ('p', 'Velike količine. Pogoste posodobitve. Veliko oblik datotek. Tehnično prevajanje deluje le, če so terminologija, delovni postopki in strokovni viri usklajeni v vseh ciljnih jezikih.'),
-   ('p', 'Mnoge organizacije želijo tehnično dokumentacijo in prevajalske postopke obdržati pod lastnim nadzorom. Tehnično prevajanje pa zahteva posebne jezikovne vire, ki združujejo znanje jezika s poznavanjem stroke. Ko količine rastejo, se odpirajo novi trgi ali so potrebne manj pogoste jezikovne kombinacije, lahko interne zmogljivosti hitro dosežejo svojo mejo.'),
-   ('p', 'Tu strukturirane prevajalske storitve prinesejo dodano vrednost.'),
-   ('h2', 'Prevodi za zahtevna tehnična besedila'),
-   ('p', 'Za vsako naročilo je pomembno izbrati prevajalce z ustreznim tehničnim ozadjem glede na panogo, vrsto dokumenta in ciljni trg. Tako se tehnična natančnost združi z dosledno terminologijo in jasnim besedilom v ciljnem jeziku.'),
-   ('h2', 'Avtomobilska industrija, uporabniški priročniki in tehnična dokumentacija'),
-   ('p', 'Značilna vsebina inženirstva in proizvodnje:'),
-   ('ul', ['uporabniški priročniki in varnostna dokumentacija,', 'tehnične specifikacije in dokumentacija izdelkov,', 'vsebina, povezana s CAD, in inženirske risbe,', 'patenti in dokumentacija o skladnosti,', 'programski vmesniki in lokalizacija uporabniških vmesnikov,', 'učno gradivo in tehnični videoposnetki.']),
-   ('p', 'Taka vsebina pogosto ne zahteva le natančnega prevoda, temveč tudi prilagoditev lokalnim standardom, varnostnim predpisom in pričakovanjem uporabnikov na vsakem ciljnem trgu.'),
-   ('h2', 'Manj tveganja pri tehničnem prevajanju in komunikaciji'),
-   ('p', 'Netočen ali nejasen tehnični prevod lahko povzroči težave pri delovanju, tveganja za skladnost s predpisi ali varnostne težave. Dosledna, natančna in preverjena večjezična vsebina je zato ključna zahteva v inženirstvu in proizvodnji.'),
-  ]},
+ 'javni-sektor': _page(
+  'Prevajanje za javni sektor in državne organe',
+  'Zanesljiv dobavitelj za ministrstva, urade, sodišča in javne zavode. Pripravimo vse, kar potrebujete za presojo, razpise in redna naročila.',
+  ['Javni naročniki potrebujejo prevode, ki so pravočasni, dosledni in dokumentirani. Naročila so pogosto redna in v več jezikih, zato je pomembno, da se pogoji, cene in kontaktna oseba ne spreminjajo od naročila do naročila.',
+   'Za razpise in presoje ponudnika pripravimo dokazila, ki jih naročniki zahtevajo, za uradne dokumente pa opravimo sodne prevode z uradno veljavo.'],
+  'Kaj vam ponujamo',
+  ['Okvirne pogodbe in popusti za večja ali stalna naročila', 'Dokazila za razpise: ISO 9001, ISO 17100, reference',
+   'Pogodba o zaupnosti (NDA) in obdelava podatkov po GDPR', 'Sodni prevodi z uradno veljavo za sodišča, tožilstva in okrajna sodišča',
+   'Ena kontaktna oseba za vsa naročila', 'Mesečna poročila o porabi']),
 
- 'turizem': {
-  'src': 'espell.com/industry/media',
-  'h1': 'Prevajanje za medije, kulturo in dogodke',
-  'lead': 'Prevajanje in prilagoditev vsebin za občinstvo po svetu: video, družbena omrežja, trženje in izobraževalna vsebina.',
-  'body': [
-   ('p', 'Medijska vsebina redko potuje sama. Ena sama kampanja, videoserija, izobraževalni modul ali tok objav na družbenih omrežjih lahko vključuje scenarije, podnapise, grafike, glasovno naracijo, besedilo na zaslonu, metapodatke, spletno vsebino in zapise, prilagojene posameznim platformam.'),
-   ('p', 'Za medijske hiše, družbena omrežja ter trženjske in kadrovske ekipe podjetij to pomeni znan izziv: ustvarjalna vsebina se mora hitro seliti med jeziki, kanali in trgi, tehnične podrobnosti pa morajo v ozadju delovati brezhibno.'),
-   ('p', 'Vsak sestavni del mora nositi isto sporočilo, upoštevati isti rok in delovati v končnem medijskem, jezikovnem in kulturnem okolju.'),
-   ('p', 'Medijsko prevajanje zato ni le jezikovna naloga. Združuje ustvarjalno prilagoditev, prevajanje podnapisov, izbiro glasu, obdelavo datotek, zahteve platform in potrjevalne postopke. Če te korake vodimo ločeno, so povratne zanke daljše, roke težje obvladljivi, doslednost pa lahko trpi.'),
-   ('h2', 'Podnapisi in glasovna naracija v več jezikih'),
-   ('p', 'Prevajanje podnapisov ni preprosto prenašanje besed iz enega jezika v drugega. Čas prikaza, hitrost branja, dolžina vrstic, ton, humor, kulturne reference in dostopnost vplivajo na to, ali je preveden izdelek naraven in uporaben.'),
-   ('p', 'Glasovna naracija doda še eno plast odločanja. Glede na vrsto vsebine, občinstvo, proračun in rok so lahko vključeni poklicni glasovni govorci, sintetični glasovi umetne inteligence ali kombinacija obojega.'),
-   ('p', 'Glas umetne inteligence je lahko praktična izbira za izobraževalno gradivo, notranjo komunikacijo, razlagalne videe ali pogoste posodobitve. Za čustveno, ugledno ali blagovni znamki občutljivo vsebino pa poklicni glasovni govorec še vedno prinese odtenke in pristnost, ki ju zahteva.'),
-   ('h2', 'Ustvarjalna vsebina, večjezični SEO in prilagoditev platformam'),
-   ('p', 'Medijsko vsebino vse bolj oblikuje logika platform. Sporočilo, ki deluje v dolgem videu, je treba morda skrajšati za družbena omrežja, prilagoditi za pristajalno stran, preoblikovati za podnapise ali optimizirati za iskanje in odkrivanje.'),
-   ('p', 'Zato je pri vsebini za medije in korporativno komunikacijo treba prilagoditev opraviti ne le jezikovno, temveč tudi glede na pričakovanja lokalnega občinstva, iskalne navade ter zahteve kanala in kulture.'),
-  ]},
+ 'industrija': _page(
+  'Tehnično prevajanje za industrijo in energetiko',
+  'Tehnična besedila, prevedena s poznavanjem stroke. Prevaja prevajalec, ki pozna stroko in ga izberemo glede na vaše besedilo.',
+  ['Navodila za uporabo, specifikacije, varnostna dokumentacija in tehnična poročila morajo biti natančni in v vseh jezikih enotni. Napačen izraz v navodilih ni le jezikovna napaka, lahko pomeni težavo pri uporabi izdelka.',
+   'Zato tehnična besedila ne prevajamo z naključnim prevajalcem. Za vsako besedilo izberemo prevajalca, ki pozna področje, vsak prevod pa pregleda še drugi jezikoslovec.'],
+  'Kaj vam ponujamo',
+  ['Tehnična dokumentacija, navodila, specifikacije', 'Enotna terminologija v vseh dokumentih in jezikih',
+   'Obsežnejša besedila razdelimo med več prevajalcev', 'Običajno 8 strani na delovni dan', 'Vsak prevod pregleda še drugi jezikoslovec']),
 
- 'finance': {
-  'src': 'espell.com/industry/finance',
-  'h1': 'Strokovno prevajanje za finance in zavarovalništvo',
-  'lead': 'Bančništvo, kapitalski trgi, zavarovalništvo. Računovodstvo, finančno poročanje, odnosi z vlagatelji. Finančna besedila zahtevajo prave strokovnjake.',
-  'body': [
-   ('p', 'Kadar je treba prevesti finančno vsebino, stava redko ni nizka. Letna poročila, informacije vlagateljem, zavarovalniški dokumenti, revizijska gradiva, dokumentacija za prevzeme in združitve. To niso besedila, ki bi jih lahko preprosto predali splošnemu prevajalcu v upanju na najboljše.'),
-   ('h2', 'Prevajanje zahtevne finančne vsebine'),
-   ('p', 'Jezik je tehničen, terminologija natančna, podatki pa pogosto zelo zaupni. Roki so lahko kratki, notranji deležniki zahtevni, že ena sama napačno prevedena številka ali izraz pa lahko povzroči vse od neprijetnosti za ugled do zapletov s predpisi.'),
-   ('p', 'Ena sama napačno prevedena številka lahko pomeni regulativno tveganje ali škodo za ugled.'),
-   ('p', 'Ko se pojavi nujna zahteva, prave finančne prevajalce ni vedno preprosto najti. Zaupanja vreden zunanji sodelavec morda ni na voljo. Večje količine lahko zahtevajo več prevajalcev, ki delajo vzporedno pod usklajenim nadzorom kakovosti. Redke jezikovne kombinacije lahko zahtevajo strokovnjake, ki jih je težko hitro najti.'),
-   ('p', 'Tu strukturirane prevajalske storitve prinesejo dodano vrednost.'),
-   ('h2', 'Finančno prevajanje v različnih panogah'),
-   ('p', 'Banke, zavarovalnice, finančne ustanove, svetovalna podjetja in podjetja, ki sodelujejo pri transakcijah ali poročanju, potrebujejo prilagodljive delovne postopke, ki jih vodijo strokovnjaki. Za vsako naročilo je treba izbrati najprimernejše prevajalce glede na jezikovno kombinacijo, strokovno področje, vrsto vsebine in zahtevani rok.'),
-   ('p', 'Kjer je treba, lahko za obsežne projekte v stisnjenih rokih sestavimo namensko skupino, ki jo podpirajo:'),
-   ('ul', ['strukturirani delovni postopki,', 'dvojezična revizija,', 'dodatni tehnični koraki, kot sta priprava in dokončanje datotek PDF,', 'samodejna predobdelava,', 'preverjanje kakovosti.']),
-  ]},
+ 'turizem': _page(
+  'Prevajanje za turizem, kulturo in dogodke',
+  'Besedila in tolmačenje za goste, obiskovalce in nastopajoče. Muzeji, festivali in turistične ustanove nam zaupajo prevode in lektoriranje.',
+  ['Besedila za goste in obiskovalce so podoba ustanove. Razstavni teksti, brošure, spletne strani in programi prireditev morajo v tujem jeziku zveneti naravno in imeti enak ton kot izvirnik.',
+   'Pri dogodkih so roki pogosto kratki, zato delamo hitro, več jezikov naenkrat pa vodi ena kontaktna oseba.'],
+  'Kaj vam ponujamo',
+  ['Prevodi razstavnih besedil, brošur in spletnih strani', 'Lektoriranje v ohranjenem avtorskem tonu ustanove',
+   'Tolmačenje na prireditvah, konferencah in strokovnih razpravah', 'Hitri roki ob odprtjih in sezonskih kampanjah',
+   'Več jezikov naenkrat, ena kontaktna oseba']),
 
- 'znanost': {
-  'src': 'espell.com/industry/life-sciences',
-  'h1': 'Prevajanje za znanost, medicino in farmacijo',
-  'lead': 'Proizvajalci medicinskih pripomočkov, farmacevtska podjetja in raziskovalne organizacije potrebujejo prevode, ki jih podpirajo poznavanje medicinske terminologije, nadzor kakovosti in poznavanje predpisov.',
-  'body': [
-   ('p', 'V znanosti o življenju šteje vsaka beseda. Farmacevtska podjetja, proizvajalci medicinskih pripomočkov, pogodbene raziskovalne organizacije, biotehnološka podjetja in ponudniki zdravstvene tehnologije delujejo v zelo reguliranem okolju, kjer so natančnost, doslednost in sledljivost bistvene.'),
-   ('p', 'Ne glede na to, ali potrebujete farmacevtski prevod, prevod dokumentacije za klinična preskušanja, dokumentacijo medicinskih pripomočkov, zdravstveno vsebino ali gradivo za paciente, potrebujete več kot jezikovno tekočnost. Potrebujete prevajalskega partnerja z ustrezno kombinacijo poznavanja medicinske terminologije, zavedanja o predpisih, tehnologije in delovnih postopkov z nadzorom kakovosti.'),
-   ('p', 'Pri prevajanju reguliranih vsebin sama natančnost ne zadošča. Upravljanje terminologije, nadzorovani delovni postopki in jasno opredeljeni koraki pregleda morajo zagotoviti, da večjezično besedilo ostane dosledno, sledljivo in skladno v vseh zahtevanih jezikih.'),
-   ('h2', 'Medicinski prevodi za regulirano vsebino'),
-   ('p', 'Vsebina s področja znanosti o življenju je pogosto na presečišču medicine, znanosti, tehnike, prava in komunikacije s pacienti. En sam projekt lahko vključuje klinično terminologijo, programske nize, sklicevanja na predpise, varnostne informacije in navodila za uporabo, od katerih vsako zahteva drugačno strokovnost.'),
-   ('p', 'Cilj je, da je vsak prevod natančen, dosleden, primeren svojemu namenu in usklajen z vašo terminologijo, slogom in zahtevami glede dokumentacije.'),
-   ('h2', 'Farmacevtski prevodi'),
-   ('p', 'Pri farmacevtskem prevajanju majhne podrobnosti nosijo veliko odgovornost. Embalaža, označevanje, informacije za bolnike, regulativna dokumentacija in promocijsko gradivo zahtevajo natančnost, doslednost in skrbno pozornost do terminologije. Med značilne vsebine spadajo:'),
-   ('ul', ['navodila za uporabo zdravil (v skladu s predlogami EMA QRD in specifikacijami MedDRA),', 'oznake in besedilo na embalaži,', 'registracijski dosjeji in dokumentacija, povezana z vlogami,', 'tehnični podatkovni listi in standardni operativni postopki,', 'specifikacije za testiranje,', 'interno izobraževalno gradivo,', 'brošure farmacevtskih izdelkov in trženjska vsebina,', 'informacije in izobraževalno gradivo za bolnike.']),
-   ('h2', 'Prevodi za klinična preskušanja'),
-   ('p', 'Klinične raziskave zahtevajo prevajalske postopke, ki varujejo natančnost, jasnost in popolnost vse vsebine, povezane s preskušanjem. Pogodbene raziskovalne organizacije, naročniki in raziskovalne ustanove potrebujejo zanesljivo večjezično podporo tako za zelo tehnično dokumentacijo kot za gradivo, namenjeno bolnikom. Med značilne dokumente spadajo:'),
-   ('ul', ['obrazci za informirano privolitev,', 'protokoli preskušanj in vprašalniki,', 'pogodbe z bolnišnicami in raziskovalnimi centri,', 'dokumentacija za vloge za klinično preskušanje,', 'povratne informacije bolnikov in bolnišnic,', 'dokumentacija kliničnih preskušanj in spremljajoče gradivo.']),
-   ('p', 'Kjer je treba, je mogoče uporabiti dodatne korake preverjanja, kot so neodvisni pregled, povratni prevod ali potrditev tretje strani. Ti postopki pomagajo izkazati, da prevedena vsebina natančno odraža izvirnik in je primerna za predvideni namen.'),
-   ('h2', 'Prevodi za medicinske pripomočke'),
-   ('p', 'Prevajanje za medicinske pripomočke pogosto zahteva strokovnost z več področij hkrati: medicine, inženirstva, programske opreme, uporabniške pomoči in regulativne dokumentacije. Navodila za uporabo, dokumentacija kirurških instrumentov, vmesniki opreme in izobraževalno gradivo morajo biti tehnično natančni in razumljivi predvidenim uporabnikom.'),
-   ('p', 'Pri zapleteni terminologiji je pomembno vključiti ustrezne strokovnjake in tesno sodelovati z vašo ekipo, da se potrdijo prednostni izrazi, sprejemljive različice in raba, značilna za izdelek. To je še posebej pomembno, kadar morajo medicinska terminologija, deli pripomočka, elementi uporabniškega vmesnika in varnostne informacije ostati enotni v vseh jezikih.'),
-   ('p', 'Rezultat je prevod s kirurško natančnostjo, podprt z ustreznimi strokovnjaki, terminološkimi viri in preverjanji kakovosti.'),
-   ('h2', 'Terminologija, slog in zagotavljanje kakovosti'),
-   ('p', 'Izbira pravih medicinskih prevajalcev je le ena od predpostavk za zanesljivo prevajanje v znanosti o življenju. Potrebni so tudi strukturirano upravljanje terminologije, jasna pričakovanja glede sloga in ponovljivi postopki kakovosti. Jezikovni viri, specifični za naročnika in področje, zajemajo:'),
-   ('ul', ['pojmovno zasnovane terminološke zbirke,', 'potrjene prevode in pravopisne različice,', 'opredelitve in primere rabe,', 'kratice in okrajšave,', 'prepovedane ali odsvetovane izraze,', 'slogovne vodnike za jezikovne, oblikovne in regulativne konvencije.']),
-   ('p', 'Ti viri izboljšajo doslednost med projekti, zmanjšajo obseg pregledovanja in novim prevajalcem pomagajo, da se hitro uskladijo z vašimi pričakovanji.'),
-  ]},
+ 'finance': _page(
+  'Prevajanje za finance in zavarovalništvo',
+  'Zaupni dokumenti, prevedeni dosledno in varno. Prevodi pogodb, poročil in dokumentacije z enotno terminologijo.',
+  ['Finančna besedila so natančna in pogosto zaupna: pogodbe, poročila, pogoji poslovanja, zavarovalniški dokumenti. Napačno prevedena številka ali izraz lahko spremeni pomen dokumenta, zato je pomembna dosledna terminologija.',
+   'Vsa naročila potekajo v okviru pogodbe o zaupnosti, za uradne dokumente pa opravimo sodne prevode z žigom sodnega tolmača.'],
+  'Kaj vam ponujamo',
+  ['Pogodba o zaupnosti (NDA) za vsa naročila', 'Dokumenti ostanejo zaupni in jih hranimo eno leto',
+   'Dosledna terminologija v poročilih in pogojih poslovanja', 'Sodni prevodi z žigom sodnega tolmača', 'Okvirne pogodbe za redna naročila']),
 
- 'marketing': {
-  'src': 'espell.com/industry/marketing',
-  'h1': 'Prevajanje za marketing in komunikacije',
-  'lead': 'Trženjsko prevajanje, transkreacija in večjezično trženje za agencije in trženjske oddelke podjetij, ki rastejo na tujih trgih.',
-  'body': [
-   ('p', 'Ne glede na to, ali delate v agenciji za digitalno trženje ali v trženjskem oddelku podjetja, so mednarodne kampanje odvisne od široke palete specializiranih talentov. Blagovna znamka, vizualna podoba, spletno oblikovanje, pisanje besedil, SEO, družbena omrežja, video, analitika in avtomatizacija trženja zahtevajo različna znanja še preden razmislimo o večjezični izvedbi.'),
-   ('h2', 'Lokalizirano digitalno trženje in izziv globalnih talentov'),
-   ('p', 'Ko morajo kampanje delovati na več trgih, se izziv bistveno razširi. Lokalizirano digitalno trženje lahko zahteva copywriterje v ciljni državi, transkreatorje, pregledovalce, strokovnjake za večjezični SEO, strokovnjake za lokalizacijo multimedije, prevajalce podnapisov, glasovne govorce in lokalne svetovalce za trg. Za globalna podjetja in agencije to pomeni iskanje in vodenje primernih virov v več deset državah in jezikih.'),
-   ('p', 'Uspešne mednarodne kampanje so močno odvisne od poznavanja lokalnega trga, ustvarjalnih talentov in tehnične koordinacije v vsakem jeziku in na vsakem trgu, ki ga želijo doseči.'),
-   ('p', 'To delo lahko opravimo interno, ga oddamo agencijam ali vodimo po hibridnem modelu. V vsakem primeru pa mora nekdo poiskati, preizkusiti, uvesti, uskladiti in voditi prave ustvarjalne in tehnične vire za vsak trg. Pri večjem obsegu to postane precejšnja operativna naloga.'),
-   ('h2', 'Trženjsko prevajanje, transkreacija in prilagoditev lokalnemu trgu'),
-   ('p', 'Trženjske vsebine ne moremo obravnavati kot preprost prevod. Sporočilo mora zveneti naravno, prepričljivo in kulturno ustrezno, hkrati pa mora ostati dejansko točno in vizualno usklajeno z izvirno kampanjo.'),
-   ('p', 'Glavni izziv trženjskega prevajanja je ravnovesje med natančnostjo in ustvarjalno prilagoditvijo. Opisi izdelkov in storitev lahko zahtevajo podrobno tehnično ali poslovno znanje, naslovi, kampanjska sporočila, pozivi k dejanju in besedila za družbena omrežja pa se pogosto morajo za lokalno občinstvo na novo zasnovati.'),
-   ('p', 'Dobesedni prevod lahko oslabi kampanjo, popači sporočilo ali naredi vsebino oddaljeno od ciljnega trga. Zato učinkovito večjezično trženje pogosto zahteva transkreacijo, pisanje besedil, pregled v ciljni državi in jasne povratne zanke z naročnikovo trženjsko ali lokalno ekipo.'),
-   ('p', 'Upravljanje glasu blagovne znamke pomaga ohranjati prepoznavnost kampanj na vseh trgih. Smernice za ton komuniciranja, potrjena terminologija, kontekst kampanje in lokalne povratne informacije zagotavljajo, da prilagojena vsebina v vsakem jeziku zveni naravno, ne da bi se oddaljila od izvirne blagovne znamke.'),
-   ('p', 'Pri zelo občutljivih sporočilih blagovne znamke, naslovih kampanj ali izjavah o vrednotah lahko več prevajalcev ali transkreatorjev pripravi alternativne različice. Te lahko nato ovrednotimo, o njih razpravljamo in jih dokončamo z majhno jezikovno fokusno skupino ali v posvetovanju z naročnikovimi lokalnimi pregledovalci.'),
-  ]},
+ 'znanost': _page(
+  'Prevajanje za izobraževanje in znanost',
+  'Znanstvena in izobraževalna besedila na ravni stroke. Prevajamo in lektoriramo za fakultete, inštitute in raziskovalne projekte.',
+  ['Znanstveni članki, prijave projektov in študijska gradiva imajo svojo terminologijo in svoj slog. Prevajalec mora poznati področje, besedilo pa mora biti pred objavo jezikovno brezhibno.',
+   'Pri večjih projektih poskrbimo, da je terminologija enotna v vseh delih besedila, tudi če jih prevaja več prevajalcev.'],
+  'Kaj vam ponujamo',
+  ['Članki, prijave projektov in študijska gradiva', 'Prevajalec s poznavanjem stroke glede na vaše besedilo',
+   'Lektoriranje pred objavo', 'Enotna terminologija v večjih projektih', 'Popusti za večja ali stalna naročila']),
 
- 'pravo': {
-  'src': 'espell.com/industry/legal',
-  'h1': 'Zanesljivo pravno prevajanje',
-  'lead': 'Poslovanje v različnih pravnih okoljih ustvarja pravne dokumente, ki jih je treba prevesti hitro in natančno.',
-  'body': [
-   ('h2', 'Zakaj so pravni prevodi nujni pri čezmejnem pravnem delu'),
-   ('p', 'Odvetniške družbe, mednarodna svetovalna podjetja, večnacionalna podjetja strokovnih storitev in pravne službe podjetij, ki delujejo prek meja, pri vsakdanjem delu redno potrebujejo prevode pravnih dokumentov. Transakcije, združitve, partnerstva, regulativne zadeve, vstopi na nove trge in notranje upravljanje ustvarjajo večjezično pravno dokumentacijo, ki jo je treba obdelati natančno in pogosto v zahtevnih rokih.'),
-   ('p', 'Številne organizacije občutljive pravne prevode raje obvladujejo interno, kjer je to mogoče. Pravnih prevodov ni preprosto oddati zunanjemu izvajalcu, a jih tudi ni vedno preprosto v celoti obdržati doma. Velike količine, nujni roki, ozka strokovna področja ali potreba po dodatnih jezikovnih kombinacijah lahko hitro presežejo interne zmogljivosti.'),
-   ('p', 'Pravni jezik je zelo specializiran, za poklicnega pravnega prevajalca pa je potrebnih več let pravnega in jezikovnega usposabljanja. Kadar je potrebna zunanja pomoč, morajo biti pravne ekipe prepričane, da zunanji prevajalci razumejo ne le jezik, temveč tudi pravne pojme, terminologijo in običaje, ki stojijo za besedilom.'),
-   ('h2', 'Izbira izkušenih pravnih prevajalcev za zahtevna naročila'),
-   ('p', 'Strukturirane pravne prevajalske storitve so zasnovane tako, da razširijo notranje ekipe, kadar je potrebna dodatna zmogljivost, hitrost ali pokritost jezikov. Za vsako naročilo je treba izbrati ustreznega pravnega prevajalca glede na jurisdikcijo, jezikovni par, pravno področje in vrsto dokumenta.'),
-   ('p', 'Vsi prevajalci delujejo pod strogimi obveznostmi zaupnosti in varovanja podatkov, ki jih podpirata varna infrastruktura in nadzorovani delovni postopki.'),
-   ('h2', 'Vrste pravnih vsebin, ki zahtevajo strokovni prevod'),
-   ('p', 'Pogosto se pojavljajo naslednje vrste pravnih dokumentov:'),
-   ('ul', ['pogodbe in dogovori o storitvah,', 'splošni pogoji,', 'poslovne politike podjetij,', 'dokumentacija, povezana z GDPR,', 'licenčne pogodbe,', 'dogovori o zaupnosti.']),
-   ('p', 'Čeprav mnogi od teh dokumentov sledijo razmeroma standardnim strukturam, ostaja poznavanje domačega pravnega okolja bistveno, da terminologija in izrazoslovje ustrezata lokalnemu pravnemu okviru in regulativnim pričakovanjem.'),
-  ]},
+ 'marketing': _page(
+  'Prevajanje za marketing in komunikacije',
+  'Besedila, ki v vsakem jeziku zvenijo kot vaša blagovna znamka. Naravni govorci ciljnega jezika sporočilo prilagodijo trgu, ne le prevedejo besed.',
+  ['Slogan, oglas ali kampanja, prevedena dobesedno, pogosto ne deluje. Sporočilo je treba prilagoditi trgu, tonu blagovne znamke in navadam ciljnega občinstva.',
+   'Zato delamo s glosarjem in slogovnim vodnikom vaše blagovne znamke, spletne strani pa prevajamo tako, da jih iskalniki lahko najdejo.'],
+  'Kaj vam ponujamo',
+  ['Glosar in slogovni vodnik vaše blagovne znamke', 'Transkreacija sloganov, oglasov in kampanj',
+   'Prevodi spletnih strani, optimizirani za iskalnike (SEO)', 'Lektoriranje pred objavo', 'Hitri roki za kampanje in sporočila za javnost']),
+
+ 'pravo': _page(
+  'Prevajanje za pravne službe in odvetništvo',
+  'Zanesljivi prevodi za pravne službe in odvetništvo. Za odvetniške pisarne in pravne službe prevajajo prevajalci, ki poznajo pravno terminologijo, sodne prevode z uradno veljavo pa opravijo sodni tolmači.',
+  ['Pogodbe, pooblastila in sodne listine zahtevajo natančno pravno terminologijo in dosledno rabo izrazov v vseh dokumentih. Pri pravnih besedilih je vsak izraz pomemben.',
+   'Za listine, ki jih zahtevajo sodišča in uradi, pripravimo sodno overjene prevode. Cena sodnih prevodov je enotna za vse jezike, za začetek zadošča sken dokumenta.'],
+  'Kaj vam ponujamo',
+  ['Pogodbe, pooblastila in sodne listine', 'Sodno overjeni prevodi z žigom sodnega tolmača',
+   'Enotna cena sodnih prevodov za vse jezike', 'Zadošča sken dokumenta', 'Dosledna terminologija v vseh dokumentih']),
+
+ 'tehnologija': _page(
+  'Prevajanje za tehnologijo in komunikacije',
+  'Digitalne platforme, komunikacijske storitve in pametne naprave potrebujejo večjezično vsebino, ki deluje naravno v vsakem jeziku.',
+  ['Spletne strani, aplikacije, programska oprema, pomoč uporabnikom in obvestila morajo v vsakem jeziku delovati enako dobro kot v izvirniku. Besedilo mora biti kratko, razumljivo in terminološko dosledno, ker ga uporabnik vidi na zaslonu ali v pogovornem oknu.',
+   'Pri vsebini, ki jo najprej prevede stroj ali umetna inteligenca, naši prevajalci prevod pregledajo in popravijo, da je pred objavo brez napak in zveni naravno.'],
+  'Kaj vam ponujamo',
+  ['Lokalizacija spletnih strani, aplikacij in programske opreme', 'Prevodi uporabniške dokumentacije, pomoči in obvestil',
+   'Urejanje strojnih prevodov in prevodov, ki jih izdela umetna inteligenca', 'Lektoriranje pred objavo', 'Enotna terminologija v vseh jezikih in izdelkih']),
 }

@@ -55,6 +55,8 @@ for n, _, d in PAN:
     assert n in S, n
     assert d.split('. ')[0] in S, d
 
+PAN.append(('Tehnologija in komunikacije', 'tehnologija', 'Digitalne platforme, komunikacijske storitve in pametne naprave potrebujejo večjezično vsebino, ki deluje naravno v vsakem jeziku. Pomagamo pri lokalizaciji, prevodih in jezikovnem nadzoru kakovosti.'))
+
 STEPS = [('Povpraševanje', 'Naložite dokument ali opišite, kaj potrebujete. Datotek je lahko več.'),
          ('Ponudba', 'Ceno in rok dobite v 2 delovnih urah, brezplačno in brez obveznosti.'),
          ('Izvedba', 'Delo opravi preverjen in izkušen strokovnjak za vaše področje.'),
@@ -349,13 +351,6 @@ print('OK', len(PAGE), 'logotipov', len(LOGOS), 'zgodb', len(STORIES), 'vprašan
 import sys
 sys.path.insert(0, str(R / 'tools'))
 from espell_panoge_besedila import PAGES
-PAGES = dict(PAGES)
-PAGES['javni-sektor'] = {
-    'src': None,
-    'h1': 'Prevajanje za javni sektor in državne organe',
-    'lead': PAN[0][2],
-    'body': [],
-}
 head, rest = PAGE.split('<main role="main">', 1)
 tail = '</main>' + rest.split('</main>', 1)[1]
 for n, i, d in PAN:
@@ -365,10 +360,6 @@ for n, i, d in PAN:
         if k == 'h2': body += f'<h2>{esc(v)}</h2>'
         elif k == 'p': body += f'<p>{esc(v)}</p>'
         else: body += '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in v) + '</ul>'
-    if pg['src']:
-        body += f'<p class="note" style="text-align:left;margin:2em 0 0">Osnutek: besedilo je slovenski prevod strani {pg["src"]}, skrajšan in brez trditev podjetja espell. Samo za interni predogled.</p>'
-    else:
-        body += '<p class="note" style="text-align:left;margin:2em 0 0">Osnutek: espell nima ustrezne strani za javni sektor, zato je besedilo naše in je še kratko.</p>'
     others = ''.join(f'<a href="/espell/panoge/{j}/">{esc(m)}</a>' for m, j, _ in PAN if j != i)
     svc = ''.join(f'<a href="{u}">{esc(m)}</a>' for m, _, u in SERV)
     main = (f'<main role="main"><div class="main-header sub"><div class="post-image"><img src="/espell/img/{i}.webp" alt="" width="800" height="533" fetchpriority="high"></div>'
