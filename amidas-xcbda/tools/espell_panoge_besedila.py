@@ -1,76 +1,23 @@
-# Lastna besedila podstrani panog za /espell/ (AMIDAS d.o.o.).
-# Trditve (točke »Kaj vam ponujamo«, ISO, 35 let, 2 uri, NDA, GDPR) so z naslovnice site/index.html.
-# Splošna pojasnila o panogi so brez številk in brez trditev o posameznih naročnikih.
-# Bloki: ('h2', besedilo) | ('p', besedilo) | ('ul', [točke])
+# Lastna besedila podstrani panog za /espell/ (AMIDAS d.o.o.), napisana s skillom amidas-copywriter.
+# Trditve o podjetju so z naslovnice in strani storitev (site/), zunanja dejstva z navedenimi viri v povezavah.
+# Bloki: h2 | p | ul | ol | quote | faq | cta ; povezave v obliki [besedilo](url).
 
-SKUPNO = [
- ('h2', 'Kako poteka naročilo'),
- ('ul', ['Povpraševanje: naložite dokument ali opišite, kaj potrebujete. Datotek je lahko več.',
-         'Ponudba: ceno in rok dobite v 2 delovnih urah, brezplačno in brez obveznosti.',
-         'Izvedba: delo opravi preverjen in izkušen strokovnjak za vaše področje.',
-         'Prevzem: gradivo prejmete po e-pošti, prek varne povezave ali po dogovoru.']),
- ('h2', 'Zakaj AMIDAS'),
- ('ul', ['Prvo zasebno prevajalsko podjetje v Sloveniji, ustanovljeno leta 1991.',
-         'Postopki so urejeni po ISO 9001 in ISO 17100, njihovo izvajanje pa preverja Bureau Veritas.',
-         'Ena kontaktna oseba vas vodi od povpraševanja do zaključka naročila, ne glede na jezik in število storitev.',
-         'Pogodba o zaupnosti (NDA) za vsa naročila, osebne podatke pa obdelujemo skladno z GDPR.']),
-]
+KORAKI = [('h2', 'Kako poteka naročilo?'),
+          ('ol', ['Pošljite besedilo ali opišite, kaj potrebujete. Datotek je lahko več.',
+                  'Ponudbo z ceno in rokom prejmete v 2 delovnih urah, brezplačno in brez obveznosti.',
+                  'Delo opravi preverjen strokovnjak za vaše področje.',
+                  'Gradivo prejmete po e-pošti, prek varne povezave ali po dogovoru.'])]
 
-def _page(h1, lead, intro, ponudba_h, ponudba, razlaga=None):
-    body = [('p', t) for t in intro]
-    body += [('h2', ponudba_h), ('ul', ponudba)]
-    if razlaga:
-        body += razlaga
-    return {'src': None, 'h1': h1, 'lead': lead, 'body': body + SKUPNO}
+ZAKAJ = ('h2', 'Zakaj Amidas?'), ('p', 'Smo prvo zasebno prevajalsko podjetje v Sloveniji (od leta 1991). Postopki so urejeni po ISO 9001 in ISO 17100, izvajanje pa preverja Bureau Veritas. Za vsa naročila velja pogodba o zaupnosti (NDA), vodi vas ena kontaktna oseba.')
+
+def _p(h1, lead, mt, md, body, faq, quote=None, cta='Pošljite besedilo ali kratek opis projekta in ponudbo prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'):
+    b = list(body) + KORAKI + list(ZAKAJ)
+    if quote:
+        b.append(('quote', quote))
+    b += [('h2', 'Pogosta vprašanja'), ('faq', faq), ('cta', cta)]
+    return {'src': None, 'h1': h1, 'lead': lead, 'meta_title': mt, 'meta_desc': md, 'body': b}
 
 PAGES = {
- 'javni-sektor': _page(
-  'Prevajanje za javni sektor in državne organe',
-  'Zanesljiv dobavitelj za ministrstva, urade, sodišča in javne zavode. Pripravimo vse, kar potrebujete za presojo, razpise in redna naročila.',
-  ['Javni naročniki potrebujejo prevode, ki so pravočasni, dosledni in dokumentirani. Naročila so pogosto redna in v več jezikih, zato je pomembno, da se pogoji, cene in kontaktna oseba ne spreminjajo od naročila do naročila.',
-   'Za razpise in presoje ponudnika pripravimo dokazila, ki jih naročniki zahtevajo, za uradne dokumente pa opravimo sodne prevode z uradno veljavo.'],
-  'Kaj vam ponujamo',
-  ['Okvirne pogodbe in popusti za večja ali stalna naročila', 'Dokazila za razpise: ISO 9001, ISO 17100, reference',
-   'Pogodba o zaupnosti (NDA) in obdelava podatkov po GDPR', 'Sodni prevodi z uradno veljavo za sodišča, tožilstva in okrajna sodišča',
-   'Ena kontaktna oseba za vsa naročila', 'Mesečna poročila o porabi']),
-
- 'industrija': _page(
-  'Tehnično prevajanje za industrijo in energetiko',
-  'Tehnična besedila, prevedena s poznavanjem stroke. Prevaja prevajalec, ki pozna stroko in ga izberemo glede na vaše besedilo.',
-  ['Navodila za uporabo, specifikacije, varnostna dokumentacija in tehnična poročila morajo biti natančni in v vseh jezikih enotni. Napačen izraz v navodilih ni le jezikovna napaka, lahko pomeni težavo pri uporabi izdelka.',
-   'Zato tehnična besedila ne prevajamo z naključnim prevajalcem. Za vsako besedilo izberemo prevajalca, ki pozna področje, vsak prevod pa pregleda še drugi jezikoslovec.'],
-  'Kaj vam ponujamo',
-  ['Tehnična dokumentacija, navodila, specifikacije', 'Enotna terminologija v vseh dokumentih in jezikih',
-   'Obsežnejša besedila razdelimo med več prevajalcev', 'Običajno 8 strani na delovni dan', 'Vsak prevod pregleda še drugi jezikoslovec']),
-
- 'turizem': _page(
-  'Prevajanje za turizem, kulturo in dogodke',
-  'Besedila in tolmačenje za goste, obiskovalce in nastopajoče. Muzeji, festivali in turistične ustanove nam zaupajo prevode in lektoriranje.',
-  ['Besedila za goste in obiskovalce so podoba ustanove. Razstavni teksti, brošure, spletne strani in programi prireditev morajo v tujem jeziku zveneti naravno in imeti enak ton kot izvirnik.',
-   'Pri dogodkih so roki pogosto kratki, zato delamo hitro, več jezikov naenkrat pa vodi ena kontaktna oseba.'],
-  'Kaj vam ponujamo',
-  ['Prevodi razstavnih besedil, brošur in spletnih strani', 'Lektoriranje v ohranjenem avtorskem tonu ustanove',
-   'Tolmačenje na prireditvah, konferencah in strokovnih razpravah', 'Hitri roki ob odprtjih in sezonskih kampanjah',
-   'Več jezikov naenkrat, ena kontaktna oseba']),
-
- 'finance': _page(
-  'Prevajanje za finance in zavarovalništvo',
-  'Zaupni dokumenti, prevedeni dosledno in varno. Prevodi pogodb, poročil in dokumentacije z enotno terminologijo.',
-  ['Finančna besedila so natančna in pogosto zaupna: pogodbe, poročila, pogoji poslovanja, zavarovalniški dokumenti. Napačno prevedena številka ali izraz lahko spremeni pomen dokumenta, zato je pomembna dosledna terminologija.',
-   'Vsa naročila potekajo v okviru pogodbe o zaupnosti, za uradne dokumente pa opravimo sodne prevode z žigom sodnega tolmača.'],
-  'Kaj vam ponujamo',
-  ['Pogodba o zaupnosti (NDA) za vsa naročila', 'Dokumenti ostanejo zaupni in jih hranimo eno leto',
-   'Dosledna terminologija v poročilih in pogojih poslovanja', 'Sodni prevodi z žigom sodnega tolmača', 'Okvirne pogodbe za redna naročila']),
-
- 'znanost': _page(
-  'Prevajanje za izobraževanje in znanost',
-  'Znanstvena in izobraževalna besedila na ravni stroke. Prevajamo in lektoriramo za fakultete, inštitute in raziskovalne projekte.',
-  ['Znanstveni članki, prijave projektov in študijska gradiva imajo svojo terminologijo in svoj slog. Prevajalec mora poznati področje, besedilo pa mora biti pred objavo jezikovno brezhibno.',
-   'Pri večjih projektih poskrbimo, da je terminologija enotna v vseh delih besedila, tudi če jih prevaja več prevajalcev.'],
-  'Kaj vam ponujamo',
-  ['Članki, prijave projektov in študijska gradiva', 'Prevajalec s poznavanjem stroke glede na vaše besedilo',
-   'Lektoriranje pred objavo', 'Enotna terminologija v večjih projektih', 'Popusti za večja ali stalna naročila']),
-
  'marketing': {
   'src': None,
   'h1': 'Prevajanje za marketing in komunikacije',
@@ -107,21 +54,143 @@ PAGES = {
    ('cta', 'Pošljite besedilo kampanje ali kratek brief in ponudbo prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'),
   ]},
 
- 'pravo': _page(
+ 'javni-sektor': _p(
+  'Prevajanje za javni sektor in državne organe',
+  'Zanesljiv dobavitelj za ministrstva, urade, sodišča in javne zavode. Prevajamo razpisno dokumentacijo in uradne listine ter pripravimo dokazila, ki jih naročniki zahtevajo.',
+  'Prevajanje za javni sektor in razpise | Amidas',
+  'Prevodi za ministrstva, urade, sodišča in javne zavode: razpisna dokumentacija, sodni prevodi, okvirne pogodbe. Ponudbo prejmete v 2 delovnih urah.',
+  [('p', 'Javni naročniki potrebujejo prevode, ki so pravočasni, dosledni in dokumentirani. Naročila so pogosto redna in v več jezikih, zato je pomembno, da se pogoji in kontaktna oseba ne spreminjajo od naročila do naročila.'),
+   ('h2', 'Kaj prevajamo za javni sektor?'),
+   ('ul', ['[razpisno dokumentacijo](/prevajanje/): objave razpisov, navodila ponudnikom, tehnične specifikacije, ponudbe, izjave, reference in dokazila,',
+           'akte in dokumentacijo EU,',
+           '[sodne prevode](/sodni-prevodi/) z uradno veljavo za sodišča, tožilstva in okrajna sodišča,',
+           '[tolmačenje](/tolmacenje/) na sestankih, pogajanjih in konferencah.']),
+   ('h2', 'Kdaj javni naročnik zahteva uradni prevod?'),
+   ('p', 'Pri javnih naročilih lahko naročnik v dokumentaciji dovoli ponudbe v tujem jeziku. Če meni, da mora biti neslovenski del ponudbe uradno preveden, lahko zahteva prevod in določi rok, stroške pa nosi ponudnik. Za presojo spornih vprašanj velja slovenska ponudba ali njen uradni prevod ([36. člen ZJN-3](https://www.racunovodstvo.net/zakonodaja/zjn/36-clen)).'),
+   ('p', 'Točne zahteve vedno določa razpisna dokumentacija. Če ste ponudnik, nam dokumente pošljite čim prej: razpisne dokumente, ponudbe in dokazila pripravimo do roka za oddajo, po potrebi z [sodnimi prevodi](/sodni-prevodi/) prilog.'),
+   ('h2', 'Kaj vam ponujamo kot naročniku?'),
+   ('ul', ['okvirne pogodbe in popuste za večja ali stalna naročila,', 'dokazila za razpise: ISO 9001, ISO 17100, reference,',
+           'pogodbo o zaupnosti (NDA) in obdelavo podatkov po GDPR,', 'eno kontaktno osebo za vsa naročila,', 'mesečna poročila o porabi.'])],
+  [('Ali pripravite dokazila za razpise?', 'Da. Za razpise pripravimo dokazila: ISO 9001, ISO 17100 in reference.'),
+   ('Ali ponujate okvirne pogodbe?', 'Da. Za redne naročnike in večje projekte se dogovorimo za okvirne pogodbe, ugodnejše cene in prednostno obravnavo.'),
+   ('Koliko časa traja prevod razpisne dokumentacije?', 'Ponudbo z ceno in rokom prejmete v 2 delovnih urah. Točen rok vedno navedemo v ponudbi.'),
+   ('Ali lahko spremljam porabo?', 'Da, za naročnike pripravimo mesečna poročila o porabi.')]),
+
+ 'industrija': _p(
+  'Tehnično prevajanje za industrijo in energetiko',
+  'Tehnična besedila, prevedena s poznavanjem stroke. Prevaja prevajalec, ki pozna področje in ga izberemo glede na vaše besedilo.',
+  'Tehnično prevajanje za industrijo in energetiko | Amidas',
+  'Prevajanje navodil za uporabo, tehnične dokumentacije in specifikacij s poznavanjem stroke. Enotna terminologija, ponudba v 2 delovnih urah.',
+  [('p', 'Navodila za uporabo, specifikacije in tehnična poročila morajo biti natančni in v vseh jezikih enotni. Napačen izraz v navodilih ni le jezikovna napaka, lahko pomeni težavo pri uporabi izdelka.'),
+   ('h2', 'Zakaj tehničnih besedil ne prevajamo z naključnim prevajalcem?'),
+   ('p', 'Ker je napaka v tehničnem besedilu lahko težava pri uporabi izdelka, ne le jezikovna napaka. Za vsako besedilo zato izberemo prevajalca, ki pozna področje, vsak prevod pa pregleda še drugi jezikoslovec. Tako ostane terminologija enotna v vseh dokumentih in jezikih.'),
+   ('h2', 'Kaj prevajamo za industrijo in energetiko?'),
+   ('ul', ['tehnično dokumentacijo, navodila in specifikacije,', 'priročnike in tehnične liste,', 'uporabniške vmesnike naprav in programov.']),
+   ('h2', 'Ali morajo biti navodila za uporabo v slovenščini?'),
+   ('p', 'Za blago, namenjeno prodaji v Sloveniji, morajo biti navodila za uporabo v celoti v slovenščini in razumljiva uporabniku (10. člen [ZVPot-1](https://www.racunovodstvo.net/zakonodaja/zvpot/10-clen); [obvestilo vlade](https://www.gov.si/novice/2019-06-20-uporaba-slovenscine-pri-prodaji-izdelkov)). Za nekatere izdelke, na primer zdravila, veljajo posebna pravila, zato preverite predpis za svoj izdelek.'),
+   ('h2', 'Kako dosežemo enotno terminologijo v vseh dokumentih?'),
+   ('p', 'Terminologijo uskladimo z vašo in jo hranimo v slovarju izrazov ter pomnilniku prevodov, zato so izrazi enaki tudi pri naslednjih naročilih. Obsežnejša besedila razdelimo med več prevajalcev. Običajno opravimo 8 strani na delovni dan. Več o [prevajanju](/prevajanje/) in [upravljanju terminologije](/storitve/).')],
+  [('Kako hitro prevedete obsežno dokumentacijo?', 'Pri prevajanju običajno opravimo 8 strani na delovni dan. Pri obsežnejših besedilih in krajših rokih delo razdelimo med več strokovnjakov. Točen rok navedemo v ponudbi, ki jo prejmete v 2 delovnih urah.'),
+   ('Ali lahko za navodila uporabim strojni prevod?', 'Pri ustaljeni terminologiji in jasnih stavkih se strojni prevod lahko izplača, če ga pregleda prevajalec. Več na strani [urejanje prevodov](/strojno-prevajanje/).'),
+   ('Ali uporabite našo terminologijo?', 'Da. Terminologijo uskladimo z vašo in jo uporabimo pri vseh dokumentih in jezikih.'),
+   ('Ali podpisujete pogodbo o zaupnosti?', 'Da, pogodba o zaupnosti (NDA) velja za vsa naročila.')],
+  quote=('Naša stroka je specifična in uporablja se veliko posebnih izrazov, zato nam je pomembno, da sodelujemo s stalnim partnerjem.', 'Petra Tratnik Dobnikar, Fraport Slovenija')),
+
+ 'turizem': _p(
+  'Prevajanje za turizem, kulturo in dogodke',
+  'Besedila in tolmačenje za goste, obiskovalce in nastopajoče. Muzeji, festivali in turistične ustanove nam zaupajo prevode in lektoriranje.',
+  'Prevajanje za turizem, kulturo in dogodke | Amidas',
+  'Prevodi razstavnih besedil, brošur in spletnih strani, lektoriranje in tolmačenje za muzeje, festivale in turizem. Ponudbo prejmete v 2 delovnih urah.',
+  [('p', 'Pri dogodkih so roki pogosto kratki, besedila pa so prva stvar, ki jo gost vidi. Pomagamo, da vaša sporočila v več jezikih naenkrat zvenijo enako dobro kot izvirnik.'),
+   ('h2', 'Zakaj morajo besedila za goste zveneti naravno?'),
+   ('p', 'Ker so besedila za goste in obiskovalce podoba ustanove. Razstavni teksti, brošure in programi morajo v tujem jeziku zveneti naravno in imeti enak ton kot izvirnik. Zato prevode praviloma opravijo naravni govorci ciljnega jezika, [lektoriranje](/lektoriranje/) pa ohrani avtorski ton ustanove.'),
+   ('h2', 'Kaj prevajamo in tolmačimo za turizem in kulturo?'),
+   ('ul', ['razstavna besedila, brošure in spletne strani,', 'lektoriranje v ohranjenem avtorskem tonu ustanove,', 'tolmačenje na prireditvah, konferencah in strokovnih razpravah,', 'več jezikov naenkrat z eno kontaktno osebo.']),
+   ('h2', 'Katero tolmačenje potrebujete na prireditvi?'),
+   ('ul', ['[Simultano](/tolmacenje/): tolmač tolmači sočasno z govorcem v kabini. Primerno za konference in večje dogodke.', 'Konsekutivno: tolmač prenese govor po delih. Primerno za otvoritve, sestanke in novinarske konference.', 'Šepetano: tolmač šepeta prevod ob poslušalcu. Primerno za enega ali dva udeleženca.']),
+   ('p', 'Pri daljšem programu praviloma delata dva tolmača, ki se izmenjujeta. Opišite nam dogodek in predlagamo, kaj je primerno.'),
+   ('h2', 'Kako obvladamo kratke roke ob odprtjih in sezonah?'),
+   ('p', 'Ponudbo z ceno in rokom prejmete v 2 delovnih urah. Več jezikov vodi ena kontaktna oseba, obsežnejša besedila razdelimo med več strokovnjakov, točen rok pa vedno navedemo v ponudbi.')],
+  [('Ali tolmačite na dogodkih po vsej Sloveniji?', 'Da, tolmačenje zagotavljamo po vsej Sloveniji, v živo ali po spletu. Termin in rok dogovorimo vnaprej.'),
+   ('Ali lahko naročim več jezikov naenkrat?', 'Da. Več jezikov vodi ena kontaktna oseba, ponudbo prejmete v 2 delovnih urah.'),
+   ('Ali lektorirate tudi besedila, ki smo jih napisali sami?', 'Da. Lektoriramo slovenska, angleška in druga tujejezična besedila, tudi brošure in spletne strani.'),
+   ('Kaj naj navedem pri povpraševanju za tolmača?', 'Opišite dogodek: vrsto, trajanje, jezike in število udeležencev. Na tej podlagi predlagamo vrsto tolmačenja.')],
+  quote=('Z lektorjem nisem bila še nikoli tako zadovoljna.', 'Barbara Trnovec, Pokrajinski muzej Celje')),
+
+ 'finance': _p(
+  'Prevajanje za finance in zavarovalništvo',
+  'Zaupni dokumenti, prevedeni dosledno in varno. Prevodi pogodb, poročil in dokumentacije z enotno terminologijo.',
+  'Prevajanje za finance in zavarovalništvo | Amidas',
+  'Prevodi pogodb, letnih poročil in dokumentacije z enotno terminologijo in pogodbo o zaupnosti. Sodni prevodi z žigom. Ponudba v 2 delovnih urah.',
+  [('p', 'Finančna besedila so natančna in pogosto zaupna: pogodbe, poročila, pogoji poslovanja. Ena napačno prevedena številka ali izraz lahko spremeni pomen dokumenta.'),
+   ('h2', 'Zakaj je pri finančnih besedilih pomembna doslednost?'),
+   ('p', 'Ker en izraz ali številka lahko spremeni pomen dokumenta. Poročila in pogoji poslovanja se pogosto ponavljajo iz leta v leto, zato terminologijo hranimo v slovarju izrazov in pomnilniku prevodov. Tako so izrazi, nazivi obdobij in zapisi številk enotni v vseh dokumentih.'),
+   ('h2', 'Kaj prevajamo za finance in zavarovalništvo?'),
+   ('ul', ['[pogodbe](/prevajanje/) in splošne pogoje,', 'letna poročila in računovodske izkaze,', 'gradiva za skupščine,', 'pogoje poslovanja in poročila z enotno terminologijo,', 'sodne prevode z žigom sodnega tolmača.']),
+   ('h2', 'Kako varujemo zaupne dokumente?'),
+   ('p', 'Za vsa naročila velja pogodba o zaupnosti (NDA), osebne podatke obdelujemo skladno z GDPR. Dokumenti ostanejo zaupni in jih hranimo eno leto. Zaupnih besedil ne vnašajte v brezplačne spletne prevajalnike, ne da bi prej preverili, kaj se z njimi zgodi.'),
+   ('h2', 'Kdaj finančni dokument potrebuje sodni prevod?'),
+   ('p', 'Kadar ga zahteva sodišče, notar ali upravni organ. [Sodni prevodi](/sodni-prevodi/) zajemajo tudi izpise iz poslovnega oziroma sodnega registra, pogodbe, pooblastila in akte družbe. Za začetek pogosto zadošča sken dokumenta.')],
+  [('Ali podpisujete pogodbo o zaupnosti?', 'Da, pogodba o zaupnosti (NDA) velja za vsa naročila.'),
+   ('Kako dolgo hranite dokumente?', 'Dokumenti ostanejo zaupni in jih hranimo eno leto.'),
+   ('Ali ponujate okvirne pogodbe za redna naročila?', 'Da. Za redne naročnike in večje projekte se dogovorimo za okvirne pogodbe in popuste.'),
+   ('Koliko časa traja prevod poročila?', 'Pri prevajanju običajno opravimo 8 strani na delovni dan, pri obsežnejših besedilih delo razdelimo med več strokovnjakov. Točen rok navedemo v ponudbi, ki jo prejmete v 2 delovnih urah.')]),
+
+ 'znanost': _p(
+  'Prevajanje za izobraževanje in znanost',
+  'Znanstvena in izobraževalna besedila na ravni stroke. Prevajamo in lektoriramo za fakultete, inštitute in raziskovalne projekte.',
+  'Prevajanje in lektura za znanost in izobraževanje | Amidas',
+  'Prevodi in lektura člankov, prijav projektov in študijskih gradiv. Prevajalec s poznavanjem stroke, enotna terminologija. Ponudba v 2 delovnih urah.',
+  [('p', 'Znanstveni članki, prijave projektov in študijska gradiva imajo svojo terminologijo in svoj slog. Besedilo mora biti pred objavo ali oddajo jezikovno brezhibno.'),
+   ('h2', 'Zakaj znanstvena besedila potrebujejo prevajalca s poznavanjem stroke?'),
+   ('p', 'Ker se strokovni izrazi med področji razlikujejo, dobeseden prevod pa lahko spremeni pomen. Prevajalca zato izberemo glede na vaše besedilo, pri večjih projektih pa poskrbimo, da je terminologija enotna v vseh delih besedila, tudi če jih prevaja več prevajalcev.'),
+   ('h2', 'Kaj prevajamo in lektoriramo?'),
+   ('ul', ['znanstvene in strokovne članke,', 'prijave projektov,', 'študijska in izobraževalna gradiva.']),
+   ('h2', 'Kdaj besedilo oddati lektorju?'),
+   ('p', 'Kadar bo besedilo javno objavljeno ali podpisano. Programi za preverjanje ujamejo tipkarske in del slovničnih napak, težje pa presodijo, ali je stavek dvoumen, ali je izraz v stroki pravilen in ali je slog primeren. [Lektoriramo](/lektoriranje/) slovenska, angleška in druga tujejezična besedila. Navodila revije ali razpisa nam pošljite skupaj z besedilom, saj določajo jezik in obliko.'),
+   ('h2', 'Kako skrbimo za enotno terminologijo?'),
+   ('p', 'Iz vaših besedil pripravimo slovar izrazov in ga uporabljamo pri vseh naslednjih naročilih ([upravljanje terminologije](/storitve/)). To je koristno pri večjih projektih z več avtorji. Za večja ali stalna naročila se dogovorimo za popuste.')],
+  [('Ali prevajate prijave projektov v angleščino?', 'Da, prevajamo prijave projektov. Prevajalca izberemo glede na vaše področje.'),
+   ('Ali lektorirate angleška besedila?', 'Da, lektoriramo angleška besedila, ki ste jih napisali sami ali jih je kdo prevedel.'),
+   ('Ali dobim popust pri večjih ali stalnih naročilih?', 'Da, za večja ali stalna naročila se dogovorimo za popuste.'),
+   ('Koliko časa traja lektura?', 'Običajno opravimo 8 strani na delovni dan. Točen rok navedemo v ponudbi, ki jo prejmete v 2 delovnih urah.')]),
+
+ 'pravo': _p(
   'Prevajanje za pravne službe in odvetništvo',
   'Zanesljivi prevodi za pravne službe in odvetništvo. Za odvetniške pisarne in pravne službe prevajajo prevajalci, ki poznajo pravno terminologijo, sodne prevode z uradno veljavo pa opravijo sodni tolmači.',
-  ['Pogodbe, pooblastila in sodne listine zahtevajo natančno pravno terminologijo in dosledno rabo izrazov v vseh dokumentih. Pri pravnih besedilih je vsak izraz pomemben.',
-   'Za listine, ki jih zahtevajo sodišča in uradi, pripravimo sodno overjene prevode. Cena sodnih prevodov je enotna za vse jezike, za začetek zadošča sken dokumenta.'],
-  'Kaj vam ponujamo',
-  ['Pogodbe, pooblastila in sodne listine', 'Sodno overjeni prevodi z žigom sodnega tolmača',
-   'Enotna cena sodnih prevodov za vse jezike', 'Zadošča sken dokumenta', 'Dosledna terminologija v vseh dokumentih']),
+  'Prevajanje za pravne službe in odvetništvo | Amidas',
+  'Prevodi pogodb, pooblastil in sodnih listin ter sodno overjeni prevodi z žigom sodnega tolmača. Enotna cena za vse jezike. Ponudba v 2 delovnih urah.',
+  [('p', 'Pogodbe, pooblastila in sodne listine zahtevajo natančno pravno terminologijo in dosledno rabo izrazov v vseh dokumentih. Pri pravnih besedilih je pomemben vsak izraz.'),
+   ('h2', 'Kaj je sodno overjen prevod?'),
+   ('p', 'Sodni prevod pripravi sodni tolmač, imenovan za določen jezik. Prevodu doda izjavo, da se ujema z izvirnikom, in ga potrdi s podpisom in žigom. Je fizičen dokument: listine so zvezane z vrvico in zapečatene. Sodne tolmače [imenuje ministrstvo za pravosodje](https://spot.gov.si/sl/dejavnosti-in-poklici/poklici-in-strokovni-kadri/sodni-tolmac).'),
+   ('h2', 'Kaj prevajamo za pravne službe?'),
+   ('ul', ['pogodbe, pooblastila in sodne listine,', '[sodno overjene prevode](/sodni-prevodi/) z žigom sodnega tolmača,', 'splošne pogoje in akte družb,', 'izpise iz registrov in dokumentacijo za sodne postopke.']),
+   ('h2', 'Kdaj zadošča navaden prevod in kdaj potrebujete sodnega?'),
+   ('p', 'Sodni prevod potrebujete, kadar ga zahteva sodišče, notar ali upravni organ. Za besedila, pri katerih uradna veljava ni zahtevana, je običajno dovolj [prevod](/prevajanje/) prevajalca, ki pozna pravno terminologijo. Preden naročite sodni prevod, vprašajte ustanovo, ki ji ga boste predali, s čim mora biti zvezan: z izvirnikom, overjeno ali navadno kopijo.'),
+   ('h2', 'Kako zagotovimo dosledno pravno terminologijo?'),
+   ('p', 'Terminologijo uskladimo z vašo in jo hranimo v slovarju izrazov, obsežnejša besedila pa razdelimo med več prevajalcev. Tako so izrazi enaki v vseh dokumentih in pri vseh naslednjih naročilih. Dokumenti ostanejo zaupni, za vsa naročila velja pogodba o zaupnosti.')],
+  [('Ali zadošča sken dokumenta?', 'Za začetek pogosto zadošča sken. Če je prevod treba zvezati z izvirnikom ali overjeno kopijo, jo dostavite osebno ali po pošti.'),
+   ('Ali je cena sodnih prevodov odvisna od jezika?', 'Cena sodnih prevodov je enotna za vse jezike. Ponudbo prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'),
+   ('Katere dokumente prevedete za sodišča?', 'Tožbe, sodbe, sklepe, izvedenska mnenja in druge listine za sodišča, tožilstva in odvetniške pisarne.'),
+   ('Ali podpisujete pogodbo o zaupnosti?', 'Da, pogodba o zaupnosti (NDA) velja za vsa naročila.')]),
 
- 'tehnologija': _page(
+ 'tehnologija': _p(
   'Prevajanje za tehnologijo in komunikacije',
   'Digitalne platforme, komunikacijske storitve in pametne naprave potrebujejo večjezično vsebino, ki deluje naravno v vsakem jeziku.',
-  ['Spletne strani, aplikacije, programska oprema, pomoč uporabnikom in obvestila morajo v vsakem jeziku delovati enako dobro kot v izvirniku. Besedilo mora biti kratko, razumljivo in terminološko dosledno, ker ga uporabnik vidi na zaslonu ali v pogovornem oknu.',
-   'Pri vsebini, ki jo najprej prevede stroj ali umetna inteligenca, naši prevajalci prevod pregledajo in popravijo, da je pred objavo brez napak in zveni naravno.'],
-  'Kaj vam ponujamo',
-  ['Lokalizacija spletnih strani, aplikacij in programske opreme', 'Prevodi uporabniške dokumentacije, pomoči in obvestil',
-   'Urejanje strojnih prevodov in prevodov, ki jih izdela umetna inteligenca', 'Lektoriranje pred objavo', 'Enotna terminologija v vseh jezikih in izdelkih']),
+  'Lokalizacija in prevajanje za tehnološka podjetja | Amidas',
+  'Lokalizacija spletnih strani, aplikacij in programske opreme ter urejanje strojnih prevodov. Enotna terminologija v vseh jezikih. Ponudba v 2 delovnih urah.',
+  [('p', 'Spletne strani, aplikacije in pomoč uporabnikom morajo v vsakem jeziku delovati enako dobro kot v izvirniku. Besedilo na zaslonu mora biti kratko, razumljivo in terminološko dosledno.'),
+   ('h2', 'Kaj je lokalizacija programske opreme in aplikacij?'),
+   ('p', '[Lokalizacija](/lokalizacija/) je prevod, prilagojen trgu. Poleg jezika upoštevamo navade uporabnikov, zapis datumov, valut in enot, dolžino besedila v gumbih in ton nagovora, da izdelek na tujem trgu deluje domače.'),
+   ('h2', 'Kaj prevajamo in lokaliziramo?'),
+   ('ul', ['spletne strani in trgovine, tudi naslove in opise za iskalnike,', 'uporabniške vmesnike aplikacij in programske opreme,', 'sporočila o napakah in pomoč uporabnikom,', 'opise v trgovinah z aplikacijami,', 'uporabniško dokumentacijo.']),
+   ('h2', 'Kaj naj razvijalci pripravijo pred lokalizacijo?'),
+   ('ul', ['Besedila naj bodo ločena od kode, v virih (resource files).', 'Nize pišite kot cele stavke, ne lepite fragmentov, ker se besedni red med jeziki razlikuje.', 'Pustite prostor v vmesniku, saj so prevedena besedila pogosto daljša ([Microsoft o dolžini besedil](https://learn.microsoft.com/en-us/globalization/localization/text)).', 'Prevajalcem dajte kontekst: posnetek zaslona in omejitev števila znakov.']),
+   ('h2', 'Ali lahko za vsebino uporabim strojni prevod ali umetno inteligenco?'),
+   ('p', 'Da, pri velikih količinah, ustaljeni terminologiji ali omejenem proračunu. Naši prevajalci strojni prevod pregledajo in popravijo, v orodju memoQ pa preverimo terminologijo, slog in tehnične zahteve ([urejanje prevodov](/strojno-prevajanje/)). Pri oglasih, sloganih in dokumentih s pravnimi posledicami priporočamo prevod brez stroja.')],
+  [('Kaj naj navedem v povpraševanju za lokalizacijo?', 'Opišite izdelek, ciljne trge in obliko datotek. Ponudbo z ceno in rokom prejmete v 2 delovnih urah.'),
+   ('Ali lokalizirate tudi besedila za iskalnike?', 'Da. Pri spletnih straneh upoštevamo naslove in opise, ki se prikažejo v rezultatih iskanja. Povejte nam ciljne trge in ključne besede, če jih imate.'),
+   ('Ali prevajate sporočila o napakah in pomoč?', 'Da, lokaliziramo uporabniške vmesnike, sporočila o napakah in pomoč uporabnikom.'),
+   ('Ali podpisujete pogodbo o zaupnosti?', 'Da, pogodba o zaupnosti (NDA) velja za vsa naročila.')],
+  quote=('Zagotovijo nam prevajalca, ki pozna specifike in našo terminologijo.', 'Metka Zabret, Telekom Slovenije')),
 }
