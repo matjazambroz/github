@@ -1,0 +1,46 @@
+# Članki bloga za /espell/blog/<slug>/ (AMIDAS d.o.o.), napisani s skillom amidas-copywriter.
+# Bloki: h2 | p | ul | ol | faq | cta ; povezave [besedilo](url), krepko **besedilo**.
+
+POSTS = {
+ 'tolmacenje-priprava-na-konferenco': {
+  'img': 'blog-1',
+  'tag': 'Tolmačenje',
+  'date': '2026-12-19',
+  'date_txt': '19. 12. 2026',
+  'h1': 'Tolmačenje: kako se pripraviti na konferenco',
+  'lead': 'Tolmač lahko konferenco naredi razumljivo vsem udeležencem, a le če je dogodek zanj pripravljen. Dobra priprava ni zapletena: pravi izbor tolmačenja, gradivo vnaprej, ustrezna oprema in ena kontaktna oseba.',
+  'card': 'Katero tolmačenje izbrati, kaj poslati tolmaču vnaprej, kakšne kabine in opremo potrebujete ter kontrolni seznam za organizatorje.',
+  'meta_title': 'Tolmačenje na konferenci: kako se pripraviti | Amidas',
+  'meta_desc': 'Kako se pripraviti na konferenco s tolmačenjem: izbira tolmačenja, gradivo, kabine in kontrolni seznam. Ponudba v 2 delovnih urah.',
+  'body': [
+   ('p', 'Organizatorji konferenc pogosto načrtujejo prostor, govorce in catering, tolmača pa dodajo na koncu. Tolmač pa je tisti, ki vsem v dvorani omogoči, da razumejo govorca. Zato se vsaj nekaj stvari splača urediti pravočasno. Spodaj je pregled, kako pri tem postopamo mi, in kaj priporočajo mednarodne organizacije tolmačev in institucije EU.'),
+   ('h2', 'Katero tolmačenje potrebujete na konferenci?'),
+   ('p', 'Na konferencah, kongresih in okroglih mizah z več poslušalci je običajno primerno **simultano tolmačenje**: tolmač dela v kabini in tolmači sočasno z govorcem, poslušalci pa prevod poslušajo prek slušalk. Dogodek teče brez premorov, hkrati pa lahko poteka tolmačenje v več jezikov. Konsekutivno in šepetano tolmačenje sta primernejša za manjše skupine.'),
+   ('ul', ['**Simultano:** tolmač v kabini, slušalke za udeležence. Za konference, kongrese, okrogle mize in večje dogodke.',
+           '**Konsekutivno:** tolmač je ob govorcu, ta pove krajši del, tolmač pa ga prenese. Kabine in slušalk ne potrebujete, govor pa se opazno podaljša. Za sestanke, pogajanja, otvoritve in novinarske konference.',
+           '**Šepetano:** tolmač šepeta prevod ob poslušalcu. Za enega ali dva udeleženca, ki ne razumeta jezika dogodka.']),
+   ('p', 'Več o vrstah in primerih je na strani [tolmačenje](/tolmacenje/). Če niste prepričani, nam opišite dogodek in predlagamo, kaj je primerno. Za festivale in prireditve glejte tudi [jezikovne storitve za turizem, kulturo in dogodke](/espell/panoge/turizem/).'),
+   ('h2', 'Kaj sporočiti ob povpraševanju za tolmača?'),
+   ('p', 'Zadošča kratek opis dogodka. Ponudbo pripravimo, ko poznamo vrsto dogodka, jezike, datum in kraj. Termin in rok dogovorimo vnaprej, zato nas kontaktirajte, ko se ti podatki izoblikujejo, ne šele teden pred dogodkom. Koristno je navesti še:'),
+   ('ul', ['jezikovne kombinacije (npr. slovenščina in angleščina v obe smeri),', 'trajanje in program (urnik, odmori, vzporedni dogodki),', 'število udeležencev in ali gre za dogodek v živo, po spletu ali hibriden,', 'področje in strokovne izraze (medicina, pravo, tehnika, kultura …).']),
+   ('h2', 'Kaj tolmaču poslati vnaprej?'),
+   ('p', 'Čim več gradiva, čim prej: program, predstavitve, govore in seznam govorcev. Po priporočilih mednarodnega združenja konferenčnih tolmačev ([AIIC](https://greece-cyprus.aiic.org/site/gr-cy/recruit/tips)) tolmači prejmejo konferenčne dokumente in ozadje dogodka čim prej, saj se iz njih temeljito pripravijo na dogodek. Govore, ki jih bodo govorci brali, je dobro poslati vnaprej. Če se v programu pojavi nov dokument, tolmača obvestite, preden se začne obravnava.'),
+   ('p', 'Če so bile predstavitve prevedene, nam pošljite tudi prevode: tolmač tako uporabi iste izraze kot naslovi diapozitivov. Več o [prevajanju](/prevajanje/) gradiv.'),
+   ('h2', 'Kakšne kabine in opremo potrebuje simultano tolmačenje?'),
+   ('p', 'Za vsak ciljni jezik je potrebna ena kabina, poleg tega tolmaška konzola, miks in prenosni sistem, brezžične slušalke za udeležence in mikrofon s slušalkami za tolmača. Kabine morajo biti zvočno izolirane, klimatizirane, osvetljene in imeti neposreden pogled na vse udeležence ([Evropska komisija](https://commission.europa.eu/about/departments-and-executive-agencies/interpretation/standards-interpreting-facilities_en)).'),
+   ('p', 'Zahteve za stalne in prenosne kabine določa standard ISO 17651 (deli 1 in 2, 2024), za opremo ISO 20109 (2025), za platforme za tolmačenje na daljavo pa ISO 24019 (2022). Če boste predvajali videoposnetke, ki jih je treba tolmačiti, poskrbite, da ima tolmač neposreden zvočni vir in da zaslon jasno vidi iz kabine. Oprema in kabine so običajno naloga tehničnega izvajalca. Če vas zanimajo podrobnosti za vaš prostor, jih uskladimo skupaj z izvajalcem.'),
+   ('h2', 'Kako naj govorci govorijo, da jih tolmač zmore prenesti?'),
+   ('ul', ['Govorite umirjeno in razločno. Pri oddaljenih udeležencih Urad ZN v Ženevi priporoča največ 120 besed na minuto ([navodila](https://www.ungeneva.org/en/conference-management/rsi/best-practices)).', 'Če bo govorec besedilo bral, ga pošljite tolmaču čim prej.', 'Šale in besedne igre naj govorec uporabi premišljeno, saj se redko prenesejo dobesedno.', 'Pri daljšem programu praviloma delata dva tolmača, ki se izmenjujeta, zato jima omogočite odmore.']),
+   ('h2', 'Kaj, če je konferenca na daljavo ali hibridna?'),
+   ('p', 'Tolmače o tem obvestite od začetka. Tolmačenje na daljavo omogoča veliko prožnosti, a je tehnično zahtevno in zahteva dobro organizacijo ([AIIC](https://greece-cyprus.aiic.org/site/gr-cy/recruit/tips)). UN Ženeva za govorce priporoča računalnik namesto telefona ali tablice, žično ali stabilno povezavo, usmerjen namizni mikrofon in ločene slušalke ter utišan mikrofon, ko ne govorite.'),
+   ('h2', 'Kontrolni seznam za organizatorje'),
+   ('ol', ['Določite vrsto tolmačenja in jezike.', 'Sporočite datum, kraj, program in število udeležencev ter se dogovorite za termin.', 'Pošljite gradivo: program, predstavitve, govore, terminologijo.', 'Uredite opremo in kabine (pri simultanem tolmačenju) po ustreznih ISO standardih.', 'Določite eno kontaktno osebo za stike s tolmači.', 'Pripravite prostor, kjer tolmači lahko pregledajo gradivo.', 'Na dan dogodka preverite zvok in slušalke, še preden pridejo udeleženci.', 'Sproti sporočajte spremembe programa.']),
+   ('h2', 'Pogosta vprašanja'),
+   ('faq', [
+     ('Koliko tolmačev potrebujem?', 'Pri daljšem programu simultanega tolmačenja praviloma delata dva tolmača, ki se izmenjujeta, saj delo zahteva veliko zbranosti. Število je odvisno od vrste tolmačenja, števila jezikov in trajanja. Predlagamo ga ob povpraševanju.'),
+     ('Ali za sestanek potrebujem kabino?', 'Ne. Pri konsekutivnem in šepetanem tolmačenju kabine ne potrebujete. Konsekutivno tolmačenje je primerno za sestanke in pogajanja, šepetano pa za enega ali dva udeleženca.'),
+     ('Ali tolmačite tudi po spletu?', 'Da, tolmačenje zagotavljamo v živo ali po spletu, po vsej Sloveniji. Termin in rok dogovorimo vnaprej.'),
+     ('Kaj naj naredim, če se program spremeni?', 'Spremembe čim prej sporočite tolmačem prek kontaktne osebe. Čim več informacij dobijo in čim prej, tem bolje se prilagodijo (AIIC).')]),
+   ('cta', 'Opišite nam dogodek in ponudbo prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'),
+  ]},
+}

@@ -68,9 +68,9 @@ FACTS = [('35', 'let izkušenj'), ('300+', 'preverjenih prevajalcev in lektorjev
 for a, b in FACTS:
     assert b in S, b
 
-BLOG = [('blog-1', 'Kmalu', 'Tolmačenje: kako se pripraviti na konferenco', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.'),
-        ('blog-2', 'Kmalu', 'Lektoriranje: zakaj ga ne preskočite pred objavo', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.'),
-        ('blog-3', 'Kmalu', 'Prevajanje strokovnih besedil: kaj pripraviti vnaprej', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.')]
+BLOG = [('blog-1', 'Tolmačenje', 'Tolmačenje: kako se pripraviti na konferenco', 'Katero tolmačenje izbrati, kaj poslati tolmaču vnaprej, kakšne kabine in opremo potrebujete ter kontrolni seznam za organizatorje.', '/espell/blog/tolmacenje-priprava-na-konferenco/'),
+        ('blog-2', 'Kmalu', 'Lektoriranje: zakaj ga ne preskočite pred objavo', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.', '#blog'),
+        ('blog-3', 'Kmalu', 'Prevajanje strokovnih besedil: kaj pripraviti vnaprej', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.', '#blog')]
 
 LOGO_IMG = '/img/47369c18e4621c0bbcc7910cc98900e4.svg'
 ARR = '<span class="ico ico-angle-right"></span>'
@@ -257,9 +257,10 @@ steps_html = ''.join(f'<div class="step"><i>{k}</i><h3>{esc(a)}</h3><p>{esc(b)}<
 quotes_html = ''.join(f'<blockquote><span>{esc(p)}</span><cite><b>{esc(w)}</b>, {esc(n)}</cite></blockquote>' for n, p, w in STORIES[:4])
 faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in FAQ)
 blog_html = ''.join(
-    f'<article class="list-item"><div class="post-image"><a href="#blog"><img src="/espell/img/{i}.webp" alt="" loading="lazy" width="800" height="534"></a></div>'
-    f'<div class="post-overline"><div class="over">{o}</div></div><h3 class="post-title"><a href="#blog">{esc(t)}</a></h3><div class="post-desc">{esc(d)}</div>'
-    f'<div class="post-more"><a href="#blog">Preberite več {ARR}</a></div></article>' for i, o, t, d in BLOG)
+    f'<article class="list-item"><div class="post-image"><a href="{u}"><img src="/espell/img/{i}.webp" alt="" loading="lazy" width="800" height="534"></a></div>'
+    f'<div class="post-overline"><div class="over">{o}</div></div><h3 class="post-title"><a href="{u}">{esc(t)}</a></h3><div class="post-desc">{esc(d)}</div>'
+    f'<div class="post-more"><a href="{u}">Preberite več {ARR}</a></div></article>' for i, o, t, d, u in BLOG)
+
 
 TOGGLE = ('<button class="tt" id="tt" type="button" aria-label="Preklopi svetlo in temno temo" title="Svetla / temna tema">'
           '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
@@ -357,6 +358,7 @@ from espell_panoge_besedila import PAGES
 def md(t):
     t = esc(t)
     t = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
+    t = re.sub(r'\*\*([^*]+)\*\*', r'<b>\1</b>', t)
     return t
 
 head, rest = PAGE.split('<main role="main">', 1)
@@ -395,3 +397,36 @@ for n, i, d in PAN:
     d_out.mkdir(parents=True, exist_ok=True)
     (d_out / 'index.html').write_text(pg_html, encoding='utf-8')
 print('podstrani', len(PAN))
+
+
+# --- članki bloga
+from espell_blog_besedila import POSTS
+for slug, po in POSTS.items():
+    body = ''
+    faq_items = []
+    for k, v in po['body']:
+        if k == 'h2': body += f'<h2>{md(v)}</h2>'
+        elif k == 'p': body += f'<p>{md(v)}</p>'
+        elif k == 'ul': body += '<ul>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ul>'
+        elif k == 'ol': body += '<ol>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ol>'
+        elif k == 'faq':
+            faq_items = v
+            body += ''.join(f'<details><summary>{esc(q)}</summary><p>{md(a)}</p></details>' for q, a in v)
+        elif k == 'cta': body += f'<p class="ctaline"><b>{md(v)}</b> <a href="/kontakt/">Povpraševanje {ARR}</a></p>'
+    svc = ''.join(f'<a href="{u}">{esc(m)}</a>' for m, _, u in SERV)
+    main = (f'<main role="main"><div class="main-header sub"><div class="post-image"><img src="/espell/img/{po["img"]}.webp" alt="" width="800" height="534" fetchpriority="high"></div>'
+            f'<div class="cw"><p class="crumb"><a href="/espell/">Domov</a> / <a href="/espell/#blog">Blog</a> / {esc(po["tag"])} · {po["date_txt"]}</p><h1>{esc(po["h1"])}</h1><div class="post-desc">{esc(po["lead"])}</div></div></div>'
+            f'<div class="main-body cw"><article class="prose">{body}</article>'
+            f'<div class="sub-links"><h2>Storitve</h2><div class="chips">{svc}</div></div>'
+            f'<section id="povprasevanje"><div class="cta"><h2>Potrebujete ponudbo? Pošljite dokument ali opis projekta, ostalo uredimo mi.</h2><div class="acts"><a class="btn" href="/kontakt/">Povpraševanje {ARR}</a><a href="tel:+38613009680">+386 1 300 96 80</a></div></div></section>')
+    h = head.replace('<title>Amidas v slogu espell (osnutek)</title>', f'<title>{esc(po["meta_title"])}</title>')
+    h = h.replace('<meta name="robots"', f'<meta name="description" content="{esc(po["meta_desc"])}">\n<meta name="robots"', 1)
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": po['h1'], "datePublished": po['date'], "dateModified": po['date'], "inLanguage": "sl",
+           "author": {"@type": "Organization", "name": "AMIDAS d.o.o."}, "publisher": {"@type": "Organization", "name": "AMIDAS d.o.o."}}]
+    if faq_items:
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', a)}} for q, a in faq_items]})
+    h = h.replace('</head>', ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n' for x in ld) + '</head>', 1)
+    d_out = R / 'site/espell/blog' / slug
+    d_out.mkdir(parents=True, exist_ok=True)
+    (d_out / 'index.html').write_text(h + main + tail, encoding='utf-8')
+print('članki', len(POSTS))
