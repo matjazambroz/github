@@ -103,6 +103,7 @@ header .logo img{display:block;height:2.5em;width:auto;filter:grayscale(1) brigh
 header .logo:hover img{filter:none}
 header .menu{gap:var(--pad)}header .menu a{display:inline-block;padding:.5em 0}
 body.scroll-y header{background:var(--dark)}
+header{transition:transform .3s ease,background .3s}header.away{transform:translateY(-100%)}
 .tt,.menu-toggle{font:inherit;background:none;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:3em;cursor:pointer;min-width:0;width:2.5em;height:2.5em;padding:0;display:inline-flex;align-items:center;justify-content:center}
 .tt:hover,.menu-toggle:hover{background:#fff;color:var(--dark)}
 .menu-toggle{font-size:1.25rem;display:none}
@@ -264,7 +265,7 @@ PAGE = f'''<!doctype html>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@300..700&display=swap">
-<script src="/espell/espell.js?v=1"></script>
+<script src="/espell/espell.js?v=2"></script>
 <style>{CSS}</style>
 </head>
 <body>
@@ -311,7 +312,11 @@ try{var t=localStorage.getItem(K);if(t)r.setAttribute('data-theme',t)}catch(e){}
 function ready(f){d.readyState==='loading'?d.addEventListener('DOMContentLoaded',f):f()}
 ready(function(){
  var hd=d.getElementById('hd'),tt=d.getElementById('tt'),mt=d.getElementById('mt');
- function sc(){d.body.classList.toggle('scroll-y',(window.scrollY||0)>40)}
+ var ly=window.scrollY||0;
+ function sc(){var y=window.scrollY||0;d.body.classList.toggle('scroll-y',y>40);
+  if(hd.classList.contains('open')||hd.querySelector('.has-sub.open')||y<=80){hd.classList.remove('away')}
+  else if(y>ly+4){hd.classList.add('away')}else if(y<ly-4){hd.classList.remove('away')}
+  ly=y}
  sc();window.addEventListener('scroll',sc,{passive:true});
  function dark(){var a=r.getAttribute('data-theme');return a?a==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}
  tt.addEventListener('click',function(){var n=dark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem(K,n)}catch(e){}});

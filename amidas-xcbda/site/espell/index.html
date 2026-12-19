@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@300..700&display=swap">
-<script src="/espell/espell.js?v=1"></script>
+<script src="/espell/espell.js?v=2"></script>
 <style>
 :root{--bg:#fff;--txt:#211d1e;--pri:#a073dd;--hvr:#a87dff;--btn:#a073dd;--card:#f7f7f7;--lp:#eee6ff;--brd:#ccc;--dim:#595857;--dark:#211d1e;--panel:#fff;--panelt:#a073dd;--logobg:transparent;--pad:2rem;color-scheme:light}
 [data-theme="dark"]{--bg:#151213;--txt:#f3eff1;--pri:#b794ee;--hvr:#cdb0ff;--card:#231f20;--lp:#2b2340;--brd:#403a3c;--dim:#bdb7ba;--panel:#231f20;--panelt:#cdb0ff;--logobg:#fff;color-scheme:dark}
@@ -39,6 +39,7 @@ header .logo img{display:block;height:2.5em;width:auto;filter:grayscale(1) brigh
 header .logo:hover img{filter:none}
 header .menu{gap:var(--pad)}header .menu a{display:inline-block;padding:.5em 0}
 body.scroll-y header{background:var(--dark)}
+header{transition:transform .3s ease,background .3s}header.away{transform:translateY(-100%)}
 .tt,.menu-toggle{font:inherit;background:none;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:3em;cursor:pointer;min-width:0;width:2.5em;height:2.5em;padding:0;display:inline-flex;align-items:center;justify-content:center}
 .tt:hover,.menu-toggle:hover{background:#fff;color:var(--dark)}
 .menu-toggle{font-size:1.25rem;display:none}
