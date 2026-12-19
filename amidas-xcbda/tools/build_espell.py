@@ -70,7 +70,7 @@ for a, b in FACTS:
 
 BLOG = [('blog-1', 'Tolmačenje', 'Tolmačenje: kako se pripraviti na konferenco', 'Katero tolmačenje izbrati, kaj poslati tolmaču vnaprej, kakšne kabine in opremo potrebujete ter kontrolni seznam za organizatorje.', '/espell/blog/tolmacenje-priprava-na-konferenco/'),
         ('blog-2', 'Lektoriranje', 'Lektoriranje: zakaj ga ne preskočite pred objavo', 'Kaj lektor popravi, kdaj zadošča avtomatsko preverjanje in kdaj ne, ter kaj poslati lektorju, da bo delo hitro in natančno.', '/espell/blog/lektoriranje-pred-objavo/'),
-        ('blog-3', 'Kmalu', 'Prevajanje strokovnih besedil: kaj pripraviti vnaprej', 'Prvi članek bloga bo tukaj. Besedilo je za zdaj samo označba mesta.', '#blog')]
+        ('blog-3', 'Prevajanje', 'Prevajanje strokovnih besedil: kaj pripraviti vnaprej', 'Kontrolni seznam za naročnike: končna različica, izvorne datoteke, slovar izrazov, predhodni prevodi in dobro opisan namen besedila.', '/espell/blog/prevajanje-strokovnih-besedil-priprava/')]
 
 LOGO_IMG = '/img/47369c18e4621c0bbcc7910cc98900e4.svg'
 ARR = '<span class="ico ico-angle-right"></span>'
