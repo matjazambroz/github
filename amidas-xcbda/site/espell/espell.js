@@ -12,9 +12,9 @@ ready(function(){
  var subs=[].slice.call(d.querySelectorAll('.has-sub'));
  subs.forEach(function(li){
   li.addEventListener('mouseenter',function(){if(window.innerWidth>=1280){subs.forEach(function(x){x.classList.remove('open')});li.classList.add('open')}});
-  li.addEventListener('mouseleave',function(){if(window.innerWidth>=1280)li.classList.remove('open')});
   li.querySelector('a').addEventListener('click',function(e){if(window.innerWidth>=1280&&li.querySelector('.sub-menu')&&this.getAttribute('href')==='#panoge'&&!li.classList.contains('open')){e.preventDefault();li.classList.add('open')}});
  });
+ hd.addEventListener('mouseleave',function(){subs.forEach(function(x){x.classList.remove('open')})});
  d.addEventListener('keydown',function(e){if(e.key==='Escape'){hd.classList.remove('open');subs.forEach(function(x){x.classList.remove('open')})}});
  d.querySelectorAll('.menu a[href^="#"],.menu a[href^="/"]').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open')})});
 });

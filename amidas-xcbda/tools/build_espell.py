@@ -112,13 +112,20 @@ body.scroll-y header{background:var(--dark)}
 .ico-menu:before{top:-.375em}.ico-menu:after{bottom:-.375em}
 .open .ico-menu{transform:rotate(45deg)}.open .ico-menu:before{top:-2px}.open .ico-menu:after{transform:rotate(-90deg);bottom:-2px}
 header .tel{font-weight:500;white-space:nowrap}
-.sub-menu a:hover{text-decoration:underline}
+.sub-menu{list-style:none;margin:0;padding:0}.sub-menu a:hover{text-decoration:underline}
+ .mega span,.mega img{display:none}
 @media (min-width:80em){
  header .logo{margin-right:1.5em}
- header .menu>.has-sub{position:relative}
+ header .menu>.has-sub{position:static}
  header .menu>.has-sub>a{padding-right:2em}
  header .menu>.has-sub>a::after{content:'';position:absolute;right:.2em;top:calc(50% - .5em);display:block;border-left:2px solid;border-bottom:2px solid;width:.5em;height:.5em;transform:rotate(-45deg)}
- header .menu>.has-sub>.sub-menu{position:absolute;z-index:10;left:-1.5em;background:var(--panel);color:var(--panelt);padding:.75em 1.5em;border-radius:.75em;min-width:20em;margin-top:1em;box-shadow:0 .5em 1em #0003}
+ header .menu>.has-sub>.sub-menu{position:absolute;z-index:10;left:0;right:0;top:100%;background:var(--panel);color:var(--panelt);padding:2em max(1.5em,calc((100% - 78em)/2)) 2.5em;box-shadow:0 1em 1.5em #0003;border-radius:0 0 1.5em 1.5em;display:grid;gap:1.5em 2em;list-style:none;margin:0}
+ .m-pan{grid-template-columns:repeat(4,1fr)}.m-sv{grid-template-columns:repeat(3,1fr)}
+ .mega a{display:block;height:100%;padding:.25em}
+ .mega img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:.75em;margin-bottom:.6em}
+ .mega b{display:block;font-weight:600;font-size:1.0625em;margin-bottom:.25em}
+ .mega span{display:block;font-size:.875em;color:var(--dim);line-height:1.45}
+ .mega a:hover b{color:var(--pri);text-decoration:underline}
  header .menu>.has-sub:not(.open)>.sub-menu{display:none}
 }
 @media (max-width:79.99em){
@@ -215,9 +222,13 @@ footer address{font-style:normal;line-height:1.6}
 def li(label, href):
     return f'<li><a href="{href}">{esc(label)}</a></li>'
 
+def mega(n, d, u, img=None):
+    im = f'<img src="/espell/img/{img}.webp" alt="" loading="lazy" width="800" height="533">' if img else ''
+    return f'<li><a href="{u}">{im}<b>{esc(n)}</b><span>{esc(d.split(". ")[0].rstrip("."))}.</span></a></li>'
+
 menu = ('<ul class="menu" id="menu">'
-        '<li class="has-sub"><a href="#panoge">Panoge</a><ul class="sub-menu">' + ''.join(li(n, '#panoge') for n, _, _ in PAN) + '</ul></li>'
-        '<li class="has-sub"><a href="/storitve/">Storitve</a><ul class="sub-menu">' + ''.join(li(n, u) for n, _, u in SERV) + '</ul></li>'
+        '<li class="has-sub"><a href="#panoge">Panoge</a><ul class="sub-menu mega m-pan">' + ''.join(mega(n, d, '/#zakaj', i) for n, i, d in PAN) + '</ul></li>'
+        '<li class="has-sub"><a href="/storitve/">Storitve</a><ul class="sub-menu mega m-sv">' + ''.join(mega(n, d, u) for n, d, u in SERV) + '</ul></li>'
         '<li><a href="#blog">Blog</a></li><li><a href="/o-nas/">O nas</a></li><li><a href="/kontakt/">Kontakt</a></li></ul>')
 
 logos_html = ''.join(f'<li><img src="{u}" alt="{esc(n)}" loading="lazy"></li>' for n, u in LOGOS)
@@ -272,9 +283,8 @@ PAGE = f'''<!doctype html>
 <div class="acts"><a class="btn" href="/kontakt/">Povpraševanje {ARR}</a><a class="btn wh" href="/storitve/">Poglejte storitve</a></div></div></div>
 <div class="main-body cw">
 <p class="note">Osnutek: videz po espell.com. Slike so njihove, le za interni predogled.</p>
-<div class="logos" aria-label="Zaupajo nam"><p class="lt">Zaupajo nam</p><ul>{logos_html}</ul></div>
-<section id="storitve"><h2 class="c">Vaš partner za vse jezikovne storitve</h2><div class="content-list sl3">{serv_html}</div></section>
-<section id="panoge"><h2 class="c">Izberite svojo panogo</h2><div class="content-list">{pan_html}</div></section>
+<div class="logos" aria-label="Zaupajo nam"><ul>{logos_html}</ul></div>
+<section id="panoge"><div class="content-list">{pan_html}</div></section>
 <section id="dejstva"><div class="facts">{facts_html}</div></section>
 <section id="potek"><h2 class="c">Potek naročila v štirih korakih</h2><div class="steps">{steps_html}</div></section>
 <section id="zgodbe"><h2 class="c">Kaj o nas pravijo stranke?</h2><div class="quotes">{quotes_html}</div></section>
@@ -309,9 +319,9 @@ ready(function(){
  var subs=[].slice.call(d.querySelectorAll('.has-sub'));
  subs.forEach(function(li){
   li.addEventListener('mouseenter',function(){if(window.innerWidth>=1280){subs.forEach(function(x){x.classList.remove('open')});li.classList.add('open')}});
-  li.addEventListener('mouseleave',function(){if(window.innerWidth>=1280)li.classList.remove('open')});
   li.querySelector('a').addEventListener('click',function(e){if(window.innerWidth>=1280&&li.querySelector('.sub-menu')&&this.getAttribute('href')==='#panoge'&&!li.classList.contains('open')){e.preventDefault();li.classList.add('open')}});
  });
+ hd.addEventListener('mouseleave',function(){subs.forEach(function(x){x.classList.remove('open')})});
  d.addEventListener('keydown',function(e){if(e.key==='Escape'){hd.classList.remove('open');subs.forEach(function(x){x.classList.remove('open')})}});
  d.querySelectorAll('.menu a[href^="#"],.menu a[href^="/"]').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open')})});
 });
