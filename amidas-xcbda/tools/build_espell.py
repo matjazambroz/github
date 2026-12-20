@@ -389,9 +389,21 @@ for n, i, d in PAN:
     h = head.replace('<title>Amidas v slogu espell (osnutek)</title>', f'<title>{esc(pg.get("meta_title") or pg["h1"] + " (osnutek)")}</title>')
     if pg.get('meta_desc'):
         h = h.replace('<meta name="robots"', f'<meta name="description" content="{esc(pg["meta_desc"])}">\n<meta name="robots"', 1)
+    # strukturirani podatki: Organization, Service, BreadcrumbList (+ FAQPage). BASE zamenjajte ob prehodu na javni naslov.
+    BASE = 'https://xcbda.expertlegal.si'
+    org = {"@type": "Organization", "name": "AMIDAS d.o.o.", "alternateName": "Amidas, prevajalsko podjetje", "foundingDate": "1991",
+           "telephone": "+386 1 300 96 80", "url": BASE + "/espell/"}
+    ld = [{"@context": "https://schema.org", **org},
+          {"@context": "https://schema.org", "@type": "Service", "name": pg["h1"], "serviceType": "Prevajanje: " + n.lower(),
+           "description": pg.get("meta_desc") or pg["lead"], "inLanguage": "sl", "url": f"{BASE}/espell/panoge/{i}/",
+           "provider": org, "areaServed": {"@type": "Country", "name": "Slovenija"}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Domov", "item": BASE + "/espell/"},
+              {"@type": "ListItem", "position": 2, "name": "Panoge", "item": BASE + "/espell/#panoge"},
+              {"@type": "ListItem", "position": 3, "name": n, "item": f"{BASE}/espell/panoge/{i}/"}]}]
     if faq_items:
-        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', a)}} for q, a in faq_items]}
-        h = h.replace('</head>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n</head>', 1)
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', a)}} for q, a in faq_items]})
+    h = h.replace('</head>', ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n' for x in ld) + '</head>', 1)
     pg_html = h + main + tail
     d_out = R / 'site/espell/panoge' / i
     d_out.mkdir(parents=True, exist_ok=True)
