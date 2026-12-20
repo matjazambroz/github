@@ -243,7 +243,7 @@ footer address{font-style:normal;line-height:1.6}
 .prose details[open] summary::after{content:'\2013'}
 .prose summary:hover{color:var(--pri)}
 .prose details{border-radius:.25em}.prose details[open]{background:var(--card);padding-left:1em;padding-right:1em}
-.pq{background:#6a3fb0;color:#fff;border:0;border-radius:.75em;padding:1.75em 2em}.pq span{font-size:1.25em;line-height:1.45;font-weight:500}.pq cite{color:#e9ddff}
+.pq{background:#6a3fb0;color:#fff;border:0;border-radius:.75em;padding:1.75em 2em}.pq span{font-size:1.625em;line-height:1.4;font-weight:500;font-style:italic}.pq cite{color:#e9ddff}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem}
 .cards a{display:flex;flex-direction:column;gap:.35em;border:1px solid var(--brd);border-radius:.75em;padding:1em 1.1em;background:var(--panel);transition:border-color .2s,transform .2s}
 .cards a b{font-weight:600}.cards a span{font-size:.9375em;color:var(--dim);line-height:1.45}
@@ -420,7 +420,7 @@ for n, i, d in PAN:
         elif k == 'p': body += f'<p>{md(v)}</p>'
         elif k == 'ul': body += '<ul>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ul>'
         elif k == 'ol': body += '<ol>' + ''.join(f'<li>{md(x)}</li>' for x in v) + '</ol>'
-        elif k == 'quote': body += f'<blockquote class="pq"><span>{esc(v[0])}</span><cite>{esc(v[1])}</cite></blockquote>'
+        elif k == 'quote': body += f'<blockquote class="pq"><span>„{esc(v[0])}“</span><cite>{esc(v[1])}</cite></blockquote>'
         elif k == 'faq':
             faq_items = v
             body += ''.join(f'<details><summary>{esc(q)}</summary><p>{md(a)}</p></details>' for q, a in v)
