@@ -41,8 +41,10 @@ input,select,button{font:inherit}
 
 /* --- telefon: vsak sklop je svoja sekcija v višini zaslona; velikosti sledijo višini (svh) --- */
 .tsel{display:none}
+@media(max-width:760px),(hover:none){.lg-t{animation:none !important}.lg .lg-v{overflow-x:auto !important;overflow-y:hidden !important;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-x pan-y}.lg-v::-webkit-scrollbar{display:none}.lg li::after{display:none}.lg-v{padding-bottom:0}}
+.lg-v{padding-bottom:34px}.lg li{position:relative}.lg li::after{content:attr(data-n);position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#1A1919;color:#fff;font-size:13px;font-weight:700;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}.lg li:hover::after{opacity:1}
 .lmw{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}.lm{position:absolute;height:auto;animation:lmf 7s ease-in-out infinite}.lm-yellow{width:clamp(35px,4.25vw,64px);left:38%;top:31%;--r:-14deg;animation-duration:8s}.lm-blue{width:clamp(40px,4.75vw,71px);left:50%;bottom:13%;--r:12deg;animation-duration:9s;animation-delay:-3s}.lm-green{width:clamp(20px,2.2vw,33px);left:52%;top:22%;--r:18deg;animation-duration:7s;animation-delay:-2s}.lm-orange{width:clamp(35px,4vw,60px);left:5%;bottom:3%;--r:-8deg;animation-duration:10s;animation-delay:-5s}.lm-pink{width:clamp(42px,5vw,75px);right:15%;bottom:8%;--r:-10deg;animation-duration:9s;animation-delay:-1s}@keyframes lmf{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-6px) rotate(calc(var(--r) + 4deg))}}@media(max-width:1000px){.lm-yellow{width:31px;left:auto;right:8%;top:17%}.lm-orange{width:30px;left:auto;right:30%;top:12.5%}.lm-green,.lm-blue{display:none}.lm-pink{width:42px;right:8%;bottom:auto;top:auto;bottom:14px}}@media(prefers-reduced-motion:reduce){.lm{animation:none;transform:rotate(var(--r))}}
-.lg{position:relative;z-index:2;background:#fff;padding:clamp(28px,4vw,44px) 0;overflow:hidden}.lg h2{margin:0 0 clamp(18px,2.4vw,28px);text-align:center;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2,#555)}.lg-v{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.lg-t{display:flex;width:max-content;animation:lgs 45s linear infinite}.lg-t:hover{animation-play-state:paused}.lg ul{display:flex;align-items:center;gap:clamp(40px,6vw,80px);margin:0;padding:0 clamp(24px,3.5vw,48px);list-style:none}.lg li{flex:none;display:flex;align-items:center}.lg img{display:block;height:clamp(44px,4.4vw,60px);width:auto;max-width:180px;object-fit:contain}.lg img.sq{height:clamp(72px,8vw,104px)}@keyframes lgs{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.lg-t{animation:none}.lg-v{overflow-x:auto}}
+.lg{position:relative;z-index:2;background:#fff;padding:clamp(28px,4vw,44px) 0;overflow:hidden}.lg h2{margin:0 0 clamp(18px,2.4vw,28px);text-align:center;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2,#555)}.lg-v{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.lg-t{display:flex;width:max-content;animation:lgs 110s linear infinite}.lg-t:hover{animation-play-state:paused}.lg ul{display:flex;align-items:center;gap:clamp(40px,6vw,80px);margin:0;padding:0 clamp(24px,3.5vw,48px);list-style:none}.lg li{flex:none;display:flex;align-items:center}.lg img{display:block;height:clamp(44px,4.4vw,60px);width:auto;max-width:180px;object-fit:contain}.lg img.sq{height:clamp(72px,8vw,104px)}@keyframes lgs{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.lg-t{animation:none}.lg-v{overflow-x:auto}}
 @media(max-width:760px){#facts-bg{top:14px !important;left:14px !important;transform:none !important}}
 .hd{display:flex;flex-direction:column}
 .hd>section:first-child{flex:1 0 auto;box-sizing:border-box}
@@ -178,13 +180,17 @@ details p{padding-bottom:6px}
 </div></div></section>
 
 <section class="sec"><div class="tw">
-<h2>Kako poteka naročilo</h2>
+<style>.stp h2{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:40px}.stp .steps{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:40px 24px;text-align:center}
+.stp .steps li{display:flex;flex-direction:column;align-items:center;gap:10px}.stp .steps li:before{width:104px;height:104px;font-size:48px;color:#fff;margin-bottom:8px}
+.stp .steps li:nth-child(1):before{background:#00ADEF}.stp .steps li:nth-child(2):before{background:#80CC28}.stp .steps li:nth-child(3):before{background:#EC008C}.stp .steps li:nth-child(4):before{background:#F1511B}
+.stp .steps h3{margin:0}.stp .steps p{margin:0}</style>
+<div class="stp"><h2>Kako poteka naročilo</h2>
 <ol class="steps">
 <li><h3>Povpraševanje</h3><p>Sporočite jezika, datum, kraj, predvideno trajanje, temo in število udeležencev.</p></li>
 <li><h3>Ponudba</h3><p>Ponudbo prejmete brezplačno in brez obveznosti. Po potrditvi rezerviramo tolmača.</p></li>
 <li><h3>Gradivo za pripravo</h3><p>Pošljite program, predstavitve, govore in seznam imen. Tolmač se tako pripravi na vaše izrazje.</p></li>
 <li><h3>Dogodek</h3><p>Tolmač pride na dogodek ali se mu pridruži po spletu, vi pa se posvetite udeležencem.</p></li>
-</ol>
+</ol></div>
 <div class="tn" style="margin-top:36px">
 <h2>Vi nam gradivo, mi vam zadovoljne udeležence</h2>
 <p>Kakovost tolmačenja je v veliki meri odvisna od priprave. Pomaga že nekaj preprostih korakov:</p>
@@ -203,13 +209,17 @@ details p{padding-bottom:6px}
 <footer>Maruša Šinkovič, Festival Ljubljana</footer></blockquote>
 </div></section>
 
-<section class="sec"><div class="tw"><div class="tn" style="margin:0 auto">
+<section class="sec"><div class="tw"><div class="faqs">
+<style>.faqs{max-width:1000px;margin:0 auto}.faqs h2{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:32px}
+.faqs summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:'+';flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#00ADEF;color:#1A1919;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;font-weight:400}
+.faqs details[open] summary::after{content:'–'}.faqs details p{padding:0 0 24px;margin:0}</style>
 <h2>Pogosta vprašanja</h2>
-<details><summary>Koliko stane tolmačenje?</summary><p>Cena je odvisna od jezikov, vrste tolmačenja, trajanja, kraja in zahtevnosti teme. Pošljite nam te podatke in pripravimo ponudbo.</p></details>
-<details><summary>Kako zgodaj moram naročiti tolmača?</summary><p>Čim prej. Termin dogovorimo vnaprej, pri večjih dogodkih in manj pogostih jezikih pa je zgodnja rezervacija še posebej pomembna.</p></details>
-<details><summary>Katere jezike tolmačite?</summary><p>Amidas pokriva več kot 60 jezikov, predvsem evropskih. Za jezik, ki ga potrebujete, preverimo razpoložljivost tolmača na vaš datum.</p></details>
-<details><summary>Ali potrebujem posebno opremo?</summary><p>Za simultano tolmačenje so potrebni kabina, mikrofoni in slušalke. Pri konsekutivnem in šepetanem tolmačenju posebna oprema praviloma ni potrebna. V povpraševanju napišite, kaj ima prizorišče že na voljo.</p></details>
-<details><summary>Ali tolmač potrebuje gradivo vnaprej?</summary><p>Da, priporočamo. Tema govora, predstavitve in seznam strokovnih izrazov omogočajo, da se tolmač dobro pripravi.</p></details>
+<details name="faq" open><summary>Koliko stane tolmačenje?</summary><p>Cena je odvisna od jezikov, vrste tolmačenja, trajanja, kraja in zahtevnosti teme. Pošljite nam te podatke in pripravimo ponudbo.</p></details>
+<details name="faq"><summary>Kako zgodaj moram naročiti tolmača?</summary><p>Čim prej. Termin dogovorimo vnaprej, pri večjih dogodkih in manj pogostih jezikih pa je zgodnja rezervacija še posebej pomembna.</p></details>
+<details name="faq"><summary>Katere jezike tolmačite?</summary><p>Amidas pokriva več kot 60 jezikov, predvsem evropskih. Za jezik, ki ga potrebujete, preverimo razpoložljivost tolmača na vaš datum.</p></details>
+<details name="faq"><summary>Ali potrebujem posebno opremo?</summary><p>Za simultano tolmačenje so potrebni kabina, mikrofoni in slušalke. Pri konsekutivnem in šepetanem tolmačenju posebna oprema praviloma ni potrebna. V povpraševanju napišite, kaj ima prizorišče že na voljo.</p></details>
+<details name="faq"><summary>Ali tolmač potrebuje gradivo vnaprej?</summary><p>Da, priporočamo. Tema govora, predstavitve in seznam strokovnih izrazov omogočajo, da se tolmač dobro pripravi.</p></details>
 </div></div></section>
 
 <div class="band"><div class="tw">
