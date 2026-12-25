@@ -48,7 +48,7 @@ def page(slug, name, title, desc, h1, lead, subject, main_h2, main, text, steps,
     mail = 'mailto:amidas@amidas.si?subject=' + urllib.parse.quote('Povpraševanje za ' + subject)
     foot = footer.replace(f'href="/{slug}/"', f'href="/{slug}/" aria-current="page"')
     steps_html = ''.join(f'<li><h3>{h}</h3><p>{p}</p></li>' for h, p in steps)
-    faq_html = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faq)
+    faq_html = ''.join(f'<details name="faq"{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(faq))
     body = f'''
 <div class="hero"><div class="tw">{header}
 <div class="hg"><div>
@@ -79,7 +79,11 @@ def page(slug, name, title, desc, h1, lead, subject, main_h2, main, text, steps,
 
 {quote(company) if company else ''}
 
-<section class="sec"><div class="tw"><div class="tn" style="margin:0 auto">
+<section class="sec"><div class="tw"><div class="faqs">
+<style>.faqs{{max-width:1000px;margin:0 auto}}.faqs h2{{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:32px}}
+.faqs summary{{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}}.faqs summary::-webkit-details-marker{{display:none}}
+.faqs summary::after{{content:'+';flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#00ADEF;color:#1A1919;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;font-weight:400}}
+.faqs details[open] summary::after{{content:'–'}}.faqs details p{{padding:0 0 24px;margin:0}}</style>
 <h2>Pogosta vprašanja</h2>
 {faq_html}
 </div></div></section>
