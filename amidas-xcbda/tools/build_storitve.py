@@ -185,10 +185,11 @@ page(
 <p>Pod prevodom je potrdilo tolmača z imenom, jezikom, datumom in krajem, podpisom in štampiljko. Prevod s potrdilom je z listino zvezan s tribarvno vrvico in zapečaten, zato je overjen prevod fizičen dokument.</p>
 <h2 style="margin-top:44px">S čim naj bo prevod zvezan?</h2>
 <p>Določi ustanova, ki ji boste prevod predali. Preden naročite, jo vprašajte, ali želi prevod z izvirnikom, overjeno kopijo ali navadno kopijo.</p>''' +
-    table(['Prevod se veže z', 'Kaj nam dostavite', 'Kako'],
-          [['izvirnikom', 'izvirni dokument', 'osebno ali po pošti'],
-           ['overjeno kopijo', 'overjeno kopijo', 'osebno ali po pošti'],
-           ['navadno kopijo', 'razločen sken', 'po e-pošti']]) +
+    '<style>.opt{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.opt>div{background:#F3F3F3;border-radius:20px;padding:22px 24px}.opt h3{font-size:20px;margin:0 0 12px}.opt dl{margin:0}.opt dt{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#1F2A4A;margin-top:10px}.opt dd{margin:2px 0 0;color:var(--ink2)}</style>'
+    '<div class="opt">' + ''.join(f'<div><h3>Z {a}</h3><dl><dt>Dostavite</dt><dd>{b}</dd><dt>Kako</dt><dd>{c}</dd></dl></div>' for a, b, c in
+          [('izvirnikom', 'izvirni dokument', 'osebno ali po pošti'),
+           ('overjeno kopijo', 'overjeno kopijo', 'osebno ali po pošti'),
+           ('navadno kopijo', 'razločen sken', 'po e-pošti')]) + '</div>' +
     '''<h2 style="margin-top:44px">Apostille in uporaba v tujini</h2>
 <p>Apostille je potrdilo po Haaški konvenciji iz leta 1961, ki potrdi pristnost podpisa in žiga na listini, da jo priznajo tudi druge države podpisnice. Podpis in štampiljko sodnega tolmača na prevodu, namenjenem v tujino, potrjuje ministrstvo za pravosodje. Za izvirno listino poskrbi organ, ki jo je izdal, pogosto pristojno okrajno sodišče. Apostille se praviloma ne prevaja.</p>
 <p>Apostille izdajo ministrstvo oziroma sodišča, ne prevajalsko podjetje. Ali ga država prejemnica zahteva in na čem, vam pove ustanova, ki bo dokument prejela.</p>
