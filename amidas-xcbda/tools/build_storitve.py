@@ -70,8 +70,12 @@ def page(slug, name, title, desc, h1, lead, subject, main_h2, main, text, steps,
 </div></div></section>
 
 <section class="sec"><div class="tw">
-<h2>Kako poteka naročilo</h2>
-<ol class="steps">{steps_html}</ol>
+<style>.stp h2{{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:40px}}.stp .steps{{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:40px 24px;text-align:center}}
+.stp .steps li{{display:flex;flex-direction:column;align-items:center;gap:10px}}.stp .steps li:before{{width:104px;height:104px;font-size:48px;color:#fff;margin-bottom:8px}}
+.stp .steps li:nth-child(1):before{{background:#00ADEF}}.stp .steps li:nth-child(2):before{{background:#80CC28}}.stp .steps li:nth-child(3):before{{background:#EC008C}}.stp .steps li:nth-child(4):before{{background:#F1511B}}
+.stp .steps h3{{margin:0}}.stp .steps p{{margin:0}}</style>
+<div class="stp"><h2>Kako poteka naročilo</h2>
+<ol class="steps">{steps_html}</ol></div>
 <div class="tn" style="margin-top:36px">
 {tail}
 </div>
