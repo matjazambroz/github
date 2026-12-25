@@ -165,42 +165,52 @@ page(
 # ---------------------------------------------------------------- SODNI PREVODI
 page(
     'sodni-prevodi', 'Sodni prevodi',
-    'Sodni prevodi v Ljubljani: overjeni prevodi',
-    'Sodno overjeni prevodi listin, spričeval in pogodb za sodišča, notarje in upravne organe. Ponudba v 2 delovnih urah.',
-    'Sodni prevodi: sodno overjeni prevodi dokumentov',
-    'Kadar mora imeti prevod uradno veljavo, ga opravi in overi sodni tolmač. Amidas v Ljubljani pripravi sodno overjene prevode za sodišča, notarje, upravne organe, delodajalce in šole. Dokumente lahko prinesete osebno ali pošljete po pošti, pogosto pa zadostuje sken.',
+    'Sodni prevodi: sodno overjen prevod listin v Ljubljani',
+    'Sodno overjeni prevodi listin, spričeval in pogodb za sodišča, notarje in upravne organe. Za začetek zadošča sken, ponudbo prejmete v 2 delovnih urah.',
+    'Sodni prevodi: sodno overjen prevod dokumenta',
+    'Sodišče, notar, upravni organ ali tuja ustanova navadnega prevoda pogosto ne sprejme. Takrat dokument prevede in overi sodni tolmač. Pošljite sken, ponudbo pa prejmete v 2 delovnih urah, brezplačno in brez obveznosti.',
     'sodni prevod',
     'Kateri dokumenti potrebujejo sodni prevod?',
     cards([
         ('Osebne listine', '<p>Izpiski iz matičnega registra o rojstvu, poroki in smrti, potrdila o državljanstvu, o nekaznovanosti in o stalnem bivališču.</p>'),
-        ('Izobrazba in delo', '<p>Sodni prevod diplome, spričeval, priloge k diplomi in potrdil o zaposlitvi za nostrifikacijo, vpis ali delo v tujini.</p>'),
+        ('Izobrazba in delo', '<p>Diploma, spričevala, priloga k diplomi in potrdila o zaposlitvi za nostrifikacijo, vpis ali delo v tujini.</p>'),
         ('Podjetja', '<p>Izpisi iz poslovnega oziroma sodnega registra, pogodbe, pooblastila, akti družbe in dokumentacija za javne razpise v tujini.</p>'),
         ('Sodni postopki', '<p>Tožbe, sodbe, sklepi, izvedenska mnenja in druge listine za sodišča, tožilstva in odvetniške pisarne.</p>'),
-    ]),
+    ]) +
+    '<p style="margin-top:24px">Niste prepričani, ali vaš dokument potrebuje sodni prevod? Vprašajte ustanovo, ki ga bo prejela, ali nam pošljite sken in povejte, kje ga boste uporabili.</p>',
     '''<h2>Kaj je sodno overjen prevod?</h2>
-<p>Sodni prevod, ki mu rečemo tudi uradni ali sodno overjeni prevod, pripravi sodni tolmač, imenovan za določen jezik. Prevodu doda izjavo, da se ujema z izvirnikom, in ga potrdi s svojim podpisom in žigom. Sodni prevod je zato fizičen dokument: listine so zvezane s posebno vrvico in zapečatene.</p>
-<h2 style="margin-top:44px">Izvirnik, overjena kopija ali navadna kopija?</h2>
-<p>Določi ustanova, ki ji boste prevod predali. Preden naročite, jo vprašajte, s čim mora biti prevod zvezan.</p>''' +
+<p>Sodno overjen prevod je prevod listine, ki ga opravi sodni tolmač, imenovan za določen jezik, in ga overi z izjavo o ujemanju z izvirnikom, podpisom in štampiljko. Zato ima uradno veljavo pri sodiščih, notarjih in upravnih organih. Pogovorno mu rečemo tudi sodni, uradni ali overjeni prevod.</p>
+<h2 style="margin-top:44px">Kako je videti overjen prevod?</h2>
+<p>Po <a href="https://gov.si/assets/ministrstva/MP/DOZPU/SICT/Strokovni-svet-/Splosne-smernice/Splosne-smernice_sodno-tolmacene-in-prevodi.pdf" rel="noopener">smernicah ministrstva za pravosodje</a> je prevod po obliki enak izvirniku: ohrani tabele, poudarke in postavitev. Žige, podpise in rokopisne opombe z izvirnika tolmač zapiše v oglatih oklepajih, da se jasno loči, kaj je v izvirniku in kaj je dodal prevajalec.</p>
+<p>Pod prevodom je potrdilo tolmača z imenom, jezikom, datumom in krajem, podpisom in štampiljko. Prevod s potrdilom je z listino zvezan s tribarvno vrvico in zapečaten, zato je overjen prevod fizičen dokument.</p>
+<h2 style="margin-top:44px">S čim naj bo prevod zvezan?</h2>
+<p>Določi ustanova, ki ji boste prevod predali. Preden naročite, jo vprašajte, ali želi prevod z izvirnikom, overjeno kopijo ali navadno kopijo.</p>''' +
     table(['Prevod se veže z', 'Kaj nam dostavite', 'Kako'],
           [['izvirnikom', 'izvirni dokument', 'osebno ali po pošti'],
            ['overjeno kopijo', 'overjeno kopijo', 'osebno ali po pošti'],
            ['navadno kopijo', 'razločen sken', 'po e-pošti']]) +
     '''<h2 style="margin-top:44px">Apostille in uporaba v tujini</h2>
-<p>Nekatere države poleg sodnega prevoda zahtevajo še apostille ali drugo overitev listine. Apostille praviloma izda pristojno okrožno sodišče. Ali ga potrebujete na izvirniku, na prevodu ali na obeh, preverite pri ustanovi, ki bo dokument prejela.</p>''',
+<p>Apostille je potrdilo po Haaški konvenciji iz leta 1961, ki potrdi pristnost podpisa in žiga na listini, da jo priznajo tudi druge države podpisnice. Podpis in štampiljko sodnega tolmača na prevodu, namenjenem v tujino, potrjuje ministrstvo za pravosodje. Za izvirno listino poskrbi organ, ki jo je izdal, pogosto pristojno okrajno sodišče. Apostille se praviloma ne prevaja.</p>
+<p>Apostille izdajo ministrstvo oziroma sodišča, ne prevajalsko podjetje. Ali ga država prejemnica zahteva in na čem, vam pove ustanova, ki bo dokument prejela.</p>
+<h2 style="margin-top:44px">Kdaj sodni prevod ni potreben?</h2>
+<p>Za dokument, ki ga potrebujete le za lastno razumevanje, interno rabo ali neuradno komunikacijo, navaden <a href="/prevajanje/">prevod</a> zadošča in je pogosto hitrejši. Če ustanova overitve ne zahteva, je ne potrebujete.</p>''',
     [('Povpraševanje', 'Pošljite sken dokumenta, povejte ciljni jezik in kje boste prevod uporabili.'), OFFER,
-     ('Prevod in overitev', 'Sodni tolmač prevede dokument, ga zveže in overi.'),
+     ('Prevod in overitev', 'Sodni tolmač prevede dokument, ga zveže z listino in overi.'),
      ('Prevzem', 'Overjen prevod prevzamete osebno ali ga prejmete po pošti oziroma s kurirjem.')],
     '''<h2>Preden naročite</h2>
 <ul>
 <li>imena oseb in krajev napišite tako, kot so v potnem listu;</li>
-<li>preverite, ali so na dokumentu žigi in zaznamki na hrbtni strani, in jih pošljite z njim;</li>
+<li>pošljite tudi hrbtno stran dokumenta, če so na njej žigi ali zaznamki;</li>
 <li>če potrebujete apostille na izvirniku, ga pridobite pred prevodom;</li>
+<li>povejte, v kateri državi in pri kateri ustanovi boste prevod uporabili;</li>
 <li>povejte, do kdaj morate dokument oddati.</li>
 </ul>
-<p>Za ustno tolmačenje pri notarju ali na sodišču glejte stran <a href="/tolmacenje/">tolmačenje</a>.</p>''',
-    [('Koliko stane sodni prevod?', 'Cena je odvisna od jezika, dolžine in vrste dokumenta ter roka. Pošljite sken in pripravimo ponudbo.'),
-     ('Ali lahko sodni prevod dobim po e-pošti?', 'Sodno overjen prevod je fizični dokument s pečatom, zato ga prevzamete osebno ali po pošti. Za naročilo pa je pogosto dovolj sken.'),
-     ('Ali overjate tudi prevode, ki jih je naredil nekdo drug?', 'Sodni tolmač z izjavo jamči za skladnost prevoda z izvirnikom. Pošljite oba dokumenta in preverimo, kaj je mogoče.'),
+<p>Za ustno tolmačenje pri notarju ali na sodišču glejte stran <a href="/tolmacenje/">tolmačenje</a>. Druge storitve najdete na strani <a href="/storitve/">storitve</a>.</p>''',
+    [('Koliko stane sodni prevod?', 'Cena je odvisna od jezika, obsega, vrste dokumenta in roka. Pošljite sken in ponudbo prejmete v 2 delovnih urah, brezplačno in brez obveznosti.'),
+     ('Ali lahko sodni prevod dobim po e-pošti?', 'Sodno overjen prevod je fizični dokument z vrvico in štampiljko, zato ga prevzamete osebno ali po pošti. Za naročilo pa je pogosto dovolj sken.'),
+     ('Ali je sodni prevod veljaven v tujini?', 'Veljavnost določi država, kjer ga boste uporabili. Nekatere države poleg sodnega prevoda zahtevajo še apostille. Vprašajte ustanovo, ki bo dokument prejela.'),
+     ('Ali overjate tudi prevode, ki jih je naredil nekdo drug?', 'Sodni tolmač z izjavo jamči, da se prevod ujema z izvirnikom. Pošljite oba dokumenta in preverimo, kaj je mogoče.'),
+     ('Ali sodni tolmač prevede tudi iz tujega jezika v slovenščino?', 'Da. Overjen prevod iz tujega jezika v slovenščino velja v Sloveniji, prevod v tuji jezik pa je namenjen uporabi v tujini. Pri povpraševanju navedite smer prevoda.'),
      NDA],
     None,
     'Potrebujete sodno overjen prevod? Pošljite sken dokumenta.')
