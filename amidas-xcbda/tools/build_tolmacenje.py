@@ -103,13 +103,17 @@ body = f'''
 </div></div></section>
 
 <section class="sec"><div class="tw">
-<h2>Kako poteka naročilo</h2>
+<style>.stp h2{{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:40px}}.stp .steps{{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:40px 24px;text-align:center}}
+.stp .steps li{{display:flex;flex-direction:column;align-items:center;gap:10px}}.stp .steps li:before{{width:104px;height:104px;font-size:48px;color:#fff;margin-bottom:8px}}
+.stp .steps li:nth-child(1):before{{background:#00ADEF}}.stp .steps li:nth-child(2):before{{background:#80CC28}}.stp .steps li:nth-child(3):before{{background:#EC008C}}.stp .steps li:nth-child(4):before{{background:#F1511B}}
+.stp .steps h3{{margin:0}}.stp .steps p{{margin:0}}</style>
+<div class="stp"><h2>Kako poteka naročilo</h2>
 <ol class="steps">
 <li><h3>Povpraševanje</h3><p>Sporočite jezika, datum, kraj, predvideno trajanje, temo in število udeležencev.</p></li>
 <li><h3>Ponudba</h3><p>Ponudbo prejmete brezplačno in brez obveznosti. Po potrditvi rezerviramo tolmača.</p></li>
 <li><h3>Gradivo za pripravo</h3><p>Pošljite program, predstavitve, govore in seznam imen. Tolmač se tako pripravi na vaše izrazje.</p></li>
 <li><h3>Dogodek</h3><p>Tolmač pride na dogodek ali se mu pridruži po spletu, vi pa se posvetite udeležencem.</p></li>
-</ol>
+</ol></div>
 <div class="tn" style="margin-top:36px">
 <h2>Vi nam gradivo, mi vam zadovoljne udeležence</h2>
 <p>Kakovost tolmačenja je v veliki meri odvisna od priprave. Pomaga že nekaj preprostih korakov:</p>
@@ -128,13 +132,17 @@ body = f'''
 <footer>Maruša Šinkovič, Festival Ljubljana</footer></blockquote>
 </div></section>
 
-<section class="sec"><div class="tw"><div class="tn" style="margin:0 auto">
+<section class="sec"><div class="tw"><div class="faqs">
+<style>.faqs{{max-width:1000px;margin:0 auto}}.faqs h2{{text-align:center;font-size:clamp(30px,5vw,48px);margin-bottom:32px}}
+.faqs summary{{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}}.faqs summary::-webkit-details-marker{{display:none}}
+.faqs summary::after{{content:'+';flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#00ADEF;color:#1A1919;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;font-weight:400}}
+.faqs details[open] summary::after{{content:'–'}}.faqs details p{{padding:0 0 24px;margin:0}}</style>
 <h2>Pogosta vprašanja</h2>
-<details><summary>Koliko stane tolmačenje?</summary><p>Cena je odvisna od jezikov, vrste tolmačenja, trajanja, kraja in zahtevnosti teme. Pošljite nam te podatke in pripravimo ponudbo.</p></details>
-<details><summary>Kako zgodaj moram naročiti tolmača?</summary><p>Čim prej. Termin dogovorimo vnaprej, pri večjih dogodkih in manj pogostih jezikih pa je zgodnja rezervacija še posebej pomembna.</p></details>
-<details><summary>Katere jezike tolmačite?</summary><p>Amidas pokriva več kot 60 jezikov, predvsem evropskih. Za jezik, ki ga potrebujete, preverimo razpoložljivost tolmača na vaš datum.</p></details>
-<details><summary>Ali potrebujem posebno opremo?</summary><p>Za simultano tolmačenje so potrebni kabina, mikrofoni in slušalke. Pri konsekutivnem in šepetanem tolmačenju posebna oprema praviloma ni potrebna. V povpraševanju napišite, kaj ima prizorišče že na voljo.</p></details>
-<details><summary>Ali tolmač potrebuje gradivo vnaprej?</summary><p>Da, priporočamo. Tema govora, predstavitve in seznam strokovnih izrazov omogočajo, da se tolmač dobro pripravi.</p></details>
+<details name="faq" open><summary>Koliko stane tolmačenje?</summary><p>Cena je odvisna od jezikov, vrste tolmačenja, trajanja, kraja in zahtevnosti teme. Pošljite nam te podatke in pripravimo ponudbo.</p></details>
+<details name="faq"><summary>Kako zgodaj moram naročiti tolmača?</summary><p>Čim prej. Termin dogovorimo vnaprej, pri večjih dogodkih in manj pogostih jezikih pa je zgodnja rezervacija še posebej pomembna.</p></details>
+<details name="faq"><summary>Katere jezike tolmačite?</summary><p>Amidas pokriva več kot 60 jezikov, predvsem evropskih. Za jezik, ki ga potrebujete, preverimo razpoložljivost tolmača na vaš datum.</p></details>
+<details name="faq"><summary>Ali potrebujem posebno opremo?</summary><p>Za simultano tolmačenje so potrebni kabina, mikrofoni in slušalke. Pri konsekutivnem in šepetanem tolmačenju posebna oprema praviloma ni potrebna. V povpraševanju napišite, kaj ima prizorišče že na voljo.</p></details>
+<details name="faq"><summary>Ali tolmač potrebuje gradivo vnaprej?</summary><p>Da, priporočamo. Tema govora, predstavitve in seznam strokovnih izrazov omogočajo, da se tolmač dobro pripravi.</p></details>
 </div></div></section>
 
 <div class="band"><div class="tw">
